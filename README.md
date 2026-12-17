@@ -3,17 +3,19 @@
 A free Android app for CBSE students: chapter-wise MCQs, full question papers, AI grading of handwritten answer sheets, and a progress dashboard by class and subject.
 
 ## Status
-- Classes 6–10, all five subjects (Maths, Science, Social Science, English, Hindi): 279 chapters, about 3,700 original MCQs.
-  - Every chapter has **2 MCQ sets** and **1 practice paper** (10 marks, covers only that chapter) with answers and a marking scheme for the AI grader.
+- Classes 6–10, all five subjects (Maths, Science, Social Science, English, Hindi): 279 chapters, about 8,750 original MCQs and 427 practice papers.
+  - Every chapter has **5 MCQ sets** and **1 practice paper** (10 marks, covers only that chapter).
+  - Every subject also has **2-chapter practice papers** (15 marks each, chapters 1–2, 3–4 and so on; with an odd number of chapters the last paper covers the last two). No paper covers more than 2 chapters.
+  - All papers carry answers and a marking scheme for the AI grader.
   - Classes 6–8 follow the new NCERT books (*Ganita Prakash*, *Curiosity*, *Exploring Society*). Class 9 follows the new 2026–27 books (*Ganita Manjari*, *Exploration*, *Understanding Society* Part 1). Class 10 follows the current NCERT books.
   - English and Hindi are grammar, vocabulary and writing units (not textbook lessons).
 - App (Expo, Android + web): `mobile/`. Student name and class picker, MCQ quizzes by set, practice papers with answer-sheet upload, YouTube lesson links per chapter, and a progress dashboard with subject completeness. Progress is saved on the device.
 - AI grading (`server/`): a small Node server sends the uploaded pages and the paper's marking scheme to Claude and returns marks and feedback per question.
-- Next: MCQ sets 3–5 for every chapter, practice papers that each cover two chapters, then host the grader online before public release.
+- Next: test real AI grading with an API key, host the grader online, and build the Android APK before public release.
 
 ## Content format
 - `content/classN/<subject>/chapters/chNN.json`: one chapter. `sets` holds the MCQ sets (`options` has 4 items, `answer` is the 0-based index of the correct option). `papers` holds the chapter's practice paper with answers and a marking scheme per question (used by the AI grader).
-- `content/classN/<subject>/papers/paperN.json`: practice papers that cover two chapters (coming next).
+- `content/classN/<subject>/papers/paperN.json`: a practice paper that covers two chapters (`chapters` lists them), in the same sections format.
 
 All questions are original and written to follow the NCERT syllabus.
 
