@@ -10,7 +10,8 @@ A free Android app for CBSE students: chapter-wise MCQs, full question papers, A
   - English: 7 grammar and vocabulary units, 70 MCQs, 30-mark paper
   - Hindi: 7 व्याकरण units, 70 MCQs, 30-mark paper
 - App (Expo, Android + web): `mobile/`. MCQ quizzes, question papers with answer-sheet upload, and a progress dashboard work today. Progress is saved on the device.
-- Next: AI grading of uploaded answer sheets; chapter questions for the English (*Poorvi*) and Hindi (*Malhar*) textbook lessons
+- AI grading (`server/`): a small Node server sends the uploaded pages and the paper's marking scheme to Claude and returns marks and feedback per question
+- Next: student sign-in and cloud sync, a hosted grader with a daily limit per student; chapter questions for the English (*Poorvi*) and Hindi (*Malhar*) textbook lessons
 
 ## Content format
 - `content/class6/<subject>/chapters/chNN.json`: chapter MCQs (`options` has 4 items, `answer` is the 0-based index of the correct option)
@@ -31,6 +32,21 @@ All questions are original and written to follow the NCERT syllabus.
 3. Your browser opens the app at http://localhost:8081. Press `Ctrl+C` in the terminal to stop it.
 
 To try it on an Android phone instead, install **Expo Go** from the Play Store, run `npm start`, and scan the QR code shown in the terminal (phone and laptop on the same Wi-Fi).
+
+## Try AI grading on your laptop
+
+You need an Anthropic API key from [console.anthropic.com](https://console.anthropic.com) (billed per use, separate from a Claude subscription).
+
+1. Open a second terminal:
+   ```
+   cd cbse-practice-app\server
+   npm install
+   $env:ANTHROPIC_API_KEY="sk-ant-..."
+   npm start
+   ```
+   It prints `Grader listening on http://localhost:8787`.
+2. In the app (`npm run web` in `mobile\`), open a paper, upload photos or a PDF of the answer sheet and press Submit. Marks and feedback appear in about a minute.
+3. The server terminal shows the score and the tokens used for every paper, so you can work out the cost.
 
 ## Adding questions
 Add or edit JSON files under `content/`, then run `npm run content` in `mobile/` (it runs automatically on `npm start` and `npm run web`).

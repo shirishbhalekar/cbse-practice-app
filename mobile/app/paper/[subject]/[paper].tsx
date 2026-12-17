@@ -3,7 +3,8 @@ import * as ImagePicker from 'expo-image-picker';
 import { Stack, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Image, ScrollView, Text, View } from 'react-native';
-import { update, useAppData, type UploadedFile } from '../../../src/storage';
+import { gradeSubmission } from '../../../src/grader';
+import { update, useAppData, type PaperSubmission, type UploadedFile } from '../../../src/storage';
 import { getSubject, getSubjectContent } from '../../../src/subjects';
 import { Button, Card, colors, styles } from '../../../src/ui';
 
@@ -40,23 +41,19 @@ export default function PaperScreen() {
   }
 
   async function submit() {
-    await update((d) => ({
-      ...d,
-      submissions: [
-        ...d.submissions,
-        {
-          id: `${p!.id}-${Date.now()}`,
-          grade,
-          subject,
-          paperId: p!.id,
-          files,
-          at: Date.now(),
-          status: 'awaiting-grading',
-          totalMarks: p!.totalMarks,
-        },
-      ],
-    }));
+    const sub: PaperSubmission = {
+      id: `${p!.id}-${Date.now()}`,
+      grade,
+      subject,
+      paperId: p!.id,
+      files,
+      at: Date.now(),
+      status: 'awaiting-grading',
+      totalMarks: p!.totalMarks,
+    };
+    await update((d) => ({ ...d, submissions: [...d.submissions, sub] }));
     setFiles([]);
+    gradeSubmission(sub);
   }
 
   return (
@@ -134,14 +131,25 @@ export default function PaperScreen() {
                 <Text style={styles.body}>
                   {new Date(s.at).toLocaleString()} · {s.files.length} file{s.files.length === 1 ? '' : 's'}
                 </Text>
-                <Text style={styles.muted}>
-                  {s.status === 'graded' ? `Scored ${s.score} / ${s.totalMarks}` : s.status === 'failed' ? 'Grading failed' : 'Awaiting AI grading'}
+                <Text style={[styles.body, { fontWeight: '600', color: s.status === 'graded' ? colors.good : s.status === 'failed' ? colors.bad : colors.muted }]}>
+                  {s.status === 'graded'
+                    ? `Scored ${s.score} / ${s.totalMarks}`
+                    : s.status === 'failed'
+                      ? 'Grading failed'
+                      : s.status === 'grading'
+                        ? '⏳ AI is checking your answers (about a minute)...'
+                        : 'Awaiting AI grading'}
                 </Text>
+                {s.error && <Text style={[styles.muted, { color: colors.bad }]}>{s.error}</Text>}
+                {s.overall && <Text style={styles.body}>{s.overall}</Text>}
                 {s.feedback?.map((f) => (
                   <Text key={f.no} style={styles.muted}>
                     Q{f.no}: {f.awarded}/{f.max} · {f.comment}
                   </Text>
                 ))}
+                {(s.status === 'failed' || s.status === 'awaiting-grading' || (s.status === 'grading' && Date.now() - s.at > 5 * 60 * 1000)) && (
+                  <Button title="Retry grading" onPress={() => gradeSubmission(s)} color={info.color} />
+                )}
               </View>
             ))}
           <Button

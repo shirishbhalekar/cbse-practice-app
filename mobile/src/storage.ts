@@ -19,10 +19,12 @@ export type PaperSubmission = {
   paperId: string;
   files: UploadedFile[];
   at: number;
-  status: 'awaiting-grading' | 'graded' | 'failed';
+  status: 'awaiting-grading' | 'grading' | 'graded' | 'failed';
   score?: number;
   totalMarks: number;
-  feedback?: { no: number; awarded: number; max: number; comment: string }[];
+  feedback?: { no: number; awarded: number; max: number; comment: string; studentAnswer?: string }[];
+  overall?: string;
+  error?: string;
 };
 
 export type AppData = {
