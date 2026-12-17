@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch09",
+ "number": 9,
+ "name": "Geometric Twins",
+ "mcqs": [
+  {
+   "id": "m7-09-01",
+   "q": "Two figures with exactly the same shape and size are:",
+   "options": [
+    "Similar",
+    "Congruent",
+    "Parallel",
+    "Opposite"
+   ],
+   "answer": 1,
+   "explanation": "Congruent figures match exactly when placed on each other."
+  },
+  {
+   "id": "m7-09-02",
+   "q": "The SSS congruence rule needs:",
+   "options": [
+    "All three angles equal",
+    "All three sides equal",
+    "Two sides only",
+    "One side and two angles"
+   ],
+   "answer": 1,
+   "explanation": "Side-Side-Side: all three pairs of sides equal."
+  },
+  {
+   "id": "m7-09-03",
+   "q": "Which is NOT a congruence rule for triangles?",
+   "options": [
+    "SSS",
+    "SAS",
+    "ASA",
+    "AAA"
+   ],
+   "answer": 3,
+   "explanation": "Equal angles alone give the same shape but maybe a different size."
+  },
+  {
+   "id": "m7-09-04",
+   "q": "In SAS congruence, the angle must be:",
+   "options": [
+    "Any angle",
+    "The angle between the two sides",
+    "A right angle",
+    "The largest angle"
+   ],
+   "answer": 1,
+   "explanation": "It must be the included angle."
+  },
+  {
+   "id": "m7-09-05",
+   "q": "If ΔABC ≅ ΔPQR, then side AB equals:",
+   "options": [
+    "QR",
+    "PQ",
+    "PR",
+    "AC"
+   ],
+   "answer": 1,
+   "explanation": "Matching order: A↔P, B↔Q, so AB = PQ."
+  },
+  {
+   "id": "m7-09-06",
+   "q": "Two line segments are congruent if they have the same:",
+   "options": [
+    "Colour",
+    "Length",
+    "Direction",
+    "Position"
+   ],
+   "answer": 1,
+   "explanation": "Equal length means congruent segments."
+  },
+  {
+   "id": "m7-09-07",
+   "q": "RHS congruence applies to:",
+   "options": [
+    "All triangles",
+    "Right-angled triangles",
+    "Equilateral triangles only",
+    "Circles"
+   ],
+   "answer": 1,
+   "explanation": "Right angle, Hypotenuse, Side."
+  },
+  {
+   "id": "m7-09-08",
+   "q": "Two circles are congruent if they have equal:",
+   "options": [
+    "Centres",
+    "Radii",
+    "Colours",
+    "Arcs only"
+   ],
+   "answer": 1,
+   "explanation": "Same radius means same size circle."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch04",
+ "number": 4,
+ "name": "The World of Metals and Non-metals",
+ "mcqs": [
+  {
+   "id": "s7-04-01",
+   "q": "Which is a metal?",
+   "options": [
+    "Sulphur",
+    "Iron",
+    "Carbon",
+    "Oxygen"
+   ],
+   "answer": 1,
+   "explanation": "Iron is a metal."
+  },
+  {
+   "id": "s7-04-02",
+   "q": "Metals can be beaten into thin sheets. This property is:",
+   "options": [
+    "Ductility",
+    "Malleability",
+    "Brittleness",
+    "Lustre"
+   ],
+   "answer": 1,
+   "explanation": "Malleable means it can be hammered into sheets."
+  },
+  {
+   "id": "s7-04-03",
+   "q": "Metals can be drawn into wires. This property is:",
+   "options": [
+    "Malleability",
+    "Ductility",
+    "Sonority",
+    "Hardness"
+   ],
+   "answer": 1,
+   "explanation": "Ductile means it can be drawn into wires."
+  },
+  {
+   "id": "s7-04-04",
+   "q": "Metals make a ringing sound when struck. This is called:",
+   "options": [
+    "Sonority",
+    "Lustre",
+    "Ductility",
+    "Brittleness"
+   ],
+   "answer": 0,
+   "explanation": "Sonorous materials ring, like a school bell."
+  },
+  {
+   "id": "s7-04-05",
+   "q": "Which metal is liquid at room temperature?",
+   "options": [
+    "Iron",
+    "Mercury",
+    "Copper",
+    "Aluminium"
+   ],
+   "answer": 1,
+   "explanation": "Mercury is the only liquid metal at room temperature."
+  },
+  {
+   "id": "s7-04-06",
+   "q": "Rusting of iron needs:",
+   "options": [
+    "Only water",
+    "Only air",
+    "Both air (oxygen) and water",
+    "Neither"
+   ],
+   "answer": 2,
+   "explanation": "Iron rusts when exposed to moist air."
+  },
+  {
+   "id": "s7-04-07",
+   "q": "Oxides of non-metals are generally:",
+   "options": [
+    "Basic",
+    "Acidic",
+    "Neutral always",
+    "Metallic"
+   ],
+   "answer": 1,
+   "explanation": "For example, sulphur dioxide forms an acidic solution."
+  },
+  {
+   "id": "s7-04-08",
+   "q": "Which non-metal is essential for breathing?",
+   "options": [
+    "Carbon",
+    "Sulphur",
+    "Oxygen",
+    "Phosphorus"
+   ],
+   "answer": 2,
+   "explanation": "We need oxygen to live."
+  }
+ ]
+}

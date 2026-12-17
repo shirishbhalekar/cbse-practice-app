@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch03",
+ "number": 3,
+ "name": "Electricity: Circuits and Their Components",
+ "mcqs": [
+  {
+   "id": "s7-03-01",
+   "q": "A closed path through which electric current flows is called a:",
+   "options": [
+    "Switch",
+    "Circuit",
+    "Fuse",
+    "Cell"
+   ],
+   "answer": 1,
+   "explanation": "Current flows only in a closed circuit."
+  },
+  {
+   "id": "s7-03-02",
+   "q": "Which material is a good conductor of electricity?",
+   "options": [
+    "Rubber",
+    "Copper",
+    "Plastic",
+    "Wood"
+   ],
+   "answer": 1,
+   "explanation": "Metals like copper conduct electricity well."
+  },
+  {
+   "id": "s7-03-03",
+   "q": "A device used to open or close a circuit is a:",
+   "options": [
+    "Bulb",
+    "Switch",
+    "Cell",
+    "Wire"
+   ],
+   "answer": 1,
+   "explanation": "A switch breaks or completes the circuit."
+  },
+  {
+   "id": "s7-03-04",
+   "q": "The positive terminal of a cell is the:",
+   "options": [
+    "Flat end",
+    "Metal cap (longer line in the symbol)",
+    "Middle",
+    "Side"
+   ],
+   "answer": 1,
+   "explanation": "In the symbol, the longer line is positive."
+  },
+  {
+   "id": "s7-03-05",
+   "q": "A bulb does not glow if:",
+   "options": [
+    "The circuit is closed",
+    "The filament is broken",
+    "The switch is on",
+    "The cell is new"
+   ],
+   "answer": 1,
+   "explanation": "A broken filament makes an open circuit."
+  },
+  {
+   "id": "s7-03-06",
+   "q": "Materials that do not allow current to pass are called:",
+   "options": [
+    "Conductors",
+    "Insulators",
+    "Magnets",
+    "Cells"
+   ],
+   "answer": 1,
+   "explanation": "Insulators like plastic and rubber block current."
+  },
+  {
+   "id": "s7-03-07",
+   "q": "Two or more cells joined together form a:",
+   "options": [
+    "Bulb",
+    "Battery",
+    "Switch",
+    "Fuse"
+   ],
+   "answer": 1,
+   "explanation": "A battery is a combination of cells."
+  },
+  {
+   "id": "s7-03-08",
+   "q": "Why are electric wires covered with plastic?",
+   "options": [
+    "For colour only",
+    "Plastic is an insulator and keeps us safe",
+    "Plastic conducts electricity",
+    "To make wires heavy"
+   ],
+   "answer": 1,
+   "explanation": "The insulating cover prevents shocks."
+  }
+ ]
+}

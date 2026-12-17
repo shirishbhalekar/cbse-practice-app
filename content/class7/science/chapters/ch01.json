@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch01",
+ "number": 1,
+ "name": "The Ever-Evolving World of Science",
+ "mcqs": [
+  {
+   "id": "s7-01-01",
+   "q": "Science keeps changing because:",
+   "options": [
+    "Scientists guess randomly",
+    "New observations and evidence improve our ideas",
+    "Old ideas are always wrong",
+    "Books are rewritten for fun"
+   ],
+   "answer": 1,
+   "explanation": "Science updates its ideas when new evidence is found."
+  },
+  {
+   "id": "s7-01-02",
+   "q": "A good scientific question is one that:",
+   "options": [
+    "Can be tested",
+    "Has no answer",
+    "Is only an opinion",
+    "Cannot be observed"
+   ],
+   "answer": 0,
+   "explanation": "Testable questions can be answered with experiments."
+  },
+  {
+   "id": "s7-01-03",
+   "q": "In an experiment, the factor we change on purpose is the:",
+   "options": [
+    "Result",
+    "Variable we test",
+    "Conclusion",
+    "Apparatus"
+   ],
+   "answer": 1,
+   "explanation": "We change one variable at a time to see its effect."
+  },
+  {
+   "id": "s7-01-04",
+   "q": "Why should only one factor be changed at a time in an experiment?",
+   "options": [
+    "To save money",
+    "To know which factor caused the result",
+    "To finish faster",
+    "It does not matter"
+   ],
+   "answer": 1,
+   "explanation": "Otherwise we cannot tell which change caused the effect."
+  },
+  {
+   "id": "s7-01-05",
+   "q": "Which of these is an example of a scientific tool for observing tiny organisms?",
+   "options": [
+    "Telescope",
+    "Microscope",
+    "Ruler",
+    "Clock"
+   ],
+   "answer": 1,
+   "explanation": "A microscope magnifies tiny things."
+  },
+  {
+   "id": "s7-01-06",
+   "q": "Recording results in a table helps us to:",
+   "options": [
+    "Forget data",
+    "Organise and compare data",
+    "Make data wrong",
+    "Avoid conclusions"
+   ],
+   "answer": 1,
+   "explanation": "Tables make patterns easier to see."
+  },
+  {
+   "id": "s7-01-07",
+   "q": "Which quality helps scientists most when results do not match their prediction?",
+   "options": [
+    "Giving up",
+    "Being honest and rechecking",
+    "Hiding the results",
+    "Changing the data"
+   ],
+   "answer": 1,
+   "explanation": "Honest reporting and rechecking lead to better science."
+  },
+  {
+   "id": "s7-01-08",
+   "q": "A prediction is:",
+   "options": [
+    "A guess about what will happen, based on what we know",
+    "A final result",
+    "A measurement",
+    "A tool"
+   ],
+   "answer": 0,
+   "explanation": "We predict before testing, then compare with results."
+  }
+ ]
+}

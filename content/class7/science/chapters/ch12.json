@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch12",
+ "number": 12,
+ "name": "Earth, Moon and the Sun",
+ "mcqs": [
+  {
+   "id": "s7-12-01",
+   "q": "Day and night occur because the Earth:",
+   "options": [
+    "Revolves around the Sun",
+    "Rotates on its axis",
+    "Is round only",
+    "Is tilted only"
+   ],
+   "answer": 1,
+   "explanation": "Rotation turns each place towards and away from the Sun."
+  },
+  {
+   "id": "s7-12-02",
+   "q": "The Earth takes about how long to complete one rotation?",
+   "options": [
+    "24 hours",
+    "7 days",
+    "30 days",
+    "365 days"
+   ],
+   "answer": 0,
+   "explanation": "One rotation is one day."
+  },
+  {
+   "id": "s7-12-03",
+   "q": "The Earth takes about how long to go around the Sun once?",
+   "options": [
+    "24 hours",
+    "29.5 days",
+    "About 365 days",
+    "12 hours"
+   ],
+   "answer": 2,
+   "explanation": "One revolution is one year."
+  },
+  {
+   "id": "s7-12-04",
+   "q": "Seasons occur mainly because:",
+   "options": [
+    "The Earth's axis is tilted as it revolves",
+    "The Moon blocks the Sun",
+    "The Earth stops rotating",
+    "Clouds cover the Sun"
+   ],
+   "answer": 0,
+   "explanation": "The tilt changes how directly sunlight falls."
+  },
+  {
+   "id": "s7-12-05",
+   "q": "A solar eclipse happens when the:",
+   "options": [
+    "Earth is between Sun and Moon",
+    "Moon is between Sun and Earth",
+    "Sun is between Earth and Moon",
+    "Moon is behind the Earth"
+   ],
+   "answer": 1,
+   "explanation": "The Moon blocks sunlight from reaching part of Earth."
+  },
+  {
+   "id": "s7-12-06",
+   "q": "A lunar eclipse happens when the:",
+   "options": [
+    "Earth's shadow falls on the Moon",
+    "Moon's shadow falls on Earth",
+    "Sun hides behind clouds",
+    "Moon is new"
+   ],
+   "answer": 0,
+   "explanation": "The Earth is between the Sun and the Moon."
+  },
+  {
+   "id": "s7-12-07",
+   "q": "The different shapes of the Moon we see are called:",
+   "options": [
+    "Eclipses",
+    "Phases",
+    "Orbits",
+    "Seasons"
+   ],
+   "answer": 1,
+   "explanation": "Phases change over about 29.5 days."
+  },
+  {
+   "id": "s7-12-08",
+   "q": "The Sun appears to rise in the:",
+   "options": [
+    "West",
+    "East",
+    "North",
+    "South"
+   ],
+   "answer": 1,
+   "explanation": "The Earth rotates from west to east."
+  }
+ ]
+}

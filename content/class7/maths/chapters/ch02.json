@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch02",
+ "number": 2,
+ "name": "Arithmetic Expressions",
+ "mcqs": [
+  {
+   "id": "m7-02-01",
+   "q": "What is the value of 12 + 3 × 4?",
+   "options": [
+    "60",
+    "24",
+    "19",
+    "27"
+   ],
+   "answer": 1,
+   "explanation": "Multiply first: 3 × 4 = 12, then 12 + 12 = 24."
+  },
+  {
+   "id": "m7-02-02",
+   "q": "What is the value of (12 + 3) × 4?",
+   "options": [
+    "24",
+    "60",
+    "27",
+    "19"
+   ],
+   "answer": 1,
+   "explanation": "Brackets first: 15 × 4 = 60."
+  },
+  {
+   "id": "m7-02-03",
+   "q": "What is 30 − 8 − 2?",
+   "options": [
+    "24",
+    "20",
+    "26",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "Subtract left to right: 30 − 8 = 22, 22 − 2 = 20."
+  },
+  {
+   "id": "m7-02-04",
+   "q": "Which expression equals 30 − (8 − 2)?",
+   "options": [
+    "30 − 8 − 2",
+    "30 − 8 + 2",
+    "30 + 8 − 2",
+    "30 − 8 × 2"
+   ],
+   "answer": 1,
+   "explanation": "Removing a bracket after minus flips the signs inside: 30 − 8 + 2 = 24."
+  },
+  {
+   "id": "m7-02-05",
+   "q": "Which property is shown by 7 × (10 + 3) = 7 × 10 + 7 × 3?",
+   "options": [
+    "Commutative",
+    "Associative",
+    "Distributive",
+    "Identity"
+   ],
+   "answer": 2,
+   "explanation": "Multiplication distributes over addition."
+  },
+  {
+   "id": "m7-02-06",
+   "q": "Which pair of expressions are equal?",
+   "options": [
+    "15 − 6 and 6 − 15",
+    "4 + 9 and 9 + 4",
+    "20 ÷ 5 and 5 ÷ 20",
+    "8 − 3 − 1 and 8 − (3 − 1)"
+   ],
+   "answer": 1,
+   "explanation": "Addition is commutative, so 4 + 9 = 9 + 4."
+  },
+  {
+   "id": "m7-02-07",
+   "q": "Find the value of 5 × 12 − 4 × 6.",
+   "options": [
+    "36",
+    "336",
+    "24",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "60 − 24 = 36."
+  },
+  {
+   "id": "m7-02-08",
+   "q": "Meena buys 3 pens at ₹15 each and 2 notebooks at ₹40 each. Which expression gives the total cost?",
+   "options": [
+    "3 + 15 + 2 + 40",
+    "3 × 15 + 2 × 40",
+    "(3 + 2) × (15 + 40)",
+    "3 × 40 + 2 × 15"
+   ],
+   "answer": 1,
+   "explanation": "Cost = 3 × 15 + 2 × 40 = 45 + 80 = ₹125."
+  }
+ ]
+}

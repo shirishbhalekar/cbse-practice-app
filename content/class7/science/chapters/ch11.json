@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch11",
+ "number": 11,
+ "name": "Light: Shadows and Reflections",
+ "mcqs": [
+  {
+   "id": "s7-11-01",
+   "q": "Light travels in:",
+   "options": [
+    "Curved lines",
+    "Straight lines",
+    "Zig-zag lines",
+    "Circles"
+   ],
+   "answer": 1,
+   "explanation": "This is why shadows form."
+  },
+  {
+   "id": "s7-11-02",
+   "q": "A shadow forms when light is blocked by an:",
+   "options": [
+    "Transparent object",
+    "Opaque object",
+    "Mirror only",
+    "Light source"
+   ],
+   "answer": 1,
+   "explanation": "Opaque objects block light."
+  },
+  {
+   "id": "s7-11-03",
+   "q": "When light falls on a plane mirror, the angle of incidence equals the:",
+   "options": [
+    "Angle of reflection",
+    "90°",
+    "Angle of shadow",
+    "180°"
+   ],
+   "answer": 0,
+   "explanation": "This is a law of reflection."
+  },
+  {
+   "id": "s7-11-04",
+   "q": "An image formed by a plane mirror is:",
+   "options": [
+    "Upside down",
+    "Upright and the same size",
+    "Always smaller",
+    "Always bigger"
+   ],
+   "answer": 1,
+   "explanation": "It is upright, same size and laterally inverted."
+  },
+  {
+   "id": "s7-11-05",
+   "q": "In a mirror, your right hand appears as the left hand. This is called:",
+   "options": [
+    "Refraction",
+    "Lateral inversion",
+    "Dispersion",
+    "Absorption"
+   ],
+   "answer": 1,
+   "explanation": "Left and right are swapped in mirror images."
+  },
+  {
+   "id": "s7-11-06",
+   "q": "A pinhole camera forms an image that is:",
+   "options": [
+    "Upright",
+    "Inverted",
+    "Coloured always",
+    "Invisible"
+   ],
+   "answer": 1,
+   "explanation": "Light rays cross at the pinhole, so the image is upside down."
+  },
+  {
+   "id": "s7-11-07",
+   "q": "The word 'AMBULANCE' is written in reverse on ambulances so that:",
+   "options": [
+    "It looks stylish",
+    "Drivers ahead read it correctly in their mirrors",
+    "It is easier to paint",
+    "Nobody can read it"
+   ],
+   "answer": 1,
+   "explanation": "Mirror images reverse it back."
+  },
+  {
+   "id": "s7-11-08",
+   "q": "Which is a natural source of light?",
+   "options": [
+    "Moon",
+    "Sun",
+    "Mirror",
+    "Bulb"
+   ],
+   "answer": 1,
+   "explanation": "The Sun gives its own light. The Moon only reflects it."
+  }
+ ]
+}

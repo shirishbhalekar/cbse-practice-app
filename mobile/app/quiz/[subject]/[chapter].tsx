@@ -1,16 +1,21 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
+import { chapterSets } from '../../../src/progress';
 import { useAppData, useSaveAttempt } from '../../../src/storage';
 import { getSubject, getSubjectContent } from '../../../src/subjects';
 import { Button, Card, colors, ProgressBar, styles } from '../../../src/ui';
 
 export default function QuizScreen() {
-  const { subject, chapter } = useLocalSearchParams<{ subject: string; chapter: string }>();
+  const { subject, chapter, set } = useLocalSearchParams<{ subject: string; chapter: string; set?: string }>();
   const data = useAppData();
   const grade = data?.grade ?? '6';
   const info = getSubject(subject);
-  const ch = useMemo(() => getSubjectContent(grade, subject)?.chapters.find((c) => c.id === chapter), [grade, subject, chapter]);
+  const chapterData = useMemo(() => getSubjectContent(grade, subject)?.chapters.find((c) => c.id === chapter), [grade, subject, chapter]);
+  const sets = chapterData ? chapterSets(chapterData) : [];
+  const setNo = Math.max(0, sets.findIndex((s) => s.id === set));
+  const qset = sets[setNo];
+  const ch = chapterData && qset ? { ...chapterData, mcqs: qset.mcqs } : undefined;
   const saveAttempt = useSaveAttempt();
 
   const [index, setIndex] = useState(0);
@@ -21,14 +26,15 @@ export default function QuizScreen() {
 
   // Shuffle the options of every question each round, so the right answer isn't always in the same place.
   const orders = useMemo(
-    () => (ch ? ch.mcqs.map((q) => shuffle(q.options.map((_, i) => i))) : []),
+    () => (qset ? qset.mcqs.map((q) => shuffle(q.options.map((_, i) => i))) : []),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [ch, round],
+    [qset, round],
   );
 
-  if (!ch) return <Text style={[styles.body, { padding: 16 }]}>Chapter not found.</Text>;
-  const total = ch.mcqs.length;
-  const m = ch.mcqs[index];
+  if (!ch || !qset) return <Text style={[styles.body, { padding: 16 }]}>Chapter not found.</Text>;
+  const mcqs = ch.mcqs!;
+  const total = mcqs.length;
+  const m = mcqs[index];
 
   function choose(i: number) {
     if (picked !== null) return;
@@ -42,7 +48,7 @@ export default function QuizScreen() {
       setPicked(null);
     } else {
       setDone(true);
-      saveAttempt({ grade, subject, chapterId: ch!.id, correct, total, at: Date.now() });
+      saveAttempt({ grade, subject, chapterId: ch!.id, setId: qset!.id, correct, total, at: Date.now() });
     }
   }
 
@@ -56,7 +62,7 @@ export default function QuizScreen() {
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Stack.Screen options={{ title: `${ch.number}. ${ch.name}` }} />
+      <Stack.Screen options={{ title: `${ch.name} · Set ${setNo + 1}` }} />
       {done ? (
         <Card style={{ gap: 12, alignItems: 'center' }}>
           <Text style={{ fontSize: 48 }}>{correct / total >= 0.8 ? '🎉' : correct / total >= 0.5 ? '👍' : '💪'}</Text>
@@ -66,7 +72,7 @@ export default function QuizScreen() {
           <Text style={styles.muted}>{Math.round((correct / total) * 100)}% correct</Text>
           <View style={{ alignSelf: 'stretch', gap: 8 }}>
             <Button title="Try again" onPress={restart} color={info.color} />
-            <Button title="Back to chapters" onPress={() => router.back()} color={colors.muted} />
+            <Button title="Back to chapter" onPress={() => router.back()} color={colors.muted} />
           </View>
         </Card>
       ) : (

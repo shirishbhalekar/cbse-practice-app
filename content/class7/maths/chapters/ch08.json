@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch08",
+ "number": 8,
+ "name": "Working with Fractions",
+ "mcqs": [
+  {
+   "id": "m7-08-01",
+   "q": "What is 2/3 × 3/4?",
+   "options": [
+    "6/7",
+    "1/2",
+    "5/7",
+    "8/9"
+   ],
+   "answer": 1,
+   "explanation": "(2 × 3)/(3 × 4) = 6/12 = 1/2."
+  },
+  {
+   "id": "m7-08-02",
+   "q": "What is 1/2 of 3/5?",
+   "options": [
+    "3/10",
+    "4/7",
+    "6/5",
+    "1/5"
+   ],
+   "answer": 0,
+   "explanation": "1/2 × 3/5 = 3/10."
+  },
+  {
+   "id": "m7-08-03",
+   "q": "What is 3/4 ÷ 1/2?",
+   "options": [
+    "3/8",
+    "3/2",
+    "2/3",
+    "4/6"
+   ],
+   "answer": 1,
+   "explanation": "Dividing by 1/2 means multiplying by 2: 3/4 × 2 = 3/2."
+  },
+  {
+   "id": "m7-08-04",
+   "q": "The reciprocal of 5/7 is:",
+   "options": [
+    "7/5",
+    "5/7",
+    "−5/7",
+    "1/35"
+   ],
+   "answer": 0,
+   "explanation": "Flip the fraction."
+  },
+  {
+   "id": "m7-08-05",
+   "q": "What is 4 × 2/9?",
+   "options": [
+    "8/36",
+    "8/9",
+    "6/9",
+    "2/36"
+   ],
+   "answer": 1,
+   "explanation": "4 × 2 = 8, so 8/9."
+  },
+  {
+   "id": "m7-08-06",
+   "q": "Rina has 3/4 of a litre of milk. She drinks 2/3 of it. How much does she drink?",
+   "options": [
+    "1/2 litre",
+    "1/4 litre",
+    "5/7 litre",
+    "2/3 litre"
+   ],
+   "answer": 0,
+   "explanation": "2/3 × 3/4 = 6/12 = 1/2 litre."
+  },
+  {
+   "id": "m7-08-07",
+   "q": "Multiplying a number by a proper fraction makes it:",
+   "options": [
+    "Larger",
+    "Smaller",
+    "Zero",
+    "Negative"
+   ],
+   "answer": 1,
+   "explanation": "Taking a part of something gives less than the whole."
+  },
+  {
+   "id": "m7-08-08",
+   "q": "What is 2 1/2 × 2?",
+   "options": [
+    "4",
+    "5",
+    "4 1/2",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "2 1/2 = 5/2, and 5/2 × 2 = 5."
+  }
+ ]
+}

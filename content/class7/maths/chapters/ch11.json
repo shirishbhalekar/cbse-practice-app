@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch11",
+ "number": 11,
+ "name": "Finding Common Ground",
+ "mcqs": [
+  {
+   "id": "m7-11-01",
+   "q": "What is the HCF of 12 and 18?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "Common factors are 1, 2, 3, 6. The highest is 6."
+  },
+  {
+   "id": "m7-11-02",
+   "q": "What is the LCM of 4 and 6?",
+   "options": [
+    "2",
+    "12",
+    "24",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "The smallest common multiple is 12."
+  },
+  {
+   "id": "m7-11-03",
+   "q": "What is the HCF of two co-prime numbers?",
+   "options": [
+    "0",
+    "1",
+    "Their product",
+    "Their sum"
+   ],
+   "answer": 1,
+   "explanation": "Co-prime numbers share only the factor 1."
+  },
+  {
+   "id": "m7-11-04",
+   "q": "What is the LCM of 5 and 7?",
+   "options": [
+    "12",
+    "35",
+    "1",
+    "70"
+   ],
+   "answer": 1,
+   "explanation": "They are co-prime, so LCM = 5 × 7 = 35."
+  },
+  {
+   "id": "m7-11-05",
+   "q": "For two numbers, HCF × LCM equals:",
+   "options": [
+    "Their sum",
+    "Their product",
+    "Their difference",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "HCF × LCM = product of the two numbers."
+  },
+  {
+   "id": "m7-11-06",
+   "q": "Two bells ring every 6 and 8 minutes. If they ring together now, after how many minutes will they ring together again?",
+   "options": [
+    "14",
+    "24",
+    "48",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "LCM of 6 and 8 is 24."
+  },
+  {
+   "id": "m7-11-07",
+   "q": "The largest tile that exactly fits a floor of 24 m by 36 m (square tiles, whole metres) has side:",
+   "options": [
+    "6 m",
+    "12 m",
+    "4 m",
+    "72 m"
+   ],
+   "answer": 1,
+   "explanation": "HCF of 24 and 36 is 12."
+  },
+  {
+   "id": "m7-11-08",
+   "q": "What is the HCF of 15, 25 and 35?",
+   "options": [
+    "5",
+    "15",
+    "1",
+    "175"
+   ],
+   "answer": 0,
+   "explanation": "5 is the largest number dividing all three."
+  }
+ ]
+}

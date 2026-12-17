@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch04",
+ "number": 4,
+ "name": "Expressions Using Letter-Numbers",
+ "mcqs": [
+  {
+   "id": "m7-04-01",
+   "q": "If a pen costs ₹p, what is the cost of 5 pens?",
+   "options": [
+    "5 + p",
+    "5p",
+    "p − 5",
+    "p ÷ 5"
+   ],
+   "answer": 1,
+   "explanation": "5 pens cost 5 × p = 5p."
+  },
+  {
+   "id": "m7-04-02",
+   "q": "Find the value of 3x + 2 when x = 4.",
+   "options": [
+    "9",
+    "14",
+    "12",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "3 × 4 + 2 = 14."
+  },
+  {
+   "id": "m7-04-03",
+   "q": "Ravi is r years old. His sister is 3 years older. Her age is:",
+   "options": [
+    "r − 3",
+    "3r",
+    "r + 3",
+    "r ÷ 3"
+   ],
+   "answer": 2,
+   "explanation": "Older by 3 means add 3."
+  },
+  {
+   "id": "m7-04-04",
+   "q": "Simplify 4a + 3a − 2a.",
+   "options": [
+    "5a",
+    "9a",
+    "4a",
+    "a"
+   ],
+   "answer": 0,
+   "explanation": "4 + 3 − 2 = 5, so 5a."
+  },
+  {
+   "id": "m7-04-05",
+   "q": "Which are like terms?",
+   "options": [
+    "3x and 3y",
+    "5m and −2m",
+    "2a and a²",
+    "7 and 7p"
+   ],
+   "answer": 1,
+   "explanation": "Like terms have the same letter part."
+  },
+  {
+   "id": "m7-04-06",
+   "q": "The perimeter of a square of side s is:",
+   "options": [
+    "s + 4",
+    "4s",
+    "s²",
+    "2s"
+   ],
+   "answer": 1,
+   "explanation": "Four equal sides: s + s + s + s = 4s."
+  },
+  {
+   "id": "m7-04-07",
+   "q": "Simplify (5k + 3) + (2k − 1).",
+   "options": [
+    "7k + 2",
+    "7k + 4",
+    "3k + 2",
+    "10k"
+   ],
+   "answer": 0,
+   "explanation": "5k + 2k = 7k and 3 − 1 = 2."
+  },
+  {
+   "id": "m7-04-08",
+   "q": "If n = 6, what is the value of n² − n?",
+   "options": [
+    "30",
+    "36",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "36 − 6 = 30."
+  }
+ ]
+}

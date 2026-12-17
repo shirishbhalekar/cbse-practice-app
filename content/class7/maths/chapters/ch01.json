@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch01",
+ "number": 1,
+ "name": "Large Numbers Around Us",
+ "mcqs": [
+  {
+   "id": "m7-01-01",
+   "q": "How many lakhs make 1 crore?",
+   "options": [
+    "10",
+    "100",
+    "1000",
+    "10000"
+   ],
+   "answer": 1,
+   "explanation": "1 crore = 100 lakh = 1,00,00,000."
+  },
+  {
+   "id": "m7-01-02",
+   "q": "How is 1 million written in the Indian system?",
+   "options": [
+    "1 lakh",
+    "10 lakh",
+    "1 crore",
+    "10 crore"
+   ],
+   "answer": 1,
+   "explanation": "1 million = 10,00,000 = 10 lakh."
+  },
+  {
+   "id": "m7-01-03",
+   "q": "How many zeros are in 1 crore?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "1,00,00,000 has 7 zeros."
+  },
+  {
+   "id": "m7-01-04",
+   "q": "Write 4,05,00,320 in words (Indian system).",
+   "options": [
+    "Four crore five lakh three hundred twenty",
+    "Four crore fifty lakh three hundred twenty",
+    "Forty crore five lakh three hundred twenty",
+    "Four crore five thousand three hundred twenty"
+   ],
+   "answer": 0,
+   "explanation": "4 crore + 05 lakh + 00 thousand + 320."
+  },
+  {
+   "id": "m7-01-05",
+   "q": "1 billion equals:",
+   "options": [
+    "100 crore",
+    "10 crore",
+    "1000 crore",
+    "1 crore"
+   ],
+   "answer": 0,
+   "explanation": "1 billion = 1,000,000,000 = 100 crore."
+  },
+  {
+   "id": "m7-01-06",
+   "q": "Round 7,48,62,519 to the nearest crore.",
+   "options": [
+    "7 crore",
+    "7.5 crore",
+    "8 crore",
+    "74 crore"
+   ],
+   "answer": 0,
+   "explanation": "The lakh part 48 lakh is less than 50 lakh, so it rounds down to 7 crore."
+  },
+  {
+   "id": "m7-01-07",
+   "q": "Which is the largest?",
+   "options": [
+    "9,99,999",
+    "10,00,000",
+    "99,999",
+    "1,00,000"
+   ],
+   "answer": 1,
+   "explanation": "10,00,000 (10 lakh) has the most digits."
+  },
+  {
+   "id": "m7-01-08",
+   "q": "If 1 lakh people each donate ₹100, the total is:",
+   "options": [
+    "₹10 lakh",
+    "₹1 crore",
+    "₹1 lakh",
+    "₹10 crore"
+   ],
+   "answer": 1,
+   "explanation": "1,00,000 × 100 = 1,00,00,000 = ₹1 crore."
+  }
+ ]
+}

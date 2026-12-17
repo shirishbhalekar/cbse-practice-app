@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch03",
+ "number": 3,
+ "name": "A Peek Beyond the Point",
+ "mcqs": [
+  {
+   "id": "m7-03-01",
+   "q": "What is 3/10 as a decimal?",
+   "options": [
+    "3.10",
+    "0.3",
+    "0.03",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "Tenths are written in the first place after the decimal point."
+  },
+  {
+   "id": "m7-03-02",
+   "q": "What is 0.25 as a fraction in simplest form?",
+   "options": [
+    "25/10",
+    "1/4",
+    "2/5",
+    "1/25"
+   ],
+   "answer": 1,
+   "explanation": "0.25 = 25/100 = 1/4."
+  },
+  {
+   "id": "m7-03-03",
+   "q": "Which is the greatest?",
+   "options": [
+    "0.5",
+    "0.45",
+    "0.405",
+    "0.054"
+   ],
+   "answer": 0,
+   "explanation": "Compare tenths: 0.5 has 5 tenths, the most."
+  },
+  {
+   "id": "m7-03-04",
+   "q": "What is 2.7 + 1.45?",
+   "options": [
+    "3.52",
+    "4.15",
+    "4.12",
+    "3.15"
+   ],
+   "answer": 1,
+   "explanation": "Line up the points: 2.70 + 1.45 = 4.15."
+  },
+  {
+   "id": "m7-03-05",
+   "q": "What is 5 − 2.35?",
+   "options": [
+    "3.35",
+    "2.65",
+    "2.75",
+    "3.65"
+   ],
+   "answer": 1,
+   "explanation": "5.00 − 2.35 = 2.65."
+  },
+  {
+   "id": "m7-03-06",
+   "q": "1 cm is what part of a metre, as a decimal?",
+   "options": [
+    "0.1 m",
+    "0.01 m",
+    "0.001 m",
+    "10 m"
+   ],
+   "answer": 1,
+   "explanation": "1 m = 100 cm, so 1 cm = 0.01 m."
+  },
+  {
+   "id": "m7-03-07",
+   "q": "Write 7 rupees 5 paise as a decimal.",
+   "options": [
+    "₹7.5",
+    "₹7.05",
+    "₹7.50",
+    "₹75"
+   ],
+   "answer": 1,
+   "explanation": "5 paise = 5/100 rupee = 0.05."
+  },
+  {
+   "id": "m7-03-08",
+   "q": "What is the place value of 4 in 12.348?",
+   "options": [
+    "4 tenths",
+    "4 hundredths",
+    "4 thousandths",
+    "4 ones"
+   ],
+   "answer": 1,
+   "explanation": "After the point: 3 tenths, 4 hundredths, 8 thousandths."
+  }
+ ]
+}

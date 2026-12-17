@@ -5,6 +5,7 @@ import { useState } from 'react';
 import { Image, ScrollView, Text, View } from 'react-native';
 import { gradeSubmission } from '../../../src/grader';
 import { update, useAppData, type PaperSubmission, type UploadedFile } from '../../../src/storage';
+import { allPapers } from '../../../src/progress';
 import { getSubject, getSubjectContent } from '../../../src/subjects';
 import { Button, Card, colors, styles } from '../../../src/ui';
 
@@ -13,7 +14,9 @@ export default function PaperScreen() {
   const data = useAppData();
   const grade = data?.grade ?? '6';
   const info = getSubject(subject);
-  const p = getSubjectContent(grade, subject)?.papers.find((x) => x.id === paper);
+  const sc = getSubjectContent(grade, subject);
+  const found = sc ? allPapers(sc).find((x) => x.paper.id === paper) : undefined;
+  const p = found?.paper;
   const [files, setFiles] = useState<UploadedFile[]>([]);
   const [showKey, setShowKey] = useState(false);
 
@@ -46,6 +49,7 @@ export default function PaperScreen() {
       grade,
       subject,
       paperId: p!.id,
+      chapterId: found?.chapter?.id,
       files,
       at: Date.now(),
       status: 'awaiting-grading',

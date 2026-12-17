@@ -63,5 +63,13 @@ When it finishes (10 to 20 minutes), it prints a link and QR code. Open it on th
 
 **AI grading on the phone during testing:** run the grader on your laptop (`npm start` in `server\`), find the laptop's Wi-Fi address with `ipconfig` (IPv4 Address, e.g. 192.168.1.5), then in the app open **Settings** and enter `http://192.168.1.5:8787`. The phone and laptop must be on the same Wi-Fi, and Windows may ask you to allow Node.js through the firewall: allow it on private networks.
 
+## Tests
+
+```
+cd mobile
+npm test
+```
+Tests cover saving student data on the device (name, class, quiz attempts, recovery from corrupt data) and the dashboard's completeness numbers.
+
 ## Adding questions
 Add or edit JSON files under `content/`, then run `npm run content` in `mobile/` (it runs automatically on `npm start` and `npm run web`).

@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch05",
+ "number": 5,
+ "name": "Parallel and Intersecting Lines",
+ "mcqs": [
+  {
+   "id": "m7-05-01",
+   "q": "Two lines in a plane that never meet are called:",
+   "options": [
+    "Intersecting lines",
+    "Parallel lines",
+    "Perpendicular lines",
+    "Curved lines"
+   ],
+   "answer": 1,
+   "explanation": "Parallel lines stay the same distance apart."
+  },
+  {
+   "id": "m7-05-02",
+   "q": "Two lines that meet at 90° are called:",
+   "options": [
+    "Parallel",
+    "Perpendicular",
+    "Skew",
+    "Equal"
+   ],
+   "answer": 1,
+   "explanation": "Perpendicular lines meet at a right angle."
+  },
+  {
+   "id": "m7-05-03",
+   "q": "When two lines intersect, vertically opposite angles are:",
+   "options": [
+    "Always 90°",
+    "Equal",
+    "Supplementary only",
+    "Unequal"
+   ],
+   "answer": 1,
+   "explanation": "Vertically opposite angles are equal."
+  },
+  {
+   "id": "m7-05-04",
+   "q": "Two lines intersect and one angle is 70°. The angle next to it (linear pair) is:",
+   "options": [
+    "70°",
+    "110°",
+    "20°",
+    "290°"
+   ],
+   "answer": 1,
+   "explanation": "Angles in a linear pair add up to 180°: 180 − 70 = 110°."
+  },
+  {
+   "id": "m7-05-05",
+   "q": "A line that cuts two or more lines at different points is a:",
+   "options": [
+    "Transversal",
+    "Diagonal",
+    "Radius",
+    "Ray"
+   ],
+   "answer": 0,
+   "explanation": "This line is called a transversal."
+  },
+  {
+   "id": "m7-05-06",
+   "q": "If two parallel lines are cut by a transversal, corresponding angles are:",
+   "options": [
+    "Equal",
+    "Supplementary",
+    "Complementary",
+    "Always 90°"
+   ],
+   "answer": 0,
+   "explanation": "Corresponding angles are equal when the lines are parallel."
+  },
+  {
+   "id": "m7-05-07",
+   "q": "If two parallel lines are cut by a transversal, alternate interior angles are:",
+   "options": [
+    "Equal",
+    "Add to 90°",
+    "Unequal",
+    "Always 45°"
+   ],
+   "answer": 0,
+   "explanation": "Alternate angles are equal for parallel lines."
+  },
+  {
+   "id": "m7-05-08",
+   "q": "Interior angles on the same side of a transversal between parallel lines add up to:",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": 1,
+   "explanation": "Co-interior angles are supplementary."
+  }
+ ]
+}

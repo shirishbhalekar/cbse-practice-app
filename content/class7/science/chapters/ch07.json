@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch07",
+ "number": 7,
+ "name": "Heat Transfer in Nature",
+ "mcqs": [
+  {
+   "id": "s7-07-01",
+   "q": "Heat moves through a metal spoon in a hot cup by:",
+   "options": [
+    "Convection",
+    "Conduction",
+    "Radiation",
+    "Evaporation"
+   ],
+   "answer": 1,
+   "explanation": "In solids, heat passes from particle to particle."
+  },
+  {
+   "id": "s7-07-02",
+   "q": "Heat transfer in liquids and gases mainly happens by:",
+   "options": [
+    "Conduction",
+    "Convection",
+    "Reflection",
+    "Insulation"
+   ],
+   "answer": 1,
+   "explanation": "Warm fluid rises and cool fluid sinks."
+  },
+  {
+   "id": "s7-07-03",
+   "q": "Heat from the Sun reaches the Earth by:",
+   "options": [
+    "Conduction",
+    "Convection",
+    "Radiation",
+    "Boiling"
+   ],
+   "answer": 2,
+   "explanation": "Radiation needs no medium."
+  },
+  {
+   "id": "s7-07-04",
+   "q": "A sea breeze blows during the day from:",
+   "options": [
+    "Land to sea",
+    "Sea to land",
+    "Mountain to valley",
+    "Nowhere"
+   ],
+   "answer": 1,
+   "explanation": "Land heats faster, warm air rises, and cool sea air moves in."
+  },
+  {
+   "id": "s7-07-05",
+   "q": "Dark-coloured clothes are preferred in winter because they:",
+   "options": [
+    "Reflect more heat",
+    "Absorb more heat",
+    "Are lighter",
+    "Are cheaper"
+   ],
+   "answer": 1,
+   "explanation": "Dark surfaces absorb more heat."
+  },
+  {
+   "id": "s7-07-06",
+   "q": "Woollen clothes keep us warm because wool:",
+   "options": [
+    "Produces heat",
+    "Traps air, which is a poor conductor",
+    "Conducts heat well",
+    "Reflects sunlight"
+   ],
+   "answer": 1,
+   "explanation": "Trapped air reduces heat loss."
+  },
+  {
+   "id": "s7-07-07",
+   "q": "Cooking pans have plastic handles because plastic is a:",
+   "options": [
+    "Good conductor of heat",
+    "Poor conductor of heat",
+    "Metal",
+    "Magnet"
+   ],
+   "answer": 1,
+   "explanation": "It prevents burning our hands."
+  },
+  {
+   "id": "s7-07-08",
+   "q": "A land breeze blows at night from:",
+   "options": [
+    "Sea to land",
+    "Land to sea",
+    "Sky to land",
+    "East to west always"
+   ],
+   "answer": 1,
+   "explanation": "At night land cools faster than the sea."
+  }
+ ]
+}

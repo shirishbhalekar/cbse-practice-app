@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch12",
+ "number": 12,
+ "name": "Another Peek Beyond the Point",
+ "mcqs": [
+  {
+   "id": "m7-12-01",
+   "q": "What is 0.4 × 3?",
+   "options": [
+    "1.2",
+    "0.12",
+    "12",
+    "0.7"
+   ],
+   "answer": 0,
+   "explanation": "4 × 3 = 12, with one decimal place: 1.2."
+  },
+  {
+   "id": "m7-12-02",
+   "q": "What is 1.5 × 0.2?",
+   "options": [
+    "3",
+    "0.3",
+    "0.03",
+    "1.7"
+   ],
+   "answer": 1,
+   "explanation": "15 × 2 = 30, two decimal places: 0.30."
+  },
+  {
+   "id": "m7-12-03",
+   "q": "What is 4.8 ÷ 4?",
+   "options": [
+    "1.2",
+    "12",
+    "0.12",
+    "1.02"
+   ],
+   "answer": 0,
+   "explanation": "48 ÷ 4 = 12, one decimal place: 1.2."
+  },
+  {
+   "id": "m7-12-04",
+   "q": "What is 3.6 × 10?",
+   "options": [
+    "0.36",
+    "36",
+    "360",
+    "3.60"
+   ],
+   "answer": 1,
+   "explanation": "Multiplying by 10 moves the point one place right."
+  },
+  {
+   "id": "m7-12-05",
+   "q": "What is 52.7 ÷ 100?",
+   "options": [
+    "5.27",
+    "0.527",
+    "527",
+    "0.0527"
+   ],
+   "answer": 1,
+   "explanation": "Dividing by 100 moves the point two places left."
+  },
+  {
+   "id": "m7-12-06",
+   "q": "What is 2 ÷ 0.5?",
+   "options": [
+    "1",
+    "4",
+    "0.4",
+    "2.5"
+   ],
+   "answer": 1,
+   "explanation": "There are 4 halves in 2."
+  },
+  {
+   "id": "m7-12-07",
+   "q": "A pencil costs ₹4.50. What do 6 pencils cost?",
+   "options": [
+    "₹24.50",
+    "₹27",
+    "₹25",
+    "₹30"
+   ],
+   "answer": 1,
+   "explanation": "4.50 × 6 = 27."
+  },
+  {
+   "id": "m7-12-08",
+   "q": "What is 0.3 × 0.3?",
+   "options": [
+    "0.9",
+    "0.09",
+    "0.6",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "3 × 3 = 9, two decimal places: 0.09."
+  }
+ ]
+}

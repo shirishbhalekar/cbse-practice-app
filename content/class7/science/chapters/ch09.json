@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch09",
+ "number": 9,
+ "name": "Life Processes in Animals",
+ "mcqs": [
+  {
+   "id": "s7-09-01",
+   "q": "Digestion of food begins in the:",
+   "options": [
+    "Stomach",
+    "Mouth",
+    "Small intestine",
+    "Large intestine"
+   ],
+   "answer": 1,
+   "explanation": "Saliva starts breaking down starch in the mouth."
+  },
+  {
+   "id": "s7-09-02",
+   "q": "Most digestion and absorption of food takes place in the:",
+   "options": [
+    "Food pipe",
+    "Small intestine",
+    "Large intestine",
+    "Mouth"
+   ],
+   "answer": 1,
+   "explanation": "The small intestine completes digestion and absorbs nutrients."
+  },
+  {
+   "id": "s7-09-03",
+   "q": "The finger-like projections in the small intestine are called:",
+   "options": [
+    "Villi",
+    "Teeth",
+    "Alveoli",
+    "Stomata"
+   ],
+   "answer": 0,
+   "explanation": "Villi increase the surface for absorption."
+  },
+  {
+   "id": "s7-09-04",
+   "q": "Bile is made by the:",
+   "options": [
+    "Stomach",
+    "Liver",
+    "Pancreas",
+    "Kidney"
+   ],
+   "answer": 1,
+   "explanation": "The liver makes bile, which helps digest fats."
+  },
+  {
+   "id": "s7-09-05",
+   "q": "Exchange of gases in human lungs happens in tiny air sacs called:",
+   "options": [
+    "Villi",
+    "Alveoli",
+    "Nephrons",
+    "Stomata"
+   ],
+   "answer": 1,
+   "explanation": "Oxygen enters blood through the alveoli."
+  },
+  {
+   "id": "s7-09-06",
+   "q": "Fish breathe using:",
+   "options": [
+    "Lungs",
+    "Gills",
+    "Skin only",
+    "Spiracles"
+   ],
+   "answer": 1,
+   "explanation": "Gills take oxygen dissolved in water."
+  },
+  {
+   "id": "s7-09-07",
+   "q": "Insects like cockroaches breathe through small openings called:",
+   "options": [
+    "Gills",
+    "Spiracles",
+    "Lungs",
+    "Nostrils"
+   ],
+   "answer": 1,
+   "explanation": "Air enters through spiracles and tracheae."
+  },
+  {
+   "id": "s7-09-08",
+   "q": "Water is mainly absorbed from undigested food in the:",
+   "options": [
+    "Small intestine",
+    "Large intestine",
+    "Stomach",
+    "Mouth"
+   ],
+   "answer": 1,
+   "explanation": "The large intestine absorbs water."
+  }
+ ]
+}

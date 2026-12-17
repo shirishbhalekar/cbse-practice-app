@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch02",
+ "number": 2,
+ "name": "Exploring Substances: Acidic, Basic and Neutral",
+ "mcqs": [
+  {
+   "id": "s7-02-01",
+   "q": "Lemon juice tastes sour because it is:",
+   "options": [
+    "Basic",
+    "Acidic",
+    "Neutral",
+    "Salty"
+   ],
+   "answer": 1,
+   "explanation": "Citric acid makes lemons sour."
+  },
+  {
+   "id": "s7-02-02",
+   "q": "Blue litmus paper turns red in:",
+   "options": [
+    "A base",
+    "An acid",
+    "Water",
+    "Sugar solution"
+   ],
+   "answer": 1,
+   "explanation": "Acids turn blue litmus red."
+  },
+  {
+   "id": "s7-02-03",
+   "q": "Red litmus paper turns blue in:",
+   "options": [
+    "An acid",
+    "A base",
+    "Pure water",
+    "Vinegar"
+   ],
+   "answer": 1,
+   "explanation": "Bases turn red litmus blue."
+  },
+  {
+   "id": "s7-02-04",
+   "q": "Which substance is basic?",
+   "options": [
+    "Vinegar",
+    "Lemon juice",
+    "Soap solution",
+    "Curd"
+   ],
+   "answer": 2,
+   "explanation": "Soap solution is basic."
+  },
+  {
+   "id": "s7-02-05",
+   "q": "Turmeric turns red in:",
+   "options": [
+    "An acid",
+    "A base",
+    "Salt water",
+    "Sugar water"
+   ],
+   "answer": 1,
+   "explanation": "Turmeric is an indicator that turns red in bases."
+  },
+  {
+   "id": "s7-02-06",
+   "q": "When an acid and a base react, the reaction is called:",
+   "options": [
+    "Rusting",
+    "Neutralisation",
+    "Evaporation",
+    "Melting"
+   ],
+   "answer": 1,
+   "explanation": "Acid + base → salt + water."
+  },
+  {
+   "id": "s7-02-07",
+   "q": "An antacid is used for acidity in the stomach because it is:",
+   "options": [
+    "Acidic",
+    "A mild base",
+    "Neutral",
+    "Salty"
+   ],
+   "answer": 1,
+   "explanation": "The base neutralises extra stomach acid."
+  },
+  {
+   "id": "s7-02-08",
+   "q": "Pure water is:",
+   "options": [
+    "Acidic",
+    "Basic",
+    "Neutral",
+    "Sour"
+   ],
+   "answer": 2,
+   "explanation": "Pure water does not change either litmus paper."
+  }
+ ]
+}

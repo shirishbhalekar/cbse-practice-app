@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch14",
+ "number": 14,
+ "name": "Constructions and Tilings",
+ "mcqs": [
+  {
+   "id": "m7-14-01",
+   "q": "Which regular polygon can tile a floor with no gaps on its own?",
+   "options": [
+    "Regular pentagon",
+    "Regular hexagon",
+    "Regular octagon",
+    "Circle"
+   ],
+   "answer": 1,
+   "explanation": "Three hexagons meet at a point: 3 × 120° = 360°."
+  },
+  {
+   "id": "m7-14-02",
+   "q": "Square tiles fit together without gaps because four angles of 90° make:",
+   "options": [
+    "180°",
+    "270°",
+    "360°",
+    "450°"
+   ],
+   "answer": 2,
+   "explanation": "4 × 90° = 360°, a full turn."
+  },
+  {
+   "id": "m7-14-03",
+   "q": "How many equilateral triangles meet at a point in a triangle tiling?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "6 × 60° = 360°."
+  },
+  {
+   "id": "m7-14-04",
+   "q": "Each interior angle of a regular hexagon is:",
+   "options": [
+    "90°",
+    "108°",
+    "120°",
+    "135°"
+   ],
+   "answer": 2,
+   "explanation": "Regular hexagon angles are 120°."
+  },
+  {
+   "id": "m7-14-05",
+   "q": "Regular pentagons cannot tile a floor alone because 108° does not divide:",
+   "options": [
+    "90°",
+    "180°",
+    "360°",
+    "540°"
+   ],
+   "answer": 2,
+   "explanation": "360 ÷ 108 is not a whole number."
+  },
+  {
+   "id": "m7-14-06",
+   "q": "To draw a perpendicular bisector of a line segment, we use a:",
+   "options": [
+    "Protractor only",
+    "Compass and ruler",
+    "Thermometer",
+    "Set square only"
+   ],
+   "answer": 1,
+   "explanation": "Arcs from both ends with a compass, then join with a ruler."
+  },
+  {
+   "id": "m7-14-07",
+   "q": "The perpendicular bisector of AB cuts AB:",
+   "options": [
+    "At A",
+    "At its midpoint at 90°",
+    "At B",
+    "At 45°"
+   ],
+   "answer": 1,
+   "explanation": "It passes through the midpoint and is perpendicular."
+  },
+  {
+   "id": "m7-14-08",
+   "q": "Each interior angle of a square is:",
+   "options": [
+    "60°",
+    "90°",
+    "108°",
+    "120°"
+   ],
+   "answer": 1,
+   "explanation": "All four angles are right angles."
+  }
+ ]
+}

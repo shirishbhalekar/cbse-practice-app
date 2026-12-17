@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch06",
+ "number": 6,
+ "name": "Number Play",
+ "mcqs": [
+  {
+   "id": "m7-06-01",
+   "q": "Which number is divisible by 9?",
+   "options": [
+    "1,234",
+    "4,518",
+    "7,012",
+    "3,302"
+   ],
+   "answer": 1,
+   "explanation": "4 + 5 + 1 + 8 = 18, which is divisible by 9."
+  },
+  {
+   "id": "m7-06-02",
+   "q": "Which number is divisible by 11?",
+   "options": [
+    "1,331",
+    "1,234",
+    "2,020",
+    "5,556"
+   ],
+   "answer": 0,
+   "explanation": "For 1331: (1 + 3) − (3 + 1) = 0, which is divisible by 11."
+  },
+  {
+   "id": "m7-06-03",
+   "q": "The sum of two even numbers is always:",
+   "options": [
+    "Odd",
+    "Even",
+    "Prime",
+    "Zero"
+   ],
+   "answer": 1,
+   "explanation": "Even + even = even."
+  },
+  {
+   "id": "m7-06-04",
+   "q": "The product of two odd numbers is always:",
+   "options": [
+    "Even",
+    "Odd",
+    "Zero",
+    "Prime"
+   ],
+   "answer": 1,
+   "explanation": "For example 3 × 5 = 15."
+  },
+  {
+   "id": "m7-06-05",
+   "q": "In a 3 × 3 magic square using 1 to 9, the magic sum of each row is:",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "45"
+   ],
+   "answer": 1,
+   "explanation": "The total 1 + 2 + ... + 9 = 45, shared by 3 rows: 15."
+  },
+  {
+   "id": "m7-06-06",
+   "q": "What is the remainder when 47 is divided by 5?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "47 = 9 × 5 + 2."
+  },
+  {
+   "id": "m7-06-07",
+   "q": "Which number is a multiple of both 4 and 6?",
+   "options": [
+    "18",
+    "20",
+    "24",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "24 = 4 × 6, and also 6 × 4."
+  },
+  {
+   "id": "m7-06-08",
+   "q": "If today is Monday, what day will it be after 15 days?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Sunday"
+   ],
+   "answer": 1,
+   "explanation": "15 = 2 weeks + 1 day, so Tuesday."
+  }
+ ]
+}

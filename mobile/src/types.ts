@@ -6,11 +6,20 @@ export type Mcq = {
   explanation: string;
 };
 
+export type McqSet = { id: string; mcqs: Mcq[] };
+
 export type Chapter = {
   id: string;
   number: number;
   name: string;
-  mcqs: Mcq[];
+  /** Up to 5 MCQ sets for this chapter. */
+  sets?: McqSet[];
+  /** Older single-set format; treated as Set 1 when `sets` is missing. */
+  mcqs?: Mcq[];
+  /** Written practice papers for this chapter (with marking schemes for AI grading). */
+  papers?: Paper[];
+  /** Optional search words for the YouTube button; defaults to the chapter name. */
+  youtubeQuery?: string;
 };
 
 export type PaperQuestion = {

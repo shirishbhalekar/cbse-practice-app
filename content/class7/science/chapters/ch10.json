@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch10",
+ "number": 10,
+ "name": "Life Processes in Plants",
+ "mcqs": [
+  {
+   "id": "s7-10-01",
+   "q": "Plants make food by the process of:",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Transpiration",
+    "Digestion"
+   ],
+   "answer": 1,
+   "explanation": "Using sunlight, water and carbon dioxide."
+  },
+  {
+   "id": "s7-10-02",
+   "q": "The green pigment that traps sunlight is:",
+   "options": [
+    "Haemoglobin",
+    "Chlorophyll",
+    "Melanin",
+    "Starch"
+   ],
+   "answer": 1,
+   "explanation": "Chlorophyll is in the chloroplasts of leaves."
+  },
+  {
+   "id": "s7-10-03",
+   "q": "Which gas do plants take in for photosynthesis?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hydrogen"
+   ],
+   "answer": 1,
+   "explanation": "Carbon dioxide enters through the stomata."
+  },
+  {
+   "id": "s7-10-04",
+   "q": "Which gas is released during photosynthesis?",
+   "options": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Methane"
+   ],
+   "answer": 1,
+   "explanation": "Oxygen is given out."
+  },
+  {
+   "id": "s7-10-05",
+   "q": "Food made in leaves is stored mainly as:",
+   "options": [
+    "Protein",
+    "Starch",
+    "Fat",
+    "Water"
+   ],
+   "answer": 1,
+   "explanation": "Plants store extra glucose as starch."
+  },
+  {
+   "id": "s7-10-06",
+   "q": "Water is carried from roots to leaves through:",
+   "options": [
+    "Phloem",
+    "Xylem",
+    "Stomata",
+    "Petals"
+   ],
+   "answer": 1,
+   "explanation": "Xylem tubes carry water and minerals upward."
+  },
+  {
+   "id": "s7-10-07",
+   "q": "Food is carried from leaves to other parts through:",
+   "options": [
+    "Xylem",
+    "Phloem",
+    "Roots",
+    "Root hairs"
+   ],
+   "answer": 1,
+   "explanation": "Phloem transports food."
+  },
+  {
+   "id": "s7-10-08",
+   "q": "Loss of water vapour from leaves is called:",
+   "options": [
+    "Photosynthesis",
+    "Transpiration",
+    "Respiration",
+    "Germination"
+   ],
+   "answer": 1,
+   "explanation": "Transpiration happens through stomata."
+  }
+ ]
+}

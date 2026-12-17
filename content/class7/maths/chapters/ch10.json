@@ -1,0 +1,103 @@
+{
+ "id": "m7-ch10",
+ "number": 10,
+ "name": "Operations with Integers",
+ "mcqs": [
+  {
+   "id": "m7-10-01",
+   "q": "What is (−6) × 4?",
+   "options": [
+    "24",
+    "−24",
+    "−10",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Negative × positive = negative."
+  },
+  {
+   "id": "m7-10-02",
+   "q": "What is (−5) × (−3)?",
+   "options": [
+    "−15",
+    "15",
+    "−8",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Negative × negative = positive."
+  },
+  {
+   "id": "m7-10-03",
+   "q": "What is (−20) ÷ 4?",
+   "options": [
+    "5",
+    "−5",
+    "−80",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Negative ÷ positive = negative."
+  },
+  {
+   "id": "m7-10-04",
+   "q": "What is (−36) ÷ (−9)?",
+   "options": [
+    "−4",
+    "4",
+    "27",
+    "−27"
+   ],
+   "answer": 1,
+   "explanation": "Negative ÷ negative = positive."
+  },
+  {
+   "id": "m7-10-05",
+   "q": "What is (−2) × (−2) × (−2)?",
+   "options": [
+    "8",
+    "−8",
+    "−6",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "(−2) × (−2) = 4, and 4 × (−2) = −8."
+  },
+  {
+   "id": "m7-10-06",
+   "q": "Any integer multiplied by 0 gives:",
+   "options": [
+    "The same integer",
+    "0",
+    "1",
+    "−1"
+   ],
+   "answer": 1,
+   "explanation": "Multiplying by zero always gives zero."
+  },
+  {
+   "id": "m7-10-07",
+   "q": "The temperature falls by 3 °C every hour. What is the change in 5 hours?",
+   "options": [
+    "15 °C",
+    "−15 °C",
+    "−8 °C",
+    "8 °C"
+   ],
+   "answer": 1,
+   "explanation": "5 × (−3) = −15 °C."
+  },
+  {
+   "id": "m7-10-08",
+   "q": "What is (−7) + (−8) − (−5)?",
+   "options": [
+    "−20",
+    "−10",
+    "−15",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "−7 − 8 + 5 = −10."
+  }
+ ]
+}

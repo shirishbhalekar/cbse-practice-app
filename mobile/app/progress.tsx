@@ -1,5 +1,6 @@
 import { ScrollView, Text, View } from 'react-native';
-import { bestByChapter, useAppData } from '../src/storage';
+import { subjectProgress } from '../src/progress';
+import { useAppData } from '../src/storage';
 import { getSubjectContent, SUBJECTS } from '../src/subjects';
 import { Card, colors, ProgressBar, styles } from '../src/ui';
 
@@ -10,45 +11,46 @@ export default function ProgressScreen() {
   const attempts = data.attempts.filter((a) => a.grade === grade);
   const totalQs = attempts.reduce((n, a) => n + a.total, 0);
   const totalCorrect = attempts.reduce((n, a) => n + a.correct, 0);
+  const subjects = SUBJECTS.map((s) => ({ s, c: getSubjectContent(grade, s.id) })).filter((x) => x.c);
+  const progress = subjects.map(({ s, c }) => ({ s, p: subjectProgress(data, grade, s.id, c!) }));
+  const overall = progress.length ? progress.reduce((n, x) => n + x.p.completeness, 0) / progress.length : 0;
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Text style={styles.h1}>Class {grade} progress</Text>
+      <Text style={styles.h1}>{data.studentName ? `${data.studentName}'s progress` : 'My progress'}</Text>
+      <Text style={styles.muted}>Class {grade}</Text>
+      <Card style={{ gap: 6 }}>
+        <Text style={styles.muted}>Overall syllabus complete</Text>
+        <Text style={styles.h1}>{Math.round(overall * 100)}%</Text>
+        <ProgressBar value={overall} />
+      </Card>
       <View style={[styles.row, { flexWrap: 'wrap' }]}>
-        <Stat label="Quizzes taken" value={String(attempts.length)} />
+        <Stat label="MCQ sets done" value={String(attempts.length)} />
         <Stat label="MCQs answered" value={String(totalQs)} />
         <Stat label="Accuracy" value={totalQs ? `${Math.round((totalCorrect / totalQs) * 100)}%` : '–'} />
         <Stat label="Papers submitted" value={String(data.submissions.filter((s) => s.grade === grade).length)} />
       </View>
 
-      {SUBJECTS.map((s) => {
-        const c = getSubjectContent(grade, s.id);
-        if (!c) return null;
-        const best = bestByChapter(data, grade, s.id);
-        const mastery = c.chapters.length ? Object.values(best).reduce((a, b) => a + b, 0) / c.chapters.length : 0;
-        const weak = c.chapters.filter((ch) => best[ch.id] !== undefined && best[ch.id] < 0.6);
-        const notStarted = c.chapters.filter((ch) => best[ch.id] === undefined);
-        const graded = data.submissions.filter((x) => x.grade === grade && x.subject === s.id && x.status === 'graded');
-        const paperAvg = graded.length ? graded.reduce((n, x) => n + (x.score ?? 0) / x.totalMarks, 0) / graded.length : undefined;
-        return (
-          <Card key={s.id} style={{ gap: 8 }}>
+      {progress.length === 0 && <Text style={styles.body}>Content for Class {grade} is coming soon.</Text>}
+      {progress.map(({ s, p }) => (
+        <Card key={s.id} style={{ gap: 8 }}>
+          <View style={[styles.row, { justifyContent: 'space-between' }]}>
             <Text style={[styles.h2, { color: s.color }]}>
               {s.icon} {s.name}
             </Text>
-            <Text style={styles.muted}>Chapter mastery: {Math.round(mastery * 100)}%</Text>
-            <ProgressBar value={mastery} color={s.color} />
-            {paperAvg !== undefined && <Text style={styles.muted}>Average paper score: {Math.round(paperAvg * 100)}%</Text>}
-            {weak.length > 0 && (
-              <Text style={[styles.muted, { color: colors.bad }]}>Needs practice: {weak.map((w) => w.name).join(', ')}</Text>
-            )}
-            {notStarted.length > 0 && (
-              <Text style={styles.muted}>
-                Not started: {notStarted.length} of {c.chapters.length} chapters
-              </Text>
-            )}
-          </Card>
-        );
-      })}
+            <Text style={[styles.h2, { color: s.color }]}>{Math.round(p.completeness * 100)}%</Text>
+          </View>
+          <ProgressBar value={p.completeness} color={s.color} />
+          <Text style={styles.muted}>
+            Chapters: {p.chaptersComplete} complete, {p.chaptersStarted - p.chaptersComplete} in progress, {p.chaptersTotal - p.chaptersStarted} not started
+          </Text>
+          {p.accuracy !== undefined && <Text style={styles.muted}>MCQ average: {Math.round(p.accuracy * 100)}%</Text>}
+          {p.paperAverage !== undefined && <Text style={styles.muted}>Average paper score: {Math.round(p.paperAverage * 100)}%</Text>}
+          {p.weakChapters.length > 0 && (
+            <Text style={[styles.muted, { color: colors.bad }]}>Needs practice: {p.weakChapters.map((w) => w.name).join(', ')}</Text>
+          )}
+        </Card>
+      ))}
     </ScrollView>
   );
 }

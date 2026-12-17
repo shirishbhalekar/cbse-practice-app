@@ -56,6 +56,33 @@ import c51 from '../../../content/class6/social-science/chapters/ch12.json';
 import c52 from '../../../content/class6/social-science/chapters/ch13.json';
 import c53 from '../../../content/class6/social-science/chapters/ch14.json';
 import c54 from '../../../content/class6/social-science/papers/paper1.json';
+import c55 from '../../../content/class7/maths/chapters/ch01.json';
+import c56 from '../../../content/class7/maths/chapters/ch02.json';
+import c57 from '../../../content/class7/maths/chapters/ch03.json';
+import c58 from '../../../content/class7/maths/chapters/ch04.json';
+import c59 from '../../../content/class7/maths/chapters/ch05.json';
+import c60 from '../../../content/class7/maths/chapters/ch06.json';
+import c61 from '../../../content/class7/maths/chapters/ch07.json';
+import c62 from '../../../content/class7/maths/chapters/ch08.json';
+import c63 from '../../../content/class7/maths/chapters/ch09.json';
+import c64 from '../../../content/class7/maths/chapters/ch10.json';
+import c65 from '../../../content/class7/maths/chapters/ch11.json';
+import c66 from '../../../content/class7/maths/chapters/ch12.json';
+import c67 from '../../../content/class7/maths/chapters/ch13.json';
+import c68 from '../../../content/class7/maths/chapters/ch14.json';
+import c69 from '../../../content/class7/maths/chapters/ch15.json';
+import c70 from '../../../content/class7/science/chapters/ch01.json';
+import c71 from '../../../content/class7/science/chapters/ch02.json';
+import c72 from '../../../content/class7/science/chapters/ch03.json';
+import c73 from '../../../content/class7/science/chapters/ch04.json';
+import c74 from '../../../content/class7/science/chapters/ch05.json';
+import c75 from '../../../content/class7/science/chapters/ch06.json';
+import c76 from '../../../content/class7/science/chapters/ch07.json';
+import c77 from '../../../content/class7/science/chapters/ch08.json';
+import c78 from '../../../content/class7/science/chapters/ch09.json';
+import c79 from '../../../content/class7/science/chapters/ch10.json';
+import c80 from '../../../content/class7/science/chapters/ch11.json';
+import c81 from '../../../content/class7/science/chapters/ch12.json';
 
 export const content = {
   '6': {
@@ -64,5 +91,9 @@ export const content = {
     'maths': { chapters: [c16, c17, c18, c19, c20, c21, c22, c23, c24, c25], papers: [c26] },
     'science': { chapters: [c27, c28, c29, c30, c31, c32, c33, c34, c35, c36, c37, c38], papers: [c39] },
     'social-science': { chapters: [c40, c41, c42, c43, c44, c45, c46, c47, c48, c49, c50, c51, c52, c53], papers: [c54] },
+  },
+  '7': {
+    'maths': { chapters: [c55, c56, c57, c58, c59, c60, c61, c62, c63, c64, c65, c66, c67, c68, c69], papers: [] },
+    'science': { chapters: [c70, c71, c72, c73, c74, c75, c76, c77, c78, c79, c80, c81], papers: [] },
   },
 } as unknown as ContentIndex;

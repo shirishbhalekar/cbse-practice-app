@@ -1,6 +1,7 @@
 import { Redirect, router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import { bestByChapter, useAppData } from '../src/storage';
+import { subjectProgress } from '../src/progress';
+import { useAppData } from '../src/storage';
 import { getSubjectContent, SUBJECTS } from '../src/subjects';
 import { Button, Card, ProgressBar, styles } from '../src/ui';
 
@@ -26,8 +27,7 @@ export default function Home() {
       {SUBJECTS.map((s) => {
         const c = getSubjectContent(grade, s.id);
         const total = c?.chapters.length ?? 0;
-        const best = bestByChapter(data, grade, s.id);
-        const mastery = total ? Object.values(best).reduce((a, b) => a + b, 0) / total : 0;
+        const mastery = c ? subjectProgress(data, grade, s.id, c).completeness : 0;
         return (
           <Card key={s.id} onPress={c ? () => router.push(`/subject/${s.id}`) : undefined} style={{ opacity: c ? 1 : 0.55 }}>
             <View style={styles.row}>
@@ -37,7 +37,7 @@ export default function Home() {
                 {c ? (
                   <>
                     <Text style={styles.muted}>
-                      {total} chapters · {c.papers.length} paper{c.papers.length === 1 ? '' : 's'} · {Math.round(mastery * 100)}% mastered
+                      {total} chapters · {c.papers.length} paper{c.papers.length === 1 ? '' : 's'} · {Math.round(mastery * 100)}% complete
                     </Text>
                     <ProgressBar value={mastery} color={s.color} />
                   </>

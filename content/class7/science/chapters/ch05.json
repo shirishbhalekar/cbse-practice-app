@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch05",
+ "number": 5,
+ "name": "Changes Around Us: Physical and Chemical",
+ "mcqs": [
+  {
+   "id": "s7-05-01",
+   "q": "Melting of ice is a:",
+   "options": [
+    "Chemical change",
+    "Physical change",
+    "Irreversible change",
+    "New substance forming"
+   ],
+   "answer": 1,
+   "explanation": "Only the state changes; no new substance forms."
+  },
+  {
+   "id": "s7-05-02",
+   "q": "Burning of paper is a:",
+   "options": [
+    "Physical change",
+    "Chemical change",
+    "Reversible change",
+    "Change of state only"
+   ],
+   "answer": 1,
+   "explanation": "New substances like ash and gases form."
+  },
+  {
+   "id": "s7-05-03",
+   "q": "Rusting of iron is a:",
+   "options": [
+    "Physical change",
+    "Chemical change",
+    "Change of size only",
+    "Reversible change"
+   ],
+   "answer": 1,
+   "explanation": "A new substance, rust (iron oxide), forms."
+  },
+  {
+   "id": "s7-05-04",
+   "q": "Which is a reversible change?",
+   "options": [
+    "Cooking an egg",
+    "Dissolving salt in water",
+    "Burning wood",
+    "Rusting"
+   ],
+   "answer": 1,
+   "explanation": "Salt can be recovered by evaporating the water."
+  },
+  {
+   "id": "s7-05-05",
+   "q": "Crystallisation is used to obtain:",
+   "options": [
+    "Pure crystals of a substance from its solution",
+    "Gas from liquid",
+    "Ash from paper",
+    "Rust from iron"
+   ],
+   "answer": 0,
+   "explanation": "For example, pure salt or copper sulphate crystals."
+  },
+  {
+   "id": "s7-05-06",
+   "q": "Galvanisation protects iron by coating it with:",
+   "options": [
+    "Paint",
+    "Zinc",
+    "Oil",
+    "Plastic"
+   ],
+   "answer": 1,
+   "explanation": "A zinc coating prevents rusting."
+  },
+  {
+   "id": "s7-05-07",
+   "q": "When baking soda is added to vinegar, the bubbles are of:",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Hydrogen",
+    "Nitrogen"
+   ],
+   "answer": 1,
+   "explanation": "The reaction releases carbon dioxide gas."
+  },
+  {
+   "id": "s7-05-08",
+   "q": "Ripening of fruit is a:",
+   "options": [
+    "Physical change",
+    "Chemical change",
+    "Reversible change",
+    "Change of shape only"
+   ],
+   "answer": 1,
+   "explanation": "New substances form as the fruit ripens."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch06",
+ "number": 6,
+ "name": "Adolescence: A Stage of Growth and Change",
+ "mcqs": [
+  {
+   "id": "s7-06-01",
+   "q": "Adolescence is the period of life between:",
+   "options": [
+    "Birth and 5 years",
+    "Childhood and adulthood",
+    "Old age and death",
+    "Infancy and childhood"
+   ],
+   "answer": 1,
+   "explanation": "It usually spans about 10 to 19 years of age."
+  },
+  {
+   "id": "s7-06-02",
+   "q": "Changes during adolescence are controlled by chemicals called:",
+   "options": [
+    "Enzymes",
+    "Hormones",
+    "Vitamins",
+    "Minerals"
+   ],
+   "answer": 1,
+   "explanation": "Hormones signal the body to change."
+  },
+  {
+   "id": "s7-06-03",
+   "q": "Which is a common change during adolescence?",
+   "options": [
+    "Sudden increase in height",
+    "Loss of all teeth",
+    "Stopping growth",
+    "Shrinking bones"
+   ],
+   "answer": 0,
+   "explanation": "A growth spurt is common."
+  },
+  {
+   "id": "s7-06-04",
+   "q": "A balanced diet during adolescence is important because:",
+   "options": [
+    "The body grows rapidly",
+    "It is not needed",
+    "Only sweets are required",
+    "It stops growth"
+   ],
+   "answer": 0,
+   "explanation": "Growth needs proteins, minerals and vitamins."
+  },
+  {
+   "id": "s7-06-05",
+   "q": "Which habit is good for adolescents?",
+   "options": [
+    "Skipping meals",
+    "Regular exercise and enough sleep",
+    "Eating only junk food",
+    "Staying up all night"
+   ],
+   "answer": 1,
+   "explanation": "Exercise and sleep support healthy growth."
+  },
+  {
+   "id": "s7-06-06",
+   "q": "Feeling many emotions during adolescence is:",
+   "options": [
+    "Unusual and wrong",
+    "Normal, and talking to trusted adults helps",
+    "A disease",
+    "Something to hide always"
+   ],
+   "answer": 1,
+   "explanation": "Emotional changes are normal."
+  },
+  {
+   "id": "s7-06-07",
+   "q": "Personal hygiene is important in adolescence because:",
+   "options": [
+    "Sweat glands become more active",
+    "It is fashionable only",
+    "Bathing is harmful",
+    "It is not needed"
+   ],
+   "answer": 0,
+   "explanation": "More sweat means bathing daily matters."
+  },
+  {
+   "id": "s7-06-08",
+   "q": "Iron-rich foods help adolescents to avoid:",
+   "options": [
+    "Anaemia",
+    "Goitre",
+    "Scurvy",
+    "Rickets"
+   ],
+   "answer": 0,
+   "explanation": "Iron is needed to make blood."
+  }
+ ]
+}

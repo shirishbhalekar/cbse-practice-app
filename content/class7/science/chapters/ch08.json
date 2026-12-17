@@ -1,0 +1,103 @@
+{
+ "id": "s7-ch08",
+ "number": 8,
+ "name": "Measurement of Time and Motion",
+ "mcqs": [
+  {
+   "id": "s7-08-01",
+   "q": "The SI unit of time is the:",
+   "options": [
+    "Minute",
+    "Hour",
+    "Second",
+    "Day"
+   ],
+   "answer": 2,
+   "explanation": "The second (s) is the SI unit."
+  },
+  {
+   "id": "s7-08-02",
+   "q": "Speed is:",
+   "options": [
+    "Distance × time",
+    "Distance ÷ time",
+    "Time ÷ distance",
+    "Distance + time"
+   ],
+   "answer": 1,
+   "explanation": "Speed = distance covered per unit time."
+  },
+  {
+   "id": "s7-08-03",
+   "q": "A car travels 120 km in 2 hours. Its speed is:",
+   "options": [
+    "240 km/h",
+    "60 km/h",
+    "122 km/h",
+    "118 km/h"
+   ],
+   "answer": 1,
+   "explanation": "120 ÷ 2 = 60 km/h."
+  },
+  {
+   "id": "s7-08-04",
+   "q": "A simple pendulum is used to measure:",
+   "options": [
+    "Distance",
+    "Time",
+    "Mass",
+    "Temperature"
+   ],
+   "answer": 1,
+   "explanation": "Its regular swings can keep time."
+  },
+  {
+   "id": "s7-08-05",
+   "q": "The time taken for one complete swing of a pendulum is its:",
+   "options": [
+    "Speed",
+    "Time period",
+    "Distance",
+    "Mass"
+   ],
+   "answer": 1,
+   "explanation": "One to-and-fro oscillation is one time period."
+  },
+  {
+   "id": "s7-08-06",
+   "q": "If an object covers equal distances in equal intervals of time, its motion is:",
+   "options": [
+    "Non-uniform",
+    "Uniform",
+    "Random",
+    "Circular only"
+   ],
+   "answer": 1,
+   "explanation": "Uniform motion has constant speed."
+  },
+  {
+   "id": "s7-08-07",
+   "q": "A bus moving in city traffic usually shows:",
+   "options": [
+    "Uniform motion",
+    "Non-uniform motion",
+    "No motion",
+    "Oscillatory motion only"
+   ],
+   "answer": 1,
+   "explanation": "Its speed keeps changing."
+  },
+  {
+   "id": "s7-08-08",
+   "q": "How far does a cyclist travel in 3 hours at 15 km/h?",
+   "options": [
+    "5 km",
+    "18 km",
+    "45 km",
+    "12 km"
+   ],
+   "answer": 2,
+   "explanation": "Distance = speed × time = 15 × 3 = 45 km."
+  }
+ ]
+}
