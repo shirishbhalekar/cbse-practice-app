@@ -264,6 +264,237 @@
      "explanation": "Construction tools."
     }
    ]
+  },
+  {
+   "id": "m6-ch08-s3",
+   "mcqs": [
+    {
+     "id": "m6-ch08-s3-01",
+     "q": "The radius of a circle is ____ the diameter.",
+     "options": [
+      "Half",
+      "Double",
+      "Equal to",
+      "Three times"
+     ],
+     "answer": 0,
+     "explanation": "r = d/2."
+    },
+    {
+     "id": "m6-ch08-s3-02",
+     "q": "A compass is used to draw:",
+     "options": [
+      "Circles and arcs",
+      "Straight lines only",
+      "Angles only",
+      "Graphs"
+     ],
+     "answer": 0,
+     "explanation": "Compass."
+    },
+    {
+     "id": "m6-ch08-s3-03",
+     "q": "A rectangle has ____ right angles.",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "0"
+     ],
+     "answer": 2,
+     "explanation": "All corners."
+    },
+    {
+     "id": "m6-ch08-s3-04",
+     "q": "A rhombus has all sides:",
+     "options": [
+      "Equal",
+      "Unequal",
+      "Curved",
+      "Parallel to each other"
+     ],
+     "answer": 0,
+     "explanation": "Equal sides."
+    },
+    {
+     "id": "m6-ch08-s3-05",
+     "q": "The diagonals of a square:",
+     "options": [
+      "Are equal and perpendicular",
+      "Are unequal",
+      "Never meet",
+      "Are parallel"
+     ],
+     "answer": 0,
+     "explanation": "Square property."
+    },
+    {
+     "id": "m6-ch08-s3-06",
+     "q": "To copy a line segment exactly we use a:",
+     "options": [
+      "Compass (divider)",
+      "Thermometer",
+      "Protractor only",
+      "Pencil only"
+     ],
+     "answer": 0,
+     "explanation": "Measures length."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch08-s4",
+   "mcqs": [
+    {
+     "id": "m6-ch08-s4-01",
+     "q": "A circle of diameter 10 cm has radius:",
+     "options": [
+      "5 cm",
+      "20 cm",
+      "10 cm",
+      "2.5 cm"
+     ],
+     "answer": 0,
+     "explanation": "10 ÷ 2."
+    },
+    {
+     "id": "m6-ch08-s4-02",
+     "q": "All radii of a circle are:",
+     "options": [
+      "Equal",
+      "Different",
+      "Parallel",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "Same length."
+    },
+    {
+     "id": "m6-ch08-s4-03",
+     "q": "A square is a special:",
+     "options": [
+      "Rectangle",
+      "Triangle",
+      "Circle",
+      "Kite only"
+     ],
+     "answer": 0,
+     "explanation": "With equal sides."
+    },
+    {
+     "id": "m6-ch08-s4-04",
+     "q": "The point at the middle of a circle is the:",
+     "options": [
+      "Centre",
+      "Radius",
+      "Chord",
+      "Arc"
+     ],
+     "answer": 0,
+     "explanation": "Centre."
+    },
+    {
+     "id": "m6-ch08-s4-05",
+     "q": "A part of the circle's boundary is an:",
+     "options": [
+      "Arc",
+      "Radius",
+      "Diameter",
+      "Centre"
+     ],
+     "answer": 0,
+     "explanation": "Arc."
+    },
+    {
+     "id": "m6-ch08-s4-06",
+     "q": "Number of diagonals of a rectangle:",
+     "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "Two."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch08-s5",
+   "mcqs": [
+    {
+     "id": "m6-ch08-s5-01",
+     "q": "A line segment joining two points on a circle is a:",
+     "options": [
+      "Chord",
+      "Radius",
+      "Arc",
+      "Centre"
+     ],
+     "answer": 0,
+     "explanation": "Chord."
+    },
+    {
+     "id": "m6-ch08-s5-02",
+     "q": "Diagonals of a rectangle bisect each other means they:",
+     "options": [
+      "Cut each other in half",
+      "Are parallel",
+      "Never meet",
+      "Are curved"
+     ],
+     "answer": 0,
+     "explanation": "Bisect."
+    },
+    {
+     "id": "m6-ch08-s5-03",
+     "q": "To draw a circle of radius 3 cm, open the compass to:",
+     "options": [
+      "3 cm",
+      "6 cm",
+      "1.5 cm",
+      "9 cm"
+     ],
+     "answer": 0,
+     "explanation": "Radius."
+    },
+    {
+     "id": "m6-ch08-s5-04",
+     "q": "A rectangle 6 cm by 4 cm: opposite sides are:",
+     "options": [
+      "Equal",
+      "Unequal",
+      "Perpendicular",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m6-ch08-s5-05",
+     "q": "Which shape has no corners?",
+     "options": [
+      "Circle",
+      "Square",
+      "Triangle",
+      "Rectangle"
+     ],
+     "answer": 0,
+     "explanation": "Round."
+    },
+    {
+     "id": "m6-ch08-s5-06",
+     "q": "The longest chord is the:",
+     "options": [
+      "Diameter",
+      "Radius",
+      "Arc",
+      "Tangent"
+     ],
+     "answer": 0,
+     "explanation": "Through centre."
+    }
+   ]
   }
  ],
  "papers": [

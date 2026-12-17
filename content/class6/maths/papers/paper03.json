@@ -1,0 +1,69 @@
+{
+ "id": "m6-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Prime Time) and Chapter 6 (Perimeter and Area).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Is 91 prime? Give a reason.",
+     "answer": "No, 91 = 7 × 13.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the perimeter of a rectangle 15 cm by 8 cm.",
+     "answer": "2(15 + 8) = 46 cm.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Find the HCF and LCM of 12 and 18.",
+     "answer": "HCF 6, LCM 36.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A square field has area 49 m². Find its side and perimeter.",
+     "answer": "Side 7 m, perimeter 28 m.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A rectangular garden is 24 m by 18 m. Tiles that are squares are to cover it exactly with no cutting. What is the largest square tile side possible? How many such tiles are needed?",
+     "answer": "HCF(24, 18) = 6 m. Tiles = (24 ÷ 6) × (18 ÷ 6) = 4 × 3 = 12.",
+     "scheme": [
+      "2 marks HCF idea",
+      "1 mark 6 m",
+      "2 marks 12 tiles"
+     ]
+    }
+   ]
+  }
+ ]
+}

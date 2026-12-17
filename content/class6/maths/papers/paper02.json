@@ -1,0 +1,70 @@
+{
+ "id": "m6-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Number Play) and Chapter 4 (Data Handling and Presentation).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write the largest and smallest 4-digit numbers using 2, 9, 0, 5.",
+     "answer": "9520 and 2059.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Draw tally marks for 14.",
+     "answer": "Two crossed groups of five and four lines: |||| |||| ||||",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Digit sums of 23, 41, 50, 32, 14 were recorded. Make a frequency table of the digit sums.",
+     "answer": "Sums: 5, 5, 5, 5, 5 → digit sum 5 occurs 5 times.",
+     "scheme": [
+      "1 mark sums",
+      "2 marks table"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "In a pictograph 1 ☆ = 100 people. Show 450 people and explain.",
+     "answer": "4 full stars and half a star: 4 × 100 + 50.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A class recorded how many books each student read: 2, 3, 2, 5, 4, 2, 3, 5, 2, 1. (a) Make a frequency table. (b) Which number is most common? (c) How many books in total?",
+     "answer": "(a) 1–1, 2–4, 3–2, 4–1, 5–2 (b) 2 (c) 29.",
+     "scheme": [
+      "2 marks table",
+      "1 mark mode",
+      "2 marks total"
+     ]
+    }
+   ]
+  }
+ ]
+}

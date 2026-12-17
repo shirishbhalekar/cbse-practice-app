@@ -264,6 +264,237 @@
      "explanation": "20 ÷ 4."
     }
    ]
+  },
+  {
+   "id": "m6-ch06-s3",
+   "mcqs": [
+    {
+     "id": "m6-ch06-s3-01",
+     "q": "Perimeter of a square of side 7 cm:",
+     "options": [
+      "28 cm",
+      "49 cm",
+      "14 cm",
+      "21 cm"
+     ],
+     "answer": 0,
+     "explanation": "4 × 7."
+    },
+    {
+     "id": "m6-ch06-s3-02",
+     "q": "Area of a rectangle 10 cm × 4 cm:",
+     "options": [
+      "40 cm²",
+      "28 cm²",
+      "14 cm²",
+      "20 cm²"
+     ],
+     "answer": 0,
+     "explanation": "10 × 4."
+    },
+    {
+     "id": "m6-ch06-s3-03",
+     "q": "A rectangle has area 24 cm² and length 6 cm. Breadth:",
+     "options": [
+      "4 cm",
+      "6 cm",
+      "18 cm",
+      "3 cm"
+     ],
+     "answer": 0,
+     "explanation": "24 ÷ 6."
+    },
+    {
+     "id": "m6-ch06-s3-04",
+     "q": "Perimeter of a triangle with sides 3, 4, 5 cm:",
+     "options": [
+      "12 cm",
+      "60 cm",
+      "7 cm",
+      "10 cm"
+     ],
+     "answer": 0,
+     "explanation": "Add sides."
+    },
+    {
+     "id": "m6-ch06-s3-05",
+     "q": "1 m² = ",
+     "options": [
+      "100 cm²",
+      "1000 cm²",
+      "10,000 cm²",
+      "10 cm²"
+     ],
+     "answer": 2,
+     "explanation": "100 × 100."
+    },
+    {
+     "id": "m6-ch06-s3-06",
+     "q": "Area of a square of perimeter 16 cm:",
+     "options": [
+      "16 cm²",
+      "64 cm²",
+      "4 cm²",
+      "8 cm²"
+     ],
+     "answer": 0,
+     "explanation": "Side 4."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch06-s4",
+   "mcqs": [
+    {
+     "id": "m6-ch06-s4-01",
+     "q": "Fence around a 20 m × 10 m field needs:",
+     "options": [
+      "60 m",
+      "200 m",
+      "30 m",
+      "40 m"
+     ],
+     "answer": 0,
+     "explanation": "2(20 + 10)."
+    },
+    {
+     "id": "m6-ch06-s4-02",
+     "q": "Area of a square of side 9 m:",
+     "options": [
+      "81 m²",
+      "36 m²",
+      "18 m²",
+      "72 m²"
+     ],
+     "answer": 0,
+     "explanation": "9 × 9."
+    },
+    {
+     "id": "m6-ch06-s4-03",
+     "q": "A square of side 1 cm has area:",
+     "options": [
+      "1 cm²",
+      "4 cm²",
+      "2 cm²",
+      "1 cm"
+     ],
+     "answer": 0,
+     "explanation": "Unit square."
+    },
+    {
+     "id": "m6-ch06-s4-04",
+     "q": "Perimeter of a regular hexagon of side 5 cm:",
+     "options": [
+      "25 cm",
+      "30 cm",
+      "35 cm",
+      "20 cm"
+     ],
+     "answer": 1,
+     "explanation": "6 × 5."
+    },
+    {
+     "id": "m6-ch06-s4-05",
+     "q": "If length doubles and breadth stays same, area:",
+     "options": [
+      "Doubles",
+      "Halves",
+      "Same",
+      "4 times"
+     ],
+     "answer": 0,
+     "explanation": "l × b."
+    },
+    {
+     "id": "m6-ch06-s4-06",
+     "q": "Half of a rectangle 8 × 6 cut along a diagonal has area:",
+     "options": [
+      "24",
+      "48",
+      "14",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "48 ÷ 2."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch06-s5",
+   "mcqs": [
+    {
+     "id": "m6-ch06-s5-01",
+     "q": "Rope of 36 m forms a square. Side:",
+     "options": [
+      "9 m",
+      "6 m",
+      "12 m",
+      "18 m"
+     ],
+     "answer": 0,
+     "explanation": "36 ÷ 4."
+    },
+    {
+     "id": "m6-ch06-s5-02",
+     "q": "A rectangle 5 cm × 3 cm: perimeter and area:",
+     "options": [
+      "16 cm, 15 cm²",
+      "15 cm, 16 cm²",
+      "8 cm, 15 cm²",
+      "16 cm, 8 cm²"
+     ],
+     "answer": 0,
+     "explanation": "2(8), 5 × 3."
+    },
+    {
+     "id": "m6-ch06-s5-03",
+     "q": "How many 2 cm × 2 cm tiles fit in a 10 cm × 10 cm square?",
+     "options": [
+      "25",
+      "50",
+      "20",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "100 ÷ 4."
+    },
+    {
+     "id": "m6-ch06-s5-04",
+     "q": "Which has greater area: 6×6 square or 9×4 rectangle?",
+     "options": [
+      "Square",
+      "Rectangle",
+      "Equal",
+      "Cannot tell"
+     ],
+     "answer": 2,
+     "explanation": "Both 36."
+    },
+    {
+     "id": "m6-ch06-s5-05",
+     "q": "Perimeter of an equilateral triangle is 27 cm. Side:",
+     "options": [
+      "9 cm",
+      "3 cm",
+      "27 cm",
+      "13.5 cm"
+     ],
+     "answer": 0,
+     "explanation": "27 ÷ 3."
+    },
+    {
+     "id": "m6-ch06-s5-06",
+     "q": "A path around a park is measured using:",
+     "options": [
+      "Perimeter",
+      "Area",
+      "Volume",
+      "Weight"
+     ],
+     "answer": 0,
+     "explanation": "Boundary."
+    }
+   ]
   }
  ],
  "papers": [

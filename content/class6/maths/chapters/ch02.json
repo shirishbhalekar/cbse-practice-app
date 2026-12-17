@@ -264,6 +264,237 @@
      "explanation": "Extends one way."
     }
    ]
+  },
+  {
+   "id": "m6-ch02-s3",
+   "mcqs": [
+    {
+     "id": "m6-ch02-s3-01",
+     "q": "An angle of exactly 90° is:",
+     "options": [
+      "Acute",
+      "Right",
+      "Obtuse",
+      "Straight"
+     ],
+     "answer": 1,
+     "explanation": "Right angle."
+    },
+    {
+     "id": "m6-ch02-s3-02",
+     "q": "A complete turn is:",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "answer": 3,
+     "explanation": "Full rotation."
+    },
+    {
+     "id": "m6-ch02-s3-03",
+     "q": "The point where two rays of an angle meet is the:",
+     "options": [
+      "Arm",
+      "Vertex",
+      "Line",
+      "Side"
+     ],
+     "answer": 1,
+     "explanation": "Vertex."
+    },
+    {
+     "id": "m6-ch02-s3-04",
+     "q": "An angle of 200° is:",
+     "options": [
+      "Obtuse",
+      "Reflex",
+      "Straight",
+      "Acute"
+     ],
+     "answer": 1,
+     "explanation": "Between 180° and 360°."
+    },
+    {
+     "id": "m6-ch02-s3-05",
+     "q": "Lines that never meet are:",
+     "options": [
+      "Parallel",
+      "Intersecting",
+      "Perpendicular",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "Parallel lines."
+    },
+    {
+     "id": "m6-ch02-s3-06",
+     "q": "Half of a right angle is:",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "answer": 1,
+     "explanation": "90 ÷ 2."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch02-s4",
+   "mcqs": [
+    {
+     "id": "m6-ch02-s4-01",
+     "q": "A quarter turn equals:",
+     "options": [
+      "45°",
+      "90°",
+      "180°",
+      "360°"
+     ],
+     "answer": 1,
+     "explanation": "1/4 of 360."
+    },
+    {
+     "id": "m6-ch02-s4-02",
+     "q": "Lines meeting at 90° are:",
+     "options": [
+      "Parallel",
+      "Perpendicular",
+      "Curved",
+      "Same"
+     ],
+     "answer": 1,
+     "explanation": "Perpendicular."
+    },
+    {
+     "id": "m6-ch02-s4-03",
+     "q": "How many angles does a triangle have?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "Three."
+    },
+    {
+     "id": "m6-ch02-s4-04",
+     "q": "Facing north, turning clockwise by 90° you face:",
+     "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+     ],
+     "answer": 1,
+     "explanation": "N → E."
+    },
+    {
+     "id": "m6-ch02-s4-05",
+     "q": "An angle of 30° is:",
+     "options": [
+      "Acute",
+      "Obtuse",
+      "Right",
+      "Reflex"
+     ],
+     "answer": 0,
+     "explanation": "< 90°."
+    },
+    {
+     "id": "m6-ch02-s4-06",
+     "q": "The two rays forming an angle are its:",
+     "options": [
+      "Arms",
+      "Vertices",
+      "Lines",
+      "Points"
+     ],
+     "answer": 0,
+     "explanation": "Arms."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch02-s5",
+   "mcqs": [
+    {
+     "id": "m6-ch02-s5-01",
+     "q": "Angle between clock hands at 9 o'clock:",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "45°"
+     ],
+     "answer": 0,
+     "explanation": "Quarter turn (smaller angle)."
+    },
+    {
+     "id": "m6-ch02-s5-02",
+     "q": "Two right angles make:",
+     "options": [
+      "A straight angle",
+      "A full turn",
+      "An acute angle",
+      "A reflex angle"
+     ],
+     "answer": 0,
+     "explanation": "180°."
+    },
+    {
+     "id": "m6-ch02-s5-03",
+     "q": "A line has:",
+     "options": [
+      "Two end points",
+      "No end points",
+      "One end point",
+      "Fixed length"
+     ],
+     "answer": 1,
+     "explanation": "Endless."
+    },
+    {
+     "id": "m6-ch02-s5-04",
+     "q": "Which is the largest angle?",
+     "options": [
+      "89°",
+      "91°",
+      "179°",
+      "45°"
+     ],
+     "answer": 2,
+     "explanation": "Largest value."
+    },
+    {
+     "id": "m6-ch02-s5-05",
+     "q": "Facing east, turn 180°; you face:",
+     "options": [
+      "North",
+      "West",
+      "South",
+      "East"
+     ],
+     "answer": 1,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "m6-ch02-s5-06",
+     "q": "Through one point, how many lines can be drawn?",
+     "options": [
+      "1",
+      "2",
+      "10",
+      "Infinitely many"
+     ],
+     "answer": 3,
+     "explanation": "Countless."
+    }
+   ]
   }
  ],
  "papers": [

@@ -264,6 +264,237 @@
      "explanation": "Survey data."
     }
    ]
+  },
+  {
+   "id": "m6-ch04-s3",
+   "mcqs": [
+    {
+     "id": "m6-ch04-s3-01",
+     "q": "A survey of 30 students: 12 like cricket. Fraction:",
+     "options": [
+      "2/5",
+      "1/2",
+      "3/5",
+      "1/3"
+     ],
+     "answer": 0,
+     "explanation": "12/30."
+    },
+    {
+     "id": "m6-ch04-s3-02",
+     "q": "The value that appears most often in data:",
+     "options": [
+      "Mode",
+      "Total",
+      "Range",
+      "Scale"
+     ],
+     "answer": 0,
+     "explanation": "Most frequent."
+    },
+    {
+     "id": "m6-ch04-s3-03",
+     "q": "Total of 4, 6, 8, 2:",
+     "options": [
+      "20",
+      "18",
+      "22",
+      "16"
+     ],
+     "answer": 0,
+     "explanation": "Sum."
+    },
+    {
+     "id": "m6-ch04-s3-04",
+     "q": "In a pictograph, 1 picture = 4 cars; 3½ pictures =",
+     "options": [
+      "12 cars",
+      "14 cars",
+      "16 cars",
+      "10 cars"
+     ],
+     "answer": 1,
+     "explanation": "3.5 × 4."
+    },
+    {
+     "id": "m6-ch04-s3-05",
+     "q": "A bar graph's bar height shows:",
+     "options": [
+      "Value",
+      "Colour",
+      "Name",
+      "Width"
+     ],
+     "answer": 0,
+     "explanation": "Quantity."
+    },
+    {
+     "id": "m6-ch04-s3-06",
+     "q": "Which is easiest to see the highest value at a glance?",
+     "options": [
+      "Bar graph",
+      "Long paragraph",
+      "List of names",
+      "Tally only"
+     ],
+     "answer": 0,
+     "explanation": "Visual comparison."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch04-s4",
+   "mcqs": [
+    {
+     "id": "m6-ch04-s4-01",
+     "q": "Tally |||| (crossed) |||| (crossed) | represents:",
+     "options": [
+      "10",
+      "11",
+      "9",
+      "12"
+     ],
+     "answer": 1,
+     "explanation": "5 + 5 + 1."
+    },
+    {
+     "id": "m6-ch04-s4-02",
+     "q": "If 1 symbol = 10, how many symbols for 70?",
+     "options": [
+      "7",
+      "10",
+      "70",
+      "17"
+     ],
+     "answer": 0,
+     "explanation": "70 ÷ 10."
+    },
+    {
+     "id": "m6-ch04-s4-03",
+     "q": "Data: 3, 5, 5, 7, 5, 9. Most common value:",
+     "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": 1,
+     "explanation": "Mode."
+    },
+    {
+     "id": "m6-ch04-s4-04",
+     "q": "Difference between highest and lowest in 4, 9, 2, 11:",
+     "options": [
+      "9",
+      "7",
+      "11",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "11 − 2."
+    },
+    {
+     "id": "m6-ch04-s4-05",
+     "q": "A good scale for values 100 to 900 on a bar graph:",
+     "options": [
+      "1 unit = 100",
+      "1 unit = 1",
+      "1 unit = 5",
+      "1 unit = 1000"
+     ],
+     "answer": 0,
+     "explanation": "Fits graph."
+    },
+    {
+     "id": "m6-ch04-s4-06",
+     "q": "Information collected for a purpose is called:",
+     "options": [
+      "Data",
+      "Graph",
+      "Scale",
+      "Tally"
+     ],
+     "answer": 0,
+     "explanation": "Data."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch04-s5",
+   "mcqs": [
+    {
+     "id": "m6-ch04-s5-01",
+     "q": "Students' heights recorded = which kind of data?",
+     "options": [
+      "Numbers (measurements)",
+      "Colours",
+      "Names",
+      "Opinions"
+     ],
+     "answer": 0,
+     "explanation": "Numerical."
+    },
+    {
+     "id": "m6-ch04-s5-02",
+     "q": "Bars in a bar graph should have:",
+     "options": [
+      "Equal gaps",
+      "Random gaps",
+      "No labels",
+      "Different widths"
+     ],
+     "answer": 0,
+     "explanation": "Neat graph."
+    },
+    {
+     "id": "m6-ch04-s5-03",
+     "q": "Sum of frequencies tells the:",
+     "options": [
+      "Total number of observations",
+      "Mode",
+      "Range",
+      "Scale"
+     ],
+     "answer": 0,
+     "explanation": "Total."
+    },
+    {
+     "id": "m6-ch04-s5-04",
+     "q": "Favourite colours: Red 8, Blue 12, Green 5. Least liked:",
+     "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "All same"
+     ],
+     "answer": 2,
+     "explanation": "5."
+    },
+    {
+     "id": "m6-ch04-s5-05",
+     "q": "In the above, how many more like blue than red?",
+     "options": [
+      "4",
+      "7",
+      "3",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "12 − 8."
+    },
+    {
+     "id": "m6-ch04-s5-06",
+     "q": "Total students in that survey:",
+     "options": [
+      "25",
+      "20",
+      "30",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": "8 + 12 + 5."
+    }
+   ]
   }
  ],
  "papers": [

@@ -33,6 +33,8 @@ export type PaperQuestion = {
 export type Paper = {
   id: string;
   title: string;
+  /** For subject-level practice papers: the two chapter numbers the paper covers. */
+  chapters?: number[];
   durationMinutes: number;
   totalMarks: number;
   instructions: string[];

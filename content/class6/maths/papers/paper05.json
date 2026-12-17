@@ -1,0 +1,69 @@
+{
+ "id": "m6-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (Symmetry) and Chapter 10 (The Other Side of Zero).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "How many lines of symmetry does an equilateral triangle have?",
+     "answer": "3.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find: −12 + 5 − 3.",
+     "answer": "−10.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Arrange in ascending order: 4, −6, 0, −1, 3.",
+     "answer": "−6, −1, 0, 3, 4.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Name three letters of the English alphabet with only a vertical line of symmetry.",
+     "answer": "A, M, T, U, V, W, Y (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "On a number line, mark −4 and 4. (a) Explain why the number line is symmetric about 0. (b) Find the distance between −4 and 4. (c) If the temperature is −4 °C at night and rises by 9 °C, what is the new temperature?",
+     "answer": "(a) Each positive number has its opposite at the same distance on the other side of 0, like a mirror. (b) 8 units. (c) 5 °C.",
+     "scheme": [
+      "2 marks",
+      "1 mark",
+      "2 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

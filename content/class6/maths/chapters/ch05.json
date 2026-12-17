@@ -264,6 +264,237 @@
      "explanation": "e.g. 8 and 9."
     }
    ]
+  },
+  {
+   "id": "m6-ch05-s3",
+   "mcqs": [
+    {
+     "id": "m6-ch05-s3-01",
+     "q": "Is 1 a prime number?",
+     "options": [
+      "Yes",
+      "No",
+      "Sometimes",
+      "Only in maths"
+     ],
+     "answer": 1,
+     "explanation": "Has only one factor."
+    },
+    {
+     "id": "m6-ch05-s3-02",
+     "q": "Twin primes among these:",
+     "options": [
+      "11, 13",
+      "13, 17",
+      "2, 9",
+      "15, 17"
+     ],
+     "answer": 0,
+     "explanation": "Differ by 2."
+    },
+    {
+     "id": "m6-ch05-s3-03",
+     "q": "LCM of 4 and 6:",
+     "options": [
+      "12",
+      "24",
+      "2",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "Smallest common multiple."
+    },
+    {
+     "id": "m6-ch05-s3-04",
+     "q": "HCF of 8 and 12:",
+     "options": [
+      "2",
+      "4",
+      "8",
+      "24"
+     ],
+     "answer": 1,
+     "explanation": "Largest common factor."
+    },
+    {
+     "id": "m6-ch05-s3-05",
+     "q": "A number divisible by both 2 and 3 is divisible by:",
+     "options": [
+      "5",
+      "6",
+      "9",
+      "8"
+     ],
+     "answer": 1,
+     "explanation": "2 × 3."
+    },
+    {
+     "id": "m6-ch05-s3-06",
+     "q": "Number of factors of 16:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "1, 2, 4, 8, 16."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch05-s4",
+   "mcqs": [
+    {
+     "id": "m6-ch05-s4-01",
+     "q": "Which is divisible by 5?",
+     "options": [
+      "123",
+      "245",
+      "432",
+      "678"
+     ],
+     "answer": 1,
+     "explanation": "Ends in 5."
+    },
+    {
+     "id": "m6-ch05-s4-02",
+     "q": "Which is divisible by 9?",
+     "options": [
+      "243",
+      "245",
+      "247",
+      "250"
+     ],
+     "answer": 0,
+     "explanation": "Digit sum 9."
+    },
+    {
+     "id": "m6-ch05-s4-03",
+     "q": "Prime factorisation of 36:",
+     "options": [
+      "2 × 2 × 3 × 3",
+      "4 × 9",
+      "6 × 6",
+      "2 × 18"
+     ],
+     "answer": 0,
+     "explanation": "Only primes."
+    },
+    {
+     "id": "m6-ch05-s4-04",
+     "q": "Even prime number:",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Only one."
+    },
+    {
+     "id": "m6-ch05-s4-05",
+     "q": "Common multiple of 3 and 5:",
+     "options": [
+      "10",
+      "15",
+      "8",
+      "20"
+     ],
+     "answer": 1,
+     "explanation": "15."
+    },
+    {
+     "id": "m6-ch05-s4-06",
+     "q": "Number of primes between 1 and 20:",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "2,3,5,7,11,13,17,19."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch05-s5",
+   "mcqs": [
+    {
+     "id": "m6-ch05-s5-01",
+     "q": "Which number is a perfect number (sum of its factors except itself)?",
+     "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "1 + 2 + 3 = 6."
+    },
+    {
+     "id": "m6-ch05-s5-02",
+     "q": "Which is divisible by 4?",
+     "options": [
+      "1,234",
+      "3,316",
+      "5,002",
+      "7,110"
+     ],
+     "answer": 1,
+     "explanation": "Last two digits 16."
+    },
+    {
+     "id": "m6-ch05-s5-03",
+     "q": "HCF of 15 and 25:",
+     "options": [
+      "5",
+      "3",
+      "15",
+      "75"
+     ],
+     "answer": 0,
+     "explanation": "Common factor 5."
+    },
+    {
+     "id": "m6-ch05-s5-04",
+     "q": "LCM of 3, 4, 6:",
+     "options": [
+      "12",
+      "24",
+      "6",
+      "72"
+     ],
+     "answer": 0,
+     "explanation": "Smallest common multiple."
+    },
+    {
+     "id": "m6-ch05-s5-05",
+     "q": "Which pair is co-prime?",
+     "options": [
+      "8 and 15",
+      "6 and 9",
+      "10 and 20",
+      "4 and 6"
+     ],
+     "answer": 0,
+     "explanation": "HCF 1."
+    },
+    {
+     "id": "m6-ch05-s5-06",
+     "q": "Divisibility by 10 needs last digit:",
+     "options": [
+      "0",
+      "5",
+      "2",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Ends in 0."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,72 @@
+{
+ "id": "m6-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Patterns in Mathematics) and Chapter 2 (Lines and Angles).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write the next two numbers: 2, 5, 10, 17, 26, …",
+     "answer": "37, 50 (differences 3, 5, 7, 9, 11, 13).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the type of angle: 35°, 90°, 145°, 270°.",
+     "answer": "Acute, right, obtuse, reflex.",
+     "scheme": [
+      "½ mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Find 1 + 3 + 5 + … + 19 using a pattern. Explain.",
+     "answer": "10 odd numbers; sum = 10² = 100.",
+     "scheme": [
+      "1 mark count",
+      "1 mark rule",
+      "1 mark answer"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What angle do clock hands make at 2 o'clock and 4 o'clock?",
+     "answer": "Each hour mark = 30°. 2 o'clock = 60°; 4 o'clock = 120°.",
+     "scheme": [
+      "1 mark 30° rule",
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Draw (or describe) the first four square numbers as dot patterns and explain why the angle at every corner of each square is a right angle.",
+     "answer": "1, 4, 9, 16 dots in 1×1, 2×2, 3×3, 4×4 squares. Rows and columns meet at 90° because rows are horizontal and columns are vertical (perpendicular).",
+     "scheme": [
+      "2 marks patterns",
+      "1 mark values",
+      "2 marks right-angle reason"
+     ]
+    }
+   ]
+  }
+ ]
+}

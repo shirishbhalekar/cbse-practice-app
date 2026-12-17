@@ -264,6 +264,237 @@
      "explanation": "10,000."
     }
    ]
+  },
+  {
+   "id": "m6-ch03-s3",
+   "mcqs": [
+    {
+     "id": "m6-ch03-s3-01",
+     "q": "Number formed by reversing 345:",
+     "options": [
+      "543",
+      "354",
+      "435",
+      "453"
+     ],
+     "answer": 0,
+     "explanation": "Reverse digits."
+    },
+    {
+     "id": "m6-ch03-s3-02",
+     "q": "Largest 3-digit number with all different digits:",
+     "options": [
+      "999",
+      "987",
+      "990",
+      "978"
+     ],
+     "answer": 1,
+     "explanation": "9, 8, 7."
+    },
+    {
+     "id": "m6-ch03-s3-03",
+     "q": "Sum of digits of 999:",
+     "options": [
+      "27",
+      "18",
+      "9",
+      "36"
+     ],
+     "answer": 0,
+     "explanation": "9 × 3."
+    },
+    {
+     "id": "m6-ch03-s3-04",
+     "q": "How many 2-digit numbers are there?",
+     "options": [
+      "90",
+      "99",
+      "89",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "10 to 99."
+    },
+    {
+     "id": "m6-ch03-s3-05",
+     "q": "Smallest 4-digit palindrome:",
+     "options": [
+      "1000",
+      "1001",
+      "1111",
+      "1221"
+     ],
+     "answer": 1,
+     "explanation": "Reads same both ways."
+    },
+    {
+     "id": "m6-ch03-s3-06",
+     "q": "Place value of 7 in 4,72,315:",
+     "options": [
+      "7,000",
+      "70,000",
+      "700",
+      "7,00,000"
+     ],
+     "answer": 1,
+     "explanation": "Ten thousands place."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch03-s4",
+   "mcqs": [
+    {
+     "id": "m6-ch03-s4-01",
+     "q": "Digit sum of 1,234:",
+     "options": [
+      "10",
+      "12",
+      "9",
+      "11"
+     ],
+     "answer": 0,
+     "explanation": "1+2+3+4."
+    },
+    {
+     "id": "m6-ch03-s4-02",
+     "q": "Which is a 3-digit palindrome?",
+     "options": [
+      "123",
+      "787",
+      "780",
+      "887"
+     ],
+     "answer": 1,
+     "explanation": "787."
+    },
+    {
+     "id": "m6-ch03-s4-03",
+     "q": "Smallest 3-digit number with digit sum 5:",
+     "options": [
+      "104",
+      "500",
+      "113",
+      "140"
+     ],
+     "answer": 0,
+     "explanation": "1, 0, 4."
+    },
+    {
+     "id": "m6-ch03-s4-04",
+     "q": "A supercell has a value bigger than all its neighbours. In 12, 45, 30 the supercell is:",
+     "options": [
+      "12",
+      "45",
+      "30",
+      "None"
+     ],
+     "answer": 1,
+     "explanation": "45 > 12 and 30."
+    },
+    {
+     "id": "m6-ch03-s4-05",
+     "q": "10,00,000 in words (Indian):",
+     "options": [
+      "Ten lakh",
+      "One lakh",
+      "One crore",
+      "Ten thousand"
+     ],
+     "answer": 0,
+     "explanation": "Indian system."
+    },
+    {
+     "id": "m6-ch03-s4-06",
+     "q": "1 crore =",
+     "options": [
+      "100 lakh",
+      "10 lakh",
+      "1000 lakh",
+      "10,000"
+     ],
+     "answer": 0,
+     "explanation": "Conversion."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch03-s5",
+   "mcqs": [
+    {
+     "id": "m6-ch03-s5-01",
+     "q": "Largest 5-digit number using 3, 0, 8, 1, 5 once each:",
+     "options": [
+      "85310",
+      "85301",
+      "58310",
+      "80531"
+     ],
+     "answer": 0,
+     "explanation": "Descending order."
+    },
+    {
+     "id": "m6-ch03-s5-02",
+     "q": "Smallest 5-digit number using 3, 0, 8, 1, 5:",
+     "options": [
+      "01358",
+      "10358",
+      "13058",
+      "30158"
+     ],
+     "answer": 1,
+     "explanation": "Can't start with 0."
+    },
+    {
+     "id": "m6-ch03-s5-03",
+     "q": "One million =",
+     "options": [
+      "10 lakh",
+      "1 lakh",
+      "1 crore",
+      "100 lakh"
+     ],
+     "answer": 0,
+     "explanation": "1,000,000."
+    },
+    {
+     "id": "m6-ch03-s5-04",
+     "q": "Estimate 487 + 312 to the nearest hundred:",
+     "options": [
+      "700",
+      "800",
+      "900",
+      "750"
+     ],
+     "answer": 1,
+     "explanation": "500 + 300."
+    },
+    {
+     "id": "m6-ch03-s5-05",
+     "q": "How many times does the digit 1 appear from 1 to 20?",
+     "options": [
+      "11",
+      "12",
+      "10",
+      "2"
+     ],
+     "answer": 1,
+     "explanation": "1, 10–19 (11 numbers, 12 ones)."
+    },
+    {
+     "id": "m6-ch03-s5-06",
+     "q": "Kaprekar's routine with 3087 gives next:",
+     "options": [
+      "8352",
+      "6174",
+      "7083",
+      "3087"
+     ],
+     "answer": 0,
+     "explanation": "8730 − 0378 = 8352."
+    }
+   ]
   }
  ],
  "papers": [
