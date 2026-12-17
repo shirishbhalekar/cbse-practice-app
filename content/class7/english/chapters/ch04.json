@@ -156,6 +156,237 @@
      "explanation": "Walk is a main verb."
     }
    ]
+  },
+  {
+   "id": "e7-ch04-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch04-s3-01",
+     "q": "Modal for ability:",
+     "options": [
+      "can",
+      "must",
+      "should",
+      "may (permission)"
+     ],
+     "answer": 0,
+     "explanation": "Ability."
+    },
+    {
+     "id": "e7-ch04-s3-02",
+     "q": "Modal for advice:",
+     "options": [
+      "should",
+      "can",
+      "might",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    },
+    {
+     "id": "e7-ch04-s3-03",
+     "q": "Modal for strong necessity:",
+     "options": [
+      "must",
+      "may",
+      "might",
+      "could"
+     ],
+     "answer": 0,
+     "explanation": "Obligation."
+    },
+    {
+     "id": "e7-ch04-s3-04",
+     "q": "'___ I come in?' (formal permission)",
+     "options": [
+      "May",
+      "Must",
+      "Should",
+      "Would"
+     ],
+     "answer": 0,
+     "explanation": "Permission."
+    },
+    {
+     "id": "e7-ch04-s3-05",
+     "q": "'It ___ rain today.' (possibility)",
+     "options": [
+      "might",
+      "must",
+      "should",
+      "can't"
+     ],
+     "answer": 0,
+     "explanation": "Possibility."
+    },
+    {
+     "id": "e7-ch04-s3-06",
+     "q": "'You ___ not smoke here.' (prohibition)",
+     "options": [
+      "must",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Prohibition."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch04-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch04-s4-01",
+     "q": "Past of 'can':",
+     "options": [
+      "could",
+      "can't",
+      "may",
+      "shall"
+     ],
+     "answer": 0,
+     "explanation": "Past ability."
+    },
+    {
+     "id": "e7-ch04-s4-02",
+     "q": "'___ you please pass the salt?' (polite)",
+     "options": [
+      "Could",
+      "Must",
+      "Shall",
+      "Ought"
+     ],
+     "answer": 0,
+     "explanation": "Polite request."
+    },
+    {
+     "id": "e7-ch04-s4-03",
+     "q": "'We ___ respect our elders.'",
+     "options": [
+      "ought to",
+      "might",
+      "could",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Moral duty."
+    },
+    {
+     "id": "e7-ch04-s4-04",
+     "q": "'___ we go for a walk?' (suggestion)",
+     "options": [
+      "Shall",
+      "Must",
+      "Would",
+      "Might"
+     ],
+     "answer": 0,
+     "explanation": "Suggestion."
+    },
+    {
+     "id": "e7-ch04-s4-05",
+     "q": "'He ___ be at home; his car is outside.'",
+     "options": [
+      "must",
+      "can't",
+      "might not",
+      "shouldn't"
+     ],
+     "answer": 0,
+     "explanation": "Deduction."
+    },
+    {
+     "id": "e7-ch04-s4-06",
+     "q": "'You ___ wear a uniform.' (no need)",
+     "options": [
+      "needn't",
+      "mustn't",
+      "can",
+      "shall"
+     ],
+     "answer": 0,
+     "explanation": "Absence of necessity."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch04-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch04-s5-01",
+     "q": "'She ___ speak four languages.'",
+     "options": [
+      "can",
+      "must",
+      "should",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Ability."
+    },
+    {
+     "id": "e7-ch04-s5-02",
+     "q": "'When I was young, I ___ climb trees.'",
+     "options": [
+      "could",
+      "can",
+      "must",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Past ability."
+    },
+    {
+     "id": "e7-ch04-s5-03",
+     "q": "'You ___ see a doctor.' (advice)",
+     "options": [
+      "should",
+      "might",
+      "could have",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    },
+    {
+     "id": "e7-ch04-s5-04",
+     "q": "'___ you like some tea?'",
+     "options": [
+      "Would",
+      "Must",
+      "Should",
+      "Can't"
+     ],
+     "answer": 0,
+     "explanation": "Offer."
+    },
+    {
+     "id": "e7-ch04-s5-05",
+     "q": "'It ___ be true; he was with me.' (impossibility)",
+     "options": [
+      "can't",
+      "must",
+      "should",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Impossibility."
+    },
+    {
+     "id": "e7-ch04-s5-06",
+     "q": "'Students ___ submit work on time.' (rule)",
+     "options": [
+      "must",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Rule."
+    }
+   ]
   }
  ],
  "papers": [

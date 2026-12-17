@@ -156,6 +156,237 @@
      "explanation": "Short and to the point."
     }
    ]
+  },
+  {
+   "id": "e7-ch06-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch06-s3-01",
+     "q": "A notice is written in a:",
+     "options": [
+      "Box",
+      "Circle",
+      "Letter format",
+      "Diary"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    },
+    {
+     "id": "e7-ch06-s3-02",
+     "q": "A notice should have:",
+     "options": [
+      "Heading, date, issuing authority",
+      "Only a picture",
+      "Only a poem",
+      "No date"
+     ],
+     "answer": 0,
+     "explanation": "Parts."
+    },
+    {
+     "id": "e7-ch06-s3-03",
+     "q": "Formal letter salutation:",
+     "options": [
+      "Sir/Madam",
+      "Dear buddy",
+      "Hi",
+      "Yo"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    },
+    {
+     "id": "e7-ch06-s3-04",
+     "q": "Formal letter closing:",
+     "options": [
+      "Yours faithfully",
+      "Lots of love",
+      "Bye",
+      "Cheers"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    },
+    {
+     "id": "e7-ch06-s3-05",
+     "q": "Informal letter is written to:",
+     "options": [
+      "Friends and family",
+      "Principal",
+      "Editor",
+      "Officials"
+     ],
+     "answer": 0,
+     "explanation": "Informal."
+    },
+    {
+     "id": "e7-ch06-s3-06",
+     "q": "A paragraph should have:",
+     "options": [
+      "One main idea",
+      "Many unrelated ideas",
+      "No idea",
+      "Only questions"
+     ],
+     "answer": 0,
+     "explanation": "Unity."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch06-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch06-s4-01",
+     "q": "Topic sentence is usually:",
+     "options": [
+      "At the start of a paragraph",
+      "At the end only",
+      "In the title",
+      "Absent"
+     ],
+     "answer": 0,
+     "explanation": "Topic."
+    },
+    {
+     "id": "e7-ch06-s4-02",
+     "q": "Word limit of a school notice usually:",
+     "options": [
+      "About 50 words",
+      "500 words",
+      "5 words",
+      "1000 words"
+     ],
+     "answer": 0,
+     "explanation": "Brief."
+    },
+    {
+     "id": "e7-ch06-s4-03",
+     "q": "Subject line is required in:",
+     "options": [
+      "Formal letters",
+      "Informal letters",
+      "Diary entries",
+      "Poems"
+     ],
+     "answer": 0,
+     "explanation": "Subject."
+    },
+    {
+     "id": "e7-ch06-s4-04",
+     "q": "Informal letter closing:",
+     "options": [
+      "Yours lovingly",
+      "Yours faithfully",
+      "Yours obediently",
+      "Respectfully"
+     ],
+     "answer": 0,
+     "explanation": "Informal."
+    },
+    {
+     "id": "e7-ch06-s4-05",
+     "q": "Supporting sentences in a paragraph:",
+     "options": [
+      "Explain the main idea",
+      "Change topic",
+      "Repeat title",
+      "Are not needed"
+     ],
+     "answer": 0,
+     "explanation": "Support."
+    },
+    {
+     "id": "e7-ch06-s4-06",
+     "q": "A letter to the principal for leave is:",
+     "options": [
+      "Formal",
+      "Informal",
+      "Notice",
+      "Story"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch06-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch06-s5-01",
+     "q": "A concluding sentence:",
+     "options": [
+      "Sums up the paragraph",
+      "Starts a new topic",
+      "Asks random question",
+      "Is a title"
+     ],
+     "answer": 0,
+     "explanation": "Conclusion."
+    },
+    {
+     "id": "e7-ch06-s5-02",
+     "q": "Notice is meant for:",
+     "options": [
+      "A group of people",
+      "One friend",
+      "Yourself",
+      "No one"
+     ],
+     "answer": 0,
+     "explanation": "Public."
+    },
+    {
+     "id": "e7-ch06-s5-03",
+     "q": "Sender's address in a letter is written:",
+     "options": [
+      "At the top left",
+      "At the bottom",
+      "In the middle",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    },
+    {
+     "id": "e7-ch06-s5-04",
+     "q": "Linking words like 'firstly, moreover' give:",
+     "options": [
+      "Coherence",
+      "Confusion",
+      "Errors",
+      "Length only"
+     ],
+     "answer": 0,
+     "explanation": "Flow."
+    },
+    {
+     "id": "e7-ch06-s5-05",
+     "q": "Language of a formal letter is:",
+     "options": [
+      "Polite and precise",
+      "Slang",
+      "Rude",
+      "Very casual"
+     ],
+     "answer": 0,
+     "explanation": "Tone."
+    },
+    {
+     "id": "e7-ch06-s5-06",
+     "q": "Heading of a notice is written:",
+     "options": [
+      "In capitals, centered",
+      "At the bottom",
+      "In small letters",
+      "Not at all"
+     ],
+     "answer": 0,
+     "explanation": "Style."
+    }
+   ]
   }
  ],
  "papers": [

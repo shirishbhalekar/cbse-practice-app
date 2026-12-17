@@ -204,6 +204,237 @@
      "explanation": "Vacuum walls and shiny surfaces cut all three."
     }
    ]
+  },
+  {
+   "id": "s7-ch07-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch07-s3-01",
+     "q": "Heat transfer in solids mainly by:",
+     "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Evaporation"
+     ],
+     "answer": 0,
+     "explanation": "Particle contact."
+    },
+    {
+     "id": "s7-ch07-s3-02",
+     "q": "Heat transfer in liquids/gases by:",
+     "options": [
+      "Convection",
+      "Conduction only",
+      "Radiation only",
+      "Melting"
+     ],
+     "answer": 0,
+     "explanation": "Currents."
+    },
+    {
+     "id": "s7-ch07-s3-03",
+     "q": "Sun's heat reaches Earth by:",
+     "options": [
+      "Radiation",
+      "Conduction",
+      "Convection",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "No medium."
+    },
+    {
+     "id": "s7-ch07-s3-04",
+     "q": "Sea breeze blows during:",
+     "options": [
+      "Day",
+      "Night",
+      "Midnight only",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Land hotter."
+    },
+    {
+     "id": "s7-ch07-s3-05",
+     "q": "Wood is a poor conductor; it is an:",
+     "options": [
+      "Insulator",
+      "Conductor",
+      "Metal",
+      "Radiator"
+     ],
+     "answer": 0,
+     "explanation": "Insulator."
+    },
+    {
+     "id": "s7-ch07-s3-06",
+     "q": "Dark clothes absorb ___ heat.",
+     "options": [
+      "More",
+      "Less",
+      "No",
+      "Same"
+     ],
+     "answer": 0,
+     "explanation": "Absorption."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch07-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch07-s4-01",
+     "q": "Land breeze blows during:",
+     "options": [
+      "Night",
+      "Day",
+      "Noon",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Sea warmer."
+    },
+    {
+     "id": "s7-ch07-s4-02",
+     "q": "Light-coloured clothes are preferred in:",
+     "options": [
+      "Summer",
+      "Winter",
+      "Rain only",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Reflect heat."
+    },
+    {
+     "id": "s7-ch07-s4-03",
+     "q": "Woollen clothes keep us warm because they:",
+     "options": [
+      "Trap air (insulator)",
+      "Produce heat",
+      "Conduct heat",
+      "Are heavy"
+     ],
+     "answer": 0,
+     "explanation": "Air."
+    },
+    {
+     "id": "s7-ch07-s4-04",
+     "q": "Hot air:",
+     "options": [
+      "Rises",
+      "Sinks",
+      "Stays still",
+      "Freezes"
+     ],
+     "answer": 0,
+     "explanation": "Less dense."
+    },
+    {
+     "id": "s7-ch07-s4-05",
+     "q": "Handles of pans are made of:",
+     "options": [
+      "Plastic/wood",
+      "Copper",
+      "Iron",
+      "Aluminium"
+     ],
+     "answer": 0,
+     "explanation": "Insulators."
+    },
+    {
+     "id": "s7-ch07-s4-06",
+     "q": "Water cycle involves heat for:",
+     "options": [
+      "Evaporation",
+      "Freezing only",
+      "Nothing",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "Heat."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch07-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch07-s5-01",
+     "q": "Ventilators near ceiling let out:",
+     "options": [
+      "Warm air",
+      "Cold air",
+      "Water",
+      "Light only"
+     ],
+     "answer": 0,
+     "explanation": "Rises."
+    },
+    {
+     "id": "s7-ch07-s5-02",
+     "q": "Infiltration of water into ground forms:",
+     "options": [
+      "Groundwater",
+      "Clouds",
+      "Ice",
+      "Rivers only"
+     ],
+     "answer": 0,
+     "explanation": "Seepage."
+    },
+    {
+     "id": "s7-ch07-s5-03",
+     "q": "Metals are good conductors of:",
+     "options": [
+      "Heat",
+      "Only sound",
+      "Nothing",
+      "Only light"
+     ],
+     "answer": 0,
+     "explanation": "Heat."
+    },
+    {
+     "id": "s7-ch07-s5-04",
+     "q": "Convection does NOT occur in:",
+     "options": [
+      "Solids",
+      "Liquids",
+      "Gases",
+      "Air"
+     ],
+     "answer": 0,
+     "explanation": "Particles fixed."
+    },
+    {
+     "id": "s7-ch07-s5-05",
+     "q": "Two thin blankets are warmer than one thick because:",
+     "options": [
+      "Air layer between them insulates",
+      "They are heavier",
+      "They conduct heat",
+      "Magic"
+     ],
+     "answer": 0,
+     "explanation": "Trapped air."
+    },
+    {
+     "id": "s7-ch07-s5-06",
+     "q": "Radiation can travel through:",
+     "options": [
+      "Vacuum",
+      "Only solids",
+      "Only water",
+      "Only metals"
+     ],
+     "answer": 0,
+     "explanation": "No medium."
+    }
+   ]
   }
  ],
  "papers": [

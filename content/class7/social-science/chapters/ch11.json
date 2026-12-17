@@ -156,6 +156,237 @@
      "explanation": "You cannot split a cow to buy small things."
     }
    ]
+  },
+  {
+   "id": "ss7-ch11-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch11-s3-01",
+     "q": "Barter means:",
+     "options": [
+      "Exchanging goods for goods",
+      "Using coins",
+      "Using cards",
+      "Borrowing"
+     ],
+     "answer": 0,
+     "explanation": "Exchange."
+    },
+    {
+     "id": "ss7-ch11-s3-02",
+     "q": "Problem with barter:",
+     "options": [
+      "Double coincidence of wants",
+      "Too easy",
+      "No goods",
+      "Too much money"
+     ],
+     "answer": 0,
+     "explanation": "Need match."
+    },
+    {
+     "id": "ss7-ch11-s3-03",
+     "q": "Money acts as a:",
+     "options": [
+      "Medium of exchange",
+      "Food",
+      "Clothing",
+      "Tool only"
+     ],
+     "answer": 0,
+     "explanation": "Exchange."
+    },
+    {
+     "id": "ss7-ch11-s3-04",
+     "q": "Early money included:",
+     "options": [
+      "Shells, cattle, metal pieces",
+      "Credit cards",
+      "UPI",
+      "Cheques"
+     ],
+     "answer": 0,
+     "explanation": "Commodity money."
+    },
+    {
+     "id": "ss7-ch11-s3-05",
+     "q": "RBI issues:",
+     "options": [
+      "Currency notes",
+      "Passports",
+      "Ration cards",
+      "Votes"
+     ],
+     "answer": 0,
+     "explanation": "Central bank."
+    },
+    {
+     "id": "ss7-ch11-s3-06",
+     "q": "Money helps to:",
+     "options": [
+      "Store value and measure value",
+      "Only decorate",
+      "Make food",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Functions."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch11-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch11-s4-01",
+     "q": "Digital payment example:",
+     "options": [
+      "UPI",
+      "Barter",
+      "Shells",
+      "Cowries"
+     ],
+     "answer": 0,
+     "explanation": "UPI."
+    },
+    {
+     "id": "ss7-ch11-s4-02",
+     "q": "Indian currency is the:",
+     "options": [
+      "Rupee",
+      "Dollar",
+      "Yen",
+      "Euro"
+     ],
+     "answer": 0,
+     "explanation": "₹."
+    },
+    {
+     "id": "ss7-ch11-s4-03",
+     "q": "Cowrie shells were used as:",
+     "options": [
+      "Money",
+      "Food",
+      "Tools",
+      "Weapons"
+     ],
+     "answer": 0,
+     "explanation": "Currency."
+    },
+    {
+     "id": "ss7-ch11-s4-04",
+     "q": "Paper money is accepted because of:",
+     "options": [
+      "Trust and government guarantee",
+      "Paper value",
+      "Weight",
+      "Colour"
+     ],
+     "answer": 0,
+     "explanation": "Fiat."
+    },
+    {
+     "id": "ss7-ch11-s4-05",
+     "q": "Coins in ancient India:",
+     "options": [
+      "Punch-marked coins",
+      "Plastic coins",
+      "QR codes",
+      "Credit"
+     ],
+     "answer": 0,
+     "explanation": "Early."
+    },
+    {
+     "id": "ss7-ch11-s4-06",
+     "q": "Money as unit of account means:",
+     "options": [
+      "Prices are measured in it",
+      "It is food",
+      "It grows",
+      "It is barter"
+     ],
+     "answer": 0,
+     "explanation": "Measure."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch11-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch11-s5-01",
+     "q": "Mints make:",
+     "options": [
+      "Coins",
+      "Notes only",
+      "Cards",
+      "Loans"
+     ],
+     "answer": 0,
+     "explanation": "Mint."
+    },
+    {
+     "id": "ss7-ch11-s5-02",
+     "q": "Barter still happens in:",
+     "options": [
+      "Some villages and fairs",
+      "Stock markets",
+      "Banks",
+      "Online shops"
+     ],
+     "answer": 0,
+     "explanation": "Still used."
+    },
+    {
+     "id": "ss7-ch11-s5-03",
+     "q": "Fake currency harms:",
+     "options": [
+      "Economy",
+      "No one",
+      "Only banks",
+      "Only shops"
+     ],
+     "answer": 0,
+     "explanation": "Harmful."
+    },
+    {
+     "id": "ss7-ch11-s5-04",
+     "q": "Saving money in banks earns:",
+     "options": [
+      "Interest",
+      "Tax",
+      "Fine",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Interest."
+    },
+    {
+     "id": "ss7-ch11-s5-05",
+     "q": "Gold coins of Guptas:",
+     "options": [
+      "Dinaras",
+      "Paise",
+      "Cowries",
+      "UPI"
+     ],
+     "answer": 0,
+     "explanation": "Dinara."
+    },
+    {
+     "id": "ss7-ch11-s5-06",
+     "q": "Money makes trade:",
+     "options": [
+      "Easier",
+      "Harder",
+      "Impossible",
+      "Slower"
+     ],
+     "answer": 0,
+     "explanation": "Easier."
+    }
+   ]
   }
  ],
  "papers": [

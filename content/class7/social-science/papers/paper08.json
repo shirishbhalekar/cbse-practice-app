@@ -1,0 +1,67 @@
+{
+ "id": "ss7-paper08",
+ "title": "Practice Paper 8: Chapters 15 and 16",
+ "chapters": [
+  15,
+  16
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 15 (Empires and Kingdoms: 6th to 10th Centuries) and Chapter 16 (Turning Tides: 11th and 12th Centuries).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two dynasties involved in the tripartite struggle.",
+     "answer": "Palas, Pratiharas, Rashtrakutas (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Who built the Brihadeeswara temple and where?",
+     "answer": "Rajaraja I; Thanjavur.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why was Kannauj important?",
+     "answer": "Fertile Ganga plain, trade centre, capital of Harsha; symbol of power.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How were villages governed under the Cholas?",
+     "answer": "Ur and sabha assemblies; committees; elections by kudavolai (lots) as at Uttaramerur.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Describe the achievements of the Cholas in administration, navy and art.",
+     "answer": "Village self-government; strong navy reaching Sri Lanka and South-East Asia; temples like Brihadeeswara and Gangaikonda Cholapuram; bronze Nataraja.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

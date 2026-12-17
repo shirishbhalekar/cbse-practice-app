@@ -156,6 +156,237 @@
      "explanation": "'Tomorrow' needs future tense."
     }
    ]
+  },
+  {
+   "id": "e7-ch01-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch01-s3-01",
+     "q": "'She ___ (cook) dinner when I arrived.'",
+     "options": [
+      "was cooking",
+      "is cooking",
+      "cooks",
+      "has cooked"
+     ],
+     "answer": 0,
+     "explanation": "Past continuous."
+    },
+    {
+     "id": "e7-ch01-s3-02",
+     "q": "'By next year, I ___ (finish) school.'",
+     "options": [
+      "will have finished",
+      "finished",
+      "finish",
+      "have finished"
+     ],
+     "answer": 0,
+     "explanation": "Future perfect."
+    },
+    {
+     "id": "e7-ch01-s3-03",
+     "q": "'He ___ here since 2019.'",
+     "options": [
+      "has lived",
+      "lives",
+      "lived",
+      "is living since"
+     ],
+     "answer": 0,
+     "explanation": "Present perfect."
+    },
+    {
+     "id": "e7-ch01-s3-04",
+     "q": "'The train ___ at 6 pm tomorrow.' (timetable)",
+     "options": [
+      "leaves",
+      "left",
+      "has left",
+      "was leaving"
+     ],
+     "answer": 0,
+     "explanation": "Scheduled future."
+    },
+    {
+     "id": "e7-ch01-s3-05",
+     "q": "'They ___ the match before it rained.'",
+     "options": [
+      "had finished",
+      "have finished",
+      "finish",
+      "will finish"
+     ],
+     "answer": 0,
+     "explanation": "Past perfect."
+    },
+    {
+     "id": "e7-ch01-s3-06",
+     "q": "Simple past of 'teach':",
+     "options": [
+      "taught",
+      "teached",
+      "teach",
+      "taughted"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch01-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch01-s4-01",
+     "q": "'Look! The baby ___.'",
+     "options": [
+      "is smiling",
+      "smiles",
+      "smiled",
+      "has smile"
+     ],
+     "answer": 0,
+     "explanation": "Now."
+    },
+    {
+     "id": "e7-ch01-s4-02",
+     "q": "'I ___ for two hours when she called.'",
+     "options": [
+      "had been waiting",
+      "have waited",
+      "wait",
+      "am waiting"
+     ],
+     "answer": 0,
+     "explanation": "Past perfect continuous."
+    },
+    {
+     "id": "e7-ch01-s4-03",
+     "q": "'She usually ___ tea.'",
+     "options": [
+      "drinks",
+      "is drinking",
+      "drank",
+      "has drunk"
+     ],
+     "answer": 0,
+     "explanation": "Habit."
+    },
+    {
+     "id": "e7-ch01-s4-04",
+     "q": "'We ___ the Taj Mahal last year.'",
+     "options": [
+      "visited",
+      "have visited",
+      "visit",
+      "had visit"
+     ],
+     "answer": 0,
+     "explanation": "Finished time."
+    },
+    {
+     "id": "e7-ch01-s4-05",
+     "q": "'Next week we ___ (travel) to Goa.'",
+     "options": [
+      "will travel",
+      "travelled",
+      "travel yesterday",
+      "had travelled"
+     ],
+     "answer": 0,
+     "explanation": "Future."
+    },
+    {
+     "id": "e7-ch01-s4-06",
+     "q": "Which is present perfect continuous?",
+     "options": [
+      "I have been reading.",
+      "I am reading.",
+      "I read.",
+      "I had read."
+     ],
+     "answer": 0,
+     "explanation": "have been + -ing."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch01-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch01-s5-01",
+     "q": "'I ___ never ___ snow.'",
+     "options": [
+      "have, seen",
+      "has, saw",
+      "had, see",
+      "am, seeing"
+     ],
+     "answer": 0,
+     "explanation": "Experience."
+    },
+    {
+     "id": "e7-ch01-s5-02",
+     "q": "'While I ___ TV, the power went off.'",
+     "options": [
+      "was watching",
+      "watched",
+      "am watching",
+      "watch"
+     ],
+     "answer": 0,
+     "explanation": "Interrupted action."
+    },
+    {
+     "id": "e7-ch01-s5-03",
+     "q": "'She ___ her keys. She can't open the door.'",
+     "options": [
+      "has lost",
+      "lost yesterday",
+      "loses",
+      "will lose"
+     ],
+     "answer": 0,
+     "explanation": "Result now."
+    },
+    {
+     "id": "e7-ch01-s5-04",
+     "q": "'The earth ___ round the sun.'",
+     "options": [
+      "moves",
+      "is moving always",
+      "moved",
+      "has moved"
+     ],
+     "answer": 0,
+     "explanation": "Fact."
+    },
+    {
+     "id": "e7-ch01-s5-05",
+     "q": "'They ___ (play) for an hour by 5 pm tomorrow.'",
+     "options": [
+      "will have been playing",
+      "played",
+      "are playing",
+      "had played"
+     ],
+     "answer": 0,
+     "explanation": "Future perfect continuous."
+    },
+    {
+     "id": "e7-ch01-s5-06",
+     "q": "Past participle of 'begin':",
+     "options": [
+      "begun",
+      "began",
+      "beginned",
+      "begin"
+     ],
+     "answer": 0,
+     "explanation": "V3."
+    }
+   ]
   }
  ],
  "papers": [

@@ -204,6 +204,237 @@
      "explanation": "Same shape and size."
     }
    ]
+  },
+  {
+   "id": "m7-ch09-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch09-s3-01",
+     "q": "Congruent figures have:",
+     "options": [
+      "Same shape and size",
+      "Same shape only",
+      "Same colour",
+      "Same area only"
+     ],
+     "answer": 0,
+     "explanation": "Exact copies."
+    },
+    {
+     "id": "m7-ch09-s3-02",
+     "q": "SSS stands for:",
+     "options": [
+      "Side-Side-Side",
+      "Side-Sum-Side",
+      "Square-Side-Side",
+      "Same-Same-Same"
+     ],
+     "answer": 0,
+     "explanation": "Congruence rule."
+    },
+    {
+     "id": "m7-ch09-s3-03",
+     "q": "Which is NOT a congruence rule for triangles?",
+     "options": [
+      "AAA",
+      "SAS",
+      "ASA",
+      "RHS"
+     ],
+     "answer": 0,
+     "explanation": "AAA gives similar only."
+    },
+    {
+     "id": "m7-ch09-s3-04",
+     "q": "RHS is used for:",
+     "options": [
+      "Right triangles",
+      "Equilateral only",
+      "Any quadrilateral",
+      "Circles"
+     ],
+     "answer": 0,
+     "explanation": "Right-Hypotenuse-Side."
+    },
+    {
+     "id": "m7-ch09-s3-05",
+     "q": "If △ABC ≅ △PQR, AB corresponds to:",
+     "options": [
+      "PQ",
+      "QR",
+      "PR",
+      "RP"
+     ],
+     "answer": 0,
+     "explanation": "Order matters."
+    },
+    {
+     "id": "m7-ch09-s3-06",
+     "q": "Two circles are congruent if they have equal:",
+     "options": [
+      "Radii",
+      "Colours",
+      "Centres",
+      "Chords only"
+     ],
+     "answer": 0,
+     "explanation": "Radius."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch09-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch09-s4-01",
+     "q": "SAS needs the angle to be:",
+     "options": [
+      "Included between the two sides",
+      "Any angle",
+      "Opposite a side",
+      "90° always"
+     ],
+     "answer": 0,
+     "explanation": "Included."
+    },
+    {
+     "id": "m7-ch09-s4-02",
+     "q": "Two line segments are congruent if:",
+     "options": [
+      "Equal in length",
+      "Parallel",
+      "Perpendicular",
+      "Same colour"
+     ],
+     "answer": 0,
+     "explanation": "Length."
+    },
+    {
+     "id": "m7-ch09-s4-03",
+     "q": "If △ABC ≅ △DEF, ∠B equals:",
+     "options": [
+      "∠E",
+      "∠D",
+      "∠F",
+      "∠A"
+     ],
+     "answer": 0,
+     "explanation": "Correspondence."
+    },
+    {
+     "id": "m7-ch09-s4-04",
+     "q": "Two squares are congruent if:",
+     "options": [
+      "Sides are equal",
+      "Both are squares",
+      "Same position",
+      "Same colour"
+     ],
+     "answer": 0,
+     "explanation": "Side."
+    },
+    {
+     "id": "m7-ch09-s4-05",
+     "q": "ASA means two angles and:",
+     "options": [
+      "The included side",
+      "Any side",
+      "No side",
+      "The hypotenuse"
+     ],
+     "answer": 0,
+     "explanation": "Included side."
+    },
+    {
+     "id": "m7-ch09-s4-06",
+     "q": "Mirror images of a shape are:",
+     "options": [
+      "Congruent",
+      "Always larger",
+      "Always smaller",
+      "Not similar"
+     ],
+     "answer": 0,
+     "explanation": "Same size."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch09-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch09-s5-01",
+     "q": "Congruent angles have:",
+     "options": [
+      "Equal measure",
+      "Equal arms",
+      "Same colour",
+      "Same vertex"
+     ],
+     "answer": 0,
+     "explanation": "Measure."
+    },
+    {
+     "id": "m7-ch09-s5-02",
+     "q": "Two triangles with all angles equal are:",
+     "options": [
+      "Not necessarily congruent",
+      "Always congruent",
+      "Never similar",
+      "Always right"
+     ],
+     "answer": 0,
+     "explanation": "Size may differ."
+    },
+    {
+     "id": "m7-ch09-s5-03",
+     "q": "Symbol for congruence:",
+     "options": [
+      "≅",
+      "=",
+      "~",
+      "≠"
+     ],
+     "answer": 0,
+     "explanation": "≅."
+    },
+    {
+     "id": "m7-ch09-s5-04",
+     "q": "SSA (side-side-angle not included) is:",
+     "options": [
+      "Not a valid rule",
+      "Valid",
+      "Same as SAS",
+      "Same as RHS always"
+     ],
+     "answer": 0,
+     "explanation": "Ambiguous."
+    },
+    {
+     "id": "m7-ch09-s5-05",
+     "q": "Diagonal of a rectangle divides it into:",
+     "options": [
+      "Two congruent triangles",
+      "Two squares",
+      "Unequal triangles",
+      "Four triangles"
+     ],
+     "answer": 0,
+     "explanation": "SSS."
+    },
+    {
+     "id": "m7-ch09-s5-06",
+     "q": "Hypotenuse is the side opposite:",
+     "options": [
+      "The right angle",
+      "The smallest angle",
+      "Any angle",
+      "The base"
+     ],
+     "answer": 0,
+     "explanation": "Longest side."
+    }
+   ]
   }
  ],
  "papers": [

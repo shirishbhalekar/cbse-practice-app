@@ -1,0 +1,68 @@
+{
+ "id": "ss7-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Geographical Diversity of India) and Chapter 2 (Understanding the Weather).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two major physical divisions of India.",
+     "answer": "Himalayas, Northern Plains, Peninsular Plateau, Thar Desert, Coastal Plains, Islands (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name instruments to measure rainfall and wind speed.",
+     "answer": "Rain gauge; anemometer.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How do the Himalayas affect India's weather?",
+     "answer": "Block cold winds from Central Asia; trap monsoon winds causing rain; source of perennial rivers.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Differentiate weather and climate.",
+     "answer": "Weather: day-to-day condition at a place. Climate: average weather over many years. Example.",
+     "scheme": [
+      "1 mark each",
+      "1 mark example"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Compare life in the Thar Desert and the Ganga Plains with reference to landform and weather (rainfall, temperature).",
+     "answer": "Thar: sandy, very hot days, cold nights, low rainfall, camels, sparse population, drought-resistant crops. Ganga plains: fertile alluvium, good rainfall, hot summers, cold winters, dense population, rice/wheat farming.",
+     "scheme": [
+      "2½ marks each region"
+     ]
+    }
+   ]
+  }
+ ]
+}

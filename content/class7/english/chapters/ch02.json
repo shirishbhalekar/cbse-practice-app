@@ -156,6 +156,237 @@
      "explanation": "Be + past participle."
     }
    ]
+  },
+  {
+   "id": "e7-ch02-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch02-s3-01",
+     "q": "Passive: 'Ravi wrote a letter.'",
+     "options": [
+      "A letter was written by Ravi.",
+      "A letter is written by Ravi.",
+      "A letter wrote Ravi.",
+      "Ravi was written a letter."
+     ],
+     "answer": 0,
+     "explanation": "Past passive."
+    },
+    {
+     "id": "e7-ch02-s3-02",
+     "q": "Passive: 'They are building a house.'",
+     "options": [
+      "A house is being built by them.",
+      "A house was built by them.",
+      "A house is built.",
+      "A house has building."
+     ],
+     "answer": 0,
+     "explanation": "Continuous passive."
+    },
+    {
+     "id": "e7-ch02-s3-03",
+     "q": "Active: 'The cake was eaten by Tom.'",
+     "options": [
+      "Tom ate the cake.",
+      "Tom eats the cake.",
+      "Tom has eaten cake.",
+      "The cake ate Tom."
+     ],
+     "answer": 0,
+     "explanation": "Active."
+    },
+    {
+     "id": "e7-ch02-s3-04",
+     "q": "Passive: 'Close the door.'",
+     "options": [
+      "Let the door be closed.",
+      "The door closed.",
+      "Door is closing.",
+      "Let close door."
+     ],
+     "answer": 0,
+     "explanation": "Imperative passive."
+    },
+    {
+     "id": "e7-ch02-s3-05",
+     "q": "Passive: 'She has finished the work.'",
+     "options": [
+      "The work has been finished by her.",
+      "The work was finished by her.",
+      "The work is finished her.",
+      "The work had finished."
+     ],
+     "answer": 0,
+     "explanation": "Present perfect passive."
+    },
+    {
+     "id": "e7-ch02-s3-06",
+     "q": "Passive voice is used when:",
+     "options": [
+      "The doer is unknown or less important",
+      "The doer is most important",
+      "Never",
+      "Only in questions"
+     ],
+     "answer": 0,
+     "explanation": "Focus."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch02-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch02-s4-01",
+     "q": "Passive: 'People speak English here.'",
+     "options": [
+      "English is spoken here.",
+      "English was spoken here.",
+      "English speaks here.",
+      "English has spoken."
+     ],
+     "answer": 0,
+     "explanation": "Simple present passive."
+    },
+    {
+     "id": "e7-ch02-s4-02",
+     "q": "Passive: 'The teacher will check the copies.'",
+     "options": [
+      "The copies will be checked by the teacher.",
+      "The copies are checked.",
+      "The copies were checked.",
+      "The copies will check."
+     ],
+     "answer": 0,
+     "explanation": "Future passive."
+    },
+    {
+     "id": "e7-ch02-s4-03",
+     "q": "Passive: 'Who broke the vase?'",
+     "options": [
+      "By whom was the vase broken?",
+      "Who was broken the vase?",
+      "Whom broke the vase?",
+      "The vase broke who?"
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    },
+    {
+     "id": "e7-ch02-s4-04",
+     "q": "Passive: 'The dog bit the boy.'",
+     "options": [
+      "The boy was bitten by the dog.",
+      "The boy bit the dog.",
+      "The boy is bitten.",
+      "The dog was bitten."
+     ],
+     "answer": 0,
+     "explanation": "Past."
+    },
+    {
+     "id": "e7-ch02-s4-05",
+     "q": "Which verb cannot be made passive (intransitive)?",
+     "options": [
+      "sleep",
+      "write",
+      "eat",
+      "build"
+     ],
+     "answer": 0,
+     "explanation": "No object."
+    },
+    {
+     "id": "e7-ch02-s4-06",
+     "q": "Passive: 'They had sold the car.'",
+     "options": [
+      "The car had been sold by them.",
+      "The car was sold by them.",
+      "The car has sold.",
+      "The car had sold."
+     ],
+     "answer": 0,
+     "explanation": "Past perfect."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch02-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch02-s5-01",
+     "q": "Passive: 'Somebody stole my bag.'",
+     "options": [
+      "My bag was stolen.",
+      "My bag stole.",
+      "My bag is stealing.",
+      "Somebody was stolen."
+     ],
+     "answer": 0,
+     "explanation": "Agent omitted."
+    },
+    {
+     "id": "e7-ch02-s5-02",
+     "q": "Passive: 'Mother is cooking food.'",
+     "options": [
+      "Food is being cooked by Mother.",
+      "Food was cooked by Mother.",
+      "Food has cooked.",
+      "Food is cooking Mother."
+     ],
+     "answer": 0,
+     "explanation": "Continuous."
+    },
+    {
+     "id": "e7-ch02-s5-03",
+     "q": "Active: 'The song was sung by Lata.'",
+     "options": [
+      "Lata sang the song.",
+      "Lata sings the song.",
+      "Lata has sung.",
+      "The song sang Lata."
+     ],
+     "answer": 0,
+     "explanation": "Active."
+    },
+    {
+     "id": "e7-ch02-s5-04",
+     "q": "Passive: 'Do your homework.'",
+     "options": [
+      "Let your homework be done.",
+      "Homework is done.",
+      "Your homework did.",
+      "Let do homework."
+     ],
+     "answer": 0,
+     "explanation": "Imperative."
+    },
+    {
+     "id": "e7-ch02-s5-05",
+     "q": "Passive: 'Can you solve this?'",
+     "options": [
+      "Can this be solved by you?",
+      "Can this solved by you?",
+      "Can you be solved?",
+      "This can solve you?"
+     ],
+     "answer": 0,
+     "explanation": "Modal passive."
+    },
+    {
+     "id": "e7-ch02-s5-06",
+     "q": "Passive of 'They grow rice in Bengal':",
+     "options": [
+      "Rice is grown in Bengal.",
+      "Rice grew in Bengal.",
+      "Rice is growing.",
+      "Rice has grow."
+     ],
+     "answer": 0,
+     "explanation": "Simple present."
+    }
+   ]
   }
  ],
  "papers": [

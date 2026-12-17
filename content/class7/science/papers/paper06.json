@@ -1,0 +1,68 @@
+{
+ "id": "s7-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Light: Shadows and Reflections) and Chapter 12 (Earth, Moon and the Sun).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "State the laws of reflection.",
+     "answer": "Angle of incidence = angle of reflection; incident ray, reflected ray and normal lie in the same plane.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why do we have day and night?",
+     "answer": "Earth rotates on its axis; the side facing the Sun has day.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Describe the image formed by a plane mirror.",
+     "answer": "Erect, same size, laterally inverted, as far behind as object in front, virtual.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Differentiate solar and lunar eclipse.",
+     "answer": "Solar: Moon between Sun and Earth, new moon, Moon's shadow on Earth. Lunar: Earth between Sun and Moon, full moon, Earth's shadow on Moon.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain with a diagram description how shadows help explain eclipses. Why is it unsafe to watch a solar eclipse directly, and how can it be viewed safely?",
+     "answer": "Light travels straight; opaque Moon/Earth block light forming umbra and penumbra; when shadow falls on Earth (solar) or Moon (lunar) we see eclipse. Sun's rays can damage the retina; use certified eclipse glasses or pinhole projection.",
+     "scheme": [
+      "3 marks explanation",
+      "2 marks safety"
+     ]
+    }
+   ]
+  }
+ ]
+}

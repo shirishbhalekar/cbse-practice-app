@@ -156,6 +156,237 @@
      "explanation": "Religious leaders hold power."
     }
    ]
+  },
+  {
+   "id": "ss7-ch09-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch09-s3-01",
+     "q": "Monarchy is rule by:",
+     "options": [
+      "A king or queen",
+      "People",
+      "Army",
+      "Priests only"
+     ],
+     "answer": 0,
+     "explanation": "Monarch."
+    },
+    {
+     "id": "ss7-ch09-s3-02",
+     "q": "Democracy is rule by:",
+     "options": [
+      "The people",
+      "One family",
+      "Army",
+      "Foreigners"
+     ],
+     "answer": 0,
+     "explanation": "People."
+    },
+    {
+     "id": "ss7-ch09-s3-03",
+     "q": "Dictatorship is rule by:",
+     "options": [
+      "One person with absolute power",
+      "All citizens",
+      "Courts",
+      "Panchayats"
+     ],
+     "answer": 0,
+     "explanation": "Dictator."
+    },
+    {
+     "id": "ss7-ch09-s3-04",
+     "q": "Theocracy is rule based on:",
+     "options": [
+      "Religious authority",
+      "Elections",
+      "Army",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Religion."
+    },
+    {
+     "id": "ss7-ch09-s3-05",
+     "q": "India is a:",
+     "options": [
+      "Democratic republic",
+      "Monarchy",
+      "Dictatorship",
+      "Theocracy"
+     ],
+     "answer": 0,
+     "explanation": "Republic."
+    },
+    {
+     "id": "ss7-ch09-s3-06",
+     "q": "Republic means head of state is:",
+     "options": [
+      "Elected/not hereditary",
+      "A king",
+      "Foreign",
+      "Appointed by army"
+     ],
+     "answer": 0,
+     "explanation": "Elected."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch09-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch09-s4-01",
+     "q": "Direct democracy: citizens:",
+     "options": [
+      "Decide directly",
+      "Elect representatives",
+      "Have no say",
+      "Follow a king"
+     ],
+     "answer": 0,
+     "explanation": "Direct."
+    },
+    {
+     "id": "ss7-ch09-s4-02",
+     "q": "India has ___ democracy.",
+     "options": [
+      "Representative",
+      "Direct",
+      "No",
+      "Military"
+     ],
+     "answer": 0,
+     "explanation": "Elected MPs."
+    },
+    {
+     "id": "ss7-ch09-s4-03",
+     "q": "Universal adult franchise means:",
+     "options": [
+      "All adults can vote",
+      "Only rich vote",
+      "Only men vote",
+      "Only educated vote"
+     ],
+     "answer": 0,
+     "explanation": "18+."
+    },
+    {
+     "id": "ss7-ch09-s4-04",
+     "q": "Constitutional monarchy example:",
+     "options": [
+      "United Kingdom",
+      "India",
+      "USA",
+      "France"
+     ],
+     "answer": 0,
+     "explanation": "UK."
+    },
+    {
+     "id": "ss7-ch09-s4-05",
+     "q": "Oligarchy is rule by:",
+     "options": [
+      "A small group",
+      "All people",
+      "One person",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "Few."
+    },
+    {
+     "id": "ss7-ch09-s4-06",
+     "q": "Rights are best protected in a:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Absolute monarchy",
+      "Anarchy"
+     ],
+     "answer": 0,
+     "explanation": "Democracy."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch09-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch09-s5-01",
+     "q": "Government needed to:",
+     "options": [
+      "Maintain order and provide services",
+      "Create chaos",
+      "Stop schools",
+      "Help only rich"
+     ],
+     "answer": 0,
+     "explanation": "Purpose."
+    },
+    {
+     "id": "ss7-ch09-s5-02",
+     "q": "Elections are a feature of:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Absolute monarchy",
+      "Theocracy only"
+     ],
+     "answer": 0,
+     "explanation": "Democracy."
+    },
+    {
+     "id": "ss7-ch09-s5-03",
+     "q": "The ruled have a say in:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Absolute monarchy",
+      "Colonial rule"
+     ],
+     "answer": 0,
+     "explanation": "Voice."
+    },
+    {
+     "id": "ss7-ch09-s5-04",
+     "q": "Anarchy means:",
+     "options": [
+      "No government",
+      "Strong government",
+      "Rule by king",
+      "Rule by people"
+     ],
+     "answer": 0,
+     "explanation": "Disorder."
+    },
+    {
+     "id": "ss7-ch09-s5-05",
+     "q": "Free press is important for:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Monarchy only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Information."
+    },
+    {
+     "id": "ss7-ch09-s5-06",
+     "q": "Ancient Vajji had features of:",
+     "options": [
+      "Republic/gana",
+      "Empire",
+      "Dictatorship",
+      "Theocracy"
+     ],
+     "answer": 0,
+     "explanation": "Gana."
+    }
+   ]
   }
  ],
  "papers": [

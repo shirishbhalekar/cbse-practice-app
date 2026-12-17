@@ -1,0 +1,70 @@
+{
+ "id": "s7-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Electricity: Circuits and Their Components) and Chapter 4 (The World of Metals and Non-metals).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Draw/name the symbols for a cell and a switch (open).",
+     "answer": "Cell: long and short parallel lines; open switch: break with a gap/tilted line.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give two physical properties of metals.",
+     "answer": "Lustrous, malleable, ductile, sonorous, good conductors (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why are electric wires made of copper but covered with plastic?",
+     "answer": "Copper is a good conductor and ductile; plastic is an insulator, prevents shocks.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What is rusting? Give two ways to prevent it.",
+     "answer": "Iron reacts with oxygen and moisture to form iron oxide (rust). Painting, oiling, galvanising.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "You have a cell, a bulb, wires, and objects: iron nail, eraser, coin, pencil lead, plastic scale. Describe how to test which are conductors. Predict results and explain how this relates to metals and non-metals.",
+     "answer": "Make circuit with gap; insert each object; bulb glows for conductors. Nail, coin, pencil lead glow; eraser and scale do not. Metals conduct; most non-metals don't, graphite is an exception.",
+     "scheme": [
+      "2 marks method",
+      "2 marks predictions",
+      "1 mark link"
+     ]
+    }
+   ]
+  }
+ ]
+}

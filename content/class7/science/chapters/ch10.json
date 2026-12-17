@@ -204,6 +204,237 @@
      "explanation": "They increase surface area for absorption."
     }
    ]
+  },
+  {
+   "id": "s7-ch10-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch10-s3-01",
+     "q": "Plants make food in the presence of:",
+     "options": [
+      "Sunlight",
+      "Darkness",
+      "Moonlight only",
+      "Fire"
+     ],
+     "answer": 0,
+     "explanation": "Photosynthesis."
+    },
+    {
+     "id": "s7-ch10-s3-02",
+     "q": "Green pigment in leaves:",
+     "options": [
+      "Chlorophyll",
+      "Haemoglobin",
+      "Melanin",
+      "Carotene"
+     ],
+     "answer": 0,
+     "explanation": "Chlorophyll."
+    },
+    {
+     "id": "s7-ch10-s3-03",
+     "q": "Tiny pores on leaves:",
+     "options": [
+      "Stomata",
+      "Villi",
+      "Alveoli",
+      "Root hairs"
+     ],
+     "answer": 0,
+     "explanation": "Stomata."
+    },
+    {
+     "id": "s7-ch10-s3-04",
+     "q": "Water is carried up in plants by:",
+     "options": [
+      "Xylem",
+      "Phloem",
+      "Stomata",
+      "Chlorophyll"
+     ],
+     "answer": 0,
+     "explanation": "Xylem."
+    },
+    {
+     "id": "s7-ch10-s3-05",
+     "q": "Food is carried by:",
+     "options": [
+      "Phloem",
+      "Xylem",
+      "Roots only",
+      "Stomata"
+     ],
+     "answer": 0,
+     "explanation": "Phloem."
+    },
+    {
+     "id": "s7-ch10-s3-06",
+     "q": "Loss of water from leaves:",
+     "options": [
+      "Transpiration",
+      "Respiration",
+      "Germination",
+      "Pollination"
+     ],
+     "answer": 0,
+     "explanation": "Transpiration."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch10-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch10-s4-01",
+     "q": "Iodine test on a leaf shows:",
+     "options": [
+      "Starch",
+      "Protein",
+      "Fat",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Blue-black."
+    },
+    {
+     "id": "s7-ch10-s4-02",
+     "q": "Photosynthesis releases:",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "answer": 0,
+     "explanation": "O₂."
+    },
+    {
+     "id": "s7-ch10-s4-03",
+     "q": "Roots absorb water through:",
+     "options": [
+      "Root hairs",
+      "Leaves",
+      "Flowers",
+      "Stomata"
+     ],
+     "answer": 0,
+     "explanation": "Root hairs."
+    },
+    {
+     "id": "s7-ch10-s4-04",
+     "q": "Plants respire:",
+     "options": [
+      "Day and night",
+      "Only at night",
+      "Only by day",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Always."
+    },
+    {
+     "id": "s7-ch10-s4-05",
+     "q": "Raw materials of photosynthesis:",
+     "options": [
+      "CO₂ and water",
+      "Oxygen and sugar",
+      "Nitrogen only",
+      "Starch"
+     ],
+     "answer": 0,
+     "explanation": "Inputs."
+    },
+    {
+     "id": "s7-ch10-s4-06",
+     "q": "Cuscuta (amarbel) is a:",
+     "options": [
+      "Parasite",
+      "Producer",
+      "Insectivorous plant",
+      "Saprotroph"
+     ],
+     "answer": 0,
+     "explanation": "Parasite."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch10-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch10-s5-01",
+     "q": "Pitcher plant traps insects for:",
+     "options": [
+      "Nitrogen",
+      "Water",
+      "Light",
+      "Oxygen"
+     ],
+     "answer": 0,
+     "explanation": "Nutrients."
+    },
+    {
+     "id": "s7-ch10-s5-02",
+     "q": "Fungi obtain food from dead matter; they are:",
+     "options": [
+      "Saprotrophs",
+      "Parasites",
+      "Autotrophs",
+      "Producers"
+     ],
+     "answer": 0,
+     "explanation": "Saprotrophic."
+    },
+    {
+     "id": "s7-ch10-s5-03",
+     "q": "Lichen is a partnership of:",
+     "options": [
+      "Alga and fungus",
+      "Two plants",
+      "Plant and insect",
+      "Two fungi"
+     ],
+     "answer": 0,
+     "explanation": "Symbiosis."
+    },
+    {
+     "id": "s7-ch10-s5-04",
+     "q": "Rhizobium in legume roots fixes:",
+     "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Nitrogen."
+    },
+    {
+     "id": "s7-ch10-s5-05",
+     "q": "Transpiration helps in:",
+     "options": [
+      "Pulling water upward and cooling",
+      "Making seeds",
+      "Breathing only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Pull."
+    },
+    {
+     "id": "s7-ch10-s5-06",
+     "q": "Plants that make own food are:",
+     "options": [
+      "Autotrophs",
+      "Heterotrophs",
+      "Parasites",
+      "Saprotrophs"
+     ],
+     "answer": 0,
+     "explanation": "Self-feeding."
+    }
+   ]
   }
  ],
  "papers": [

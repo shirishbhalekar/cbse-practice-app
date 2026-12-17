@@ -204,6 +204,237 @@
      "explanation": "Most need about 8–10 hours."
     }
    ]
+  },
+  {
+   "id": "s7-ch06-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch06-s3-01",
+     "q": "Adolescence is roughly the age:",
+     "options": [
+      "10–19 years",
+      "1–5 years",
+      "30–40 years",
+      "60–70 years"
+     ],
+     "answer": 0,
+     "explanation": "Teens."
+    },
+    {
+     "id": "s7-ch06-s3-02",
+     "q": "Changes during adolescence are controlled by:",
+     "options": [
+      "Hormones",
+      "Vitamins",
+      "Bones",
+      "Teeth"
+     ],
+     "answer": 0,
+     "explanation": "Hormones."
+    },
+    {
+     "id": "s7-ch06-s3-03",
+     "q": "Voice box is the:",
+     "options": [
+      "Larynx",
+      "Pharynx",
+      "Trachea",
+      "Lungs"
+     ],
+     "answer": 0,
+     "explanation": "Adam's apple."
+    },
+    {
+     "id": "s7-ch06-s3-04",
+     "q": "A balanced diet in adolescence supports:",
+     "options": [
+      "Growth",
+      "Weakness",
+      "Illness",
+      "Laziness"
+     ],
+     "answer": 0,
+     "explanation": "Growth."
+    },
+    {
+     "id": "s7-ch06-s3-05",
+     "q": "Pimples in teens are due to:",
+     "options": [
+      "Active sweat and oil glands",
+      "Too much water",
+      "Exercise",
+      "Sleep"
+     ],
+     "answer": 0,
+     "explanation": "Glands."
+    },
+    {
+     "id": "s7-ch06-s3-06",
+     "q": "Personal hygiene includes:",
+     "options": [
+      "Bathing daily",
+      "Skipping baths",
+      "Sharing towels",
+      "Not brushing"
+     ],
+     "answer": 0,
+     "explanation": "Cleanliness."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch06-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch06-s4-01",
+     "q": "Iron-rich food helps prevent:",
+     "options": [
+      "Anaemia",
+      "Scurvy",
+      "Goitre",
+      "Rickets"
+     ],
+     "answer": 0,
+     "explanation": "Blood."
+    },
+    {
+     "id": "s7-ch06-s4-02",
+     "q": "Height increases mainly due to growth of:",
+     "options": [
+      "Long bones",
+      "Hair",
+      "Nails",
+      "Teeth"
+     ],
+     "answer": 0,
+     "explanation": "Bones."
+    },
+    {
+     "id": "s7-ch06-s4-03",
+     "q": "Saying no to drugs and tobacco protects:",
+     "options": [
+      "Health",
+      "Nothing",
+      "Only money",
+      "Only friends"
+     ],
+     "answer": 0,
+     "explanation": "Health."
+    },
+    {
+     "id": "s7-ch06-s4-04",
+     "q": "Emotional changes in adolescence are:",
+     "options": [
+      "Normal",
+      "A disease",
+      "Rare",
+      "Dangerous always"
+     ],
+     "answer": 0,
+     "explanation": "Normal."
+    },
+    {
+     "id": "s7-ch06-s4-05",
+     "q": "Regular exercise helps:",
+     "options": [
+      "Physical and mental health",
+      "Only weight gain",
+      "Nothing",
+      "Laziness"
+     ],
+     "answer": 0,
+     "explanation": "Health."
+    },
+    {
+     "id": "s7-ch06-s4-06",
+     "q": "Sleep needed by teens is about:",
+     "options": [
+      "8–10 hours",
+      "2–3 hours",
+      "15 hours",
+      "4 hours"
+     ],
+     "answer": 0,
+     "explanation": "Rest."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch06-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch06-s5-01",
+     "q": "Talking to trusted adults about changes:",
+     "options": [
+      "Helps",
+      "Is wrong",
+      "Is useless",
+      "Is shameful"
+     ],
+     "answer": 0,
+     "explanation": "Support."
+    },
+    {
+     "id": "s7-ch06-s5-02",
+     "q": "Junk food in excess leads to:",
+     "options": [
+      "Poor health",
+      "Better growth",
+      "Strong bones",
+      "Good skin"
+     ],
+     "answer": 0,
+     "explanation": "Unhealthy."
+    },
+    {
+     "id": "s7-ch06-s5-03",
+     "q": "Calcium-rich food:",
+     "options": [
+      "Milk",
+      "Chips",
+      "Soft drinks",
+      "Candy"
+     ],
+     "answer": 0,
+     "explanation": "Bones."
+    },
+    {
+     "id": "s7-ch06-s5-04",
+     "q": "Peer pressure means:",
+     "options": [
+      "Influence from friends",
+      "Pressure of air",
+      "Blood pressure",
+      "Exam pressure only"
+     ],
+     "answer": 0,
+     "explanation": "Peers."
+    },
+    {
+     "id": "s7-ch06-s5-05",
+     "q": "Menstrual hygiene is important for:",
+     "options": [
+      "Health of girls",
+      "Nothing",
+      "Only boys",
+      "Only adults"
+     ],
+     "answer": 0,
+     "explanation": "Health."
+    },
+    {
+     "id": "s7-ch06-s5-06",
+     "q": "Self-respect and respecting others' boundaries is part of:",
+     "options": [
+      "Healthy growth",
+      "Weakness",
+      "Rudeness",
+      "Fear"
+     ],
+     "answer": 0,
+     "explanation": "Values."
+    }
+   ]
   }
  ],
  "papers": [

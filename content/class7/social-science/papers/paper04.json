@@ -1,0 +1,67 @@
+{
+ "id": "ss7-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (The Gupta Era: An Age of Tireless Creativity) and Chapter 8 (How the Land Becomes Sacred).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two scientists of the Gupta age and their fields.",
+     "answer": "Aryabhata – maths/astronomy; Varahamihira – astronomy; Sushruta – surgery (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the Char Dham.",
+     "answer": "Badrinath, Dwarka, Puri, Rameswaram.",
+     "scheme": [
+      "½ mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why is the Gupta period called an age of creativity?",
+     "answer": "Literature (Kalidasa), science (Aryabhata, zero), art (Ajanta), metallurgy (Iron Pillar), Nalanda.",
+     "scheme": [
+      "1 mark each point (any three)"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How do sacred groves help the environment?",
+     "answer": "Protected by communities; conserve trees, animals, water sources; biodiversity.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How did pilgrimages and sacred places help create a sense of unity across ancient India? Give examples.",
+     "answer": "Pilgrims travelled from all regions to Char Dham, jyotirlingas, Kumbh; shared rituals and languages; trade along routes; ideas spread; sacred rivers common to many.",
+     "scheme": [
+      "5 marks: examples and explanation"
+     ]
+    }
+   ]
+  }
+ ]
+}

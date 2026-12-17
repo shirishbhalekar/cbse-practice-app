@@ -1,0 +1,70 @@
+{
+ "id": "e7-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Grammar: Clauses and Conjunctions) and Chapter 6 (Writing: Paragraph, Notice and Letter).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Join using 'although': He was ill. He attended school.",
+     "answer": "Although he was ill, he attended school.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two parts of a formal letter.",
+     "answer": "Sender's address, date, receiver's address, subject, salutation, body, closing (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Identify the clause type: (a) I know that she is right. (b) The book which you gave is good. (c) Call me when you reach.",
+     "answer": "(a) noun clause (b) adjective clause (c) adverb clause of time.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Write a notice (about 50 words) for your school's Science Club meeting.",
+     "answer": "Format: school name, NOTICE, date, heading, details (date, time, venue, purpose), name and designation.",
+     "scheme": [
+      "1 mark format",
+      "2 marks content"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a letter to your principal requesting a water cooler for the playground. Use at least two complex sentences.",
+     "answer": "Formal format; subject; reasons; request; Yours obediently. Check complex sentences.",
+     "scheme": [
+      "1 mark format",
+      "3 marks content",
+      "1 mark complex sentences"
+     ]
+    }
+   ]
+  }
+ ]
+}

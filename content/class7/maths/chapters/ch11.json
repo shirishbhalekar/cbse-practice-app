@@ -204,6 +204,237 @@
      "explanation": "9 and 16 share no factor except 1."
     }
    ]
+  },
+  {
+   "id": "m7-ch11-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch11-s3-01",
+     "q": "HCF of 12 and 18:",
+     "options": [
+      "6",
+      "36",
+      "3",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "Common factor."
+    },
+    {
+     "id": "m7-ch11-s3-02",
+     "q": "LCM of 4 and 6:",
+     "options": [
+      "12",
+      "24",
+      "2",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "Smallest common multiple."
+    },
+    {
+     "id": "m7-ch11-s3-03",
+     "q": "Co-prime pair:",
+     "options": [
+      "8 and 15",
+      "6 and 9",
+      "10 and 15",
+      "4 and 8"
+     ],
+     "answer": 0,
+     "explanation": "HCF 1."
+    },
+    {
+     "id": "m7-ch11-s3-04",
+     "q": "HCF × LCM of 8 and 12 =",
+     "options": [
+      "96",
+      "24",
+      "4",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "Product of numbers."
+    },
+    {
+     "id": "m7-ch11-s3-05",
+     "q": "LCM of 5 and 7:",
+     "options": [
+      "35",
+      "12",
+      "1",
+      "70"
+     ],
+     "answer": 0,
+     "explanation": "Co-prime product."
+    },
+    {
+     "id": "m7-ch11-s3-06",
+     "q": "Prime factorisation of 36:",
+     "options": [
+      "2² × 3²",
+      "2 × 3³",
+      "2³ × 3",
+      "2 × 3 × 6"
+     ],
+     "answer": 0,
+     "explanation": "4 × 9."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch11-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch11-s4-01",
+     "q": "HCF of 24, 36, 60:",
+     "options": [
+      "12",
+      "6",
+      "24",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Common."
+    },
+    {
+     "id": "m7-ch11-s4-02",
+     "q": "Two bells ring every 6 and 8 minutes; together again after:",
+     "options": [
+      "24 min",
+      "48 min",
+      "14 min",
+      "12 min"
+     ],
+     "answer": 0,
+     "explanation": "LCM."
+    },
+    {
+     "id": "m7-ch11-s4-03",
+     "q": "Largest tile for 120 cm × 90 cm floor:",
+     "options": [
+      "30 cm",
+      "10 cm",
+      "15 cm",
+      "60 cm"
+     ],
+     "answer": 0,
+     "explanation": "HCF."
+    },
+    {
+     "id": "m7-ch11-s4-04",
+     "q": "HCF of two consecutive numbers:",
+     "options": [
+      "1",
+      "2",
+      "0",
+      "Their product"
+     ],
+     "answer": 0,
+     "explanation": "Co-prime."
+    },
+    {
+     "id": "m7-ch11-s4-05",
+     "q": "LCM of 9 and 12:",
+     "options": [
+      "36",
+      "108",
+      "3",
+      "18"
+     ],
+     "answer": 0,
+     "explanation": "2² × 3²."
+    },
+    {
+     "id": "m7-ch11-s4-06",
+     "q": "HCF of 17 and 34:",
+     "options": [
+      "17",
+      "1",
+      "34",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "17 divides 34."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch11-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch11-s5-01",
+     "q": "If HCF = 4, LCM = 48 and one number is 12, the other:",
+     "options": [
+      "16",
+      "12",
+      "24",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "192 ÷ 12."
+    },
+    {
+     "id": "m7-ch11-s5-02",
+     "q": "Smallest number divisible by 6, 10, 15:",
+     "options": [
+      "30",
+      "60",
+      "90",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": "LCM."
+    },
+    {
+     "id": "m7-ch11-s5-03",
+     "q": "Prime factors of 84:",
+     "options": [
+      "2² × 3 × 7",
+      "2 × 3 × 7",
+      "2³ × 7",
+      "4 × 21"
+     ],
+     "answer": 0,
+     "explanation": "84 = 4 × 21."
+    },
+    {
+     "id": "m7-ch11-s5-04",
+     "q": "HCF is always ___ each number.",
+     "options": [
+      "≤",
+      "≥",
+      ">",
+      "Unrelated to"
+     ],
+     "answer": 0,
+     "explanation": "Divides."
+    },
+    {
+     "id": "m7-ch11-s5-05",
+     "q": "LCM is always ___ each number.",
+     "options": [
+      "≥",
+      "≤",
+      "<",
+      "Unrelated to"
+     ],
+     "answer": 0,
+     "explanation": "Multiple."
+    },
+    {
+     "id": "m7-ch11-s5-06",
+     "q": "Ribbons 48 cm and 72 cm cut into equal longest pieces:",
+     "options": [
+      "24 cm",
+      "12 cm",
+      "8 cm",
+      "36 cm"
+     ],
+     "answer": 0,
+     "explanation": "HCF."
+    }
+   ]
   }
  ],
  "papers": [

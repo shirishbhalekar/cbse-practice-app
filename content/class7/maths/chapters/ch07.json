@@ -204,6 +204,237 @@
      "explanation": "It is opposite the right angle."
     }
    ]
+  },
+  {
+   "id": "m7-ch07-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch07-s3-01",
+     "q": "Sum of angles of a triangle:",
+     "options": [
+      "180°",
+      "360°",
+      "90°",
+      "270°"
+     ],
+     "answer": 0,
+     "explanation": "Angle sum."
+    },
+    {
+     "id": "m7-ch07-s3-02",
+     "q": "A triangle with all sides equal:",
+     "options": [
+      "Equilateral",
+      "Isosceles only",
+      "Scalene",
+      "Right"
+     ],
+     "answer": 0,
+     "explanation": "Equal sides."
+    },
+    {
+     "id": "m7-ch07-s3-03",
+     "q": "Triangle with 90° angle:",
+     "options": [
+      "Right triangle",
+      "Acute",
+      "Obtuse",
+      "Equilateral"
+     ],
+     "answer": 0,
+     "explanation": "Right."
+    },
+    {
+     "id": "m7-ch07-s3-04",
+     "q": "Two angles are 50° and 60°; third:",
+     "options": [
+      "70°",
+      "80°",
+      "90°",
+      "60°"
+     ],
+     "answer": 0,
+     "explanation": "180 − 110."
+    },
+    {
+     "id": "m7-ch07-s3-05",
+     "q": "Can 3 cm, 4 cm, 8 cm form a triangle?",
+     "options": [
+      "No",
+      "Yes",
+      "Only right",
+      "Only isosceles"
+     ],
+     "answer": 0,
+     "explanation": "3 + 4 < 8."
+    },
+    {
+     "id": "m7-ch07-s3-06",
+     "q": "Each angle of an equilateral triangle:",
+     "options": [
+      "60°",
+      "90°",
+      "45°",
+      "30°"
+     ],
+     "answer": 0,
+     "explanation": "180 ÷ 3."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch07-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch07-s4-01",
+     "q": "Isosceles triangle has:",
+     "options": [
+      "Two equal sides",
+      "No equal sides",
+      "Three equal sides only",
+      "Four sides"
+     ],
+     "answer": 0,
+     "explanation": "Isosceles."
+    },
+    {
+     "id": "m7-ch07-s4-02",
+     "q": "Triangle with all angles less than 90°:",
+     "options": [
+      "Acute",
+      "Obtuse",
+      "Right",
+      "Straight"
+     ],
+     "answer": 0,
+     "explanation": "Acute."
+    },
+    {
+     "id": "m7-ch07-s4-03",
+     "q": "Sides 5, 5, 8 cm triangle is:",
+     "options": [
+      "Isosceles",
+      "Equilateral",
+      "Scalene",
+      "Not possible"
+     ],
+     "answer": 0,
+     "explanation": "Two equal."
+    },
+    {
+     "id": "m7-ch07-s4-04",
+     "q": "Base angles of isosceles triangle are:",
+     "options": [
+      "Equal",
+      "Unequal",
+      "90°",
+      "Supplementary"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    },
+    {
+     "id": "m7-ch07-s4-05",
+     "q": "Exterior angle equals sum of:",
+     "options": [
+      "Two interior opposite angles",
+      "All angles",
+      "Adjacent angle",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m7-ch07-s4-06",
+     "q": "Can a triangle have two obtuse angles?",
+     "options": [
+      "No",
+      "Yes",
+      "Only if isosceles",
+      "Only if right"
+     ],
+     "answer": 0,
+     "explanation": "Sum exceeds 180."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch07-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch07-s5-01",
+     "q": "To construct a triangle given three sides we use:",
+     "options": [
+      "Ruler and compass",
+      "Only protractor",
+      "Thermometer",
+      "Only set square"
+     ],
+     "answer": 0,
+     "explanation": "SSS."
+    },
+    {
+     "id": "m7-ch07-s5-02",
+     "q": "Vertex angle 40° in isosceles; base angles:",
+     "options": [
+      "70° each",
+      "40° each",
+      "80° each",
+      "50° each"
+     ],
+     "answer": 0,
+     "explanation": "140 ÷ 2."
+    },
+    {
+     "id": "m7-ch07-s5-03",
+     "q": "Sum of any two sides of a triangle is:",
+     "options": [
+      "Greater than the third",
+      "Less than the third",
+      "Equal to the third",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Inequality."
+    },
+    {
+     "id": "m7-ch07-s5-04",
+     "q": "Altitude is drawn from a vertex:",
+     "options": [
+      "Perpendicular to opposite side",
+      "Parallel to a side",
+      "To the midpoint always",
+      "Outside only"
+     ],
+     "answer": 0,
+     "explanation": "Height."
+    },
+    {
+     "id": "m7-ch07-s5-05",
+     "q": "Median joins a vertex to:",
+     "options": [
+      "Midpoint of opposite side",
+      "Any point",
+      "Another vertex",
+      "Centre of circle"
+     ],
+     "answer": 0,
+     "explanation": "Median."
+    },
+    {
+     "id": "m7-ch07-s5-06",
+     "q": "Angles 2x, 3x, 4x of a triangle: x =",
+     "options": [
+      "20°",
+      "30°",
+      "40°",
+      "18°"
+     ],
+     "answer": 0,
+     "explanation": "9x = 180."
+    }
+   ]
   }
  ],
  "papers": [

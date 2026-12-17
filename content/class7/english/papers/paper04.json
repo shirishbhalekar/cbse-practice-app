@@ -1,0 +1,70 @@
+{
+ "id": "e7-paper04",
+ "title": "Practice Paper 4: Chapters 6 and 7",
+ "chapters": [
+  6,
+  7
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 6 (Writing: Paragraph, Notice and Letter) and Chapter 7 (Vocabulary: Prefixes, Suffixes, Idioms).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Add a prefix to make the opposite: honest, appear.",
+     "answer": "dishonest, disappear.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "What is a topic sentence?",
+     "answer": "The sentence that states the main idea of a paragraph, usually the first.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Give the meaning and use in a sentence: once in a blue moon.",
+     "answer": "Rarely. e.g. My uncle visits us once in a blue moon.",
+     "scheme": [
+      "1 mark meaning",
+      "2 marks sentence"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Make words with suffixes: hope (+ful), care (+less), kind (+ness).",
+     "answer": "hopeful, careless, kindness.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a paragraph (80–100 words) on 'A Day Without Mobile Phones'. Use at least two idioms and two words with prefixes or suffixes.",
+     "answer": "Answers will vary. Topic sentence, supporting details, conclusion; idioms and affixed words used correctly.",
+     "scheme": [
+      "2 marks structure",
+      "2 marks vocabulary",
+      "1 mark accuracy"
+     ]
+    }
+   ]
+  }
+ ]
+}

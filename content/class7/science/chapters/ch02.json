@@ -204,6 +204,237 @@
      "explanation": "Bases neutralise acidic soil."
     }
    ]
+  },
+  {
+   "id": "s7-ch02-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch02-s3-01",
+     "q": "Acids taste:",
+     "options": [
+      "Sour",
+      "Bitter",
+      "Sweet",
+      "Salty"
+     ],
+     "answer": 0,
+     "explanation": "Sour."
+    },
+    {
+     "id": "s7-ch02-s3-02",
+     "q": "Bases feel:",
+     "options": [
+      "Soapy",
+      "Rough",
+      "Sticky",
+      "Hot"
+     ],
+     "answer": 0,
+     "explanation": "Soapy."
+    },
+    {
+     "id": "s7-ch02-s3-03",
+     "q": "Blue litmus turns red in:",
+     "options": [
+      "Acid",
+      "Base",
+      "Neutral",
+      "Water only"
+     ],
+     "answer": 0,
+     "explanation": "Acid."
+    },
+    {
+     "id": "s7-ch02-s3-04",
+     "q": "Red litmus turns blue in:",
+     "options": [
+      "Base",
+      "Acid",
+      "Neutral",
+      "Sugar solution"
+     ],
+     "answer": 0,
+     "explanation": "Base."
+    },
+    {
+     "id": "s7-ch02-s3-05",
+     "q": "Turmeric turns red in:",
+     "options": [
+      "Base",
+      "Acid",
+      "Neutral",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Base."
+    },
+    {
+     "id": "s7-ch02-s3-06",
+     "q": "Lemon juice contains:",
+     "options": [
+      "Citric acid",
+      "Lactic acid",
+      "Acetic acid",
+      "Tartaric acid only"
+     ],
+     "answer": 0,
+     "explanation": "Citric."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch02-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch02-s4-01",
+     "q": "Vinegar contains:",
+     "options": [
+      "Acetic acid",
+      "Citric acid",
+      "Formic acid",
+      "Oxalic acid"
+     ],
+     "answer": 0,
+     "explanation": "Acetic."
+    },
+    {
+     "id": "s7-ch02-s4-02",
+     "q": "Curd contains:",
+     "options": [
+      "Lactic acid",
+      "Citric acid",
+      "Formic acid",
+      "Hydrochloric acid"
+     ],
+     "answer": 0,
+     "explanation": "Lactic."
+    },
+    {
+     "id": "s7-ch02-s4-03",
+     "q": "Ant sting contains:",
+     "options": [
+      "Formic acid",
+      "Acetic acid",
+      "Citric acid",
+      "Lactic acid"
+     ],
+     "answer": 0,
+     "explanation": "Formic."
+    },
+    {
+     "id": "s7-ch02-s4-04",
+     "q": "Acid + base gives salt + water:",
+     "options": [
+      "Neutralisation",
+      "Rusting",
+      "Melting",
+      "Evaporation"
+     ],
+     "answer": 0,
+     "explanation": "Neutralisation."
+    },
+    {
+     "id": "s7-ch02-s4-05",
+     "q": "Baking soda is:",
+     "options": [
+      "Basic",
+      "Acidic",
+      "Neutral",
+      "A metal"
+     ],
+     "answer": 0,
+     "explanation": "Base."
+    },
+    {
+     "id": "s7-ch02-s4-06",
+     "q": "China rose indicator turns ___ in base.",
+     "options": [
+      "Green",
+      "Pink",
+      "Blue",
+      "Yellow"
+     ],
+     "answer": 0,
+     "explanation": "Green."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch02-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch02-s5-01",
+     "q": "Sugar solution is:",
+     "options": [
+      "Neutral",
+      "Acidic",
+      "Basic",
+      "Salty"
+     ],
+     "answer": 0,
+     "explanation": "Neutral."
+    },
+    {
+     "id": "s7-ch02-s5-02",
+     "q": "Ant bite treated with:",
+     "options": [
+      "Baking soda",
+      "Vinegar",
+      "Lemon",
+      "Curd"
+     ],
+     "answer": 0,
+     "explanation": "Neutralise."
+    },
+    {
+     "id": "s7-ch02-s5-03",
+     "q": "Acidic soil is treated with:",
+     "options": [
+      "Quicklime/slaked lime",
+      "Vinegar",
+      "Sugar",
+      "Salt"
+     ],
+     "answer": 0,
+     "explanation": "Base."
+    },
+    {
+     "id": "s7-ch02-s5-04",
+     "q": "Factory waste is neutralised to protect:",
+     "options": [
+      "Aquatic life",
+      "Cars",
+      "Buildings",
+      "Machines"
+     ],
+     "answer": 0,
+     "explanation": "Fish."
+    },
+    {
+     "id": "s7-ch02-s5-05",
+     "q": "Milk of magnesia is used for:",
+     "options": [
+      "Acidity",
+      "Fever",
+      "Cuts",
+      "Cough"
+     ],
+     "answer": 0,
+     "explanation": "Antacid."
+    },
+    {
+     "id": "s7-ch02-s5-06",
+     "q": "Indicators are substances that:",
+     "options": [
+      "Change colour in acids/bases",
+      "Taste sweet",
+      "Burn",
+      "Glow"
+     ],
+     "answer": 0,
+     "explanation": "Indicator."
+    }
+   ]
   }
  ],
  "papers": [

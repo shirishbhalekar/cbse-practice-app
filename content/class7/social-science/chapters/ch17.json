@@ -156,6 +156,237 @@
      "explanation": "Cultural exchange enriched Indian food."
     }
    ]
+  },
+  {
+   "id": "ss7-ch17-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch17-s3-01",
+     "q": "India is home to many:",
+     "options": [
+      "Communities, languages and faiths",
+      "Only one group",
+      "Few people",
+      "No traditions"
+     ],
+     "answer": 0,
+     "explanation": "Diversity."
+    },
+    {
+     "id": "ss7-ch17-s3-02",
+     "q": "Parsis came to India from:",
+     "options": [
+      "Persia (Iran)",
+      "China",
+      "Japan",
+      "Africa"
+     ],
+     "answer": 0,
+     "explanation": "Zoroastrians."
+    },
+    {
+     "id": "ss7-ch17-s3-03",
+     "q": "Jews settled early in:",
+     "options": [
+      "Kerala (Kochi)",
+      "Punjab",
+      "Assam",
+      "Delhi"
+     ],
+     "answer": 0,
+     "explanation": "Cochin Jews."
+    },
+    {
+     "id": "ss7-ch17-s3-04",
+     "q": "Siddis in India have roots in:",
+     "options": [
+      "Africa",
+      "Europe",
+      "America",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "African."
+    },
+    {
+     "id": "ss7-ch17-s3-05",
+     "q": "India gave shelter to Tibetans at:",
+     "options": [
+      "Dharamshala",
+      "Mumbai",
+      "Chennai",
+      "Kolkata only"
+     ],
+     "answer": 0,
+     "explanation": "Exile."
+    },
+    {
+     "id": "ss7-ch17-s3-06",
+     "q": "Diversity in India grew through:",
+     "options": [
+      "Migration, trade and exchange",
+      "Isolation",
+      "Nothing",
+      "War only"
+     ],
+     "answer": 0,
+     "explanation": "Exchange."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch17-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch17-s4-01",
+     "q": "Syrian Christians trace their history in Kerala to:",
+     "options": [
+      "Early centuries CE",
+      "1900s",
+      "2000s",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Ancient."
+    },
+    {
+     "id": "ss7-ch17-s4-02",
+     "q": "Accepting people of all backgrounds shows:",
+     "options": [
+      "Inclusiveness",
+      "Exclusion",
+      "Fear",
+      "Anger"
+     ],
+     "answer": 0,
+     "explanation": "Inclusive."
+    },
+    {
+     "id": "ss7-ch17-s4-03",
+     "q": "Languages in India belong to families like:",
+     "options": [
+      "Indo-Aryan, Dravidian, Tibeto-Burman, Austroasiatic",
+      "Only one family",
+      "Latin",
+      "Bantu"
+     ],
+     "answer": 0,
+     "explanation": "Families."
+    },
+    {
+     "id": "ss7-ch17-s4-04",
+     "q": "Cuisine diversity in India shows:",
+     "options": [
+      "Regional and cultural mixing",
+      "No variety",
+      "Only foreign food",
+      "Only rice"
+     ],
+     "answer": 0,
+     "explanation": "Mixing."
+    },
+    {
+     "id": "ss7-ch17-s4-05",
+     "q": "Festivals celebrated by many communities show:",
+     "options": [
+      "Shared culture",
+      "Division",
+      "Nothing",
+      "Conflict"
+     ],
+     "answer": 0,
+     "explanation": "Sharing."
+    },
+    {
+     "id": "ss7-ch17-s4-06",
+     "q": "Constitution protects rights of:",
+     "options": [
+      "All communities",
+      "Only majority",
+      "Only minority",
+      "Only rich"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch17-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch17-s5-01",
+     "q": "'Atithi Devo Bhava' means:",
+     "options": [
+      "Guest is like God",
+      "Work is worship",
+      "Truth wins",
+      "Unity in diversity"
+     ],
+     "answer": 0,
+     "explanation": "Hospitality."
+    },
+    {
+     "id": "ss7-ch17-s5-02",
+     "q": "Indian music and art absorbed:",
+     "options": [
+      "Influences from many cultures",
+      "Nothing",
+      "Only one tradition",
+      "Foreign only"
+     ],
+     "answer": 0,
+     "explanation": "Synthesis."
+    },
+    {
+     "id": "ss7-ch17-s5-03",
+     "q": "Respect for diversity helps:",
+     "options": [
+      "Peace and harmony",
+      "Conflict",
+      "Isolation",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Peace."
+    },
+    {
+     "id": "ss7-ch17-s5-04",
+     "q": "Tribal communities have:",
+     "options": [
+      "Rich, distinct traditions",
+      "No culture",
+      "Only city life",
+      "No languages"
+     ],
+     "answer": 0,
+     "explanation": "Traditions."
+    },
+    {
+     "id": "ss7-ch17-s5-05",
+     "q": "Hindustani music blends:",
+     "options": [
+      "Indian and Persian elements",
+      "Only Western",
+      "Only African",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Blend."
+    },
+    {
+     "id": "ss7-ch17-s5-06",
+     "q": "India's diversity makes it:",
+     "options": [
+      "Strong and vibrant",
+      "Weak",
+      "Boring",
+      "Small"
+     ],
+     "answer": 0,
+     "explanation": "Strength."
+    }
+   ]
   }
  ],
  "papers": [

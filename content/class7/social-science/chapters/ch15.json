@@ -156,6 +156,237 @@
      "explanation": "For example, Ellora and Mahabalipuram."
     }
    ]
+  },
+  {
+   "id": "ss7-ch15-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch15-s3-01",
+     "q": "Harsha's capital:",
+     "options": [
+      "Kannauj",
+      "Delhi",
+      "Patna",
+      "Madurai"
+     ],
+     "answer": 0,
+     "explanation": "Kannauj."
+    },
+    {
+     "id": "ss7-ch15-s3-02",
+     "q": "Xuanzang visited during the reign of:",
+     "options": [
+      "Harsha",
+      "Ashoka",
+      "Akbar",
+      "Chandragupta II"
+     ],
+     "answer": 0,
+     "explanation": "7th century."
+    },
+    {
+     "id": "ss7-ch15-s3-03",
+     "q": "Pallavas built temples at:",
+     "options": [
+      "Mamallapuram",
+      "Khajuraho",
+      "Konark",
+      "Puri"
+     ],
+     "answer": 0,
+     "explanation": "Shore temple."
+    },
+    {
+     "id": "ss7-ch15-s3-04",
+     "q": "Chalukya king who defeated Harsha:",
+     "options": [
+      "Pulakeshin II",
+      "Rajaraja",
+      "Krishna Deva Raya",
+      "Samudragupta"
+     ],
+     "answer": 0,
+     "explanation": "Narmada."
+    },
+    {
+     "id": "ss7-ch15-s3-05",
+     "q": "Rashtrakutas built the:",
+     "options": [
+      "Kailasa temple at Ellora",
+      "Taj Mahal",
+      "Qutub Minar",
+      "Sun temple"
+     ],
+     "answer": 0,
+     "explanation": "Rock-cut."
+    },
+    {
+     "id": "ss7-ch15-s3-06",
+     "q": "Palas ruled in:",
+     "options": [
+      "Bengal-Bihar",
+      "Gujarat",
+      "Kerala",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "East."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch15-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch15-s4-01",
+     "q": "Harshacharita was written by:",
+     "options": [
+      "Banabhatta",
+      "Kalidasa",
+      "Kalhana",
+      "Xuanzang"
+     ],
+     "answer": 0,
+     "explanation": "Biography."
+    },
+    {
+     "id": "ss7-ch15-s4-02",
+     "q": "Tripartite struggle was for:",
+     "options": [
+      "Kannauj",
+      "Delhi",
+      "Madurai",
+      "Ujjain only"
+     ],
+     "answer": 0,
+     "explanation": "Prize city."
+    },
+    {
+     "id": "ss7-ch15-s4-03",
+     "q": "Three powers in tripartite struggle:",
+     "options": [
+      "Palas, Pratiharas, Rashtrakutas",
+      "Mughals, Rajputs, Marathas",
+      "Cholas, Cheras, Pandyas",
+      "British, French, Dutch"
+     ],
+     "answer": 0,
+     "explanation": "Rivals."
+    },
+    {
+     "id": "ss7-ch15-s4-04",
+     "q": "Vikramashila university was founded by:",
+     "options": [
+      "Palas",
+      "Guptas",
+      "Mauryas",
+      "Cholas"
+     ],
+     "answer": 0,
+     "explanation": "Dharmapala."
+    },
+    {
+     "id": "ss7-ch15-s4-05",
+     "q": "Badami was capital of:",
+     "options": [
+      "Chalukyas",
+      "Pallavas",
+      "Palas",
+      "Guptas"
+     ],
+     "answer": 0,
+     "explanation": "Vatapi."
+    },
+    {
+     "id": "ss7-ch15-s4-06",
+     "q": "Kanchipuram was capital of:",
+     "options": [
+      "Pallavas",
+      "Chalukyas",
+      "Rashtrakutas",
+      "Palas"
+     ],
+     "answer": 0,
+     "explanation": "Pallava capital."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch15-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch15-s5-01",
+     "q": "Temple building styles: Nagara (north) and:",
+     "options": [
+      "Dravida (south)",
+      "Gothic",
+      "Roman",
+      "Greek"
+     ],
+     "answer": 0,
+     "explanation": "Styles."
+    },
+    {
+     "id": "ss7-ch15-s5-02",
+     "q": "Xuanzang studied at:",
+     "options": [
+      "Nalanda",
+      "Taxila",
+      "Oxford",
+      "Al-Azhar"
+     ],
+     "answer": 0,
+     "explanation": "Nalanda."
+    },
+    {
+     "id": "ss7-ch15-s5-03",
+     "q": "Arab conquest of Sindh happened in:",
+     "options": [
+      "712 CE",
+      "1526 CE",
+      "1206 CE",
+      "326 BCE"
+     ],
+     "answer": 0,
+     "explanation": "Muhammad bin Qasim."
+    },
+    {
+     "id": "ss7-ch15-s5-04",
+     "q": "Kashmir's history Rajatarangini was written by:",
+     "options": [
+      "Kalhana",
+      "Banabhatta",
+      "Kalidasa",
+      "Bilhana"
+     ],
+     "answer": 0,
+     "explanation": "12th century."
+    },
+    {
+     "id": "ss7-ch15-s5-05",
+     "q": "Feudatories were called:",
+     "options": [
+      "Samantas",
+      "Shrenis",
+      "Sanghas",
+      "Janas"
+     ],
+     "answer": 0,
+     "explanation": "Samanta."
+    },
+    {
+     "id": "ss7-ch15-s5-06",
+     "q": "Gurjara-Pratiharas resisted:",
+     "options": [
+      "Arab invasions",
+      "British",
+      "Mughals",
+      "Portuguese"
+     ],
+     "answer": 0,
+     "explanation": "Western defence."
+    }
+   ]
   }
  ],
  "papers": [

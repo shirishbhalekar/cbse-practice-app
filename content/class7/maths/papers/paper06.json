@@ -1,0 +1,68 @@
+{
+ "id": "m7-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Finding Common Ground) and Chapter 12 (Another Peek Beyond the Point).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find HCF of 45 and 75.",
+     "answer": "15.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find 0.25 × 0.4.",
+     "answer": "0.1.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Find the LCM of 12, 15 and 20 by prime factorisation.",
+     "answer": "2² × 3 × 5 = 60.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A car runs 14.5 km on 1 litre. How far will it go on 8.4 litres?",
+     "answer": "121.8 km.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Two tankers hold 3.6 kL and 4.8 kL of water. Find the largest bucket (in litres) that can measure both exactly, and how many buckets in all are needed.",
+     "answer": "3600 and 4800 L: HCF = 1200 L. Buckets: 3 + 4 = 7.",
+     "scheme": [
+      "3 marks HCF",
+      "2 marks count"
+     ]
+    }
+   ]
+  }
+ ]
+}

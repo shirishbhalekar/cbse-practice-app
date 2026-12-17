@@ -156,6 +156,237 @@
      "explanation": "Dr M. S. Swaminathan."
     }
    ]
+  },
+  {
+   "id": "ss7-ch13-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch13-s3-01",
+     "q": "Kharif crops are sown with:",
+     "options": [
+      "Monsoon (June–July)",
+      "Winter",
+      "Spring",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Monsoon."
+    },
+    {
+     "id": "ss7-ch13-s3-02",
+     "q": "Rabi crop example:",
+     "options": [
+      "Wheat",
+      "Rice",
+      "Cotton",
+      "Jowar (kharif)"
+     ],
+     "answer": 0,
+     "explanation": "Winter crop."
+    },
+    {
+     "id": "ss7-ch13-s3-03",
+     "q": "Green Revolution increased:",
+     "options": [
+      "Wheat and rice production",
+      "Only cotton",
+      "Only fruits",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "HYV seeds."
+    },
+    {
+     "id": "ss7-ch13-s3-04",
+     "q": "Millets are:",
+     "options": [
+      "Hardy, nutritious grains",
+      "Fruits",
+      "Vegetables",
+      "Spices"
+     ],
+     "answer": 0,
+     "explanation": "Shree Anna."
+    },
+    {
+     "id": "ss7-ch13-s3-05",
+     "q": "Irrigation means:",
+     "options": [
+      "Supplying water to crops",
+      "Cutting crops",
+      "Selling crops",
+      "Storing grain"
+     ],
+     "answer": 0,
+     "explanation": "Water."
+    },
+    {
+     "id": "ss7-ch13-s3-06",
+     "q": "Organic farming avoids:",
+     "options": [
+      "Chemical fertilisers and pesticides",
+      "Water",
+      "Seeds",
+      "Soil"
+     ],
+     "answer": 0,
+     "explanation": "Natural."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch13-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch13-s4-01",
+     "q": "Indus Valley people grew:",
+     "options": [
+      "Wheat, barley, cotton",
+      "Coffee",
+      "Rubber",
+      "Tea"
+     ],
+     "answer": 0,
+     "explanation": "Ancient crops."
+    },
+    {
+     "id": "ss7-ch13-s4-02",
+     "q": "Crop rotation helps:",
+     "options": [
+      "Keep soil fertile",
+      "Increase pests",
+      "Dry soil",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Nutrients."
+    },
+    {
+     "id": "ss7-ch13-s4-03",
+     "q": "Drip irrigation saves:",
+     "options": [
+      "Water",
+      "Seeds",
+      "Fertiliser only",
+      "Labour only"
+     ],
+     "answer": 0,
+     "explanation": "Efficient."
+    },
+    {
+     "id": "ss7-ch13-s4-04",
+     "q": "Main kharif crop:",
+     "options": [
+      "Rice",
+      "Wheat",
+      "Mustard",
+      "Gram"
+     ],
+     "answer": 0,
+     "explanation": "Paddy."
+    },
+    {
+     "id": "ss7-ch13-s4-05",
+     "q": "Krishi Vigyan Kendras help farmers with:",
+     "options": [
+      "Knowledge and training",
+      "Loans only",
+      "Movies",
+      "Tickets"
+     ],
+     "answer": 0,
+     "explanation": "Extension."
+    },
+    {
+     "id": "ss7-ch13-s4-06",
+     "q": "Minimum Support Price protects:",
+     "options": [
+      "Farmers' income",
+      "Traders' profits",
+      "Consumers only",
+      "Exporters"
+     ],
+     "answer": 0,
+     "explanation": "MSP."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch13-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch13-s5-01",
+     "q": "Traditional knowledge in farming includes:",
+     "options": [
+      "Mixed cropping, natural manure",
+      "Only chemicals",
+      "Only machines",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Traditional."
+    },
+    {
+     "id": "ss7-ch13-s5-02",
+     "q": "Overuse of groundwater causes:",
+     "options": [
+      "Falling water table",
+      "Floods",
+      "More rain",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Depletion."
+    },
+    {
+     "id": "ss7-ch13-s5-03",
+     "q": "Terrace farming is done on:",
+     "options": [
+      "Hill slopes",
+      "Deserts",
+      "Coasts",
+      "Plains only"
+     ],
+     "answer": 0,
+     "explanation": "Steps."
+    },
+    {
+     "id": "ss7-ch13-s5-04",
+     "q": "Zaid crops are grown:",
+     "options": [
+      "Between rabi and kharif (summer)",
+      "Only winter",
+      "Only monsoon",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Summer."
+    },
+    {
+     "id": "ss7-ch13-s5-05",
+     "q": "Cotton grows well in:",
+     "options": [
+      "Black soil",
+      "Sandy soil only",
+      "Ice",
+      "Clay only"
+     ],
+     "answer": 0,
+     "explanation": "Regur."
+    },
+    {
+     "id": "ss7-ch13-s5-06",
+     "q": "A farmer's challenge:",
+     "options": [
+      "Uncertain rainfall",
+      "Too much money",
+      "No work",
+      "Too much rest"
+     ],
+     "answer": 0,
+     "explanation": "Monsoon dependence."
+    }
+   ]
   }
  ],
  "papers": [

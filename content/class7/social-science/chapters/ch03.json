@@ -156,6 +156,237 @@
      "explanation": "So inland places have extreme climate."
     }
    ]
+  },
+  {
+   "id": "ss7-ch03-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch03-s3-01",
+     "q": "Climate is weather averaged over:",
+     "options": [
+      "Many years",
+      "One day",
+      "One week",
+      "One hour"
+     ],
+     "answer": 0,
+     "explanation": "30+ years."
+    },
+    {
+     "id": "ss7-ch03-s3-02",
+     "q": "India's climate is mainly:",
+     "options": [
+      "Monsoon type",
+      "Polar",
+      "Desert only",
+      "Mediterranean"
+     ],
+     "answer": 0,
+     "explanation": "Monsoon."
+    },
+    {
+     "id": "ss7-ch03-s3-03",
+     "q": "South-west monsoon arrives in Kerala around:",
+     "options": [
+      "1 June",
+      "1 January",
+      "1 October",
+      "1 April"
+     ],
+     "answer": 0,
+     "explanation": "Onset."
+    },
+    {
+     "id": "ss7-ch03-s3-04",
+     "q": "Wettest place in India:",
+     "options": [
+      "Mawsynram",
+      "Jaisalmer",
+      "Delhi",
+      "Chennai"
+     ],
+     "answer": 0,
+     "explanation": "Meghalaya."
+    },
+    {
+     "id": "ss7-ch03-s3-05",
+     "q": "Tamil Nadu gets rain in winter from:",
+     "options": [
+      "Retreating (north-east) monsoon",
+      "Western disturbances",
+      "SW monsoon only",
+      "Snow"
+     ],
+     "answer": 0,
+     "explanation": "NE monsoon."
+    },
+    {
+     "id": "ss7-ch03-s3-06",
+     "q": "Factors affecting climate:",
+     "options": [
+      "Latitude, altitude, distance from sea",
+      "Language",
+      "Population",
+      "Roads"
+     ],
+     "answer": 0,
+     "explanation": "Factors."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch03-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch03-s4-01",
+     "q": "Coastal places have ___ climate.",
+     "options": [
+      "Moderate",
+      "Extreme",
+      "Polar",
+      "Desert"
+     ],
+     "answer": 0,
+     "explanation": "Sea influence."
+    },
+    {
+     "id": "ss7-ch03-s4-02",
+     "q": "Delhi has ___ climate.",
+     "options": [
+      "Extreme (continental)",
+      "Moderate",
+      "Equatorial",
+      "Polar"
+     ],
+     "answer": 0,
+     "explanation": "Inland."
+    },
+    {
+     "id": "ss7-ch03-s4-03",
+     "q": "Western disturbances bring winter rain to:",
+     "options": [
+      "North-west India",
+      "Kerala",
+      "Andamans",
+      "Tamil Nadu"
+     ],
+     "answer": 0,
+     "explanation": "Punjab, J&K."
+    },
+    {
+     "id": "ss7-ch03-s4-04",
+     "q": "Hill stations are cooler due to:",
+     "options": [
+      "Altitude",
+      "Latitude 0",
+      "Sea",
+      "Deserts"
+     ],
+     "answer": 0,
+     "explanation": "Height."
+    },
+    {
+     "id": "ss7-ch03-s4-05",
+     "q": "Monsoon word comes from Arabic 'mausim' meaning:",
+     "options": [
+      "Season",
+      "Rain",
+      "Wind",
+      "Cloud"
+     ],
+     "answer": 0,
+     "explanation": "Season."
+    },
+    {
+     "id": "ss7-ch03-s4-06",
+     "q": "Climate change is caused largely by:",
+     "options": [
+      "Greenhouse gases",
+      "Moonlight",
+      "Earthquakes",
+      "Tides"
+     ],
+     "answer": 0,
+     "explanation": "Emissions."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch03-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch03-s5-01",
+     "q": "Rain-shadow area of Western Ghats:",
+     "options": [
+      "Leeward (eastern) side",
+      "Windward side",
+      "Coast",
+      "Sea"
+     ],
+     "answer": 0,
+     "explanation": "Dry side."
+    },
+    {
+     "id": "ss7-ch03-s5-02",
+     "q": "Seasons of India include:",
+     "options": [
+      "Summer, monsoon, post-monsoon, winter",
+      "Only summer",
+      "Only winter",
+      "Spring only"
+     ],
+     "answer": 0,
+     "explanation": "Four."
+    },
+    {
+     "id": "ss7-ch03-s5-03",
+     "q": "Loo is a:",
+     "options": [
+      "Hot dry summer wind in north India",
+      "Cold wind",
+      "Sea breeze",
+      "Cyclone"
+     ],
+     "answer": 0,
+     "explanation": "Loo."
+    },
+    {
+     "id": "ss7-ch03-s5-04",
+     "q": "Climate influences:",
+     "options": [
+      "Crops, houses, clothes",
+      "Only clothes",
+      "Nothing",
+      "Only festivals"
+     ],
+     "answer": 0,
+     "explanation": "Lifestyle."
+    },
+    {
+     "id": "ss7-ch03-s5-05",
+     "q": "Monsoon is vital for:",
+     "options": [
+      "Agriculture",
+      "Only tourism",
+      "Only industry",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Kharif crops."
+    },
+    {
+     "id": "ss7-ch03-s5-06",
+     "q": "Planting trees helps fight:",
+     "options": [
+      "Climate change",
+      "Monsoon",
+      "Rain",
+      "Latitude"
+     ],
+     "answer": 0,
+     "explanation": "Absorbs CO₂."
+    }
+   ]
   }
  ],
  "papers": [

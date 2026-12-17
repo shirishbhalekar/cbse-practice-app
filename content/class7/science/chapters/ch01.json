@@ -204,6 +204,237 @@
      "explanation": "Repeated results build confidence."
     }
    ]
+  },
+  {
+   "id": "s7-ch01-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch01-s3-01",
+     "q": "Science keeps changing because:",
+     "options": [
+      "New evidence improves ideas",
+      "Scientists forget",
+      "Books change colour",
+      "It is random"
+     ],
+     "answer": 0,
+     "explanation": "Evolving."
+    },
+    {
+     "id": "s7-ch01-s3-02",
+     "q": "A model that explains observations and can be tested is a:",
+     "options": [
+      "Theory",
+      "Guess only",
+      "Story",
+      "Rumour"
+     ],
+     "answer": 0,
+     "explanation": "Theory."
+    },
+    {
+     "id": "s7-ch01-s3-03",
+     "q": "Scientists check each other's work through:",
+     "options": [
+      "Repeating experiments and review",
+      "Voting",
+      "Luck",
+      "Ignoring"
+     ],
+     "answer": 0,
+     "explanation": "Review."
+    },
+    {
+     "id": "s7-ch01-s3-04",
+     "q": "Which helps record data accurately?",
+     "options": [
+      "Tables and graphs",
+      "Memory only",
+      "Guessing",
+      "Rumours"
+     ],
+     "answer": 0,
+     "explanation": "Records."
+    },
+    {
+     "id": "s7-ch01-s3-05",
+     "q": "Indian scientist known for Raman effect:",
+     "options": [
+      "C. V. Raman",
+      "A. P. J. Abdul Kalam",
+      "Homi Bhabha",
+      "S. N. Bose"
+     ],
+     "answer": 0,
+     "explanation": "Light scattering."
+    },
+    {
+     "id": "s7-ch01-s3-06",
+     "q": "Being open to change in ideas shows:",
+     "options": [
+      "Scientific attitude",
+      "Stubbornness",
+      "Laziness",
+      "Fear"
+     ],
+     "answer": 0,
+     "explanation": "Attitude."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch01-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch01-s4-01",
+     "q": "Evidence in science comes from:",
+     "options": [
+      "Observations and experiments",
+      "Opinions",
+      "Advertisements",
+      "Dreams"
+     ],
+     "answer": 0,
+     "explanation": "Evidence."
+    },
+    {
+     "id": "s7-ch01-s4-02",
+     "q": "Technology is:",
+     "options": [
+      "Applying science to solve problems",
+      "Only computers",
+      "Only machines",
+      "Magic"
+     ],
+     "answer": 0,
+     "explanation": "Application."
+    },
+    {
+     "id": "s7-ch01-s4-03",
+     "q": "Which is a variable in a plant growth test?",
+     "options": [
+      "Amount of water",
+      "Name of the plant",
+      "Colour of the pot label",
+      "Day of the week"
+     ],
+     "answer": 0,
+     "explanation": "Changeable factor."
+    },
+    {
+     "id": "s7-ch01-s4-04",
+     "q": "Ideas about Earth being at the centre changed because of:",
+     "options": [
+      "New observations",
+      "Laws",
+      "Opinions",
+      "Elections"
+     ],
+     "answer": 0,
+     "explanation": "Heliocentric."
+    },
+    {
+     "id": "s7-ch01-s4-05",
+     "q": "Science and society are:",
+     "options": [
+      "Linked",
+      "Unrelated",
+      "Opposed",
+      "Separate always"
+     ],
+     "answer": 0,
+     "explanation": "Linked."
+    },
+    {
+     "id": "s7-ch01-s4-06",
+     "q": "A control setup in an experiment is used for:",
+     "options": [
+      "Comparison",
+      "Decoration",
+      "Wasting time",
+      "Changing all things"
+     ],
+     "answer": 0,
+     "explanation": "Comparison."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch01-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch01-s5-01",
+     "q": "Safety in a lab means:",
+     "options": [
+      "Following instructions carefully",
+      "Tasting chemicals",
+      "Running",
+      "Mixing randomly"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "s7-ch01-s5-02",
+     "q": "Collaboration in science means:",
+     "options": [
+      "Working together",
+      "Working alone always",
+      "Competing only",
+      "Hiding results"
+     ],
+     "answer": 0,
+     "explanation": "Teamwork."
+    },
+    {
+     "id": "s7-ch01-s5-03",
+     "q": "Which is NOT a scientific practice?",
+     "options": [
+      "Ignoring evidence",
+      "Observing",
+      "Questioning",
+      "Testing"
+     ],
+     "answer": 0,
+     "explanation": "Ignoring."
+    },
+    {
+     "id": "s7-ch01-s5-04",
+     "q": "Measuring many times and taking average reduces:",
+     "options": [
+      "Errors",
+      "Accuracy",
+      "Data",
+      "Time"
+     ],
+     "answer": 0,
+     "explanation": "Errors."
+    },
+    {
+     "id": "s7-ch01-s5-05",
+     "q": "A good conclusion is based on:",
+     "options": [
+      "Data collected",
+      "Wishes",
+      "Rumours",
+      "Guesswork"
+     ],
+     "answer": 0,
+     "explanation": "Data."
+    },
+    {
+     "id": "s7-ch01-s5-06",
+     "q": "Sustainable use of resources means:",
+     "options": [
+      "Meeting needs without harming the future",
+      "Using all now",
+      "Wasting",
+      "Stopping all use"
+     ],
+     "answer": 0,
+     "explanation": "Sustainability."
+    }
+   ]
   }
  ],
  "papers": [

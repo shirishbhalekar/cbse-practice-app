@@ -156,6 +156,237 @@
      "explanation": "Magadha was in present-day Bihar on the Ganga."
     }
    ]
+  },
+  {
+   "id": "ss7-ch04-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch04-s3-01",
+     "q": "Janapadas were:",
+     "options": [
+      "Early territories of clans",
+      "Modern states",
+      "Rivers",
+      "Temples"
+     ],
+     "answer": 0,
+     "explanation": "Land of people."
+    },
+    {
+     "id": "ss7-ch04-s3-02",
+     "q": "Larger kingdoms that grew from janapadas:",
+     "options": [
+      "Mahajanapadas",
+      "Panchayats",
+      "Districts",
+      "Wards"
+     ],
+     "answer": 0,
+     "explanation": "Great janapadas."
+    },
+    {
+     "id": "ss7-ch04-s3-03",
+     "q": "Number of mahajanapadas often listed:",
+     "options": [
+      "16",
+      "8",
+      "20",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Sixteen."
+    },
+    {
+     "id": "ss7-ch04-s3-04",
+     "q": "Magadha's early capital:",
+     "options": [
+      "Rajagriha",
+      "Delhi",
+      "Ujjain",
+      "Madurai"
+     ],
+     "answer": 0,
+     "explanation": "Rajgir."
+    },
+    {
+     "id": "ss7-ch04-s3-05",
+     "q": "Vajji was a:",
+     "options": [
+      "Gana-sangha (assembly-based)",
+      "Kingdom with one king",
+      "Empire",
+      "City-state of Greece"
+     ],
+     "answer": 0,
+     "explanation": "Republic-like."
+    },
+    {
+     "id": "ss7-ch04-s3-06",
+     "q": "Cities grew near:",
+     "options": [
+      "Rivers and trade routes",
+      "Deserts",
+      "Ice",
+      "Volcanoes"
+     ],
+     "answer": 0,
+     "explanation": "Trade."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch04-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch04-s4-01",
+     "q": "Punch-marked coins were made of:",
+     "options": [
+      "Silver/copper",
+      "Plastic",
+      "Paper",
+      "Gold only"
+     ],
+     "answer": 0,
+     "explanation": "Early coins."
+    },
+    {
+     "id": "ss7-ch04-s4-02",
+     "q": "Forts around cities were for:",
+     "options": [
+      "Protection",
+      "Decoration only",
+      "Farming",
+      "Prayer"
+     ],
+     "answer": 0,
+     "explanation": "Defence."
+    },
+    {
+     "id": "ss7-ch04-s4-03",
+     "q": "Kings collected:",
+     "options": [
+      "Taxes",
+      "Votes",
+      "Rent from gods",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Revenue."
+    },
+    {
+     "id": "ss7-ch04-s4-04",
+     "q": "Second urbanisation in India happened around the:",
+     "options": [
+      "Ganga plain",
+      "Thar",
+      "Himalayas",
+      "Deccan only"
+     ],
+     "answer": 0,
+     "explanation": "Gangetic."
+    },
+    {
+     "id": "ss7-ch04-s4-05",
+     "q": "Sabha and samiti were:",
+     "options": [
+      "Assemblies",
+      "Temples",
+      "Coins",
+      "Rivers"
+     ],
+     "answer": 0,
+     "explanation": "Vedic assemblies."
+    },
+    {
+     "id": "ss7-ch04-s4-06",
+     "q": "Avanti's capital was:",
+     "options": [
+      "Ujjayini",
+      "Pataliputra",
+      "Taxila",
+      "Kosambi"
+     ],
+     "answer": 0,
+     "explanation": "Ujjain."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch04-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch04-s5-01",
+     "q": "Craftspeople in cities included:",
+     "options": [
+      "Potters, smiths, weavers",
+      "Pilots",
+      "Engineers",
+      "Doctors only"
+     ],
+     "answer": 0,
+     "explanation": "Crafts."
+    },
+    {
+     "id": "ss7-ch04-s5-02",
+     "q": "Kosala's capital:",
+     "options": [
+      "Shravasti",
+      "Rajagriha",
+      "Vaishali",
+      "Ujjain"
+     ],
+     "answer": 0,
+     "explanation": "Shravasti."
+    },
+    {
+     "id": "ss7-ch04-s5-03",
+     "q": "Vaishali was the capital of:",
+     "options": [
+      "Vajji",
+      "Magadha",
+      "Kosala",
+      "Avanti"
+     ],
+     "answer": 0,
+     "explanation": "Vajji."
+    },
+    {
+     "id": "ss7-ch04-s5-04",
+     "q": "Iron tools helped in:",
+     "options": [
+      "Clearing forests and farming",
+      "Flying",
+      "Printing",
+      "Sailing only"
+     ],
+     "answer": 0,
+     "explanation": "Agriculture."
+    },
+    {
+     "id": "ss7-ch04-s5-05",
+     "q": "A king's army needed:",
+     "options": [
+      "Soldiers, horses, elephants",
+      "Tanks",
+      "Aircraft",
+      "Ships only"
+     ],
+     "answer": 0,
+     "explanation": "Ancient army."
+    },
+    {
+     "id": "ss7-ch04-s5-06",
+     "q": "Trade guilds were called:",
+     "options": [
+      "Shrenis",
+      "Sabhas",
+      "Sanghas",
+      "Janas"
+     ],
+     "answer": 0,
+     "explanation": "Guilds."
+    }
+   ]
   }
  ],
  "papers": [

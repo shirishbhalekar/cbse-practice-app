@@ -1,0 +1,69 @@
+{
+ "id": "s7-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Heat Transfer in Nature) and Chapter 8 (Measurement of Time and Motion).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give one example each of conduction and radiation.",
+     "answer": "Spoon getting hot in tea; Sun warming Earth.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "A train travels 180 km in 3 h. Find its speed.",
+     "answer": "60 km/h.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain sea breeze with a diagram description.",
+     "answer": "Day: land heats faster; warm air over land rises; cool air from sea moves in.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What is the time period of a pendulum? How will you measure it?",
+     "answer": "Time for one complete oscillation; time 20 oscillations with stopwatch and divide by 20.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A cyclist covers 2 km in 10 min, then 3 km in 20 min. Find speed for each part in km/h and the average speed. Also explain why the cyclist feels hot but the steel handle of the bicycle feels hotter in the Sun.",
+     "answer": "Part 1: 12 km/h; Part 2: 9 km/h; average: 5 km in 30 min = 10 km/h. Steel is a good conductor and absorbs heat, transferring it quickly to the hand.",
+     "scheme": [
+      "3 marks speeds",
+      "2 marks reason"
+     ]
+    }
+   ]
+  }
+ ]
+}

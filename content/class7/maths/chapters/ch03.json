@@ -204,6 +204,237 @@
      "explanation": "1.2 × 100 = 120 cm."
     }
    ]
+  },
+  {
+   "id": "m7-ch03-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch03-s3-01",
+     "q": "0.5 as a fraction:",
+     "options": [
+      "1/2",
+      "1/5",
+      "5/100",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "5/10."
+    },
+    {
+     "id": "m7-ch03-s3-02",
+     "q": "3/10 as decimal:",
+     "options": [
+      "0.3",
+      "3.0",
+      "0.03",
+      "0.33"
+     ],
+     "answer": 0,
+     "explanation": "Tenths."
+    },
+    {
+     "id": "m7-ch03-s3-03",
+     "q": "Which is greater: 0.7 or 0.65?",
+     "options": [
+      "0.7",
+      "0.65",
+      "Equal",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "0.70 > 0.65."
+    },
+    {
+     "id": "m7-ch03-s3-04",
+     "q": "2.5 + 1.75 =",
+     "options": [
+      "4.25",
+      "3.25",
+      "4.75",
+      "3.75"
+     ],
+     "answer": 0,
+     "explanation": "Align decimals."
+    },
+    {
+     "id": "m7-ch03-s3-05",
+     "q": "5 cm = ___ m",
+     "options": [
+      "0.05",
+      "0.5",
+      "5",
+      "0.005"
+     ],
+     "answer": 0,
+     "explanation": "÷100."
+    },
+    {
+     "id": "m7-ch03-s3-06",
+     "q": "0.25 =",
+     "options": [
+      "1/4",
+      "1/2",
+      "2/5",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "25/100."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch03-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch03-s4-01",
+     "q": "Place value of 4 in 3.47:",
+     "options": [
+      "4 tenths",
+      "4 hundredths",
+      "4 ones",
+      "4 tens"
+     ],
+     "answer": 0,
+     "explanation": "First after point."
+    },
+    {
+     "id": "m7-ch03-s4-02",
+     "q": "7.2 − 3.45 =",
+     "options": [
+      "3.75",
+      "4.25",
+      "3.85",
+      "4.75"
+     ],
+     "answer": 0,
+     "explanation": "7.20 − 3.45."
+    },
+    {
+     "id": "m7-ch03-s4-03",
+     "q": "₹ 3 and 5 paise =",
+     "options": [
+      "₹ 3.05",
+      "₹ 3.5",
+      "₹ 3.50",
+      "₹ 35"
+     ],
+     "answer": 0,
+     "explanation": "Paise in hundredths."
+    },
+    {
+     "id": "m7-ch03-s4-04",
+     "q": "Arrange ascending: 0.3, 0.03, 0.33",
+     "options": [
+      "0.03, 0.3, 0.33",
+      "0.3, 0.03, 0.33",
+      "0.33, 0.3, 0.03",
+      "0.03, 0.33, 0.3"
+     ],
+     "answer": 0,
+     "explanation": "Compare."
+    },
+    {
+     "id": "m7-ch03-s4-05",
+     "q": "1250 g = ___ kg",
+     "options": [
+      "1.25",
+      "12.5",
+      "0.125",
+      "125"
+     ],
+     "answer": 0,
+     "explanation": "÷1000."
+    },
+    {
+     "id": "m7-ch03-s4-06",
+     "q": "0.1 + 0.2 =",
+     "options": [
+      "0.3",
+      "0.12",
+      "0.03",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "Tenths."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch03-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch03-s5-01",
+     "q": "Nearest whole number to 6.7:",
+     "options": [
+      "7",
+      "6",
+      "6.5",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "Round up."
+    },
+    {
+     "id": "m7-ch03-s5-02",
+     "q": "4/5 as decimal:",
+     "options": [
+      "0.8",
+      "0.45",
+      "0.4",
+      "0.54"
+     ],
+     "answer": 0,
+     "explanation": "8/10."
+    },
+    {
+     "id": "m7-ch03-s5-03",
+     "q": "Decimal between 2.3 and 2.4:",
+     "options": [
+      "2.35",
+      "2.45",
+      "2.25",
+      "2.5"
+     ],
+     "answer": 0,
+     "explanation": "Midway."
+    },
+    {
+     "id": "m7-ch03-s5-04",
+     "q": "10 − 0.01 =",
+     "options": [
+      "9.99",
+      "9.9",
+      "9.09",
+      "9.999"
+     ],
+     "answer": 0,
+     "explanation": "Subtract hundredth."
+    },
+    {
+     "id": "m7-ch03-s5-05",
+     "q": "12.5 m + 7.75 m =",
+     "options": [
+      "20.25 m",
+      "19.25 m",
+      "20.75 m",
+      "19.75 m"
+     ],
+     "answer": 0,
+     "explanation": "Add."
+    },
+    {
+     "id": "m7-ch03-s5-06",
+     "q": "Which is smallest: 0.5, 0.05, 0.505, 0.055?",
+     "options": [
+      "0.05",
+      "0.055",
+      "0.5",
+      "0.505"
+     ],
+     "answer": 0,
+     "explanation": "Compare."
+    }
+   ]
   }
  ],
  "papers": [

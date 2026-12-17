@@ -1,0 +1,70 @@
+{
+ "id": "m7-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Large Numbers Around Us) and Chapter 2 (Arithmetic Expressions).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write 3,04,56,000 in words (Indian system).",
+     "answer": "Three crore four lakh fifty-six thousand.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Evaluate 18 − 3 × 4 + 6.",
+     "answer": "18 − 12 + 6 = 12.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Use the distributive property to find 98 × 25.",
+     "answer": "(100 − 2) × 25 = 2500 − 50 = 2450.",
+     "scheme": [
+      "1 mark split",
+      "2 marks working"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A city has 24,56,780 people. Round to the nearest lakh and write it in the international system.",
+     "answer": "25,00,000; 2,500,000 (2.5 million).",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A school buys 48 benches at ₹ 1,250 each and 25 tables at ₹ 2,100 each. Write one expression for the total cost and evaluate it. Express the answer in words.",
+     "answer": "48 × 1250 + 25 × 2100 = 60,000 + 52,500 = ₹ 1,12,500 — one lakh twelve thousand five hundred rupees.",
+     "scheme": [
+      "1 mark expression",
+      "3 marks evaluation",
+      "1 mark words"
+     ]
+    }
+   ]
+  }
+ ]
+}

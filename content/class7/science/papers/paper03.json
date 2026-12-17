@@ -1,0 +1,71 @@
+{
+ "id": "s7-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Changes Around Us: Physical and Chemical) and Chapter 6 (Adolescence: A Stage of Growth and Change).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Classify as physical or chemical: melting wax, burning wax.",
+     "answer": "Physical; chemical.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two hormones-driven changes in adolescence.",
+     "answer": "Growth in height, voice change, pimples, body hair, emotional changes (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "What happens when CO₂ is passed through lime water? Write the word equation.",
+     "answer": "Turns milky. Carbon dioxide + calcium hydroxide → calcium carbonate + water.",
+     "scheme": [
+      "1 mark observation",
+      "2 marks equation"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why is a balanced diet important for adolescents? Name two nutrients needed.",
+     "answer": "Rapid growth needs energy and building material; protein, calcium, iron.",
+     "scheme": [
+      "1 mark reason",
+      "2 marks nutrients"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Describe how you would get pure crystals of copper sulphate. Is this a physical or chemical change? Give reasons. Mention one safety precaution.",
+     "answer": "Dissolve in hot water with a few drops of dilute sulphuric acid, filter, heat to concentrate, cool slowly undisturbed, crystals form, filter out. Physical: no new substance, same compound. Precaution: handle acid carefully/use tongs.",
+     "scheme": [
+      "3 marks method",
+      "1 mark type with reason",
+      "1 mark precaution"
+     ]
+    }
+   ]
+  }
+ ]
+}

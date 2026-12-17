@@ -1,0 +1,70 @@
+{
+ "id": "s7-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (The Ever-Evolving World of Science) and Chapter 2 (Exploring Substances: Acidic, Basic and Neutral).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two acids found in food and their sources.",
+     "answer": "Citric acid – lemon; lactic acid – curd; acetic acid – vinegar (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why do scientific ideas change over time?",
+     "answer": "New observations and evidence improve or replace older ideas.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How will you test whether a solution is acidic, basic or neutral using litmus?",
+     "answer": "Blue litmus → red: acid; red litmus → blue: base; no change in both: neutral.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What is neutralisation? Give two everyday examples.",
+     "answer": "Acid + base → salt + water. Antacid for acidity; baking soda on ant sting; lime for acidic soil.",
+     "scheme": [
+      "1 mark definition",
+      "2 marks examples"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Design a fair test to check whether turmeric paper can identify soap solution as a base. Name the variable you change, what you keep the same, and what you expect.",
+     "answer": "Change: solution tested (soap, water, lemon). Keep same: size of turmeric paper, amount of solution, time. Expect: soap turns turmeric red; water no change; lemon no change.",
+     "scheme": [
+      "1 mark variable",
+      "2 marks controls",
+      "2 marks expected results"
+     ]
+    }
+   ]
+  }
+ ]
+}

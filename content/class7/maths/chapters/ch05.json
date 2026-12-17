@@ -204,6 +204,237 @@
      "explanation": "The two long edges never meet."
     }
    ]
+  },
+  {
+   "id": "m7-ch05-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch05-s3-01",
+     "q": "Lines that never meet are:",
+     "options": [
+      "Parallel",
+      "Intersecting",
+      "Perpendicular",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "Parallel."
+    },
+    {
+     "id": "m7-ch05-s3-02",
+     "q": "Vertically opposite angles are:",
+     "options": [
+      "Equal",
+      "Supplementary always",
+      "Complementary",
+      "Unequal"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    },
+    {
+     "id": "m7-ch05-s3-03",
+     "q": "Angles on a straight line add to:",
+     "options": [
+      "180°",
+      "90°",
+      "360°",
+      "100°"
+     ],
+     "answer": 0,
+     "explanation": "Linear pair."
+    },
+    {
+     "id": "m7-ch05-s3-04",
+     "q": "If one angle at an intersection is 70°, its linear pair is:",
+     "options": [
+      "110°",
+      "70°",
+      "20°",
+      "290°"
+     ],
+     "answer": 0,
+     "explanation": "180 − 70."
+    },
+    {
+     "id": "m7-ch05-s3-05",
+     "q": "Perpendicular lines meet at:",
+     "options": [
+      "90°",
+      "180°",
+      "45°",
+      "60°"
+     ],
+     "answer": 0,
+     "explanation": "Right angle."
+    },
+    {
+     "id": "m7-ch05-s3-06",
+     "q": "A line crossing two lines is a:",
+     "options": [
+      "Transversal",
+      "Ray",
+      "Segment",
+      "Diagonal"
+     ],
+     "answer": 0,
+     "explanation": "Transversal."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch05-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch05-s4-01",
+     "q": "With parallel lines, corresponding angles are:",
+     "options": [
+      "Equal",
+      "Supplementary",
+      "Complementary",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    },
+    {
+     "id": "m7-ch05-s4-02",
+     "q": "Alternate interior angles with parallel lines are:",
+     "options": [
+      "Equal",
+      "Supplementary",
+      "Unequal",
+      "Right"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    },
+    {
+     "id": "m7-ch05-s4-03",
+     "q": "Interior angles on same side of transversal (parallel lines) add to:",
+     "options": [
+      "180°",
+      "90°",
+      "360°",
+      "0°"
+     ],
+     "answer": 0,
+     "explanation": "Co-interior."
+    },
+    {
+     "id": "m7-ch05-s4-04",
+     "q": "If corresponding angle is 65°, the other is:",
+     "options": [
+      "65°",
+      "115°",
+      "25°",
+      "180°"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    },
+    {
+     "id": "m7-ch05-s4-05",
+     "q": "Railway tracks are an example of:",
+     "options": [
+      "Parallel lines",
+      "Intersecting lines",
+      "Perpendicular lines",
+      "Curves"
+     ],
+     "answer": 0,
+     "explanation": "Never meet."
+    },
+    {
+     "id": "m7-ch05-s4-06",
+     "q": "Two lines intersect at how many points?",
+     "options": [
+      "One",
+      "Two",
+      "None",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "One point."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch05-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch05-s5-01",
+     "q": "Angles around a point add to:",
+     "options": [
+      "360°",
+      "180°",
+      "90°",
+      "270°"
+     ],
+     "answer": 0,
+     "explanation": "Full turn."
+    },
+    {
+     "id": "m7-ch05-s5-02",
+     "q": "If x and 3x form a linear pair, x =",
+     "options": [
+      "45°",
+      "60°",
+      "30°",
+      "90°"
+     ],
+     "answer": 0,
+     "explanation": "4x = 180."
+    },
+    {
+     "id": "m7-ch05-s5-03",
+     "q": "Co-interior angles 2y and 3y (parallel lines): y =",
+     "options": [
+      "36°",
+      "30°",
+      "45°",
+      "60°"
+     ],
+     "answer": 0,
+     "explanation": "5y = 180."
+    },
+    {
+     "id": "m7-ch05-s5-04",
+     "q": "Number of angles formed when a transversal cuts two lines:",
+     "options": [
+      "8",
+      "4",
+      "6",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "4 + 4."
+    },
+    {
+     "id": "m7-ch05-s5-05",
+     "q": "If alternate angles are equal, the lines are:",
+     "options": [
+      "Parallel",
+      "Perpendicular",
+      "Intersecting at 60°",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "Converse."
+    },
+    {
+     "id": "m7-ch05-s5-06",
+     "q": "Edges of a ruler are:",
+     "options": [
+      "Parallel",
+      "Perpendicular",
+      "Intersecting",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "Parallel."
+    }
+   ]
   }
  ],
  "papers": [

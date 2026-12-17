@@ -1,0 +1,70 @@
+{
+ "id": "m7-paper08",
+ "title": "Practice Paper 8: Chapters 14 and 15",
+ "chapters": [
+  14,
+  15
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 14 (Constructions and Tilings) and Chapter 15 (Finding the Unknown).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Solve: 3x − 7 = 14.",
+     "answer": "x = 7.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two regular polygons that can tile a plane alone.",
+     "answer": "Equilateral triangle, square, regular hexagon (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Solve and check: 5(x + 2) = 3x + 18.",
+     "answer": "5x + 10 = 3x + 18; 2x = 8; x = 4. Check: 30 = 30.",
+     "scheme": [
+      "2 marks",
+      "1 mark check"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Each interior angle of a regular polygon is 2x + 40 and it is a hexagon. Find x.",
+     "answer": "Hexagon angle 120°: 2x + 40 = 120, x = 40.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "The perimeter of a rectangle is 64 cm and its length is 8 cm more than its breadth. Form an equation, find the sides, and say whether square tiles of side 4 cm can cover it exactly.",
+     "answer": "2(b + 8 + b) = 64 → 4b + 16 = 64 → b = 12, l = 20. Both divisible by 4: yes, 5 × 3 = 15 tiles.",
+     "scheme": [
+      "1 mark equation",
+      "2 marks sides",
+      "2 marks tiles"
+     ]
+    }
+   ]
+  }
+ ]
+}

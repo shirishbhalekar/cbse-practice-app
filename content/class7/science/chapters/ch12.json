@@ -204,6 +204,237 @@
      "explanation": "It is tilted towards the Sun."
     }
    ]
+  },
+  {
+   "id": "s7-ch12-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch12-s3-01",
+     "q": "Earth rotates from:",
+     "options": [
+      "West to east",
+      "East to west",
+      "North to south",
+      "South to north"
+     ],
+     "answer": 0,
+     "explanation": "Rotation."
+    },
+    {
+     "id": "s7-ch12-s3-02",
+     "q": "Day and night are caused by:",
+     "options": [
+      "Rotation",
+      "Revolution",
+      "Moon",
+      "Clouds"
+     ],
+     "answer": 0,
+     "explanation": "Spinning."
+    },
+    {
+     "id": "s7-ch12-s3-03",
+     "q": "Seasons are due to:",
+     "options": [
+      "Tilt of axis and revolution",
+      "Rotation only",
+      "Moon",
+      "Clouds"
+     ],
+     "answer": 0,
+     "explanation": "Tilt."
+    },
+    {
+     "id": "s7-ch12-s3-04",
+     "q": "Solar eclipse occurs when:",
+     "options": [
+      "Moon comes between Sun and Earth",
+      "Earth between Sun and Moon",
+      "Sun between",
+      "Mars blocks"
+     ],
+     "answer": 0,
+     "explanation": "Solar."
+    },
+    {
+     "id": "s7-ch12-s3-05",
+     "q": "Lunar eclipse occurs on:",
+     "options": [
+      "Full moon",
+      "New moon",
+      "Half moon",
+      "Any day"
+     ],
+     "answer": 0,
+     "explanation": "Earth's shadow."
+    },
+    {
+     "id": "s7-ch12-s3-06",
+     "q": "Earth's axis is tilted by about:",
+     "options": [
+      "23.5°",
+      "45°",
+      "90°",
+      "0°"
+     ],
+     "answer": 0,
+     "explanation": "Tilt."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch12-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch12-s4-01",
+     "q": "Earth takes ___ to revolve around the Sun.",
+     "options": [
+      "About 365¼ days",
+      "24 hours",
+      "30 days",
+      "1 week"
+     ],
+     "answer": 0,
+     "explanation": "Year."
+    },
+    {
+     "id": "s7-ch12-s4-02",
+     "q": "Never look at a solar eclipse:",
+     "options": [
+      "With naked eyes",
+      "With special filters",
+      "With pinhole projector",
+      "On TV"
+     ],
+     "answer": 0,
+     "explanation": "Eye damage."
+    },
+    {
+     "id": "s7-ch12-s4-03",
+     "q": "Solar eclipse happens on:",
+     "options": [
+      "New moon",
+      "Full moon",
+      "Every day",
+      "Half moon"
+     ],
+     "answer": 0,
+     "explanation": "Alignment."
+    },
+    {
+     "id": "s7-ch12-s4-04",
+     "q": "Sun appears to rise in the:",
+     "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "answer": 0,
+     "explanation": "Rotation."
+    },
+    {
+     "id": "s7-ch12-s4-05",
+     "q": "Moon takes about ___ to orbit Earth.",
+     "options": [
+      "27 days",
+      "365 days",
+      "24 hours",
+      "7 days"
+     ],
+     "answer": 0,
+     "explanation": "Sidereal month."
+    },
+    {
+     "id": "s7-ch12-s4-06",
+     "q": "When it is summer in India (north), southern hemisphere has:",
+     "options": [
+      "Winter",
+      "Summer",
+      "Spring always",
+      "No season"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch12-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch12-s5-01",
+     "q": "The darkest part of a shadow:",
+     "options": [
+      "Umbra",
+      "Penumbra",
+      "Halo",
+      "Corona"
+     ],
+     "answer": 0,
+     "explanation": "Umbra."
+    },
+    {
+     "id": "s7-ch12-s5-02",
+     "q": "Partial shadow region:",
+     "options": [
+      "Penumbra",
+      "Umbra",
+      "Core",
+      "Corona"
+     ],
+     "answer": 0,
+     "explanation": "Penumbra."
+    },
+    {
+     "id": "s7-ch12-s5-03",
+     "q": "Eclipses don't occur every month because:",
+     "options": [
+      "Moon's orbit is tilted",
+      "Sun hides",
+      "Earth stops",
+      "Clouds"
+     ],
+     "answer": 0,
+     "explanation": "Tilt ~5°."
+    },
+    {
+     "id": "s7-ch12-s5-04",
+     "q": "Sun's outer atmosphere seen during total eclipse:",
+     "options": [
+      "Corona",
+      "Crust",
+      "Core",
+      "Mantle"
+     ],
+     "answer": 0,
+     "explanation": "Corona."
+    },
+    {
+     "id": "s7-ch12-s5-05",
+     "q": "Lunar eclipse can be seen:",
+     "options": [
+      "Safely with naked eyes",
+      "Only with telescope",
+      "Never",
+      "Only in day"
+     ],
+     "answer": 0,
+     "explanation": "Safe."
+    },
+    {
+     "id": "s7-ch12-s5-06",
+     "q": "Longest day in north hemisphere is around:",
+     "options": [
+      "21 June",
+      "21 December",
+      "21 March",
+      "1 January"
+     ],
+     "answer": 0,
+     "explanation": "Summer solstice."
+    }
+   ]
   }
  ],
  "papers": [

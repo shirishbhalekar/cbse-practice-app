@@ -204,6 +204,237 @@
      "explanation": "Total spent is 120 + 85; subtract it from 500."
     }
    ]
+  },
+  {
+   "id": "m7-ch02-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch02-s3-01",
+     "q": "Value of 12 − 4 × 2:",
+     "options": [
+      "4",
+      "16",
+      "8",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "Multiply first."
+    },
+    {
+     "id": "m7-ch02-s3-02",
+     "q": "(12 − 4) × 2 =",
+     "options": [
+      "16",
+      "4",
+      "8",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "Brackets first."
+    },
+    {
+     "id": "m7-ch02-s3-03",
+     "q": "Which equals 7 × (10 + 3)?",
+     "options": [
+      "70 + 21",
+      "70 + 3",
+      "73",
+      "10 + 21"
+     ],
+     "answer": 0,
+     "explanation": "Distributive."
+    },
+    {
+     "id": "m7-ch02-s3-04",
+     "q": "Value of 30 ÷ 5 + 1:",
+     "options": [
+      "7",
+      "5",
+      "6",
+      "31"
+     ],
+     "answer": 0,
+     "explanation": "6 + 1."
+    },
+    {
+     "id": "m7-ch02-s3-05",
+     "q": "Term with negative sign in 20 − 5 + 3:",
+     "options": [
+      "−5",
+      "20",
+      "+3",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Terms."
+    },
+    {
+     "id": "m7-ch02-s3-06",
+     "q": "Swapping order in addition shows:",
+     "options": [
+      "Commutative property",
+      "Distributive",
+      "Associative only",
+      "Closure"
+     ],
+     "answer": 0,
+     "explanation": "a + b = b + a."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch02-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch02-s4-01",
+     "q": "99 × 5 can be done as:",
+     "options": [
+      "100 × 5 − 5",
+      "100 × 5 + 5",
+      "99 + 5",
+      "90 × 5"
+     ],
+     "answer": 0,
+     "explanation": "Distributive."
+    },
+    {
+     "id": "m7-ch02-s4-02",
+     "q": "Value of 8 + 2 × 5 − 3:",
+     "options": [
+      "15",
+      "47",
+      "17",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "8 + 10 − 3."
+    },
+    {
+     "id": "m7-ch02-s4-03",
+     "q": "−(4 − 9) =",
+     "options": [
+      "5",
+      "−5",
+      "13",
+      "−13"
+     ],
+     "answer": 0,
+     "explanation": "−(−5)."
+    },
+    {
+     "id": "m7-ch02-s4-04",
+     "q": "Expression for 'triple of 6, then add 4':",
+     "options": [
+      "3 × 6 + 4",
+      "3 × (6 + 4)",
+      "6 + 3 × 4",
+      "3 + 6 × 4"
+     ],
+     "answer": 0,
+     "explanation": "Order."
+    },
+    {
+     "id": "m7-ch02-s4-05",
+     "q": "Which is equal to 45 − 18?",
+     "options": [
+      "45 − 20 + 2",
+      "45 − 20 − 2",
+      "45 + 20 − 2",
+      "45 − 10 − 2"
+     ],
+     "answer": 0,
+     "explanation": "Compensate."
+    },
+    {
+     "id": "m7-ch02-s4-06",
+     "q": "Value of 100 − (25 + 15):",
+     "options": [
+      "60",
+      "90",
+      "110",
+      "70"
+     ],
+     "answer": 0,
+     "explanation": "100 − 40."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch02-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch02-s5-01",
+     "q": "25 × 37 × 4 is easiest as:",
+     "options": [
+      "(25 × 4) × 37 = 3700",
+      "25 × 148",
+      "925 × 4",
+      "Not possible"
+     ],
+     "answer": 0,
+     "explanation": "Regroup."
+    },
+    {
+     "id": "m7-ch02-s5-02",
+     "q": "2 × (a + b) =",
+     "options": [
+      "2a + 2b",
+      "2a + b",
+      "a + 2b",
+      "2ab"
+     ],
+     "answer": 0,
+     "explanation": "Distribute."
+    },
+    {
+     "id": "m7-ch02-s5-03",
+     "q": "Value of 50 − 4 × 5 + 10:",
+     "options": [
+      "40",
+      "240",
+      "20",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "50 − 20 + 10."
+    },
+    {
+     "id": "m7-ch02-s5-04",
+     "q": "Which is NOT equal to 36?",
+     "options": [
+      "(4 + 2) × 4",
+      "4 × 9",
+      "6 × 6",
+      "40 − 4"
+     ],
+     "answer": 0,
+     "explanation": "24."
+    },
+    {
+     "id": "m7-ch02-s5-05",
+     "q": "Brackets in 3 × (5 − 2) change answer from 13 to:",
+     "options": [
+      "9",
+      "15",
+      "11",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "3 × 3."
+    },
+    {
+     "id": "m7-ch02-s5-06",
+     "q": "Sum of terms 7, −3, −2:",
+     "options": [
+      "2",
+      "12",
+      "−2",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "7 − 5."
+    }
+   ]
   }
  ],
  "papers": [

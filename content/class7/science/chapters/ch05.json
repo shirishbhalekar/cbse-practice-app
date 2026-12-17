@@ -204,6 +204,237 @@
      "explanation": "Water leaves, salt remains."
     }
    ]
+  },
+  {
+   "id": "s7-ch05-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch05-s3-01",
+     "q": "Melting of ice is a:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Irreversible change",
+      "Nuclear change"
+     ],
+     "answer": 0,
+     "explanation": "No new substance."
+    },
+    {
+     "id": "s7-ch05-s3-02",
+     "q": "Burning paper is a:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible change",
+      "No change"
+     ],
+     "answer": 0,
+     "explanation": "New substances."
+    },
+    {
+     "id": "s7-ch05-s3-03",
+     "q": "Rusting is a:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible",
+      "Seasonal"
+     ],
+     "answer": 0,
+     "explanation": "Iron oxide."
+    },
+    {
+     "id": "s7-ch05-s3-04",
+     "q": "Dissolving salt in water is:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Burning",
+      "Rusting"
+     ],
+     "answer": 0,
+     "explanation": "Reversible."
+    },
+    {
+     "id": "s7-ch05-s3-05",
+     "q": "Getting large crystals from solution:",
+     "options": [
+      "Crystallisation",
+      "Rusting",
+      "Burning",
+      "Neutralisation"
+     ],
+     "answer": 0,
+     "explanation": "Pure crystals."
+    },
+    {
+     "id": "s7-ch05-s3-06",
+     "q": "A sign of chemical change:",
+     "options": [
+      "Gas or colour change, new substance",
+      "Change of shape only",
+      "Change of state only",
+      "Cutting"
+     ],
+     "answer": 0,
+     "explanation": "New substance."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch05-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch05-s4-01",
+     "q": "Cutting paper is:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Burning",
+      "Reaction"
+     ],
+     "answer": 0,
+     "explanation": "Shape."
+    },
+    {
+     "id": "s7-ch05-s4-02",
+     "q": "Ripening of fruit is:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible",
+      "No change"
+     ],
+     "answer": 0,
+     "explanation": "New substances."
+    },
+    {
+     "id": "s7-ch05-s4-03",
+     "q": "Vinegar + baking soda gives:",
+     "options": [
+      "Carbon dioxide gas",
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen"
+     ],
+     "answer": 0,
+     "explanation": "Fizz."
+    },
+    {
+     "id": "s7-ch05-s4-04",
+     "q": "CO₂ passed through lime water turns it:",
+     "options": [
+      "Milky",
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "answer": 0,
+     "explanation": "Calcium carbonate."
+    },
+    {
+     "id": "s7-ch05-s4-05",
+     "q": "Cooking food is mostly:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible",
+      "No change"
+     ],
+     "answer": 0,
+     "explanation": "New substances."
+    },
+    {
+     "id": "s7-ch05-s4-06",
+     "q": "Freezing water is:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Irreversible",
+      "Burning"
+     ],
+     "answer": 0,
+     "explanation": "State change."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch05-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch05-s5-01",
+     "q": "Curdling of milk is:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible",
+      "Melting"
+     ],
+     "answer": 0,
+     "explanation": "Curd."
+    },
+    {
+     "id": "s7-ch05-s5-02",
+     "q": "Blue copper sulphate + iron nail gives:",
+     "options": [
+      "Green solution and brown coating",
+      "Red solution",
+      "No change",
+      "Blue nail"
+     ],
+     "answer": 0,
+     "explanation": "Displacement."
+    },
+    {
+     "id": "s7-ch05-s5-03",
+     "q": "Stretching a rubber band:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Burning",
+      "Rusting"
+     ],
+     "answer": 0,
+     "explanation": "Shape."
+    },
+    {
+     "id": "s7-ch05-s5-04",
+     "q": "Digestion of food is:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible",
+      "No change"
+     ],
+     "answer": 0,
+     "explanation": "Enzymes."
+    },
+    {
+     "id": "s7-ch05-s5-05",
+     "q": "Making a sugar syrup and cooling to crystals is:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Burning",
+      "Neutralisation"
+     ],
+     "answer": 0,
+     "explanation": "Same substance."
+    },
+    {
+     "id": "s7-ch05-s5-06",
+     "q": "Rust is chemically:",
+     "options": [
+      "Iron oxide",
+      "Iron sulphate",
+      "Iron carbonate",
+      "Pure iron"
+     ],
+     "answer": 0,
+     "explanation": "Fe oxide."
+    }
+   ]
   }
  ],
  "papers": [

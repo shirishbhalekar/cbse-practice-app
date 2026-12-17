@@ -1,0 +1,68 @@
+{
+ "id": "m7-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (Connecting the Dots) and Chapter 14 (Constructions and Tilings).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the mean and range of 12, 15, 9, 20, 14.",
+     "answer": "Mean 14; range 11.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why can regular hexagons tile a floor?",
+     "answer": "Each angle is 120°; three meet at a point making 360°.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Find the median and mode: 4, 7, 2, 7, 9, 5, 7, 3.",
+     "answer": "Ordered: 2,3,4,5,7,7,7,9; median (5+7)/2 = 6; mode 7.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Write the steps to construct an angle of 90° with ruler and compass.",
+     "answer": "Draw line, mark point; arc cuts line both sides; from these points draw arcs above that cut; join to point.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Marks of 10 students: 35, 42, 38, 45, 42, 50, 28, 42, 40, 38. Find mean, median, mode and range. Which best represents a typical student and why?",
+     "answer": "Sum 400, mean 40; ordered 28,35,38,38,40,42,42,42,45,50; median 41; mode 42; range 22. Median/mean are typical; mode can be chosen too with reason.",
+     "scheme": [
+      "1 mark each measure",
+      "1 mark reason"
+     ]
+    }
+   ]
+  }
+ ]
+}

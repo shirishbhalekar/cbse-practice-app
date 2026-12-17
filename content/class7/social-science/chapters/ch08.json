@@ -156,6 +156,237 @@
      "explanation": "Places in nature are linked with faith."
     }
    ]
+  },
+  {
+   "id": "ss7-ch08-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch08-s3-01",
+     "q": "A sacred geography includes:",
+     "options": [
+      "Pilgrimage sites and rivers",
+      "Factories",
+      "Malls",
+      "Airports"
+     ],
+     "answer": 0,
+     "explanation": "Sacred."
+    },
+    {
+     "id": "ss7-ch08-s3-02",
+     "q": "Char Dham sites include:",
+     "options": [
+      "Badrinath, Dwarka, Puri, Rameswaram",
+      "Delhi, Mumbai",
+      "Agra, Jaipur",
+      "Goa, Shimla"
+     ],
+     "answer": 0,
+     "explanation": "Four corners."
+    },
+    {
+     "id": "ss7-ch08-s3-03",
+     "q": "Rivers like Ganga are considered:",
+     "options": [
+      "Sacred",
+      "Ordinary drains",
+      "Dangerous only",
+      "Private"
+     ],
+     "answer": 0,
+     "explanation": "Reverence."
+    },
+    {
+     "id": "ss7-ch08-s3-04",
+     "q": "Sacred groves protect:",
+     "options": [
+      "Biodiversity",
+      "Factories",
+      "Roads",
+      "Mines"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "ss7-ch08-s3-05",
+     "q": "Kumbh Mela is held at:",
+     "options": [
+      "Prayagraj, Haridwar, Ujjain, Nashik",
+      "Goa",
+      "Mumbai",
+      "Chennai"
+     ],
+     "answer": 0,
+     "explanation": "Four places."
+    },
+    {
+     "id": "ss7-ch08-s3-06",
+     "q": "Pilgrimages helped connect:",
+     "options": [
+      "Different regions of India",
+      "Only villages",
+      "Nothing",
+      "Only kings"
+     ],
+     "answer": 0,
+     "explanation": "Unity."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch08-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch08-s4-01",
+     "q": "Jyotirlingas are associated with:",
+     "options": [
+      "Shiva",
+      "Vishnu only",
+      "Buddha",
+      "Mahavira"
+     ],
+     "answer": 0,
+     "explanation": "Twelve."
+    },
+    {
+     "id": "ss7-ch08-s4-02",
+     "q": "Shakti Peethas relate to:",
+     "options": [
+      "Goddess worship",
+      "Rivers only",
+      "Kings",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Shakti."
+    },
+    {
+     "id": "ss7-ch08-s4-03",
+     "q": "Bodh Gaya is sacred to:",
+     "options": [
+      "Buddhists",
+      "Jains only",
+      "Parsis",
+      "Jews"
+     ],
+     "answer": 0,
+     "explanation": "Enlightenment."
+    },
+    {
+     "id": "ss7-ch08-s4-04",
+     "q": "Golden Temple is in:",
+     "options": [
+      "Amritsar",
+      "Delhi",
+      "Patna",
+      "Nanded"
+     ],
+     "answer": 0,
+     "explanation": "Sikhs."
+    },
+    {
+     "id": "ss7-ch08-s4-05",
+     "q": "Mountains like Kailash are sacred in:",
+     "options": [
+      "Several traditions",
+      "None",
+      "Only one tradition",
+      "Only modern times"
+     ],
+     "answer": 0,
+     "explanation": "Many faiths."
+    },
+    {
+     "id": "ss7-ch08-s4-06",
+     "q": "Respecting sacred places includes:",
+     "options": [
+      "Keeping them clean",
+      "Littering",
+      "Damaging",
+      "Noise"
+     ],
+     "answer": 0,
+     "explanation": "Respect."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch08-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch08-s5-01",
+     "q": "Shravanabelagola is a Jain site in:",
+     "options": [
+      "Karnataka",
+      "Punjab",
+      "Assam",
+      "Bihar"
+     ],
+     "answer": 0,
+     "explanation": "Gommateshwara."
+    },
+    {
+     "id": "ss7-ch08-s5-02",
+     "q": "Ajmer Sharif dargah is in:",
+     "options": [
+      "Rajasthan",
+      "Kerala",
+      "Odisha",
+      "Sikkim"
+     ],
+     "answer": 0,
+     "explanation": "Sufi shrine."
+    },
+    {
+     "id": "ss7-ch08-s5-03",
+     "q": "Sacred land idea links nature and:",
+     "options": [
+      "Faith",
+      "Industry",
+      "Politics only",
+      "Sports"
+     ],
+     "answer": 0,
+     "explanation": "Faith."
+    },
+    {
+     "id": "ss7-ch08-s5-04",
+     "q": "Pilgrim routes also encouraged:",
+     "options": [
+      "Trade and cultural exchange",
+      "War",
+      "Isolation",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Exchange."
+    },
+    {
+     "id": "ss7-ch08-s5-05",
+     "q": "Tirtha means:",
+     "options": [
+      "A sacred crossing place",
+      "A market",
+      "A fort",
+      "A port"
+     ],
+     "answer": 0,
+     "explanation": "Ford."
+    },
+    {
+     "id": "ss7-ch08-s5-06",
+     "q": "Velankanni church is in:",
+     "options": [
+      "Tamil Nadu",
+      "Goa",
+      "Kerala",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "TN."
+    }
+   ]
   }
  ],
  "papers": [

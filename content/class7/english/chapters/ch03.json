@@ -156,6 +156,237 @@
      "explanation": "We → they, are → were."
     }
    ]
+  },
+  {
+   "id": "e7-ch03-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch03-s3-01",
+     "q": "Indirect: He said, \"I am tired.\"",
+     "options": [
+      "He said that he was tired.",
+      "He said that I am tired.",
+      "He says he is tired.",
+      "He said he is tired."
+     ],
+     "answer": 0,
+     "explanation": "Backshift."
+    },
+    {
+     "id": "e7-ch03-s3-02",
+     "q": "Indirect: She said, \"I will come.\"",
+     "options": [
+      "She said that she would come.",
+      "She said she will come.",
+      "She said that I will come.",
+      "She says she comes."
+     ],
+     "answer": 0,
+     "explanation": "will → would."
+    },
+    {
+     "id": "e7-ch03-s3-03",
+     "q": "Indirect: He said to me, \"Close the window.\"",
+     "options": [
+      "He told me to close the window.",
+      "He said me close the window.",
+      "He told that close window.",
+      "He asked close."
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "e7-ch03-s3-04",
+     "q": "Indirect: She asked, \"Where do you live?\"",
+     "options": [
+      "She asked where I lived.",
+      "She asked where do I live.",
+      "She asked where I live?",
+      "She said where I lived."
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    },
+    {
+     "id": "e7-ch03-s3-05",
+     "q": "Indirect: He said, \"I bought a pen yesterday.\"",
+     "options": [
+      "He said that he had bought a pen the previous day.",
+      "He said he bought a pen yesterday.",
+      "He said I bought a pen.",
+      "He said he buys pen."
+     ],
+     "answer": 0,
+     "explanation": "Past → past perfect."
+    },
+    {
+     "id": "e7-ch03-s3-06",
+     "q": "'Now' changes to ___ in indirect speech.",
+     "options": [
+      "then",
+      "here",
+      "today",
+      "now"
+     ],
+     "answer": 0,
+     "explanation": "Time word."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch03-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch03-s4-01",
+     "q": "Indirect: He asked, \"Are you ready?\"",
+     "options": [
+      "He asked if I was ready.",
+      "He asked am I ready.",
+      "He asked that I am ready.",
+      "He asked was I ready?"
+     ],
+     "answer": 0,
+     "explanation": "Yes/no question."
+    },
+    {
+     "id": "e7-ch03-s4-02",
+     "q": "Indirect: Teacher said, \"The sun rises in the east.\"",
+     "options": [
+      "The teacher said that the sun rises in the east.",
+      "The teacher said that the sun rose in the east.",
+      "The teacher said the sun had risen.",
+      "The teacher says sun rose."
+     ],
+     "answer": 0,
+     "explanation": "Universal truth unchanged."
+    },
+    {
+     "id": "e7-ch03-s4-03",
+     "q": "'Here' changes to:",
+     "options": [
+      "there",
+      "where",
+      "this",
+      "now"
+     ],
+     "answer": 0,
+     "explanation": "Place."
+    },
+    {
+     "id": "e7-ch03-s4-04",
+     "q": "Indirect: She said, \"Please help me.\"",
+     "options": [
+      "She requested me to help her.",
+      "She told help me.",
+      "She said please help her.",
+      "She ordered help."
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    },
+    {
+     "id": "e7-ch03-s4-05",
+     "q": "'Tomorrow' changes to:",
+     "options": [
+      "the next day",
+      "yesterday",
+      "today",
+      "the previous day"
+     ],
+     "answer": 0,
+     "explanation": "Time."
+    },
+    {
+     "id": "e7-ch03-s4-06",
+     "q": "Indirect: He said, \"I can swim.\"",
+     "options": [
+      "He said that he could swim.",
+      "He said that he can swam.",
+      "He said I could swim.",
+      "He says he swim."
+     ],
+     "answer": 0,
+     "explanation": "can → could."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch03-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch03-s5-01",
+     "q": "Indirect: She said, \"Don't shout.\"",
+     "options": [
+      "She told me not to shout.",
+      "She told don't shout.",
+      "She said not shout.",
+      "She asked to shouting."
+     ],
+     "answer": 0,
+     "explanation": "Negative command."
+    },
+    {
+     "id": "e7-ch03-s5-02",
+     "q": "Indirect: He said, \"What a beautiful view!\"",
+     "options": [
+      "He exclaimed that it was a beautiful view.",
+      "He said what a view.",
+      "He asked view.",
+      "He told beautiful."
+     ],
+     "answer": 0,
+     "explanation": "Exclamation."
+    },
+    {
+     "id": "e7-ch03-s5-03",
+     "q": "'This' changes to:",
+     "options": [
+      "that",
+      "these",
+      "those",
+      "it"
+     ],
+     "answer": 0,
+     "explanation": "Demonstrative."
+    },
+    {
+     "id": "e7-ch03-s5-04",
+     "q": "Indirect: Mother said, \"I have cooked lunch.\"",
+     "options": [
+      "Mother said that she had cooked lunch.",
+      "Mother said she has cooked lunch.",
+      "Mother said I had cooked.",
+      "Mother says she cooked."
+     ],
+     "answer": 0,
+     "explanation": "Present perfect → past perfect."
+    },
+    {
+     "id": "e7-ch03-s5-05",
+     "q": "Reporting verb for a question:",
+     "options": [
+      "asked",
+      "told",
+      "ordered",
+      "exclaimed"
+     ],
+     "answer": 0,
+     "explanation": "Asked."
+    },
+    {
+     "id": "e7-ch03-s5-06",
+     "q": "Indirect: He said, \"I am going to Delhi.\"",
+     "options": [
+      "He said that he was going to Delhi.",
+      "He said he is going.",
+      "He said I was going.",
+      "He said he goes to Delhi."
+     ],
+     "answer": 0,
+     "explanation": "Continuous."
+    }
+   ]
   }
  ],
  "papers": [

@@ -204,6 +204,237 @@
      "explanation": "Blood carries nutrients."
     }
    ]
+  },
+  {
+   "id": "s7-ch09-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch09-s3-01",
+     "q": "Breakdown of food into simpler substances:",
+     "options": [
+      "Digestion",
+      "Respiration",
+      "Excretion",
+      "Circulation"
+     ],
+     "answer": 0,
+     "explanation": "Digestion."
+    },
+    {
+     "id": "s7-ch09-s3-02",
+     "q": "Digestion begins in the:",
+     "options": [
+      "Mouth",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 0,
+     "explanation": "Saliva."
+    },
+    {
+     "id": "s7-ch09-s3-03",
+     "q": "Villi are found in the:",
+     "options": [
+      "Small intestine",
+      "Mouth",
+      "Stomach",
+      "Food pipe"
+     ],
+     "answer": 0,
+     "explanation": "Absorption."
+    },
+    {
+     "id": "s7-ch09-s3-04",
+     "q": "Bile is made by the:",
+     "options": [
+      "Liver",
+      "Stomach",
+      "Pancreas",
+      "Heart"
+     ],
+     "answer": 0,
+     "explanation": "Liver."
+    },
+    {
+     "id": "s7-ch09-s3-05",
+     "q": "Breathing organ in humans:",
+     "options": [
+      "Lungs",
+      "Gills",
+      "Skin",
+      "Stomach"
+     ],
+     "answer": 0,
+     "explanation": "Lungs."
+    },
+    {
+     "id": "s7-ch09-s3-06",
+     "q": "Earthworm breathes through:",
+     "options": [
+      "Moist skin",
+      "Lungs",
+      "Gills",
+      "Spiracles"
+     ],
+     "answer": 0,
+     "explanation": "Skin."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch09-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch09-s4-01",
+     "q": "Cows chew cud; they are:",
+     "options": [
+      "Ruminants",
+      "Carnivores",
+      "Parasites",
+      "Omnivores only"
+     ],
+     "answer": 0,
+     "explanation": "Ruminants."
+    },
+    {
+     "id": "s7-ch09-s4-02",
+     "q": "Amoeba captures food using:",
+     "options": [
+      "Pseudopodia",
+      "Teeth",
+      "Beak",
+      "Tongue"
+     ],
+     "answer": 0,
+     "explanation": "False feet."
+    },
+    {
+     "id": "s7-ch09-s4-03",
+     "q": "Insects breathe through:",
+     "options": [
+      "Spiracles and tracheae",
+      "Lungs",
+      "Gills",
+      "Skin only"
+     ],
+     "answer": 0,
+     "explanation": "Spiracles."
+    },
+    {
+     "id": "s7-ch09-s4-04",
+     "q": "Water is absorbed mainly in the:",
+     "options": [
+      "Large intestine",
+      "Mouth",
+      "Food pipe",
+      "Stomach only"
+     ],
+     "answer": 0,
+     "explanation": "Large intestine."
+    },
+    {
+     "id": "s7-ch09-s4-05",
+     "q": "Saliva digests:",
+     "options": [
+      "Starch",
+      "Protein",
+      "Fat",
+      "Vitamins"
+     ],
+     "answer": 0,
+     "explanation": "Starch to sugar."
+    },
+    {
+     "id": "s7-ch09-s4-06",
+     "q": "Diaphragm helps in:",
+     "options": [
+      "Breathing",
+      "Digestion",
+      "Seeing",
+      "Hearing"
+     ],
+     "answer": 0,
+     "explanation": "Breathing."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch09-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch09-s5-01",
+     "q": "Stomach produces:",
+     "options": [
+      "Hydrochloric acid and digestive juices",
+      "Bile",
+      "Saliva",
+      "Insulin only"
+     ],
+     "answer": 0,
+     "explanation": "Gastric juice."
+    },
+    {
+     "id": "s7-ch09-s5-02",
+     "q": "Number of teeth in an adult:",
+     "options": [
+      "32",
+      "20",
+      "28 always",
+      "40"
+     ],
+     "answer": 0,
+     "explanation": "32."
+    },
+    {
+     "id": "s7-ch09-s5-03",
+     "q": "Teeth for tearing:",
+     "options": [
+      "Canines",
+      "Incisors",
+      "Molars",
+      "Premolars"
+     ],
+     "answer": 0,
+     "explanation": "Canines."
+    },
+    {
+     "id": "s7-ch09-s5-04",
+     "q": "Exhaled air has more:",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen only",
+      "Hydrogen"
+     ],
+     "answer": 0,
+     "explanation": "CO₂."
+    },
+    {
+     "id": "s7-ch09-s5-05",
+     "q": "Fish breathe dissolved oxygen through:",
+     "options": [
+      "Gills",
+      "Lungs",
+      "Skin only",
+      "Fins"
+     ],
+     "answer": 0,
+     "explanation": "Gills."
+    },
+    {
+     "id": "s7-ch09-s5-06",
+     "q": "Undigested food is removed through the:",
+     "options": [
+      "Anus",
+      "Mouth",
+      "Liver",
+      "Lungs"
+     ],
+     "answer": 0,
+     "explanation": "Egestion."
+    }
+   ]
   }
  ],
  "papers": [

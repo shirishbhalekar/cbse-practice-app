@@ -1,0 +1,68 @@
+{
+ "id": "m7-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (A Peek Beyond the Point) and Chapter 4 (Expressions Using Letter-Numbers).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write 3/4 and 7/20 as decimals.",
+     "answer": "0.75, 0.35.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Simplify 6p − 2p + 5.",
+     "answer": "4p + 5.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Arrange in ascending order: 2.05, 2.5, 2.005, 2.055.",
+     "answer": "2.005, 2.05, 2.055, 2.5.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Find the value of 3x² − 2x + 1 when x = 2.",
+     "answer": "12 − 4 + 1 = 9.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A notebook costs ₹ x and a pen costs ₹ 12.50. Write an expression for the cost of 4 notebooks and 3 pens. Find the cost when x = 35.75.",
+     "answer": "4x + 3 × 12.50 = 4x + 37.50. When x = 35.75: 143 + 37.50 = ₹ 180.50.",
+     "scheme": [
+      "2 marks expression",
+      "3 marks evaluation"
+     ]
+    }
+   ]
+  }
+ ]
+}

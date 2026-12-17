@@ -1,0 +1,67 @@
+{
+ "id": "ss7-paper10",
+ "title": "Practice Paper 10: Chapters 19 and 20",
+ "chapters": [
+  19,
+  20
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 19 (Infrastructure: Engine of India's Development) and Chapter 20 (Banks and the Magic of Finance).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give two examples of social infrastructure.",
+     "answer": "Schools, hospitals, water supply (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "What does RBI do?",
+     "answer": "India's central bank; issues currency, regulates banks.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How do good roads help villages?",
+     "answer": "Farmers reach markets, children reach school, health access, jobs.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why should people prefer banks to moneylenders for loans?",
+     "answer": "Lower interest, regulated, fair terms, no exploitation.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how infrastructure (roads, power, internet) and banking together can help a small business grow.",
+     "answer": "Roads move goods; power runs machines; internet for orders and UPI payments; banks give loans and keep savings; insurance reduces risk.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -204,6 +204,237 @@
      "explanation": "Their angles can make 360°."
     }
    ]
+  },
+  {
+   "id": "m7-ch14-s3",
+   "mcqs": [
+    {
+     "id": "m7-ch14-s3-01",
+     "q": "A tiling with no gaps or overlaps is a:",
+     "options": [
+      "Tessellation",
+      "Pattern break",
+      "Net",
+      "Graph"
+     ],
+     "answer": 0,
+     "explanation": "Tiling."
+    },
+    {
+     "id": "m7-ch14-s3-02",
+     "q": "Regular polygons that tile alone:",
+     "options": [
+      "Triangle, square, hexagon",
+      "Pentagon",
+      "Octagon",
+      "Heptagon"
+     ],
+     "answer": 0,
+     "explanation": "Angle divides 360."
+    },
+    {
+     "id": "m7-ch14-s3-03",
+     "q": "Interior angle of a regular hexagon:",
+     "options": [
+      "120°",
+      "108°",
+      "90°",
+      "135°"
+     ],
+     "answer": 0,
+     "explanation": "720 ÷ 6."
+    },
+    {
+     "id": "m7-ch14-s3-04",
+     "q": "To bisect an angle we use:",
+     "options": [
+      "Compass and ruler",
+      "Only protractor",
+      "Only pencil",
+      "Thermometer"
+     ],
+     "answer": 0,
+     "explanation": "Construction."
+    },
+    {
+     "id": "m7-ch14-s3-05",
+     "q": "A perpendicular bisector divides a segment into:",
+     "options": [
+      "Two equal parts at 90°",
+      "Three parts",
+      "Unequal parts",
+      "Circles"
+     ],
+     "answer": 0,
+     "explanation": "Bisector."
+    },
+    {
+     "id": "m7-ch14-s3-06",
+     "q": "Number of squares meeting at a point in square tiling:",
+     "options": [
+      "4",
+      "3",
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "4 × 90."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch14-s4",
+   "mcqs": [
+    {
+     "id": "m7-ch14-s4-01",
+     "q": "Number of equilateral triangles at a point in tiling:",
+     "options": [
+      "6",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "6 × 60."
+    },
+    {
+     "id": "m7-ch14-s4-02",
+     "q": "Why can't regular pentagons tile alone?",
+     "options": [
+      "108° doesn't divide 360°",
+      "They are too small",
+      "They have 6 sides",
+      "They are curved"
+     ],
+     "answer": 0,
+     "explanation": "Gap."
+    },
+    {
+     "id": "m7-ch14-s4-03",
+     "q": "Construct 60° using:",
+     "options": [
+      "Compass arc from vertex",
+      "Protractor only",
+      "Set square only",
+      "Ruler only"
+     ],
+     "answer": 0,
+     "explanation": "Equilateral arc."
+    },
+    {
+     "id": "m7-ch14-s4-04",
+     "q": "90° is constructed by:",
+     "options": [
+      "Bisecting a straight angle",
+      "Doubling 30°",
+      "Drawing a circle",
+      "Measuring 45°"
+     ],
+     "answer": 0,
+     "explanation": "Bisect 180."
+    },
+    {
+     "id": "m7-ch14-s4-05",
+     "q": "Bisecting 60° gives:",
+     "options": [
+      "30°",
+      "120°",
+      "45°",
+      "15°"
+     ],
+     "answer": 0,
+     "explanation": "Half."
+    },
+    {
+     "id": "m7-ch14-s4-06",
+     "q": "Interior angle of regular octagon:",
+     "options": [
+      "135°",
+      "120°",
+      "144°",
+      "108°"
+     ],
+     "answer": 0,
+     "explanation": "1080 ÷ 8."
+    }
+   ]
+  },
+  {
+   "id": "m7-ch14-s5",
+   "mcqs": [
+    {
+     "id": "m7-ch14-s5-01",
+     "q": "Angle 45° is obtained by bisecting:",
+     "options": [
+      "90°",
+      "60°",
+      "120°",
+      "30°"
+     ],
+     "answer": 0,
+     "explanation": "Half of 90."
+    },
+    {
+     "id": "m7-ch14-s5-02",
+     "q": "Square and octagon tiling uses at each point:",
+     "options": [
+      "1 square + 2 octagons",
+      "2 squares",
+      "3 octagons",
+      "4 octagons"
+     ],
+     "answer": 0,
+     "explanation": "90 + 135 + 135."
+    },
+    {
+     "id": "m7-ch14-s5-03",
+     "q": "Rangoli and floor tiles often show:",
+     "options": [
+      "Tessellations",
+      "Graphs",
+      "Fractions only",
+      "Integers"
+     ],
+     "answer": 0,
+     "explanation": "Art."
+    },
+    {
+     "id": "m7-ch14-s5-04",
+     "q": "Sum of angles meeting at a point in a tiling:",
+     "options": [
+      "360°",
+      "180°",
+      "540°",
+      "270°"
+     ],
+     "answer": 0,
+     "explanation": "Full turn."
+    },
+    {
+     "id": "m7-ch14-s5-05",
+     "q": "A compass is used to draw:",
+     "options": [
+      "Circles and arcs",
+      "Straight lines only",
+      "Angles only",
+      "Graphs"
+     ],
+     "answer": 0,
+     "explanation": "Arcs."
+    },
+    {
+     "id": "m7-ch14-s5-06",
+     "q": "120° can be constructed as:",
+     "options": [
+      "Two 60° arcs",
+      "Bisecting 90°",
+      "Doubling 45°",
+      "Adding 30° and 45°"
+     ],
+     "answer": 0,
+     "explanation": "60 + 60."
+    }
+   ]
   }
  ],
  "papers": [

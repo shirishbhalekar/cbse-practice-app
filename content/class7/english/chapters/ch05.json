@@ -156,6 +156,237 @@
      "explanation": "Complex sentences have a subordinate clause."
     }
    ]
+  },
+  {
+   "id": "e7-ch05-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch05-s3-01",
+     "q": "A clause has a:",
+     "options": [
+      "Subject and verb",
+      "Only noun",
+      "Only adjective",
+      "No verb"
+     ],
+     "answer": 0,
+     "explanation": "Clause."
+    },
+    {
+     "id": "e7-ch05-s3-02",
+     "q": "Main clause can:",
+     "options": [
+      "Stand alone",
+      "Not stand alone",
+      "Only be a question",
+      "Only be a noun"
+     ],
+     "answer": 0,
+     "explanation": "Independent."
+    },
+    {
+     "id": "e7-ch05-s3-03",
+     "q": "'I stayed home because it rained.' Subordinate clause:",
+     "options": [
+      "because it rained",
+      "I stayed home",
+      "home",
+      "it"
+     ],
+     "answer": 0,
+     "explanation": "Dependent."
+    },
+    {
+     "id": "e7-ch05-s3-04",
+     "q": "Conjunction joining equal clauses:",
+     "options": [
+      "and",
+      "because",
+      "although",
+      "if"
+     ],
+     "answer": 0,
+     "explanation": "Coordinating."
+    },
+    {
+     "id": "e7-ch05-s3-05",
+     "q": "'Although he was tired, he worked.' 'Although' shows:",
+     "options": [
+      "Contrast",
+      "Reason",
+      "Time",
+      "Condition"
+     ],
+     "answer": 0,
+     "explanation": "Concession."
+    },
+    {
+     "id": "e7-ch05-s3-06",
+     "q": "'If you study, you will pass.' The if-clause shows:",
+     "options": [
+      "Condition",
+      "Reason",
+      "Contrast",
+      "Place"
+     ],
+     "answer": 0,
+     "explanation": "Conditional."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch05-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch05-s4-01",
+     "q": "'The boy who won is my cousin.' Relative clause:",
+     "options": [
+      "who won",
+      "The boy",
+      "is my cousin",
+      "my cousin"
+     ],
+     "answer": 0,
+     "explanation": "Adjective clause."
+    },
+    {
+     "id": "e7-ch05-s4-02",
+     "q": "'I know that he is honest.' That-clause is a:",
+     "options": [
+      "Noun clause",
+      "Adverb clause",
+      "Adjective clause",
+      "Phrase"
+     ],
+     "answer": 0,
+     "explanation": "Object."
+    },
+    {
+     "id": "e7-ch05-s4-03",
+     "q": "Join: 'He is poor. He is honest.'",
+     "options": [
+      "Though he is poor, he is honest.",
+      "He is poor so honest.",
+      "Because poor, honest.",
+      "If poor, honest."
+     ],
+     "answer": 0,
+     "explanation": "Contrast."
+    },
+    {
+     "id": "e7-ch05-s4-04",
+     "q": "Correlative pair:",
+     "options": [
+      "either…or",
+      "and…but",
+      "if…so",
+      "because…and"
+     ],
+     "answer": 0,
+     "explanation": "Pair."
+    },
+    {
+     "id": "e7-ch05-s4-05",
+     "q": "'Neither Ram ___ Shyam came.'",
+     "options": [
+      "nor",
+      "or",
+      "and",
+      "but"
+     ],
+     "answer": 0,
+     "explanation": "Neither–nor."
+    },
+    {
+     "id": "e7-ch05-s4-06",
+     "q": "'She ran fast ___ she could catch the bus.'",
+     "options": [
+      "so that",
+      "although",
+      "unless",
+      "but"
+     ],
+     "answer": 0,
+     "explanation": "Purpose."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch05-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch05-s5-01",
+     "q": "'Unless you hurry, you'll be late.' Unless means:",
+     "options": [
+      "If not",
+      "Because",
+      "Although",
+      "And"
+     ],
+     "answer": 0,
+     "explanation": "Condition."
+    },
+    {
+     "id": "e7-ch05-s5-02",
+     "q": "'Wait here until I return.' Clause type:",
+     "options": [
+      "Adverb clause of time",
+      "Noun clause",
+      "Adjective clause",
+      "Main clause"
+     ],
+     "answer": 0,
+     "explanation": "Time."
+    },
+    {
+     "id": "e7-ch05-s5-03",
+     "q": "Join: 'This is the house. Gandhiji stayed here.'",
+     "options": [
+      "This is the house where Gandhiji stayed.",
+      "This is the house who Gandhiji stayed.",
+      "This is house and stayed.",
+      "Gandhiji stayed so house."
+     ],
+     "answer": 0,
+     "explanation": "Relative adverb."
+    },
+    {
+     "id": "e7-ch05-s5-04",
+     "q": "'Not only did he sing, ___ he also danced.'",
+     "options": [
+      "but",
+      "or",
+      "nor",
+      "so"
+     ],
+     "answer": 0,
+     "explanation": "Not only…but also."
+    },
+    {
+     "id": "e7-ch05-s5-05",
+     "q": "A compound sentence has:",
+     "options": [
+      "Two main clauses",
+      "One main + one subordinate",
+      "No clause",
+      "Only phrases"
+     ],
+     "answer": 0,
+     "explanation": "Compound."
+    },
+    {
+     "id": "e7-ch05-s5-06",
+     "q": "A complex sentence has:",
+     "options": [
+      "One main and at least one subordinate clause",
+      "Two main only",
+      "No verb",
+      "Only questions"
+     ],
+     "answer": 0,
+     "explanation": "Complex."
+    }
+   ]
   }
  ],
  "papers": [

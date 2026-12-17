@@ -156,6 +156,237 @@
      "explanation": "Kanchenjunga is on the Sikkim–Nepal border."
     }
    ]
+  },
+  {
+   "id": "ss7-ch01-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch01-s3-01",
+     "q": "The Himalayas lie in India's:",
+     "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+     ],
+     "answer": 0,
+     "explanation": "North."
+    },
+    {
+     "id": "ss7-ch01-s3-02",
+     "q": "The Thar Desert is in:",
+     "options": [
+      "Rajasthan",
+      "Kerala",
+      "Assam",
+      "Bihar"
+     ],
+     "answer": 0,
+     "explanation": "Western India."
+    },
+    {
+     "id": "ss7-ch01-s3-03",
+     "q": "The Western Ghats run along the:",
+     "options": [
+      "West coast",
+      "East coast",
+      "North border",
+      "Central plains"
+     ],
+     "answer": 0,
+     "explanation": "Sahyadri."
+    },
+    {
+     "id": "ss7-ch01-s3-04",
+     "q": "The Ganga plains are formed by:",
+     "options": [
+      "River sediments",
+      "Volcanoes",
+      "Glaciers only",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Alluvium."
+    },
+    {
+     "id": "ss7-ch01-s3-05",
+     "q": "India's island groups:",
+     "options": [
+      "Andaman & Nicobar, Lakshadweep",
+      "Sri Lanka, Maldives",
+      "Bali, Java",
+      "Hawaii"
+     ],
+     "answer": 0,
+     "explanation": "Islands."
+    },
+    {
+     "id": "ss7-ch01-s3-06",
+     "q": "The Deccan Plateau lies in:",
+     "options": [
+      "Peninsular India",
+      "Himalayas",
+      "Thar",
+      "Ganga plain"
+     ],
+     "answer": 0,
+     "explanation": "South."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch01-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch01-s4-01",
+     "q": "Highest peak of South India:",
+     "options": [
+      "Anamudi",
+      "Kangchenjunga",
+      "Everest",
+      "Nanda Devi"
+     ],
+     "answer": 0,
+     "explanation": "Kerala, Western Ghats."
+    },
+    {
+     "id": "ss7-ch01-s4-02",
+     "q": "Coastal plain on the east:",
+     "options": [
+      "Coromandel",
+      "Konkan",
+      "Malabar",
+      "Kutch"
+     ],
+     "answer": 0,
+     "explanation": "East coast."
+    },
+    {
+     "id": "ss7-ch01-s4-03",
+     "q": "Rann of Kutch is a:",
+     "options": [
+      "Salt marsh",
+      "Mountain",
+      "Plateau",
+      "Forest"
+     ],
+     "answer": 0,
+     "explanation": "Marsh."
+    },
+    {
+     "id": "ss7-ch01-s4-04",
+     "q": "Himalayas protect India from:",
+     "options": [
+      "Cold winds from Central Asia",
+      "Monsoon",
+      "Sea",
+      "Sun"
+     ],
+     "answer": 0,
+     "explanation": "Barrier."
+    },
+    {
+     "id": "ss7-ch01-s4-05",
+     "q": "Lakshadweep islands are made of:",
+     "options": [
+      "Coral",
+      "Volcanic rock",
+      "Sand dunes",
+      "Ice"
+     ],
+     "answer": 0,
+     "explanation": "Coral."
+    },
+    {
+     "id": "ss7-ch01-s4-06",
+     "q": "Geographical diversity affects:",
+     "options": [
+      "Food, clothing, livelihood",
+      "Nothing",
+      "Only weather",
+      "Only language"
+     ],
+     "answer": 0,
+     "explanation": "Life."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch01-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch01-s5-01",
+     "q": "Rivers of the Himalayas are:",
+     "options": [
+      "Perennial",
+      "Seasonal only",
+      "Dry",
+      "Salty"
+     ],
+     "answer": 0,
+     "explanation": "Snow-fed."
+    },
+    {
+     "id": "ss7-ch01-s5-02",
+     "q": "Narmada flows into the:",
+     "options": [
+      "Arabian Sea",
+      "Bay of Bengal",
+      "Indian Ocean directly",
+      "Lake"
+     ],
+     "answer": 0,
+     "explanation": "Westward."
+    },
+    {
+     "id": "ss7-ch01-s5-03",
+     "q": "Eastern Ghats are:",
+     "options": [
+      "Broken and lower",
+      "Higher than Himalayas",
+      "Continuous",
+      "Ice-covered"
+     ],
+     "answer": 0,
+     "explanation": "Discontinuous."
+    },
+    {
+     "id": "ss7-ch01-s5-04",
+     "q": "Sundarbans are in the delta of:",
+     "options": [
+      "Ganga–Brahmaputra",
+      "Godavari",
+      "Narmada",
+      "Indus"
+     ],
+     "answer": 0,
+     "explanation": "Delta."
+    },
+    {
+     "id": "ss7-ch01-s5-05",
+     "q": "Barren Island has India's only active:",
+     "options": [
+      "Volcano",
+      "Glacier",
+      "Desert",
+      "Coral reef"
+     ],
+     "answer": 0,
+     "explanation": "Volcano."
+    },
+    {
+     "id": "ss7-ch01-s5-06",
+     "q": "Thar desert animals adapted to:",
+     "options": [
+      "Heat and little water",
+      "Snow",
+      "Floods",
+      "Rainforest"
+     ],
+     "answer": 0,
+     "explanation": "Desert."
+    }
+   ]
   }
  ],
  "papers": [

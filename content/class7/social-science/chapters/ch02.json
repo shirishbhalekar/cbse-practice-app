@@ -156,6 +156,237 @@
      "explanation": "Cooling vapour condenses into droplets."
     }
    ]
+  },
+  {
+   "id": "ss7-ch02-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch02-s3-01",
+     "q": "Weather is the condition of atmosphere:",
+     "options": [
+      "At a place and time",
+      "Over 30 years",
+      "Never changing",
+      "Only in summer"
+     ],
+     "answer": 0,
+     "explanation": "Short-term."
+    },
+    {
+     "id": "ss7-ch02-s3-02",
+     "q": "Instrument for temperature:",
+     "options": [
+      "Thermometer",
+      "Barometer",
+      "Rain gauge",
+      "Anemometer"
+     ],
+     "answer": 0,
+     "explanation": "Temperature."
+    },
+    {
+     "id": "ss7-ch02-s3-03",
+     "q": "Air pressure is measured by:",
+     "options": [
+      "Barometer",
+      "Thermometer",
+      "Hygrometer",
+      "Wind vane"
+     ],
+     "answer": 0,
+     "explanation": "Pressure."
+    },
+    {
+     "id": "ss7-ch02-s3-04",
+     "q": "Wind speed is measured by:",
+     "options": [
+      "Anemometer",
+      "Barometer",
+      "Rain gauge",
+      "Thermometer"
+     ],
+     "answer": 0,
+     "explanation": "Speed."
+    },
+    {
+     "id": "ss7-ch02-s3-05",
+     "q": "Rainfall is measured by:",
+     "options": [
+      "Rain gauge",
+      "Wind vane",
+      "Barometer",
+      "Hygrometer"
+     ],
+     "answer": 0,
+     "explanation": "Rain."
+    },
+    {
+     "id": "ss7-ch02-s3-06",
+     "q": "Humidity means:",
+     "options": [
+      "Moisture in air",
+      "Wind speed",
+      "Temperature",
+      "Pressure"
+     ],
+     "answer": 0,
+     "explanation": "Moisture."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch02-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch02-s4-01",
+     "q": "Wind direction is shown by a:",
+     "options": [
+      "Wind vane",
+      "Rain gauge",
+      "Thermometer",
+      "Barometer"
+     ],
+     "answer": 0,
+     "explanation": "Vane."
+    },
+    {
+     "id": "ss7-ch02-s4-02",
+     "q": "Wind blows from:",
+     "options": [
+      "High to low pressure",
+      "Low to high pressure",
+      "Equal pressure",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Pressure gradient."
+    },
+    {
+     "id": "ss7-ch02-s4-03",
+     "q": "Hot air has ___ pressure.",
+     "options": [
+      "Low",
+      "High",
+      "Same",
+      "No"
+     ],
+     "answer": 0,
+     "explanation": "Rises."
+    },
+    {
+     "id": "ss7-ch02-s4-04",
+     "q": "Humidity is measured by:",
+     "options": [
+      "Hygrometer",
+      "Anemometer",
+      "Rain gauge",
+      "Odometer"
+     ],
+     "answer": 0,
+     "explanation": "Moisture."
+    },
+    {
+     "id": "ss7-ch02-s4-05",
+     "q": "Weather forecasts help:",
+     "options": [
+      "Farmers, fishermen, travellers",
+      "Nobody",
+      "Only pilots",
+      "Only students"
+     ],
+     "answer": 0,
+     "explanation": "Planning."
+    },
+    {
+     "id": "ss7-ch02-s4-06",
+     "q": "India Meteorological Department (IMD) gives:",
+     "options": [
+      "Weather forecasts",
+      "Train tickets",
+      "Passports",
+      "Loans"
+     ],
+     "answer": 0,
+     "explanation": "IMD."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch02-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch02-s5-01",
+     "q": "Temperature falls with:",
+     "options": [
+      "Height",
+      "Depth in sea",
+      "Time of day always",
+      "Latitude 0"
+     ],
+     "answer": 0,
+     "explanation": "Altitude."
+    },
+    {
+     "id": "ss7-ch02-s5-02",
+     "q": "A weather station has a:",
+     "options": [
+      "Stevenson screen",
+      "Telescope",
+      "Microscope",
+      "Periscope"
+     ],
+     "answer": 0,
+     "explanation": "Box for instruments."
+    },
+    {
+     "id": "ss7-ch02-s5-03",
+     "q": "Cyclones are associated with:",
+     "options": [
+      "Low pressure",
+      "High pressure",
+      "No pressure",
+      "Ice"
+     ],
+     "answer": 0,
+     "explanation": "Low."
+    },
+    {
+     "id": "ss7-ch02-s5-04",
+     "q": "Rainfall unit:",
+     "options": [
+      "Millimetres",
+      "Kilograms",
+      "Degrees",
+      "Seconds"
+     ],
+     "answer": 0,
+     "explanation": "mm."
+    },
+    {
+     "id": "ss7-ch02-s5-05",
+     "q": "Satellites help in:",
+     "options": [
+      "Weather forecasting",
+      "Making rain",
+      "Stopping wind",
+      "Heating"
+     ],
+     "answer": 0,
+     "explanation": "INSAT."
+    },
+    {
+     "id": "ss7-ch02-s5-06",
+     "q": "Maximum temperature is usually in:",
+     "options": [
+      "Afternoon",
+      "Midnight",
+      "Early morning",
+      "Evening"
+     ],
+     "answer": 0,
+     "explanation": "After noon."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Fewer diseases like cholera."
     }
    ]
+  },
+  {
+   "id": "ss7-ch19-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch19-s3-01",
+     "q": "Infrastructure means:",
+     "options": [
+      "Basic facilities like roads, power, water",
+      "Only buildings",
+      "Only factories",
+      "Only shops"
+     ],
+     "answer": 0,
+     "explanation": "Facilities."
+    },
+    {
+     "id": "ss7-ch19-s3-02",
+     "q": "Golden Quadrilateral connects:",
+     "options": [
+      "Delhi, Mumbai, Chennai, Kolkata",
+      "Small villages",
+      "Only Delhi-Agra",
+      "Islands"
+     ],
+     "answer": 0,
+     "explanation": "Highways."
+    },
+    {
+     "id": "ss7-ch19-s3-03",
+     "q": "Indian Railways is one of the:",
+     "options": [
+      "Largest rail networks",
+      "Smallest",
+      "Newest only",
+      "Private only"
+     ],
+     "answer": 0,
+     "explanation": "Large."
+    },
+    {
+     "id": "ss7-ch19-s3-04",
+     "q": "Ports help in:",
+     "options": [
+      "Sea trade",
+      "Rail only",
+      "Farming",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Trade."
+    },
+    {
+     "id": "ss7-ch19-s3-05",
+     "q": "Electricity is part of:",
+     "options": [
+      "Energy infrastructure",
+      "Social only",
+      "Nothing",
+      "Agriculture only"
+     ],
+     "answer": 0,
+     "explanation": "Energy."
+    },
+    {
+     "id": "ss7-ch19-s3-06",
+     "q": "Schools and hospitals are:",
+     "options": [
+      "Social infrastructure",
+      "Economic only",
+      "Military",
+      "Not infrastructure"
+     ],
+     "answer": 0,
+     "explanation": "Social."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch19-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch19-s4-01",
+     "q": "Digital India improves:",
+     "options": [
+      "Internet and digital services",
+      "Only roads",
+      "Only ports",
+      "Only power"
+     ],
+     "answer": 0,
+     "explanation": "Digital."
+    },
+    {
+     "id": "ss7-ch19-s4-02",
+     "q": "Good infrastructure leads to:",
+     "options": [
+      "Development",
+      "Poverty",
+      "Isolation",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Growth."
+    },
+    {
+     "id": "ss7-ch19-s4-03",
+     "q": "Metro rail eases:",
+     "options": [
+      "Urban transport",
+      "Farming",
+      "Mining",
+      "Fishing"
+     ],
+     "answer": 0,
+     "explanation": "Cities."
+    },
+    {
+     "id": "ss7-ch19-s4-04",
+     "q": "Dams provide:",
+     "options": [
+      "Irrigation and electricity",
+      "Only fish",
+      "Only roads",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Multipurpose."
+    },
+    {
+     "id": "ss7-ch19-s4-05",
+     "q": "Rural roads scheme:",
+     "options": [
+      "PMGSY",
+      "RTI",
+      "MSP",
+      "UPI"
+     ],
+     "answer": 0,
+     "explanation": "Pradhan Mantri Gram Sadak Yojana."
+    },
+    {
+     "id": "ss7-ch19-s4-06",
+     "q": "Renewable energy example:",
+     "options": [
+      "Solar parks",
+      "Coal plants",
+      "Diesel generators",
+      "Gas plants"
+     ],
+     "answer": 0,
+     "explanation": "Solar."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch19-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch19-s5-01",
+     "q": "Airports connect:",
+     "options": [
+      "Cities and countries quickly",
+      "Only villages",
+      "Nothing",
+      "Only ports"
+     ],
+     "answer": 0,
+     "explanation": "Air."
+    },
+    {
+     "id": "ss7-ch19-s5-02",
+     "q": "Clean drinking water supply is:",
+     "options": [
+      "Basic infrastructure",
+      "Luxury",
+      "Unimportant",
+      "Private only"
+     ],
+     "answer": 0,
+     "explanation": "Basic."
+    },
+    {
+     "id": "ss7-ch19-s5-03",
+     "q": "Infrastructure helps farmers by:",
+     "options": [
+      "Better roads to markets, storage",
+      "Nothing",
+      "Higher taxes",
+      "Less water"
+     ],
+     "answer": 0,
+     "explanation": "Access."
+    },
+    {
+     "id": "ss7-ch19-s5-04",
+     "q": "Konkan Railway runs along the:",
+     "options": [
+      "West coast",
+      "East coast",
+      "Himalayas",
+      "Thar"
+     ],
+     "answer": 0,
+     "explanation": "Western Ghats."
+    },
+    {
+     "id": "ss7-ch19-s5-05",
+     "q": "Bridges like Bogibeel connect across:",
+     "options": [
+      "Brahmaputra",
+      "Indian Ocean",
+      "Thar",
+      "Deccan"
+     ],
+     "answer": 0,
+     "explanation": "Assam."
+    },
+    {
+     "id": "ss7-ch19-s5-06",
+     "q": "Maintaining public infrastructure is a duty of:",
+     "options": [
+      "Government and citizens",
+      "Only government",
+      "Only citizens",
+      "No one"
+     ],
+     "answer": 0,
+     "explanation": "Shared."
+    }
+   ]
   }
  ],
  "papers": [

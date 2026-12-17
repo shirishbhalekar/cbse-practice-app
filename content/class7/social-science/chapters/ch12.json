@@ -156,6 +156,237 @@
      "explanation": "They certify quality."
     }
    ]
+  },
+  {
+   "id": "ss7-ch12-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch12-s3-01",
+     "q": "A market is a place where:",
+     "options": [
+      "Buyers and sellers meet",
+      "Only goods are stored",
+      "Only buyers go",
+      "Nothing happens"
+     ],
+     "answer": 0,
+     "explanation": "Exchange."
+    },
+    {
+     "id": "ss7-ch12-s3-02",
+     "q": "Weekly market is also called:",
+     "options": [
+      "Haat",
+      "Mall",
+      "Showroom",
+      "Factory"
+     ],
+     "answer": 0,
+     "explanation": "Haat."
+    },
+    {
+     "id": "ss7-ch12-s3-03",
+     "q": "Wholesale traders sell:",
+     "options": [
+      "In large quantities",
+      "Single items",
+      "Only online",
+      "Only services"
+     ],
+     "answer": 0,
+     "explanation": "Bulk."
+    },
+    {
+     "id": "ss7-ch12-s3-04",
+     "q": "Retailers sell to:",
+     "options": [
+      "Final consumers",
+      "Factories only",
+      "Wholesalers",
+      "Government"
+     ],
+     "answer": 0,
+     "explanation": "Retail."
+    },
+    {
+     "id": "ss7-ch12-s3-05",
+     "q": "Online markets work through:",
+     "options": [
+      "Internet",
+      "Barter only",
+      "Rivers",
+      "Post only"
+     ],
+     "answer": 0,
+     "explanation": "E-commerce."
+    },
+    {
+     "id": "ss7-ch12-s3-06",
+     "q": "Price is affected by:",
+     "options": [
+      "Demand and supply",
+      "Colour of shop",
+      "Shop name",
+      "Weather only"
+     ],
+     "answer": 0,
+     "explanation": "Market forces."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch12-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch12-s4-01",
+     "q": "If demand rises and supply stays same, price:",
+     "options": [
+      "Rises",
+      "Falls",
+      "Stays same",
+      "Becomes zero"
+     ],
+     "answer": 0,
+     "explanation": "Scarcity."
+    },
+    {
+     "id": "ss7-ch12-s4-02",
+     "q": "Consumers have the right to:",
+     "options": [
+      "Information and safety",
+      "Cheat",
+      "Nothing",
+      "Free goods"
+     ],
+     "answer": 0,
+     "explanation": "Consumer rights."
+    },
+    {
+     "id": "ss7-ch12-s4-03",
+     "q": "A shopping mall is a:",
+     "options": [
+      "Large market complex",
+      "Weekly market",
+      "Barter place",
+      "Factory"
+     ],
+     "answer": 0,
+     "explanation": "Mall."
+    },
+    {
+     "id": "ss7-ch12-s4-04",
+     "q": "Chain of markets connects:",
+     "options": [
+      "Producer to consumer",
+      "Only farmers",
+      "Only buyers",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Chain."
+    },
+    {
+     "id": "ss7-ch12-s4-05",
+     "q": "ISI/Agmark marks show:",
+     "options": [
+      "Quality standards",
+      "Price",
+      "Shop name",
+      "Discount"
+     ],
+     "answer": 0,
+     "explanation": "Certification."
+    },
+    {
+     "id": "ss7-ch12-s4-06",
+     "q": "Mandis are markets for:",
+     "options": [
+      "Agricultural produce",
+      "Cars",
+      "Phones",
+      "Clothes only"
+     ],
+     "answer": 0,
+     "explanation": "Grain markets."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch12-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch12-s5-01",
+     "q": "Small traders in haats have:",
+     "options": [
+      "Low costs",
+      "Huge rent",
+      "Air conditioning",
+      "Big staff"
+     ],
+     "answer": 0,
+     "explanation": "No permanent shop."
+    },
+    {
+     "id": "ss7-ch12-s5-02",
+     "q": "Competition in markets usually:",
+     "options": [
+      "Keeps prices fair",
+      "Raises prices always",
+      "Stops trade",
+      "Removes choice"
+     ],
+     "answer": 0,
+     "explanation": "Competition."
+    },
+    {
+     "id": "ss7-ch12-s5-03",
+     "q": "Bill/receipt helps the consumer to:",
+     "options": [
+      "Claim rights if cheated",
+      "Pay more",
+      "Nothing",
+      "Avoid tax"
+     ],
+     "answer": 0,
+     "explanation": "Proof."
+    },
+    {
+     "id": "ss7-ch12-s5-04",
+     "q": "Fair price shops supply:",
+     "options": [
+      "Subsidised rations",
+      "Luxury goods",
+      "Cars",
+      "Gold"
+     ],
+     "answer": 0,
+     "explanation": "PDS."
+    },
+    {
+     "id": "ss7-ch12-s5-05",
+     "q": "Middlemen between farmer and consumer:",
+     "options": [
+      "Raise the final price",
+      "Lower costs always",
+      "Grow crops",
+      "Are consumers"
+     ],
+     "answer": 0,
+     "explanation": "Margin."
+    },
+    {
+     "id": "ss7-ch12-s5-06",
+     "q": "Consumer helpline/forum helps:",
+     "options": [
+      "Solve complaints",
+      "Sell goods",
+      "Fix prices",
+      "Make goods"
+     ],
+     "answer": 0,
+     "explanation": "Redressal."
+    }
+   ]
   }
  ],
  "papers": [

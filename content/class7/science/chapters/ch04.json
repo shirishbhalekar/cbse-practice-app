@@ -204,6 +204,237 @@
      "explanation": "Gold is very unreactive."
     }
    ]
+  },
+  {
+   "id": "s7-ch04-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch04-s3-01",
+     "q": "Metals are generally:",
+     "options": [
+      "Malleable",
+      "Brittle",
+      "Dull",
+      "Poor conductors"
+     ],
+     "answer": 0,
+     "explanation": "Can be beaten."
+    },
+    {
+     "id": "s7-ch04-s3-02",
+     "q": "Drawing metal into wires:",
+     "options": [
+      "Ductility",
+      "Malleability",
+      "Sonority",
+      "Lustre"
+     ],
+     "answer": 0,
+     "explanation": "Ductile."
+    },
+    {
+     "id": "s7-ch04-s3-03",
+     "q": "Non-metal that is a liquid:",
+     "options": [
+      "Bromine",
+      "Mercury",
+      "Sulphur",
+      "Iodine"
+     ],
+     "answer": 0,
+     "explanation": "Bromine."
+    },
+    {
+     "id": "s7-ch04-s3-04",
+     "q": "Metal that is a liquid:",
+     "options": [
+      "Mercury",
+      "Bromine",
+      "Iron",
+      "Copper"
+     ],
+     "answer": 0,
+     "explanation": "Mercury."
+    },
+    {
+     "id": "s7-ch04-s3-05",
+     "q": "Metals produce ringing sound:",
+     "options": [
+      "Sonorous",
+      "Ductile",
+      "Brittle",
+      "Dull"
+     ],
+     "answer": 0,
+     "explanation": "Sonority."
+    },
+    {
+     "id": "s7-ch04-s3-06",
+     "q": "Sulphur is:",
+     "options": [
+      "Non-metal",
+      "Metal",
+      "Alloy",
+      "Liquid"
+     ],
+     "answer": 0,
+     "explanation": "Non-metal."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch04-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch04-s4-01",
+     "q": "Rusting of iron needs:",
+     "options": [
+      "Air and water",
+      "Only air",
+      "Only water",
+      "Heat only"
+     ],
+     "answer": 0,
+     "explanation": "Both."
+    },
+    {
+     "id": "s7-ch04-s4-02",
+     "q": "Metal oxides are generally:",
+     "options": [
+      "Basic",
+      "Acidic",
+      "Neutral",
+      "Sweet"
+     ],
+     "answer": 0,
+     "explanation": "Basic."
+    },
+    {
+     "id": "s7-ch04-s4-03",
+     "q": "Non-metal oxides are generally:",
+     "options": [
+      "Acidic",
+      "Basic",
+      "Neutral always",
+      "Metallic"
+     ],
+     "answer": 0,
+     "explanation": "Acidic."
+    },
+    {
+     "id": "s7-ch04-s4-04",
+     "q": "Sodium is stored in:",
+     "options": [
+      "Kerosene",
+      "Water",
+      "Air",
+      "Sand"
+     ],
+     "answer": 0,
+     "explanation": "Very reactive."
+    },
+    {
+     "id": "s7-ch04-s4-05",
+     "q": "Phosphorus is stored in:",
+     "options": [
+      "Water",
+      "Kerosene",
+      "Air",
+      "Oil"
+     ],
+     "answer": 0,
+     "explanation": "Catches fire in air."
+    },
+    {
+     "id": "s7-ch04-s4-06",
+     "q": "Aluminium foil shows:",
+     "options": [
+      "Malleability",
+      "Brittleness",
+      "Sonority only",
+      "Ductility only"
+     ],
+     "answer": 0,
+     "explanation": "Sheets."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch04-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch04-s5-01",
+     "q": "Non-metal that conducts electricity:",
+     "options": [
+      "Graphite",
+      "Sulphur",
+      "Oxygen",
+      "Iodine"
+     ],
+     "answer": 0,
+     "explanation": "Exception."
+    },
+    {
+     "id": "s7-ch04-s5-02",
+     "q": "Galvanisation coats iron with:",
+     "options": [
+      "Zinc",
+      "Copper",
+      "Gold",
+      "Silver"
+     ],
+     "answer": 0,
+     "explanation": "Prevents rust."
+    },
+    {
+     "id": "s7-ch04-s5-03",
+     "q": "Painting iron gates prevents:",
+     "options": [
+      "Rusting",
+      "Melting",
+      "Expansion",
+      "Shining"
+     ],
+     "answer": 0,
+     "explanation": "Barrier."
+    },
+    {
+     "id": "s7-ch04-s5-04",
+     "q": "Coal is mainly:",
+     "options": [
+      "Carbon (non-metal)",
+      "Iron",
+      "Copper",
+      "Sodium"
+     ],
+     "answer": 0,
+     "explanation": "Carbon."
+    },
+    {
+     "id": "s7-ch04-s5-05",
+     "q": "Gold jewellery uses gold's:",
+     "options": [
+      "Lustre and malleability",
+      "Brittleness",
+      "Dullness",
+      "Softness only"
+     ],
+     "answer": 0,
+     "explanation": "Properties."
+    },
+    {
+     "id": "s7-ch04-s5-06",
+     "q": "Burning magnesium ribbon gives:",
+     "options": [
+      "Magnesium oxide",
+      "Rust",
+      "Sulphur dioxide",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Basic oxide."
+    }
+   ]
   }
  ],
  "papers": [

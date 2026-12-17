@@ -156,6 +156,237 @@
      "explanation": "Elections are held every five years."
     }
    ]
+  },
+  {
+   "id": "ss7-ch18-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch18-s3-01",
+     "q": "State is made of territory, people, government and:",
+     "options": [
+      "Sovereignty",
+      "Shops",
+      "Rivers",
+      "Roads"
+     ],
+     "answer": 0,
+     "explanation": "Elements."
+    },
+    {
+     "id": "ss7-ch18-s3-02",
+     "q": "Government changes but the State:",
+     "options": [
+      "Continues",
+      "Ends",
+      "Moves",
+      "Disappears"
+     ],
+     "answer": 0,
+     "explanation": "Permanent."
+    },
+    {
+     "id": "ss7-ch18-s3-03",
+     "q": "Government's role includes:",
+     "options": [
+      "Making and implementing laws",
+      "Selling goods",
+      "Only taxes",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Role."
+    },
+    {
+     "id": "ss7-ch18-s3-04",
+     "q": "Citizens pay taxes to:",
+     "options": [
+      "Fund public services",
+      "Make officials rich",
+      "Nothing",
+      "Buy toys"
+     ],
+     "answer": 0,
+     "explanation": "Services."
+    },
+    {
+     "id": "ss7-ch18-s3-05",
+     "q": "RTI stands for:",
+     "options": [
+      "Right to Information",
+      "Road Tax India",
+      "Rule of Trade",
+      "Right to Income"
+     ],
+     "answer": 0,
+     "explanation": "2005."
+    },
+    {
+     "id": "ss7-ch18-s3-06",
+     "q": "Citizens' duty:",
+     "options": [
+      "Obey laws, vote, protect public property",
+      "Break laws",
+      "Avoid voting",
+      "Damage property"
+     ],
+     "answer": 0,
+     "explanation": "Duties."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch18-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch18-s4-01",
+     "q": "Public services include:",
+     "options": [
+      "Schools, hospitals, roads",
+      "Private cars",
+      "Personal phones",
+      "Toys"
+     ],
+     "answer": 0,
+     "explanation": "Public."
+    },
+    {
+     "id": "ss7-ch18-s4-02",
+     "q": "Accountability means government:",
+     "options": [
+      "Answers to people",
+      "Hides",
+      "Ignores",
+      "Rules alone"
+     ],
+     "answer": 0,
+     "explanation": "Answerable."
+    },
+    {
+     "id": "ss7-ch18-s4-03",
+     "q": "Voting age in India:",
+     "options": [
+      "18",
+      "21",
+      "16",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "18."
+    },
+    {
+     "id": "ss7-ch18-s4-04",
+     "q": "Rule of law means:",
+     "options": [
+      "Everyone is equal before law",
+      "Rulers are above law",
+      "No laws",
+      "Only poor follow law"
+     ],
+     "answer": 0,
+     "explanation": "Equality."
+    },
+    {
+     "id": "ss7-ch18-s4-05",
+     "q": "Welfare schemes aim to help:",
+     "options": [
+      "Needy sections",
+      "Only rich",
+      "Nobody",
+      "Foreigners"
+     ],
+     "answer": 0,
+     "explanation": "Welfare."
+    },
+    {
+     "id": "ss7-ch18-s4-06",
+     "q": "Grievance redressal means:",
+     "options": [
+      "Solving people's complaints",
+      "Ignoring complaints",
+      "Making laws",
+      "Collecting taxes"
+     ],
+     "answer": 0,
+     "explanation": "Redressal."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch18-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch18-s5-01",
+     "q": "The State has power to:",
+     "options": [
+      "Make laws and enforce them",
+      "Only advise",
+      "Sell goods",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Authority."
+    },
+    {
+     "id": "ss7-ch18-s5-02",
+     "q": "Citizens can participate through:",
+     "options": [
+      "Voting, RTI, gram sabha",
+      "Only complaining",
+      "Nothing",
+      "Violence"
+     ],
+     "answer": 0,
+     "explanation": "Participation."
+    },
+    {
+     "id": "ss7-ch18-s5-03",
+     "q": "Police and courts maintain:",
+     "options": [
+      "Law and order",
+      "Markets",
+      "Fields",
+      "Weather"
+     ],
+     "answer": 0,
+     "explanation": "Order."
+    },
+    {
+     "id": "ss7-ch18-s5-04",
+     "q": "Social media should be used:",
+     "options": [
+      "Responsibly",
+      "To spread rumours",
+      "To insult",
+      "Carelessly"
+     ],
+     "answer": 0,
+     "explanation": "Responsibility."
+    },
+    {
+     "id": "ss7-ch18-s5-05",
+     "q": "You and the government are linked through:",
+     "options": [
+      "Rights and duties",
+      "Nothing",
+      "Only taxes",
+      "Only elections"
+     ],
+     "answer": 0,
+     "explanation": "Link."
+    },
+    {
+     "id": "ss7-ch18-s5-06",
+     "q": "Aadhaar is an example of:",
+     "options": [
+      "Government identity service",
+      "Private game",
+      "Foreign scheme",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "ID."
+    }
+   ]
   }
  ],
  "papers": [

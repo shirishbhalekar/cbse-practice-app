@@ -1,0 +1,67 @@
+{
+ "id": "ss7-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Climates of India) and Chapter 4 (New Beginnings: Cities and States).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "When does the south-west monsoon reach Kerala? Name the wettest place in India.",
+     "answer": "Around 1 June; Mawsynram.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "What were mahajanapadas?",
+     "answer": "Sixteen large kingdoms/republics of ancient India formed from janapadas around 6th century BCE.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why do coastal places have moderate climate?",
+     "answer": "Sea heats and cools slowly; sea breeze and land breeze moderate temperature.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why did Magadha become powerful?",
+     "answer": "Fertile land, iron mines, rivers for transport, forests with elephants, able rulers.",
+     "scheme": [
+      "1 mark each point (any three)"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How did geography (rivers, climate, resources) help the rise of cities and states in the Ganga valley?",
+     "answer": "Fertile alluvial soil and monsoon rain gave surplus food; rivers for trade and transport; iron ore for tools and weapons; forests for elephants; surplus supported crafts, trade, armies and taxes.",
+     "scheme": [
+      "5 marks: 1 per valid point"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -156,6 +156,237 @@
      "explanation": "Slightly unwell."
     }
    ]
+  },
+  {
+   "id": "e7-ch07-s3",
+   "mcqs": [
+    {
+     "id": "e7-ch07-s3-01",
+     "q": "Prefix 'dis-' in 'disagree' means:",
+     "options": [
+      "Not",
+      "Again",
+      "Before",
+      "Under"
+     ],
+     "answer": 0,
+     "explanation": "Negative."
+    },
+    {
+     "id": "e7-ch07-s3-02",
+     "q": "Prefix 're-' means:",
+     "options": [
+      "Again",
+      "Not",
+      "Before",
+      "Against"
+     ],
+     "answer": 0,
+     "explanation": "Rewrite."
+    },
+    {
+     "id": "e7-ch07-s3-03",
+     "q": "Suffix '-less' means:",
+     "options": [
+      "Without",
+      "Full of",
+      "Able to",
+      "One who"
+     ],
+     "answer": 0,
+     "explanation": "Careless."
+    },
+    {
+     "id": "e7-ch07-s3-04",
+     "q": "Suffix '-ful' means:",
+     "options": [
+      "Full of",
+      "Without",
+      "Again",
+      "Not"
+     ],
+     "answer": 0,
+     "explanation": "Hopeful."
+    },
+    {
+     "id": "e7-ch07-s3-05",
+     "q": "'Break the ice' means:",
+     "options": [
+      "Start a conversation",
+      "Break something",
+      "Feel cold",
+      "Fight"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    },
+    {
+     "id": "e7-ch07-s3-06",
+     "q": "'A piece of cake' means:",
+     "options": [
+      "Very easy",
+      "A dessert",
+      "Difficult",
+      "Small part"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch07-s4",
+   "mcqs": [
+    {
+     "id": "e7-ch07-s4-01",
+     "q": "Prefix 'pre-' means:",
+     "options": [
+      "Before",
+      "After",
+      "Again",
+      "Not"
+     ],
+     "answer": 0,
+     "explanation": "Preview."
+    },
+    {
+     "id": "e7-ch07-s4-02",
+     "q": "Suffix '-er' in 'teacher' means:",
+     "options": [
+      "One who",
+      "Without",
+      "Full of",
+      "Not"
+     ],
+     "answer": 0,
+     "explanation": "Agent."
+    },
+    {
+     "id": "e7-ch07-s4-03",
+     "q": "'Once in a blue moon' means:",
+     "options": [
+      "Rarely",
+      "Every night",
+      "Monthly",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Rare."
+    },
+    {
+     "id": "e7-ch07-s4-04",
+     "q": "'Hit the books' means:",
+     "options": [
+      "Study hard",
+      "Throw books",
+      "Buy books",
+      "Sell books"
+     ],
+     "answer": 0,
+     "explanation": "Study."
+    },
+    {
+     "id": "e7-ch07-s4-05",
+     "q": "Adjective from 'nation':",
+     "options": [
+      "national",
+      "nationness",
+      "nationer",
+      "nationful"
+     ],
+     "answer": 0,
+     "explanation": "-al."
+    },
+    {
+     "id": "e7-ch07-s4-06",
+     "q": "Prefix 'mis-' in 'misunderstand':",
+     "options": [
+      "Wrongly",
+      "Again",
+      "Before",
+      "Over"
+     ],
+     "answer": 0,
+     "explanation": "Wrong."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch07-s5",
+   "mcqs": [
+    {
+     "id": "e7-ch07-s5-01",
+     "q": "'Spill the beans' means:",
+     "options": [
+      "Reveal a secret",
+      "Waste food",
+      "Cook beans",
+      "Fall down"
+     ],
+     "answer": 0,
+     "explanation": "Reveal."
+    },
+    {
+     "id": "e7-ch07-s5-02",
+     "q": "'Under the weather' means:",
+     "options": [
+      "Feeling ill",
+      "Outdoors",
+      "Rainy",
+      "Happy"
+     ],
+     "answer": 0,
+     "explanation": "Unwell."
+    },
+    {
+     "id": "e7-ch07-s5-03",
+     "q": "Noun from 'decide':",
+     "options": [
+      "decision",
+      "decisive",
+      "decided",
+      "deciding"
+     ],
+     "answer": 0,
+     "explanation": "-sion."
+    },
+    {
+     "id": "e7-ch07-s5-04",
+     "q": "Prefix 'over-' in 'overload':",
+     "options": [
+      "Too much",
+      "Under",
+      "Again",
+      "Not"
+     ],
+     "answer": 0,
+     "explanation": "Excess."
+    },
+    {
+     "id": "e7-ch07-s5-05",
+     "q": "Suffix to make 'kind' a noun:",
+     "options": [
+      "-ness",
+      "-ly",
+      "-ful",
+      "-less"
+     ],
+     "answer": 0,
+     "explanation": "Kindness."
+    },
+    {
+     "id": "e7-ch07-s5-06",
+     "q": "'Cost an arm and a leg' means:",
+     "options": [
+      "Very expensive",
+      "Injury",
+      "Cheap",
+      "Free"
+     ],
+     "answer": 0,
+     "explanation": "Pricey."
+    }
+   ]
   }
  ],
  "papers": [

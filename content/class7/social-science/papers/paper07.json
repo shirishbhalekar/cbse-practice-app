@@ -1,0 +1,67 @@
+{
+ "id": "ss7-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (The Story of Indian Farming) and Chapter 14 (India and Her Neighbours).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give one kharif and one rabi crop.",
+     "answer": "Rice; wheat.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name India's neighbours that share a land border.",
+     "answer": "Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar, Afghanistan.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "What was the Green Revolution? Mention one positive and one negative effect.",
+     "answer": "Use of HYV seeds, fertilisers, irrigation from 1960s. + more food; − soil and water damage.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How is India linked culturally with its neighbours?",
+     "answer": "Buddhism, shared rivers, languages, festivals, food, trade.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Why are millets being promoted again? How can water-saving methods help Indian farming?",
+     "answer": "Millets: nutritious, need less water, grow in dry areas, climate-resilient. Drip/sprinkler irrigation, rainwater harvesting, crop rotation save water and raise yields.",
+     "scheme": [
+      "2½ marks each"
+     ]
+    }
+   ]
+  }
+ ]
+}

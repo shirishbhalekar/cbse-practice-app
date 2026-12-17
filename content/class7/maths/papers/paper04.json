@@ -1,0 +1,69 @@
+{
+ "id": "m7-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (A Tale of Three Intersecting Lines) and Chapter 8 (Working with Fractions).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Two angles of a triangle are 48° and 67°. Find the third.",
+     "answer": "65°.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find 3/4 of 2/9.",
+     "answer": "1/6.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Can 6 cm, 7 cm, 14 cm form a triangle? Give reason.",
+     "answer": "No, 6 + 7 = 13 < 14.",
+     "scheme": [
+      "1 mark answer",
+      "2 marks reason"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A tank holds 45 litres. How many 3/4 litre bottles can be filled?",
+     "answer": "45 ÷ 3/4 = 60.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "In an isosceles triangle the vertex angle is 1/2 of each base angle. Find all angles. Then find 2/5 of the largest angle.",
+     "answer": "Let base = 2x, vertex = x: 5x = 180, x = 36. Angles: 36°, 72°, 72°. 2/5 × 72 = 28.8°.",
+     "scheme": [
+      "3 marks angles",
+      "2 marks fraction"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -156,6 +156,237 @@
      "explanation": "1000 × 10 × 2 ÷ 100 = 200."
     }
    ]
+  },
+  {
+   "id": "ss7-ch20-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch20-s3-01",
+     "q": "Banks accept:",
+     "options": [
+      "Deposits",
+      "Only gold",
+      "Only land",
+      "Votes"
+     ],
+     "answer": 0,
+     "explanation": "Deposits."
+    },
+    {
+     "id": "ss7-ch20-s3-02",
+     "q": "Banks give loans and charge:",
+     "options": [
+      "Interest",
+      "Rent",
+      "Wages",
+      "Profit share"
+     ],
+     "answer": 0,
+     "explanation": "Interest."
+    },
+    {
+     "id": "ss7-ch20-s3-03",
+     "q": "India's central bank:",
+     "options": [
+      "Reserve Bank of India",
+      "State Bank of India",
+      "World Bank",
+      "SEBI"
+     ],
+     "answer": 0,
+     "explanation": "RBI."
+    },
+    {
+     "id": "ss7-ch20-s3-04",
+     "q": "Savings account gives:",
+     "options": [
+      "Interest on savings",
+      "Free money",
+      "Loans automatically",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Interest."
+    },
+    {
+     "id": "ss7-ch20-s3-05",
+     "q": "Jan Dhan Yojana aims at:",
+     "options": [
+      "Bank accounts for all",
+      "Free food",
+      "Roads",
+      "Electricity"
+     ],
+     "answer": 0,
+     "explanation": "Financial inclusion."
+    },
+    {
+     "id": "ss7-ch20-s3-06",
+     "q": "A cheque is:",
+     "options": [
+      "An order to bank to pay",
+      "A coin",
+      "A loan",
+      "A receipt"
+     ],
+     "answer": 0,
+     "explanation": "Instrument."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch20-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch20-s4-01",
+     "q": "Self-help groups help:",
+     "options": [
+      "Small savings and loans for members",
+      "Big companies",
+      "Foreign banks",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explanation": "SHG."
+    },
+    {
+     "id": "ss7-ch20-s4-02",
+     "q": "Interest paid by bank on deposits is ___ than interest charged on loans.",
+     "options": [
+      "Lower",
+      "Higher",
+      "Equal",
+      "Zero always"
+     ],
+     "answer": 0,
+     "explanation": "Bank margin."
+    },
+    {
+     "id": "ss7-ch20-s4-03",
+     "q": "ATM stands for:",
+     "options": [
+      "Automated Teller Machine",
+      "Any Time Money",
+      "All Time Money",
+      "Auto Transfer Machine"
+     ],
+     "answer": 0,
+     "explanation": "ATM."
+    },
+    {
+     "id": "ss7-ch20-s4-04",
+     "q": "Moneylenders often charge:",
+     "options": [
+      "Very high interest",
+      "No interest",
+      "Low interest",
+      "Fixed by RBI"
+     ],
+     "answer": 0,
+     "explanation": "Exploitative."
+    },
+    {
+     "id": "ss7-ch20-s4-05",
+     "q": "Insurance protects against:",
+     "options": [
+      "Financial loss from risk",
+      "Profit",
+      "Taxes",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Risk."
+    },
+    {
+     "id": "ss7-ch20-s4-06",
+     "q": "Fixed deposit is kept for:",
+     "options": [
+      "A fixed period",
+      "One day",
+      "Never",
+      "Forever without interest"
+     ],
+     "answer": 0,
+     "explanation": "Term."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch20-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch20-s5-01",
+     "q": "Never share your bank PIN/OTP with:",
+     "options": [
+      "Anyone",
+      "Only friends",
+      "Only strangers",
+      "Only callers"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "ss7-ch20-s5-02",
+     "q": "Banks keep money safe and:",
+     "options": [
+      "Lend it to others",
+      "Burn it",
+      "Hide it",
+      "Give it away free"
+     ],
+     "answer": 0,
+     "explanation": "Lending."
+    },
+    {
+     "id": "ss7-ch20-s5-03",
+     "q": "Simple interest on ₹1000 at 10% for 1 year:",
+     "options": [
+      "₹100",
+      "₹10",
+      "₹1000",
+      "₹110"
+     ],
+     "answer": 0,
+     "explanation": "1000 × 10/100."
+    },
+    {
+     "id": "ss7-ch20-s5-04",
+     "q": "Digital banking includes:",
+     "options": [
+      "Net banking, UPI",
+      "Barter",
+      "Cowries",
+      "Pigeon post"
+     ],
+     "answer": 0,
+     "explanation": "Digital."
+    },
+    {
+     "id": "ss7-ch20-s5-05",
+     "q": "Microfinance helps:",
+     "options": [
+      "Poor people get small loans",
+      "Big companies",
+      "Government only",
+      "Foreigners"
+     ],
+     "answer": 0,
+     "explanation": "Small loans."
+    },
+    {
+     "id": "ss7-ch20-s5-06",
+     "q": "Collateral is:",
+     "options": [
+      "Property pledged for a loan",
+      "Interest",
+      "A tax",
+      "A bank"
+     ],
+     "answer": 0,
+     "explanation": "Security."
+    }
+   ]
   }
  ],
  "papers": [

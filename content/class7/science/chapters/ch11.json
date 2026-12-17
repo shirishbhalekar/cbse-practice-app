@@ -204,6 +204,237 @@
      "explanation": "It is a dark region where light is blocked."
     }
    ]
+  },
+  {
+   "id": "s7-ch11-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch11-s3-01",
+     "q": "Light travels in:",
+     "options": [
+      "Straight lines",
+      "Curves",
+      "Circles",
+      "Zigzags"
+     ],
+     "answer": 0,
+     "explanation": "Rectilinear."
+    },
+    {
+     "id": "s7-ch11-s3-02",
+     "q": "A shadow forms when light is blocked by:",
+     "options": [
+      "Opaque object",
+      "Transparent object",
+      "Air",
+      "Glass"
+     ],
+     "answer": 0,
+     "explanation": "Opaque."
+    },
+    {
+     "id": "s7-ch11-s3-03",
+     "q": "Plane mirror image is:",
+     "options": [
+      "Laterally inverted",
+      "Upside down",
+      "Smaller",
+      "Larger"
+     ],
+     "answer": 0,
+     "explanation": "Left-right."
+    },
+    {
+     "id": "s7-ch11-s3-04",
+     "q": "Angle of incidence equals:",
+     "options": [
+      "Angle of reflection",
+      "90°",
+      "Zero",
+      "Twice reflection"
+     ],
+     "answer": 0,
+     "explanation": "Law."
+    },
+    {
+     "id": "s7-ch11-s3-05",
+     "q": "Pinhole camera image is:",
+     "options": [
+      "Inverted",
+      "Erect",
+      "Enlarged always",
+      "Coloured only"
+     ],
+     "answer": 0,
+     "explanation": "Inverted."
+    },
+    {
+     "id": "s7-ch11-s3-06",
+     "q": "Image in a plane mirror is ___ the object's distance behind.",
+     "options": [
+      "Same as",
+      "Twice",
+      "Half",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch11-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch11-s4-01",
+     "q": "Luminous object:",
+     "options": [
+      "Sun",
+      "Moon",
+      "Mirror",
+      "Book"
+     ],
+     "answer": 0,
+     "explanation": "Own light."
+    },
+    {
+     "id": "s7-ch11-s4-02",
+     "q": "Shadows are longest:",
+     "options": [
+      "Morning and evening",
+      "Noon",
+      "Midnight",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Low Sun."
+    },
+    {
+     "id": "s7-ch11-s4-03",
+     "q": "Periscope uses:",
+     "options": [
+      "Two plane mirrors",
+      "One lens",
+      "A prism only",
+      "Concave mirror"
+     ],
+     "answer": 0,
+     "explanation": "Mirrors."
+    },
+    {
+     "id": "s7-ch11-s4-04",
+     "q": "'AMBULANCE' is written reversed so that:",
+     "options": [
+      "It reads correctly in rear mirrors",
+      "It looks nice",
+      "It is secret",
+      "It is foreign"
+     ],
+     "answer": 0,
+     "explanation": "Lateral inversion."
+    },
+    {
+     "id": "s7-ch11-s4-05",
+     "q": "A kaleidoscope uses:",
+     "options": [
+      "Mirrors",
+      "Lenses",
+      "Magnets",
+      "Thermometers"
+     ],
+     "answer": 0,
+     "explanation": "Multiple reflections."
+    },
+    {
+     "id": "s7-ch11-s4-06",
+     "q": "Shadow is always:",
+     "options": [
+      "Dark",
+      "Coloured",
+      "Bright",
+      "Transparent"
+     ],
+     "answer": 0,
+     "explanation": "Dark."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch11-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch11-s5-01",
+     "q": "Ray falling on mirror is the:",
+     "options": [
+      "Incident ray",
+      "Reflected ray",
+      "Normal",
+      "Image"
+     ],
+     "answer": 0,
+     "explanation": "Incident."
+    },
+    {
+     "id": "s7-ch11-s5-02",
+     "q": "Normal is ___ to the mirror.",
+     "options": [
+      "Perpendicular",
+      "Parallel",
+      "At 45°",
+      "Curved"
+     ],
+     "answer": 0,
+     "explanation": "90°."
+    },
+    {
+     "id": "s7-ch11-s5-03",
+     "q": "If angle of incidence is 30°, reflection is:",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "15°"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    },
+    {
+     "id": "s7-ch11-s5-04",
+     "q": "Eclipse is a natural example of:",
+     "options": [
+      "Shadow",
+      "Reflection only",
+      "Refraction",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "Shadow."
+    },
+    {
+     "id": "s7-ch11-s5-05",
+     "q": "Smooth shiny surfaces give:",
+     "options": [
+      "Regular reflection",
+      "No reflection",
+      "Diffuse only",
+      "Absorption only"
+     ],
+     "answer": 0,
+     "explanation": "Mirror."
+    },
+    {
+     "id": "s7-ch11-s5-06",
+     "q": "Translucent object makes:",
+     "options": [
+      "A faint shadow",
+      "Dark shadow",
+      "No light passes",
+      "Mirror image"
+     ],
+     "answer": 0,
+     "explanation": "Partial."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Gupta gold coins are known as dinaras."
     }
    ]
+  },
+  {
+   "id": "ss7-ch07-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch07-s3-01",
+     "q": "Gupta dynasty founder of greatness:",
+     "options": [
+      "Chandragupta I",
+      "Ashoka",
+      "Kanishka",
+      "Harsha"
+     ],
+     "answer": 0,
+     "explanation": "Chandragupta I."
+    },
+    {
+     "id": "ss7-ch07-s3-02",
+     "q": "Samudragupta is known from:",
+     "options": [
+      "Prayaga (Allahabad) prashasti",
+      "Arthashastra",
+      "Indica",
+      "Rig Veda"
+     ],
+     "answer": 0,
+     "explanation": "Harishena."
+    },
+    {
+     "id": "ss7-ch07-s3-03",
+     "q": "Kalidasa wrote:",
+     "options": [
+      "Abhijnanashakuntalam",
+      "Arthashastra",
+      "Panchatantra",
+      "Indica"
+     ],
+     "answer": 0,
+     "explanation": "Drama."
+    },
+    {
+     "id": "ss7-ch07-s3-04",
+     "q": "Aryabhata worked on:",
+     "options": [
+      "Mathematics and astronomy",
+      "Music only",
+      "Painting",
+      "War"
+     ],
+     "answer": 0,
+     "explanation": "Aryabhatiya."
+    },
+    {
+     "id": "ss7-ch07-s3-05",
+     "q": "Iron Pillar at Delhi does not:",
+     "options": [
+      "Rust",
+      "Exist",
+      "Stand",
+      "Shine"
+     ],
+     "answer": 0,
+     "explanation": "Metallurgy."
+    },
+    {
+     "id": "ss7-ch07-s3-06",
+     "q": "Chandragupta II was also called:",
+     "options": [
+      "Vikramaditya",
+      "Devanampiya",
+      "Lion of Punjab",
+      "Akbar"
+     ],
+     "answer": 0,
+     "explanation": "Title."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch07-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch07-s4-01",
+     "q": "Ajanta paintings are in:",
+     "options": [
+      "Maharashtra",
+      "Bihar",
+      "Kerala",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "Caves."
+    },
+    {
+     "id": "ss7-ch07-s4-02",
+     "q": "Nalanda was a famous:",
+     "options": [
+      "University",
+      "Fort",
+      "Port",
+      "Market"
+     ],
+     "answer": 0,
+     "explanation": "Learning."
+    },
+    {
+     "id": "ss7-ch07-s4-03",
+     "q": "Chinese pilgrim in Chandragupta II's time:",
+     "options": [
+      "Faxian",
+      "Xuanzang",
+      "Megasthenes",
+      "Ibn Battuta"
+     ],
+     "answer": 0,
+     "explanation": "Fa-Hien."
+    },
+    {
+     "id": "ss7-ch07-s4-04",
+     "q": "Decimal system and zero developed in:",
+     "options": [
+      "India",
+      "Greece",
+      "Rome",
+      "Egypt"
+     ],
+     "answer": 0,
+     "explanation": "Place value."
+    },
+    {
+     "id": "ss7-ch07-s4-05",
+     "q": "Varahamihira wrote on:",
+     "options": [
+      "Astronomy",
+      "War",
+      "Grammar only",
+      "Music"
+     ],
+     "answer": 0,
+     "explanation": "Brihat Samhita."
+    },
+    {
+     "id": "ss7-ch07-s4-06",
+     "q": "Gupta age called 'tireless creativity' because of:",
+     "options": [
+      "Achievements in arts and science",
+      "Wars only",
+      "Famines",
+      "Foreign rule"
+     ],
+     "answer": 0,
+     "explanation": "Culture."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch07-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch07-s5-01",
+     "q": "Aryabhata said Earth:",
+     "options": [
+      "Rotates on its axis",
+      "Is flat",
+      "Is still",
+      "Is at the edge"
+     ],
+     "answer": 0,
+     "explanation": "Rotation."
+    },
+    {
+     "id": "ss7-ch07-s5-02",
+     "q": "Sushruta Samhita deals with:",
+     "options": [
+      "Surgery",
+      "Astronomy",
+      "Grammar",
+      "Law"
+     ],
+     "answer": 0,
+     "explanation": "Medicine."
+    },
+    {
+     "id": "ss7-ch07-s5-03",
+     "q": "Gupta gold coins were called:",
+     "options": [
+      "Dinaras",
+      "Rupees",
+      "Tankas",
+      "Pagodas"
+     ],
+     "answer": 0,
+     "explanation": "Dinara."
+    },
+    {
+     "id": "ss7-ch07-s5-04",
+     "q": "Dashavatara temple is at:",
+     "options": [
+      "Deogarh",
+      "Madurai",
+      "Puri",
+      "Konark"
+     ],
+     "answer": 0,
+     "explanation": "Gupta temple."
+    },
+    {
+     "id": "ss7-ch07-s5-05",
+     "q": "Panchatantra teaches through:",
+     "options": [
+      "Animal fables",
+      "Laws",
+      "Maths",
+      "Maps"
+     ],
+     "answer": 0,
+     "explanation": "Stories."
+    },
+    {
+     "id": "ss7-ch07-s5-06",
+     "q": "Value of π was approximated by:",
+     "options": [
+      "Aryabhata",
+      "Kalidasa",
+      "Harishena",
+      "Faxian"
+     ],
+     "answer": 0,
+     "explanation": "3.1416."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,67 @@
+{
+ "id": "ss7-paper09",
+ "title": "Practice Paper 9: Chapters 17 and 18",
+ "chapters": [
+  17,
+  18
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 17 (India, a Home to Many) and Chapter 18 (The State, the Government, and You).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two communities that came to India from outside and settled here.",
+     "answer": "Parsis, Jews, Siddis, Syrian Christians, Tibetans (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "What does RTI stand for?",
+     "answer": "Right to Information (Act 2005).",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How has migration made India diverse?",
+     "answer": "New languages, food, faiths and crafts; communities lived together; cultural blending.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Differentiate State and government.",
+     "answer": "State: permanent with territory, people, sovereignty. Government: changes, runs the State.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How can a citizen help the government work better? Give five ways.",
+     "answer": "Vote, pay taxes, use RTI, attend gram/ward sabha, report problems, protect public property, follow laws.",
+     "scheme": [
+      "1 mark each"
+     ]
+    }
+   ]
+  }
+ ]
+}

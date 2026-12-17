@@ -156,6 +156,237 @@
      "explanation": "Parliament can amend it by special procedure."
     }
    ]
+  },
+  {
+   "id": "ss7-ch10-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch10-s3-01",
+     "q": "Constitution of India came into force on:",
+     "options": [
+      "26 January 1950",
+      "15 August 1947",
+      "26 November 1949",
+      "2 October 1950"
+     ],
+     "answer": 0,
+     "explanation": "Republic Day."
+    },
+    {
+     "id": "ss7-ch10-s3-02",
+     "q": "Chairman of the Drafting Committee:",
+     "options": [
+      "Dr B. R. Ambedkar",
+      "Nehru",
+      "Gandhi",
+      "Patel"
+     ],
+     "answer": 0,
+     "explanation": "Ambedkar."
+    },
+    {
+     "id": "ss7-ch10-s3-03",
+     "q": "President of the Constituent Assembly:",
+     "options": [
+      "Dr Rajendra Prasad",
+      "Ambedkar",
+      "Nehru",
+      "Azad"
+     ],
+     "answer": 0,
+     "explanation": "Prasad."
+    },
+    {
+     "id": "ss7-ch10-s3-04",
+     "q": "Preamble begins with:",
+     "options": [
+      "We, the people of India",
+      "In the name of God",
+      "India is",
+      "The King"
+     ],
+     "answer": 0,
+     "explanation": "People."
+    },
+    {
+     "id": "ss7-ch10-s3-05",
+     "q": "Fundamental Rights number (now):",
+     "options": [
+      "Six",
+      "Seven",
+      "Ten",
+      "Four"
+     ],
+     "answer": 0,
+     "explanation": "Six."
+    },
+    {
+     "id": "ss7-ch10-s3-06",
+     "q": "Constitution adopted on:",
+     "options": [
+      "26 November 1949",
+      "26 January 1950",
+      "15 August 1947",
+      "1 May 1950"
+     ],
+     "answer": 0,
+     "explanation": "Constitution Day."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch10-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch10-s4-01",
+     "q": "Right to Equality ensures:",
+     "options": [
+      "Equal treatment before law",
+      "Only rich rights",
+      "No rights",
+      "King's rule"
+     ],
+     "answer": 0,
+     "explanation": "Equality."
+    },
+    {
+     "id": "ss7-ch10-s4-02",
+     "q": "Fundamental Duties are in Part:",
+     "options": [
+      "IV-A",
+      "III",
+      "I",
+      "XII"
+     ],
+     "answer": 0,
+     "explanation": "Article 51A."
+    },
+    {
+     "id": "ss7-ch10-s4-03",
+     "q": "India is described in the Preamble as:",
+     "options": [
+      "Sovereign, socialist, secular, democratic republic",
+      "Monarchy",
+      "Theocracy",
+      "Colony"
+     ],
+     "answer": 0,
+     "explanation": "Preamble."
+    },
+    {
+     "id": "ss7-ch10-s4-04",
+     "q": "Secular means:",
+     "options": [
+      "State has no official religion; respects all",
+      "One religion",
+      "No religion allowed",
+      "Religious rule"
+     ],
+     "answer": 0,
+     "explanation": "Secular."
+    },
+    {
+     "id": "ss7-ch10-s4-05",
+     "q": "Right to Education covers ages:",
+     "options": [
+      "6–14",
+      "0–6",
+      "14–18",
+      "18–25"
+     ],
+     "answer": 0,
+     "explanation": "Article 21A."
+    },
+    {
+     "id": "ss7-ch10-s4-06",
+     "q": "Directive Principles guide the:",
+     "options": [
+      "Government in making policies",
+      "Courts only",
+      "Citizens to vote",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "DPSP."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch10-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch10-s5-01",
+     "q": "Constitution is the:",
+     "options": [
+      "Supreme law of the land",
+      "A story book",
+      "A religious text",
+      "A ration card"
+     ],
+     "answer": 0,
+     "explanation": "Supreme."
+    },
+    {
+     "id": "ss7-ch10-s5-02",
+     "q": "Fundamental Rights can be protected by:",
+     "options": [
+      "Courts",
+      "Shops",
+      "Schools",
+      "Banks"
+     ],
+     "answer": 0,
+     "explanation": "Writs."
+    },
+    {
+     "id": "ss7-ch10-s5-03",
+     "q": "Abolition of untouchability is in:",
+     "options": [
+      "Article 17",
+      "Article 21",
+      "Article 1",
+      "Article 370"
+     ],
+     "answer": 0,
+     "explanation": "Equality."
+    },
+    {
+     "id": "ss7-ch10-s5-04",
+     "q": "Constituent Assembly took about:",
+     "options": [
+      "3 years",
+      "1 month",
+      "10 years",
+      "1 year"
+     ],
+     "answer": 0,
+     "explanation": "2 yrs 11 mths."
+    },
+    {
+     "id": "ss7-ch10-s5-05",
+     "q": "Amendment means:",
+     "options": [
+      "Change in the Constitution",
+      "Election",
+      "Court case",
+      "Budget"
+     ],
+     "answer": 0,
+     "explanation": "Article 368."
+    },
+    {
+     "id": "ss7-ch10-s5-06",
+     "q": "Women members of Constituent Assembly included:",
+     "options": [
+      "Sarojini Naidu, Hansa Mehta",
+      "None",
+      "Only foreign women",
+      "Only queens"
+     ],
+     "answer": 0,
+     "explanation": "15 women."
+    }
+   ]
   }
  ],
  "papers": [

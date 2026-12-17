@@ -204,6 +204,237 @@
      "explanation": "Equal distances in equal times."
     }
    ]
+  },
+  {
+   "id": "s7-ch08-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch08-s3-01",
+     "q": "SI unit of time:",
+     "options": [
+      "Second",
+      "Minute",
+      "Hour",
+      "Day"
+     ],
+     "answer": 0,
+     "explanation": "Second."
+    },
+    {
+     "id": "s7-ch08-s3-02",
+     "q": "Speed =",
+     "options": [
+      "Distance ÷ Time",
+      "Time ÷ Distance",
+      "Distance × Time",
+      "Distance + Time"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "s7-ch08-s3-03",
+     "q": "A simple pendulum's one oscillation:",
+     "options": [
+      "Complete to and fro",
+      "Half swing",
+      "Stopping",
+      "One second"
+     ],
+     "answer": 0,
+     "explanation": "Oscillation."
+    },
+    {
+     "id": "s7-ch08-s3-04",
+     "q": "SI unit of speed:",
+     "options": [
+      "m/s",
+      "km",
+      "s",
+      "m"
+     ],
+     "answer": 0,
+     "explanation": "m/s."
+    },
+    {
+     "id": "s7-ch08-s3-05",
+     "q": "Uniform motion means:",
+     "options": [
+      "Equal distance in equal time",
+      "Changing speed",
+      "At rest",
+      "Circular only"
+     ],
+     "answer": 0,
+     "explanation": "Uniform."
+    },
+    {
+     "id": "s7-ch08-s3-06",
+     "q": "Device measuring distance covered by a vehicle:",
+     "options": [
+      "Odometer",
+      "Speedometer",
+      "Thermometer",
+      "Barometer"
+     ],
+     "answer": 0,
+     "explanation": "Odometer."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch08-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch08-s4-01",
+     "q": "A car covers 120 km in 2 h; speed:",
+     "options": [
+      "60 km/h",
+      "240 km/h",
+      "120 km/h",
+      "30 km/h"
+     ],
+     "answer": 0,
+     "explanation": "120 ÷ 2."
+    },
+    {
+     "id": "s7-ch08-s4-02",
+     "q": "Speedometer shows:",
+     "options": [
+      "Speed",
+      "Distance",
+      "Time",
+      "Fuel"
+     ],
+     "answer": 0,
+     "explanation": "Speed."
+    },
+    {
+     "id": "s7-ch08-s4-03",
+     "q": "Ancient time devices:",
+     "options": [
+      "Sundial, water clock",
+      "Mobile phone",
+      "Quartz watch",
+      "Atomic clock"
+     ],
+     "answer": 0,
+     "explanation": "Ancient."
+    },
+    {
+     "id": "s7-ch08-s4-04",
+     "q": "Time period of a pendulum depends on its:",
+     "options": [
+      "Length",
+      "Colour",
+      "Mass mainly",
+      "Shape of bob"
+     ],
+     "answer": 0,
+     "explanation": "Length."
+    },
+    {
+     "id": "s7-ch08-s4-05",
+     "q": "A bus with changing speed has:",
+     "options": [
+      "Non-uniform motion",
+      "Uniform motion",
+      "No motion",
+      "Circular motion"
+     ],
+     "answer": 0,
+     "explanation": "Non-uniform."
+    },
+    {
+     "id": "s7-ch08-s4-06",
+     "q": "1 hour =",
+     "options": [
+      "3600 s",
+      "60 s",
+      "360 s",
+      "100 s"
+     ],
+     "answer": 0,
+     "explanation": "60 × 60."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch08-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch08-s5-01",
+     "q": "Distance in 3 h at 40 km/h:",
+     "options": [
+      "120 km",
+      "43 km",
+      "13.3 km",
+      "80 km"
+     ],
+     "answer": 0,
+     "explanation": "Speed × time."
+    },
+    {
+     "id": "s7-ch08-s5-02",
+     "q": "Time to cover 100 m at 5 m/s:",
+     "options": [
+      "20 s",
+      "500 s",
+      "95 s",
+      "5 s"
+     ],
+     "answer": 0,
+     "explanation": "100 ÷ 5."
+    },
+    {
+     "id": "s7-ch08-s5-03",
+     "q": "A distance-time graph for uniform motion is:",
+     "options": [
+      "A straight line",
+      "A curve",
+      "A circle",
+      "A zigzag"
+     ],
+     "answer": 0,
+     "explanation": "Constant slope."
+    },
+    {
+     "id": "s7-ch08-s5-04",
+     "q": "20 oscillations in 40 s; time period:",
+     "options": [
+      "2 s",
+      "0.5 s",
+      "20 s",
+      "800 s"
+     ],
+     "answer": 0,
+     "explanation": "40 ÷ 20."
+    },
+    {
+     "id": "s7-ch08-s5-05",
+     "q": "36 km/h =",
+     "options": [
+      "10 m/s",
+      "36 m/s",
+      "1 m/s",
+      "100 m/s"
+     ],
+     "answer": 0,
+     "explanation": "× 5/18."
+    },
+    {
+     "id": "s7-ch08-s5-06",
+     "q": "Steeper distance-time graph means:",
+     "options": [
+      "Higher speed",
+      "Lower speed",
+      "At rest",
+      "Moving backwards"
+     ],
+     "answer": 0,
+     "explanation": "Slope."
+    }
+   ]
   }
  ],
  "papers": [

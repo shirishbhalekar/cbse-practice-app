@@ -204,6 +204,237 @@
      "explanation": "The flat base is negative in a dry cell."
     }
    ]
+  },
+  {
+   "id": "s7-ch03-s3",
+   "mcqs": [
+    {
+     "id": "s7-ch03-s3-01",
+     "q": "A closed path for current:",
+     "options": [
+      "Circuit",
+      "Switch",
+      "Cell",
+      "Bulb"
+     ],
+     "answer": 0,
+     "explanation": "Circuit."
+    },
+    {
+     "id": "s7-ch03-s3-02",
+     "q": "Device to open or close a circuit:",
+     "options": [
+      "Switch",
+      "Bulb",
+      "Wire",
+      "Battery"
+     ],
+     "answer": 0,
+     "explanation": "Switch."
+    },
+    {
+     "id": "s7-ch03-s3-03",
+     "q": "Two or more cells together form a:",
+     "options": [
+      "Battery",
+      "Bulb",
+      "Switch",
+      "Fuse"
+     ],
+     "answer": 0,
+     "explanation": "Battery."
+    },
+    {
+     "id": "s7-ch03-s3-04",
+     "q": "Materials that allow current:",
+     "options": [
+      "Conductors",
+      "Insulators",
+      "Plastics",
+      "Rubbers"
+     ],
+     "answer": 0,
+     "explanation": "Conductors."
+    },
+    {
+     "id": "s7-ch03-s3-05",
+     "q": "Rubber is an:",
+     "options": [
+      "Insulator",
+      "Conductor",
+      "Electrolyte",
+      "Metal"
+     ],
+     "answer": 0,
+     "explanation": "Insulator."
+    },
+    {
+     "id": "s7-ch03-s3-06",
+     "q": "Thin wire inside a bulb that glows:",
+     "options": [
+      "Filament",
+      "Terminal",
+      "Switch",
+      "Fuse"
+     ],
+     "answer": 0,
+     "explanation": "Filament."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch03-s4",
+   "mcqs": [
+    {
+     "id": "s7-ch03-s4-01",
+     "q": "Longer line in cell symbol is the:",
+     "options": [
+      "Positive terminal",
+      "Negative terminal",
+      "Switch",
+      "Bulb"
+     ],
+     "answer": 0,
+     "explanation": "Positive."
+    },
+    {
+     "id": "s7-ch03-s4-02",
+     "q": "If the filament breaks, the bulb is:",
+     "options": [
+      "Fused",
+      "Brighter",
+      "Charged",
+      "Safe"
+     ],
+     "answer": 0,
+     "explanation": "Fused."
+    },
+    {
+     "id": "s7-ch03-s4-03",
+     "q": "Current flows from ___ to ___ outside the cell.",
+     "options": [
+      "Positive, negative",
+      "Negative, positive",
+      "Bulb, switch",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Convention."
+    },
+    {
+     "id": "s7-ch03-s4-04",
+     "q": "Copper is used for wires because it is a:",
+     "options": [
+      "Good conductor",
+      "Insulator",
+      "Magnet",
+      "Light material only"
+     ],
+     "answer": 0,
+     "explanation": "Conductor."
+    },
+    {
+     "id": "s7-ch03-s4-05",
+     "q": "Electric cell converts:",
+     "options": [
+      "Chemical energy to electrical",
+      "Heat to light",
+      "Light to sound",
+      "Sound to electricity"
+     ],
+     "answer": 0,
+     "explanation": "Cell."
+    },
+    {
+     "id": "s7-ch03-s4-06",
+     "q": "An open switch means:",
+     "options": [
+      "No current",
+      "Current flows",
+      "Bulb glows",
+      "Short circuit"
+     ],
+     "answer": 0,
+     "explanation": "Open."
+    }
+   ]
+  },
+  {
+   "id": "s7-ch03-s5",
+   "mcqs": [
+    {
+     "id": "s7-ch03-s5-01",
+     "q": "Wire covers are made of plastic because it is an:",
+     "options": [
+      "Insulator",
+      "Conductor",
+      "Metal",
+      "Magnet"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "s7-ch03-s5-02",
+     "q": "LED stands for:",
+     "options": [
+      "Light Emitting Diode",
+      "Long Electric Device",
+      "Low Energy Dynamo",
+      "Light Electric Disc"
+     ],
+     "answer": 0,
+     "explanation": "LED."
+    },
+    {
+     "id": "s7-ch03-s5-03",
+     "q": "Touching switches with wet hands is:",
+     "options": [
+      "Dangerous",
+      "Safe",
+      "Recommended",
+      "Harmless"
+     ],
+     "answer": 0,
+     "explanation": "Water conducts."
+    },
+    {
+     "id": "s7-ch03-s5-04",
+     "q": "Graphite in a pencil is a:",
+     "options": [
+      "Conductor",
+      "Insulator",
+      "Gas",
+      "Liquid"
+     ],
+     "answer": 0,
+     "explanation": "Carbon conducts."
+    },
+    {
+     "id": "s7-ch03-s5-05",
+     "q": "Adding more cells (correctly) makes a bulb:",
+     "options": [
+      "Brighter",
+      "Dimmer",
+      "Go off",
+      "Unchanged"
+     ],
+     "answer": 0,
+     "explanation": "More voltage."
+    },
+    {
+     "id": "s7-ch03-s5-06",
+     "q": "A circuit diagram uses:",
+     "options": [
+      "Symbols",
+      "Photos",
+      "Maps",
+      "Words only"
+     ],
+     "answer": 0,
+     "explanation": "Symbols."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "It has 24 spokes."
     }
    ]
+  },
+  {
+   "id": "ss7-ch05-s3",
+   "mcqs": [
+    {
+     "id": "ss7-ch05-s3-01",
+     "q": "Founder of the Maurya empire:",
+     "options": [
+      "Chandragupta Maurya",
+      "Ashoka",
+      "Bindusara",
+      "Samudragupta"
+     ],
+     "answer": 0,
+     "explanation": "Founder."
+    },
+    {
+     "id": "ss7-ch05-s3-02",
+     "q": "Chanakya wrote the:",
+     "options": [
+      "Arthashastra",
+      "Rig Veda",
+      "Ramayana",
+      "Indica"
+     ],
+     "answer": 0,
+     "explanation": "Statecraft."
+    },
+    {
+     "id": "ss7-ch05-s3-03",
+     "q": "Ashoka changed after the battle of:",
+     "options": [
+      "Kalinga",
+      "Panipat",
+      "Plassey",
+      "Haldighati"
+     ],
+     "answer": 0,
+     "explanation": "Kalinga."
+    },
+    {
+     "id": "ss7-ch05-s3-04",
+     "q": "Maurya capital:",
+     "options": [
+      "Pataliputra",
+      "Delhi",
+      "Ujjain",
+      "Taxila"
+     ],
+     "answer": 0,
+     "explanation": "Patna."
+    },
+    {
+     "id": "ss7-ch05-s3-05",
+     "q": "Ashoka's message is called:",
+     "options": [
+      "Dhamma",
+      "Karma",
+      "Artha",
+      "Moksha"
+     ],
+     "answer": 0,
+     "explanation": "Dhamma."
+    },
+    {
+     "id": "ss7-ch05-s3-06",
+     "q": "India's national emblem comes from:",
+     "options": [
+      "Lion Capital of Sarnath",
+      "Red Fort",
+      "Ajanta",
+      "Qutub Minar"
+     ],
+     "answer": 0,
+     "explanation": "Ashokan pillar."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch05-s4",
+   "mcqs": [
+    {
+     "id": "ss7-ch05-s4-01",
+     "q": "Megasthenes wrote:",
+     "options": [
+      "Indica",
+      "Arthashastra",
+      "Harshacharita",
+      "Mahabharata"
+     ],
+     "answer": 0,
+     "explanation": "Greek envoy."
+    },
+    {
+     "id": "ss7-ch05-s4-02",
+     "q": "Ashoka's edicts were written mostly in:",
+     "options": [
+      "Prakrit (Brahmi script)",
+      "English",
+      "Persian",
+      "Arabic"
+     ],
+     "answer": 0,
+     "explanation": "Prakrit."
+    },
+    {
+     "id": "ss7-ch05-s4-03",
+     "q": "Ashokan wheel on our flag has spokes:",
+     "options": [
+      "24",
+      "12",
+      "16",
+      "32"
+     ],
+     "answer": 0,
+     "explanation": "Chakra."
+    },
+    {
+     "id": "ss7-ch05-s4-04",
+     "q": "Bindusara was the son of:",
+     "options": [
+      "Chandragupta",
+      "Ashoka",
+      "Bimbisara",
+      "Ajatashatru"
+     ],
+     "answer": 0,
+     "explanation": "Lineage."
+    },
+    {
+     "id": "ss7-ch05-s4-05",
+     "q": "An empire is:",
+     "options": [
+      "Many regions under one ruler",
+      "One village",
+      "A city",
+      "A guild"
+     ],
+     "answer": 0,
+     "explanation": "Empire."
+    },
+    {
+     "id": "ss7-ch05-s4-06",
+     "q": "Ashoka sent missions to spread Buddhism to:",
+     "options": [
+      "Sri Lanka",
+      "America",
+      "Australia",
+      "Europe only"
+     ],
+     "answer": 0,
+     "explanation": "Mahinda."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch05-s5",
+   "mcqs": [
+    {
+     "id": "ss7-ch05-s5-01",
+     "q": "Ashoka's dhamma stressed:",
+     "options": [
+      "Tolerance and non-violence",
+      "War",
+      "Wealth",
+      "Hunting"
+     ],
+     "answer": 0,
+     "explanation": "Values."
+    },
+    {
+     "id": "ss7-ch05-s5-02",
+     "q": "The Mauryan administration had officers called:",
+     "options": [
+      "Dhamma mahamattas",
+      "Collectors",
+      "Ministers only",
+      "Mayors"
+     ],
+     "answer": 0,
+     "explanation": "Dhamma officers."
+    },
+    {
+     "id": "ss7-ch05-s5-03",
+     "q": "Roads built by Mauryas helped:",
+     "options": [
+      "Trade and control",
+      "Nothing",
+      "Only pilgrims",
+      "Only armies"
+     ],
+     "answer": 0,
+     "explanation": "Connectivity."
+    },
+    {
+     "id": "ss7-ch05-s5-04",
+     "q": "Ashoka's inscriptions were deciphered by:",
+     "options": [
+      "James Prinsep",
+      "Megasthenes",
+      "Kautilya",
+      "Alexander"
+     ],
+     "answer": 0,
+     "explanation": "1837."
+    },
+    {
+     "id": "ss7-ch05-s5-05",
+     "q": "Chandragupta was guided by:",
+     "options": [
+      "Chanakya (Kautilya)",
+      "Buddha",
+      "Mahavira",
+      "Harsha"
+     ],
+     "answer": 0,
+     "explanation": "Advisor."
+    },
+    {
+     "id": "ss7-ch05-s5-06",
+     "q": "Sanchi stupa is associated with:",
+     "options": [
+      "Ashoka",
+      "Akbar",
+      "Shivaji",
+      "Harsha"
+     ],
+     "answer": 0,
+     "explanation": "Built/started by Ashoka."
+    }
+   ]
   }
  ],
  "papers": [

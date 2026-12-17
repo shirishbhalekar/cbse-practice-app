@@ -1,0 +1,69 @@
+{
+ "id": "e7-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Grammar: Direct and Indirect Speech) and Chapter 4 (Grammar: Modals).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Change to indirect: He said, \"I am busy.\"",
+     "answer": "He said that he was busy.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Fill in a modal: (a) You ___ wear a helmet. (b) ___ I borrow your pen?",
+     "answer": "(a) must/should (b) May/Can/Could.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Change to indirect: (a) She said, \"Where is my bag?\" (b) Teacher said, \"Sit down.\" (c) He said, \"I will help you.\"",
+     "answer": "(a) She asked where her bag was. (b) The teacher told us to sit down. (c) He said that he would help me.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Write three sentences using can, should and might, showing ability, advice and possibility.",
+     "answer": "e.g. I can swim. You should rest. It might rain.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Report this dialogue in indirect speech: Mother: \"Have you finished your homework?\" Son: \"I can't do the last sum.\" Mother: \"You should ask your teacher tomorrow.\"",
+     "answer": "Mother asked her son if he had finished his homework. The son replied that he couldn't do the last sum. Mother advised him that he should ask his teacher the next day.",
+     "scheme": [
+      "2 marks Q",
+      "1 mark reply",
+      "2 marks advice"
+     ]
+    }
+   ]
+  }
+ ]
+}
