@@ -228,6 +228,237 @@
      "explanation": "It has no kink."
     }
    ]
+  },
+  {
+   "id": "s6-ch07-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch07-s3-01",
+     "q": "Temperature measures:",
+     "options": [
+      "How hot or cold",
+      "Weight",
+      "Length",
+      "Volume"
+     ],
+     "answer": 0,
+     "explanation": "Degree of hotness."
+    },
+    {
+     "id": "s6-ch07-s3-02",
+     "q": "Normal human body temperature is about:",
+     "options": [
+      "98.6 °F / 37 °C",
+      "50 °C",
+      "0 °C",
+      "100 °C"
+     ],
+     "answer": 0,
+     "explanation": "37 °C."
+    },
+    {
+     "id": "s6-ch07-s3-03",
+     "q": "Clinical thermometer range is about:",
+     "options": [
+      "35–42 °C",
+      "−10–110 °C",
+      "0–100 °C",
+      "100–200 °C"
+     ],
+     "answer": 0,
+     "explanation": "Body range."
+    },
+    {
+     "id": "s6-ch07-s3-04",
+     "q": "SI unit of temperature is:",
+     "options": [
+      "Celsius",
+      "Kelvin",
+      "Fahrenheit",
+      "Joule"
+     ],
+     "answer": 1,
+     "explanation": "Kelvin."
+    },
+    {
+     "id": "s6-ch07-s3-05",
+     "q": "Laboratory thermometer has a range of about:",
+     "options": [
+      "−10 °C to 110 °C",
+      "35–42 °C",
+      "0–10 °C",
+      "200–300 °C"
+     ],
+     "answer": 0,
+     "explanation": "Lab range."
+    },
+    {
+     "id": "s6-ch07-s3-06",
+     "q": "Touch is not reliable for temperature because:",
+     "options": [
+      "Feeling depends on previous contact",
+      "Hands are cold",
+      "Skin is thick",
+      "It is always right"
+     ],
+     "answer": 0,
+     "explanation": "Relative sense."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch07-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch07-s4-01",
+     "q": "Before using a clinical thermometer, we:",
+     "options": [
+      "Shake it to bring reading below 35 °C",
+      "Heat it",
+      "Freeze it",
+      "Break it"
+     ],
+     "answer": 0,
+     "explanation": "Reset."
+    },
+    {
+     "id": "s6-ch07-s4-02",
+     "q": "Digital thermometers are safer because:",
+     "options": [
+      "No mercury",
+      "They are cheaper always",
+      "They are glass",
+      "They are heavy"
+     ],
+     "answer": 0,
+     "explanation": "Mercury is toxic."
+    },
+    {
+     "id": "s6-ch07-s4-03",
+     "q": "Water boils at:",
+     "options": [
+      "100 °C",
+      "0 °C",
+      "50 °C",
+      "37 °C"
+     ],
+     "answer": 0,
+     "explanation": "At sea level."
+    },
+    {
+     "id": "s6-ch07-s4-04",
+     "q": "Ice melts at:",
+     "options": [
+      "0 °C",
+      "100 °C",
+      "37 °C",
+      "−50 °C"
+     ],
+     "answer": 0,
+     "explanation": "Melting point."
+    },
+    {
+     "id": "s6-ch07-s4-05",
+     "q": "The kink in a clinical thermometer:",
+     "options": [
+      "Stops mercury from falling back quickly",
+      "Makes it pretty",
+      "Breaks it",
+      "Heats it"
+     ],
+     "answer": 0,
+     "explanation": "Holds reading."
+    },
+    {
+     "id": "s6-ch07-s4-06",
+     "q": "Fever is when temperature is:",
+     "options": [
+      "Above 37 °C",
+      "Below 37 °C",
+      "Exactly 0 °C",
+      "100 °C"
+     ],
+     "answer": 0,
+     "explanation": "Higher than normal."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch07-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch07-s5-01",
+     "q": "We hold a thermometer by its:",
+     "options": [
+      "Bulb",
+      "Stem/top end",
+      "Mercury",
+      "Kink"
+     ],
+     "answer": 1,
+     "explanation": "Not bulb."
+    },
+    {
+     "id": "s6-ch07-s5-02",
+     "q": "Maximum-minimum thermometers record:",
+     "options": [
+      "Day's highest and lowest temperatures",
+      "Body only",
+      "Weight",
+      "Rain"
+     ],
+     "answer": 0,
+     "explanation": "Weather."
+    },
+    {
+     "id": "s6-ch07-s5-03",
+     "q": "Hotter objects have ___ temperature.",
+     "options": [
+      "Higher",
+      "Lower",
+      "Same",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Higher."
+    },
+    {
+     "id": "s6-ch07-s5-04",
+     "q": "A lab thermometer should NOT be used for body temperature because:",
+     "options": [
+      "Its reading falls quickly once removed",
+      "It is too short",
+      "It is magnetic",
+      "It shows weight"
+     ],
+     "answer": 0,
+     "explanation": "No kink."
+    },
+    {
+     "id": "s6-ch07-s5-05",
+     "q": "25 °C is ___ than 15 °C.",
+     "options": [
+      "Hotter",
+      "Colder",
+      "Equal",
+      "Unrelated"
+     ],
+     "answer": 0,
+     "explanation": "Higher."
+    },
+    {
+     "id": "s6-ch07-s5-06",
+     "q": "While reading a thermometer the eye should be:",
+     "options": [
+      "Level with the top of the liquid",
+      "Above it at an angle",
+      "Below at an angle",
+      "Closed"
+     ],
+     "answer": 0,
+     "explanation": "Avoid error."
+    }
+   ]
   }
  ],
  "papers": [

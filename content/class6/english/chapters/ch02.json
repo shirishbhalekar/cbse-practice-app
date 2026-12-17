@@ -204,6 +204,237 @@
      "explanation": "Relative pronoun for people."
     }
    ]
+  },
+  {
+   "id": "e6-ch02-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch02-s3-01",
+     "q": "Pronoun for 'Riya and I':",
+     "options": [
+      "We",
+      "They",
+      "She",
+      "Us"
+     ],
+     "answer": 0,
+     "explanation": "First person plural subject."
+    },
+    {
+     "id": "e6-ch02-s3-02",
+     "q": "'This book is ___.' (belongs to me)",
+     "options": [
+      "mine",
+      "my",
+      "me",
+      "I"
+     ],
+     "answer": 0,
+     "explanation": "Possessive pronoun."
+    },
+    {
+     "id": "e6-ch02-s3-03",
+     "q": "Reflexive: She hurt ___.",
+     "options": [
+      "herself",
+      "her",
+      "hers",
+      "she"
+     ],
+     "answer": 0,
+     "explanation": "-self."
+    },
+    {
+     "id": "e6-ch02-s3-04",
+     "q": "Choose the correct one: ___ is at the door?",
+     "options": [
+      "Who",
+      "Whom",
+      "Whose",
+      "Which"
+     ],
+     "answer": 0,
+     "explanation": "Subject."
+    },
+    {
+     "id": "e6-ch02-s3-05",
+     "q": "Demonstrative pronoun:",
+     "options": [
+      "These",
+      "They",
+      "Them",
+      "Their"
+     ],
+     "answer": 0,
+     "explanation": "Points out."
+    },
+    {
+     "id": "e6-ch02-s3-06",
+     "q": "'Give it to ___.' (Ravi and me)",
+     "options": [
+      "us",
+      "we",
+      "our",
+      "ours"
+     ],
+     "answer": 0,
+     "explanation": "Object."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch02-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch02-s4-01",
+     "q": "The boy ___ won the prize is my friend.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "answer": 0,
+     "explanation": "Relative pronoun."
+    },
+    {
+     "id": "e6-ch02-s4-02",
+     "q": "The book ___ I read was good.",
+     "options": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "answer": 0,
+     "explanation": "Things."
+    },
+    {
+     "id": "e6-ch02-s4-03",
+     "q": "'Those shoes are ___.' (belongs to them)",
+     "options": [
+      "theirs",
+      "their",
+      "them",
+      "they"
+     ],
+     "answer": 0,
+     "explanation": "Possessive."
+    },
+    {
+     "id": "e6-ch02-s4-04",
+     "q": "We enjoyed ___ at the fair.",
+     "options": [
+      "ourselves",
+      "us",
+      "our",
+      "ours"
+     ],
+     "answer": 0,
+     "explanation": "Reflexive."
+    },
+    {
+     "id": "e6-ch02-s4-05",
+     "q": "Interrogative pronoun:",
+     "options": [
+      "What",
+      "That",
+      "This",
+      "It"
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    },
+    {
+     "id": "e6-ch02-s4-06",
+     "q": "'Everyone must bring ___ own lunch.'",
+     "options": [
+      "their/his or her",
+      "our",
+      "your",
+      "its"
+     ],
+     "answer": 0,
+     "explanation": "Agreement."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch02-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch02-s5-01",
+     "q": "Choose correct: Between you and ___.",
+     "options": [
+      "me",
+      "I",
+      "mine",
+      "myself"
+     ],
+     "answer": 0,
+     "explanation": "Object of preposition."
+    },
+    {
+     "id": "e6-ch02-s5-02",
+     "q": "'___ pen is this?'",
+     "options": [
+      "Whose",
+      "Who",
+      "Whom",
+      "Which"
+     ],
+     "answer": 0,
+     "explanation": "Possession."
+    },
+    {
+     "id": "e6-ch02-s5-03",
+     "q": "Pronoun in: 'It is raining.'",
+     "options": [
+      "It",
+      "is",
+      "raining",
+      "none"
+     ],
+     "answer": 0,
+     "explanation": "It."
+    },
+    {
+     "id": "e6-ch02-s5-04",
+     "q": "'Neither of them ___ ready.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Singular."
+    },
+    {
+     "id": "e6-ch02-s5-05",
+     "q": "He did it by ___ (alone).",
+     "options": [
+      "himself",
+      "him",
+      "his",
+      "he"
+     ],
+     "answer": 0,
+     "explanation": "Reflexive."
+    },
+    {
+     "id": "e6-ch02-s5-06",
+     "q": "'The cat licked ___ paw.'",
+     "options": [
+      "its",
+      "it's",
+      "it",
+      "itself"
+     ],
+     "answer": 0,
+     "explanation": "Possessive its."
+    }
+   ]
   }
  ],
  "papers": [

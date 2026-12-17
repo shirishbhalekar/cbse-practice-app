@@ -1,0 +1,68 @@
+{
+ "id": "ss6-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (Family and Community) and Chapter 10 (Grassroots Democracy: Part 1 – Governance).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Differentiate a joint family and a nuclear family.",
+     "answer": "Joint: several generations live together. Nuclear: parents and their children.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the three organs of government.",
+     "answer": "Legislature, executive, judiciary.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Give three ways a community helps its members.",
+     "answer": "Help in emergencies, celebrate festivals, shared resources, community kitchens, cleaning drives (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why is separation of powers important?",
+     "answer": "Prevents misuse of power; each organ checks the other; protects citizens' rights.",
+     "scheme": [
+      "1 mark each point"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the work of the legislature, executive and judiciary with one example each. How does a family teach us to be good citizens?",
+     "answer": "Legislature makes laws (Parliament passes a law); executive implements them (government runs schemes); judiciary interprets and settles disputes (court gives justice). Family teaches sharing, responsibility, respect and rules.",
+     "scheme": [
+      "3 marks organs",
+      "2 marks family"
+     ]
+    }
+   ]
+  }
+ ]
+}

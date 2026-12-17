@@ -204,6 +204,237 @@
      "explanation": "Often unrecognised."
     }
    ]
+  },
+  {
+   "id": "ss6-ch13-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch13-s3-01",
+     "q": "Work done for money is:",
+     "options": [
+      "Economic activity",
+      "Non-economic activity",
+      "Leisure",
+      "Sleep"
+     ],
+     "answer": 0,
+     "explanation": "Paid."
+    },
+    {
+     "id": "ss6-ch13-s3-02",
+     "q": "A mother cooking for family is:",
+     "options": [
+      "Non-economic (unpaid) activity",
+      "Economic activity",
+      "Crime",
+      "Business"
+     ],
+     "answer": 0,
+     "explanation": "Unpaid."
+    },
+    {
+     "id": "ss6-ch13-s3-03",
+     "q": "Volunteering is:",
+     "options": [
+      "Unpaid work for others",
+      "A business",
+      "Crime",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Volunteer."
+    },
+    {
+     "id": "ss6-ch13-s3-04",
+     "q": "Dignity of labour means:",
+     "options": [
+      "All work deserves respect",
+      "Only some jobs matter",
+      "Work is bad",
+      "Only rich work"
+     ],
+     "answer": 0,
+     "explanation": "Respect."
+    },
+    {
+     "id": "ss6-ch13-s3-05",
+     "q": "A doctor treating patients for fees:",
+     "options": [
+      "Economic activity",
+      "Non-economic",
+      "Leisure",
+      "Hobby only"
+     ],
+     "answer": 0,
+     "explanation": "Paid."
+    },
+    {
+     "id": "ss6-ch13-s3-06",
+     "q": "Work gives people:",
+     "options": [
+      "Income and satisfaction",
+      "Only stress",
+      "Nothing",
+      "Only rest"
+     ],
+     "answer": 0,
+     "explanation": "Value."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch13-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch13-s4-01",
+     "q": "Seva means:",
+     "options": [
+      "Selfless service",
+      "Wages",
+      "Profit",
+      "Rent"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch13-s4-02",
+     "q": "A farmer selling crops:",
+     "options": [
+      "Economic activity",
+      "Non-economic",
+      "Charity",
+      "Play"
+     ],
+     "answer": 0,
+     "explanation": "Sells."
+    },
+    {
+     "id": "ss6-ch13-s4-03",
+     "q": "Caring for an elderly relative at home:",
+     "options": [
+      "Non-economic",
+      "Economic",
+      "Business",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Unpaid care."
+    },
+    {
+     "id": "ss6-ch13-s4-04",
+     "q": "Wages are paid for:",
+     "options": [
+      "Labour/work",
+      "Sleeping",
+      "Playing",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Labour."
+    },
+    {
+     "id": "ss6-ch13-s4-05",
+     "q": "A teacher in a school earns a:",
+     "options": [
+      "Salary",
+      "Rent",
+      "Profit",
+      "Gift"
+     ],
+     "answer": 0,
+     "explanation": "Salary."
+    },
+    {
+     "id": "ss6-ch13-s4-06",
+     "q": "Unpaid work is important because:",
+     "options": [
+      "It supports families and society",
+      "It is useless",
+      "It earns money",
+      "It is illegal"
+     ],
+     "answer": 0,
+     "explanation": "Value."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch13-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch13-s5-01",
+     "q": "Planting trees in a park as a group is:",
+     "options": [
+      "Community service",
+      "Business",
+      "Crime",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch13-s5-02",
+     "q": "Money earned is called:",
+     "options": [
+      "Income",
+      "Expense",
+      "Debt",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Income."
+    },
+    {
+     "id": "ss6-ch13-s5-03",
+     "q": "A shopkeeper earns:",
+     "options": [
+      "Profit",
+      "Salary from govt",
+      "Rent always",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Profit."
+    },
+    {
+     "id": "ss6-ch13-s5-04",
+     "q": "Every person contributes to society through:",
+     "options": [
+      "Some form of work",
+      "Doing nothing",
+      "Only money",
+      "Only sleep"
+     ],
+     "answer": 0,
+     "explanation": "Contribution."
+    },
+    {
+     "id": "ss6-ch13-s5-05",
+     "q": "A painter selling paintings:",
+     "options": [
+      "Economic activity",
+      "Non-economic",
+      "Charity only",
+      "Volunteer"
+     ],
+     "answer": 0,
+     "explanation": "Sale."
+    },
+    {
+     "id": "ss6-ch13-s5-06",
+     "q": "Respecting cleaners and helpers shows:",
+     "options": [
+      "Dignity of labour",
+      "Pride",
+      "Discrimination",
+      "Laziness"
+     ],
+     "answer": 0,
+     "explanation": "Respect."
+    }
+   ]
   }
  ],
  "papers": [

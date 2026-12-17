@@ -204,6 +204,237 @@
      "explanation": "Gulf trade."
     }
    ]
+  },
+  {
+   "id": "ss6-ch06-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch06-s3-01",
+     "q": "Harappan civilisation is also called:",
+     "options": [
+      "Indus-Sarasvati civilisation",
+      "Mauryan",
+      "Vedic",
+      "Gupta"
+     ],
+     "answer": 0,
+     "explanation": "Name."
+    },
+    {
+     "id": "ss6-ch06-s3-02",
+     "q": "A planned Harappan city:",
+     "options": [
+      "Mohenjo-daro",
+      "Delhi",
+      "Mumbai",
+      "Chennai"
+     ],
+     "answer": 0,
+     "explanation": "Planned."
+    },
+    {
+     "id": "ss6-ch06-s3-03",
+     "q": "Harappan cities had:",
+     "options": [
+      "Drainage systems",
+      "Metro",
+      "Airports",
+      "Electricity"
+     ],
+     "answer": 0,
+     "explanation": "Drains."
+    },
+    {
+     "id": "ss6-ch06-s3-04",
+     "q": "The Great Bath is at:",
+     "options": [
+      "Mohenjo-daro",
+      "Lothal",
+      "Dholavira",
+      "Kalibangan"
+     ],
+     "answer": 0,
+     "explanation": "Bath."
+    },
+    {
+     "id": "ss6-ch06-s3-05",
+     "q": "Lothal had a:",
+     "options": [
+      "Dockyard",
+      "Fort only",
+      "Temple",
+      "Palace"
+     ],
+     "answer": 0,
+     "explanation": "Trade."
+    },
+    {
+     "id": "ss6-ch06-s3-06",
+     "q": "Harappans used ___ bricks.",
+     "options": [
+      "Baked",
+      "Plastic",
+      "Glass",
+      "Steel"
+     ],
+     "answer": 0,
+     "explanation": "Burnt bricks."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch06-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch06-s4-01",
+     "q": "Harappan script is:",
+     "options": [
+      "Not yet deciphered",
+      "Fully read",
+      "Hindi",
+      "English"
+     ],
+     "answer": 0,
+     "explanation": "Undeciphered."
+    },
+    {
+     "id": "ss6-ch06-s4-02",
+     "q": "Seals were used for:",
+     "options": [
+      "Trade and identity",
+      "Cooking",
+      "Farming",
+      "Games only"
+     ],
+     "answer": 0,
+     "explanation": "Seals."
+    },
+    {
+     "id": "ss6-ch06-s4-03",
+     "q": "Dholavira is in:",
+     "options": [
+      "Gujarat",
+      "Punjab",
+      "UP",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Kutch."
+    },
+    {
+     "id": "ss6-ch06-s4-04",
+     "q": "Harappans traded with:",
+     "options": [
+      "Mesopotamia",
+      "America",
+      "Australia",
+      "Japan"
+     ],
+     "answer": 0,
+     "explanation": "West Asia."
+    },
+    {
+     "id": "ss6-ch06-s4-05",
+     "q": "Rakhigarhi is in:",
+     "options": [
+      "Haryana",
+      "Bihar",
+      "Odisha",
+      "Tamil Nadu"
+     ],
+     "answer": 0,
+     "explanation": "Haryana."
+    },
+    {
+     "id": "ss6-ch06-s4-06",
+     "q": "Harappans grew:",
+     "options": [
+      "Wheat and barley",
+      "Coffee",
+      "Tea",
+      "Rubber"
+     ],
+     "answer": 0,
+     "explanation": "Crops."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch06-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch06-s5-01",
+     "q": "Cotton was used by Harappans for:",
+     "options": [
+      "Cloth",
+      "Fuel",
+      "Bricks",
+      "Paper"
+     ],
+     "answer": 0,
+     "explanation": "Weaving."
+    },
+    {
+     "id": "ss6-ch06-s5-02",
+     "q": "Possible reason for Harappan decline:",
+     "options": [
+      "Climate change and river drying",
+      "Wars with cars",
+      "Electricity failure",
+      "Plastic pollution"
+     ],
+     "answer": 0,
+     "explanation": "Climate."
+    },
+    {
+     "id": "ss6-ch06-s5-03",
+     "q": "A civilisation has:",
+     "options": [
+      "Cities, crafts, trade, writing",
+      "Only villages",
+      "No rules",
+      "Only hunting"
+     ],
+     "answer": 0,
+     "explanation": "Features."
+    },
+    {
+     "id": "ss6-ch06-s5-04",
+     "q": "The Sarasvati river is linked to the present:",
+     "options": [
+      "Ghaggar-Hakra",
+      "Kaveri",
+      "Brahmaputra",
+      "Godavari"
+     ],
+     "answer": 0,
+     "explanation": "Ghaggar."
+    },
+    {
+     "id": "ss6-ch06-s5-05",
+     "q": "Harappan cities had a ___ (higher part).",
+     "options": [
+      "Citadel",
+      "Airport",
+      "Market only",
+      "Harbour only"
+     ],
+     "answer": 0,
+     "explanation": "Citadel."
+    },
+    {
+     "id": "ss6-ch06-s5-06",
+     "q": "Harappan streets were laid in a:",
+     "options": [
+      "Grid pattern",
+      "Circle",
+      "Random way",
+      "Spiral"
+     ],
+     "answer": 0,
+     "explanation": "Right angles."
+    }
+   ]
   }
  ],
  "papers": [

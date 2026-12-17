@@ -204,6 +204,237 @@
      "explanation": "When."
     }
    ]
+  },
+  {
+   "id": "e6-ch03-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch03-s3-01",
+     "q": "Adjective in: 'A tall boy came.'",
+     "options": [
+      "tall",
+      "boy",
+      "came",
+      "a"
+     ],
+     "answer": 0,
+     "explanation": "Describes noun."
+    },
+    {
+     "id": "e6-ch03-s3-02",
+     "q": "Comparative of 'good':",
+     "options": [
+      "Better",
+      "Gooder",
+      "Best",
+      "More good"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch03-s3-03",
+     "q": "Superlative of 'big':",
+     "options": [
+      "Biggest",
+      "Bigger",
+      "Most big",
+      "Bigest"
+     ],
+     "answer": 0,
+     "explanation": "Double g."
+    },
+    {
+     "id": "e6-ch03-s3-04",
+     "q": "Adverb in: 'She sings sweetly.'",
+     "options": [
+      "sweetly",
+      "sings",
+      "she",
+      "none"
+     ],
+     "answer": 0,
+     "explanation": "How."
+    },
+    {
+     "id": "e6-ch03-s3-05",
+     "q": "Adverb of time:",
+     "options": [
+      "Yesterday",
+      "Here",
+      "Quickly",
+      "Very"
+     ],
+     "answer": 0,
+     "explanation": "When."
+    },
+    {
+     "id": "e6-ch03-s3-06",
+     "q": "'He is ___ than his brother.' (tall)",
+     "options": [
+      "taller",
+      "tallest",
+      "more tall",
+      "tall"
+     ],
+     "answer": 0,
+     "explanation": "Comparative."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch03-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch03-s4-01",
+     "q": "Adverb of place:",
+     "options": [
+      "Outside",
+      "Soon",
+      "Slowly",
+      "Often"
+     ],
+     "answer": 0,
+     "explanation": "Where."
+    },
+    {
+     "id": "e6-ch03-s4-02",
+     "q": "Superlative of 'beautiful':",
+     "options": [
+      "Most beautiful",
+      "Beautifulest",
+      "More beautiful",
+      "Beautifuler"
+     ],
+     "answer": 0,
+     "explanation": "Long adjective."
+    },
+    {
+     "id": "e6-ch03-s4-03",
+     "q": "Adverb form of 'happy':",
+     "options": [
+      "Happily",
+      "Happyly",
+      "Happiness",
+      "Happier"
+     ],
+     "answer": 0,
+     "explanation": "-ily."
+    },
+    {
+     "id": "e6-ch03-s4-04",
+     "q": "Number adjective:",
+     "options": [
+      "Five",
+      "Red",
+      "Kind",
+      "Soft"
+     ],
+     "answer": 0,
+     "explanation": "Quantity."
+    },
+    {
+     "id": "e6-ch03-s4-05",
+     "q": "'This is the ___ day of my life.' (good)",
+     "options": [
+      "best",
+      "better",
+      "goodest",
+      "well"
+     ],
+     "answer": 0,
+     "explanation": "Superlative."
+    },
+    {
+     "id": "e6-ch03-s4-06",
+     "q": "Adverb of frequency:",
+     "options": [
+      "Always",
+      "Here",
+      "Fast",
+      "Today"
+     ],
+     "answer": 0,
+     "explanation": "How often."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch03-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch03-s5-01",
+     "q": "Comparative of 'bad':",
+     "options": [
+      "Worse",
+      "Badder",
+      "Worst",
+      "More bad"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch03-s5-02",
+     "q": "'She runs very fast.' 'very' modifies:",
+     "options": [
+      "fast (adverb)",
+      "she",
+      "runs",
+      "nothing"
+     ],
+     "answer": 0,
+     "explanation": "Adverb of degree."
+    },
+    {
+     "id": "e6-ch03-s5-03",
+     "q": "Adjective of quality:",
+     "options": [
+      "Honest",
+      "Some",
+      "Three",
+      "This"
+     ],
+     "answer": 0,
+     "explanation": "Quality."
+    },
+    {
+     "id": "e6-ch03-s5-04",
+     "q": "Opposite adverb of 'slowly':",
+     "options": [
+      "Quickly",
+      "Silently",
+      "Loudly",
+      "Rarely"
+     ],
+     "answer": 0,
+     "explanation": "Antonym."
+    },
+    {
+     "id": "e6-ch03-s5-05",
+     "q": "'Delhi is ___ city in India than Shimla.' (large)",
+     "options": [
+      "a larger",
+      "the largest",
+      "larger",
+      "largest"
+     ],
+     "answer": 0,
+     "explanation": "Comparative with than."
+    },
+    {
+     "id": "e6-ch03-s5-06",
+     "q": "Which is an adverb?",
+     "options": [
+      "Carefully",
+      "Careful",
+      "Care",
+      "Careless"
+     ],
+     "answer": 0,
+     "explanation": "-ly."
+    }
+   ]
   }
  ],
  "papers": [

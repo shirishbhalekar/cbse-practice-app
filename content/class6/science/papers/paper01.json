@@ -1,0 +1,70 @@
+{
+ "id": "s6-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (The Wonderful World of Science) and Chapter 2 (Diversity in the Living World).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write any two steps of the scientific method.",
+     "answer": "Observe and ask a question; form a hypothesis; test by experiment; draw conclusion (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Distinguish between taproot and fibrous root with one example each.",
+     "answer": "Taproot: one main root with branches (mustard). Fibrous: bunch of similar roots (grass).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Classify into herbs, shrubs and trees: tulsi, mango, wheat.",
+     "answer": "Herb: wheat; Shrub: tulsi; Tree: mango.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why is it useful to classify living things?",
+     "answer": "Makes study easier; shows relationships; helps identify new organisms.",
+     "scheme": [
+      "1 mark each point"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Plan a simple investigation to find out whether seeds need water to germinate. State your question, hypothesis, method and how you will make it a fair test.",
+     "answer": "Question: Do seeds need water? Hypothesis: Seeds need water. Method: Two cups of moong seeds, one with wet cotton, one dry, same place. Fair test: same seeds, light, temperature; only water changes. Observe after 3 days.",
+     "scheme": [
+      "1 mark question",
+      "1 mark hypothesis",
+      "2 marks method",
+      "1 mark fair test"
+     ]
+    }
+   ]
+  }
+ ]
+}

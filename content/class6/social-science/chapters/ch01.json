@@ -204,6 +204,237 @@
      "explanation": "Through Mirzapur."
     }
    ]
+  },
+  {
+   "id": "ss6-ch01-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch01-s3-01",
+     "q": "Lines running east-west on a globe are:",
+     "options": [
+      "Parallels of latitude",
+      "Meridians",
+      "Contours",
+      "Rivers"
+     ],
+     "answer": 0,
+     "explanation": "Latitudes."
+    },
+    {
+     "id": "ss6-ch01-s3-02",
+     "q": "The Prime Meridian passes through:",
+     "options": [
+      "Greenwich",
+      "Delhi",
+      "Ujjain only",
+      "Paris"
+     ],
+     "answer": 0,
+     "explanation": "0° longitude."
+    },
+    {
+     "id": "ss6-ch01-s3-03",
+     "q": "0° latitude is the:",
+     "options": [
+      "Equator",
+      "Tropic of Cancer",
+      "Arctic Circle",
+      "Prime Meridian"
+     ],
+     "answer": 0,
+     "explanation": "Equator."
+    },
+    {
+     "id": "ss6-ch01-s3-04",
+     "q": "A map's key or legend explains:",
+     "options": [
+      "Symbols used",
+      "Author's name",
+      "Price",
+      "Page number"
+     ],
+     "answer": 0,
+     "explanation": "Legend."
+    },
+    {
+     "id": "ss6-ch01-s3-05",
+     "q": "The Tropic of Cancer passes through India at about:",
+     "options": [
+      "23½° N",
+      "0°",
+      "66½° N",
+      "23½° S"
+     ],
+     "answer": 0,
+     "explanation": "23.5° N."
+    },
+    {
+     "id": "ss6-ch01-s3-06",
+     "q": "Indian Standard Time is based on:",
+     "options": [
+      "82½° E",
+      "0°",
+      "90° E",
+      "60° E"
+     ],
+     "answer": 0,
+     "explanation": "Mirzapur."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch01-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch01-s4-01",
+     "q": "A globe is a:",
+     "options": [
+      "Model of the Earth",
+      "Flat map",
+      "Compass",
+      "Chart"
+     ],
+     "answer": 0,
+     "explanation": "Model."
+    },
+    {
+     "id": "ss6-ch01-s4-02",
+     "q": "Four main directions are called:",
+     "options": [
+      "Cardinal directions",
+      "Intermediate",
+      "Scales",
+      "Symbols"
+     ],
+     "answer": 0,
+     "explanation": "N E S W."
+    },
+    {
+     "id": "ss6-ch01-s4-03",
+     "q": "The Earth turns once in about:",
+     "options": [
+      "24 hours",
+      "12 hours",
+      "365 days",
+      "1 month"
+     ],
+     "answer": 0,
+     "explanation": "Rotation."
+    },
+    {
+     "id": "ss6-ch01-s4-04",
+     "q": "Places on the same meridian have:",
+     "options": [
+      "The same local time",
+      "The same temperature",
+      "Same latitude",
+      "Same height"
+     ],
+     "answer": 0,
+     "explanation": "Same longitude."
+    },
+    {
+     "id": "ss6-ch01-s4-05",
+     "q": "Ancient India's prime meridian passed through:",
+     "options": [
+      "Ujjain",
+      "Greenwich",
+      "Kolkata",
+      "Chennai"
+     ],
+     "answer": 0,
+     "explanation": "Ujjayini."
+    },
+    {
+     "id": "ss6-ch01-s4-06",
+     "q": "A map scale shows:",
+     "options": [
+      "Ratio of map distance to real distance",
+      "Colours",
+      "Directions only",
+      "Height"
+     ],
+     "answer": 0,
+     "explanation": "Scale."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch01-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch01-s5-01",
+     "q": "Total longitude lines in 1° intervals:",
+     "options": [
+      "360",
+      "180",
+      "90",
+      "24"
+     ],
+     "answer": 0,
+     "explanation": "360°."
+    },
+    {
+     "id": "ss6-ch01-s5-02",
+     "q": "Latitude of the North Pole:",
+     "options": [
+      "90° N",
+      "0°",
+      "45° N",
+      "180°"
+     ],
+     "answer": 0,
+     "explanation": "90°."
+    },
+    {
+     "id": "ss6-ch01-s5-03",
+     "q": "Time difference for 1° longitude:",
+     "options": [
+      "4 minutes",
+      "1 hour",
+      "15 minutes",
+      "1 minute"
+     ],
+     "answer": 0,
+     "explanation": "24h/360."
+    },
+    {
+     "id": "ss6-ch01-s5-04",
+     "q": "Areas near the Equator are generally:",
+     "options": [
+      "Hot",
+      "Very cold",
+      "Icy",
+      "Always snowy"
+     ],
+     "answer": 0,
+     "explanation": "Direct sun."
+    },
+    {
+     "id": "ss6-ch01-s5-05",
+     "q": "The International Date Line is near:",
+     "options": [
+      "180°",
+      "0°",
+      "90° E",
+      "82½° E"
+     ],
+     "answer": 0,
+     "explanation": "Opposite Greenwich."
+    },
+    {
+     "id": "ss6-ch01-s5-06",
+     "q": "Which helps find direction?",
+     "options": [
+      "Compass",
+      "Thermometer",
+      "Barometer",
+      "Scale"
+     ],
+     "answer": 0,
+     "explanation": "Compass."
+    }
+   ]
   }
  ],
  "papers": [

@@ -204,6 +204,237 @@
      "explanation": "Movement across top."
     }
    ]
+  },
+  {
+   "id": "e6-ch05-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch05-s3-01",
+     "q": "Article before 'umbrella':",
+     "options": [
+      "an",
+      "a",
+      "the always",
+      "no article"
+     ],
+     "answer": 0,
+     "explanation": "Vowel sound."
+    },
+    {
+     "id": "e6-ch05-s3-02",
+     "q": "Article before 'university':",
+     "options": [
+      "a",
+      "an",
+      "the always",
+      "no article"
+     ],
+     "answer": 0,
+     "explanation": "'yu' sound."
+    },
+    {
+     "id": "e6-ch05-s3-03",
+     "q": "'___ Sun rises in the east.'",
+     "options": [
+      "The",
+      "A",
+      "An",
+      "No article"
+     ],
+     "answer": 0,
+     "explanation": "Unique."
+    },
+    {
+     "id": "e6-ch05-s3-04",
+     "q": "Preposition: The cat is ___ the table. (below)",
+     "options": [
+      "under",
+      "on",
+      "over",
+      "in"
+     ],
+     "answer": 0,
+     "explanation": "Below."
+    },
+    {
+     "id": "e6-ch05-s3-05",
+     "q": "Conjunction:",
+     "options": [
+      "and",
+      "on",
+      "quickly",
+      "big"
+     ],
+     "answer": 0,
+     "explanation": "Joins."
+    },
+    {
+     "id": "e6-ch05-s3-06",
+     "q": "'I was tired ___ I slept early.'",
+     "options": [
+      "so",
+      "but",
+      "or",
+      "because"
+     ],
+     "answer": 0,
+     "explanation": "Result."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch05-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch05-s4-01",
+     "q": "Article before 'hour':",
+     "options": [
+      "an",
+      "a",
+      "the always",
+      "no article"
+     ],
+     "answer": 0,
+     "explanation": "Silent h."
+    },
+    {
+     "id": "e6-ch05-s4-02",
+     "q": "'She is good ___ maths.'",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "Good at."
+    },
+    {
+     "id": "e6-ch05-s4-03",
+     "q": "'He has lived here ___ 2015.'",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Point of time."
+    },
+    {
+     "id": "e6-ch05-s4-04",
+     "q": "'I stayed home ___ it was raining.'",
+     "options": [
+      "because",
+      "but",
+      "so",
+      "or"
+     ],
+     "answer": 0,
+     "explanation": "Reason."
+    },
+    {
+     "id": "e6-ch05-s4-05",
+     "q": "'Do you want tea ___ coffee?'",
+     "options": [
+      "or",
+      "and",
+      "but",
+      "so"
+     ],
+     "answer": 0,
+     "explanation": "Choice."
+    },
+    {
+     "id": "e6-ch05-s4-06",
+     "q": "'The book is ___ the bag.'",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "since"
+     ],
+     "answer": 0,
+     "explanation": "Inside."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch05-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch05-s5-01",
+     "q": "'He is ___ honest man.'",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+     ],
+     "answer": 0,
+     "explanation": "Silent h."
+    },
+    {
+     "id": "e6-ch05-s5-02",
+     "q": "'We will meet ___ Monday.'",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Days."
+    },
+    {
+     "id": "e6-ch05-s5-03",
+     "q": "'She was born ___ 2014.'",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Years."
+    },
+    {
+     "id": "e6-ch05-s5-04",
+     "q": "'She is poor ___ honest.'",
+     "options": [
+      "but",
+      "and",
+      "or",
+      "so"
+     ],
+     "answer": 0,
+     "explanation": "Contrast."
+    },
+    {
+     "id": "e6-ch05-s5-05",
+     "q": "'The train arrives ___ 6 o'clock.'",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "since"
+     ],
+     "answer": 0,
+     "explanation": "Clock time."
+    },
+    {
+     "id": "e6-ch05-s5-06",
+     "q": "'Wait ___ I come back.'",
+     "options": [
+      "until",
+      "but",
+      "or",
+      "and"
+     ],
+     "answer": 0,
+     "explanation": "Time conjunction."
+    }
+   ]
   }
  ],
  "papers": [

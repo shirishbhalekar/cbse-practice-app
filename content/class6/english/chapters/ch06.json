@@ -204,6 +204,237 @@
      "explanation": "e.g. apples, mangoes and grapes."
     }
    ]
+  },
+  {
+   "id": "e6-ch06-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch06-s3-01",
+     "q": "A sentence that gives an order:",
+     "options": [
+      "Imperative",
+      "Interrogative",
+      "Declarative",
+      "Exclamatory"
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "e6-ch06-s3-02",
+     "q": "'What a lovely day!' is:",
+     "options": [
+      "Exclamatory",
+      "Interrogative",
+      "Imperative",
+      "Declarative"
+     ],
+     "answer": 0,
+     "explanation": "Feeling."
+    },
+    {
+     "id": "e6-ch06-s3-03",
+     "q": "Mark at end of a question:",
+     "options": [
+      "?",
+      ".",
+      "!",
+      ","
+     ],
+     "answer": 0,
+     "explanation": "Question mark."
+    },
+    {
+     "id": "e6-ch06-s3-04",
+     "q": "Subject of 'The birds sing.'",
+     "options": [
+      "The birds",
+      "sing",
+      "The",
+      "none"
+     ],
+     "answer": 0,
+     "explanation": "Who."
+    },
+    {
+     "id": "e6-ch06-s3-05",
+     "q": "Correct capitalisation:",
+     "options": [
+      "Rina lives in Pune.",
+      "rina lives in pune.",
+      "Rina Lives In pune.",
+      "rina lives in Pune."
+     ],
+     "answer": 0,
+     "explanation": "Names."
+    },
+    {
+     "id": "e6-ch06-s3-06",
+     "q": "Comma use: 'I bought pens___ pencils and books.'",
+     "options": [
+      ",",
+      "?",
+      "!",
+      ";"
+     ],
+     "answer": 0,
+     "explanation": "List."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch06-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch06-s4-01",
+     "q": "Predicate of 'My mother cooks well.'",
+     "options": [
+      "cooks well",
+      "My mother",
+      "My",
+      "well"
+     ],
+     "answer": 0,
+     "explanation": "Says about subject."
+    },
+    {
+     "id": "e6-ch06-s4-02",
+     "q": "Negative of 'He likes tea.'",
+     "options": [
+      "He does not like tea.",
+      "He not likes tea.",
+      "He do not like tea.",
+      "He likes not tea."
+     ],
+     "answer": 0,
+     "explanation": "does not + V1."
+    },
+    {
+     "id": "e6-ch06-s4-03",
+     "q": "Question form of 'She is tired.'",
+     "options": [
+      "Is she tired?",
+      "She is tired?",
+      "Does she tired?",
+      "Tired she is?"
+     ],
+     "answer": 0,
+     "explanation": "Inversion."
+    },
+    {
+     "id": "e6-ch06-s4-04",
+     "q": "Apostrophe in 'do not' contraction:",
+     "options": [
+      "don't",
+      "dont'",
+      "do'nt",
+      "dont"
+     ],
+     "answer": 0,
+     "explanation": "Contraction."
+    },
+    {
+     "id": "e6-ch06-s4-05",
+     "q": "Declarative sentence:",
+     "options": [
+      "The sky is blue.",
+      "Is the sky blue?",
+      "Look at the sky!",
+      "How blue the sky is!"
+     ],
+     "answer": 0,
+     "explanation": "Statement."
+    },
+    {
+     "id": "e6-ch06-s4-06",
+     "q": "Which needs capital letters?",
+     "options": [
+      "Days and months",
+      "All nouns",
+      "All verbs",
+      "Adjectives"
+     ],
+     "answer": 0,
+     "explanation": "Proper nouns."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch06-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch06-s5-01",
+     "q": "Quotation marks are used for:",
+     "options": [
+      "Exact spoken words",
+      "Lists",
+      "Questions only",
+      "Numbers"
+     ],
+     "answer": 0,
+     "explanation": "Speech."
+    },
+    {
+     "id": "e6-ch06-s5-02",
+     "q": "Join: 'He is poor. He is happy.'",
+     "options": [
+      "He is poor but happy.",
+      "He is poor and so happy.",
+      "He is poor or happy.",
+      "He poor happy."
+     ],
+     "answer": 0,
+     "explanation": "Contrast."
+    },
+    {
+     "id": "e6-ch06-s5-03",
+     "q": "Interrogative sentence:",
+     "options": [
+      "Where do you live?",
+      "I live here.",
+      "Live here!",
+      "How lovely!"
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    },
+    {
+     "id": "e6-ch06-s5-04",
+     "q": "Full stop ends a:",
+     "options": [
+      "Statement",
+      "Question",
+      "Exclamation only",
+      "Word"
+     ],
+     "answer": 0,
+     "explanation": "Period."
+    },
+    {
+     "id": "e6-ch06-s5-05",
+     "q": "Rearrange: 'is / a / she / dancer / good'",
+     "options": [
+      "She is a good dancer.",
+      "A good she is dancer.",
+      "Dancer she is a good.",
+      "Is she good a dancer."
+     ],
+     "answer": 0,
+     "explanation": "Word order."
+    },
+    {
+     "id": "e6-ch06-s5-06",
+     "q": "Imperative sentence:",
+     "options": [
+      "Please close the door.",
+      "The door is closed.",
+      "Is the door closed?",
+      "What a big door!"
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    }
+   ]
   }
  ],
  "papers": [

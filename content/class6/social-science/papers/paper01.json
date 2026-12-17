@@ -1,0 +1,70 @@
+{
+ "id": "ss6-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Locating Places on the Earth) and Chapter 2 (Oceans and Continents).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What is the Equator? Give its latitude.",
+     "answer": "Imaginary line dividing Earth into north and south halves; 0°.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the largest ocean and the largest continent.",
+     "answer": "Pacific Ocean; Asia.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why is Indian Standard Time based on 82½° E?",
+     "answer": "It passes near the middle of India (Mirzapur); one common time for the whole country avoids confusion.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What are tides? What causes them?",
+     "answer": "Regular rise and fall of sea level twice a day; caused mainly by the Moon's (and Sun's) gravitational pull.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Name the seven continents and five oceans. Which continent is crossed by the Equator, the Tropic of Cancer and the Tropic of Capricorn?",
+     "answer": "Asia, Africa, North America, South America, Antarctica, Europe, Australia. Pacific, Atlantic, Indian, Southern, Arctic. Africa.",
+     "scheme": [
+      "2 marks continents",
+      "2 marks oceans",
+      "1 mark Africa"
+     ]
+    }
+   ]
+  }
+ ]
+}

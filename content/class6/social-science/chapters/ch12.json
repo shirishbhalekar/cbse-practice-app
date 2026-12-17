@@ -204,6 +204,237 @@
      "explanation": "Local taxes."
     }
    ]
+  },
+  {
+   "id": "ss6-ch12-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch12-s3-01",
+     "q": "City local body for big cities:",
+     "options": [
+      "Municipal Corporation",
+      "Gram Panchayat",
+      "Zila Parishad",
+      "Panchayat Samiti"
+     ],
+     "answer": 0,
+     "explanation": "Corporation."
+    },
+    {
+     "id": "ss6-ch12-s3-02",
+     "q": "Head of a Municipal Corporation:",
+     "options": [
+      "Mayor",
+      "Sarpanch",
+      "Pradhan",
+      "Collector"
+     ],
+     "answer": 0,
+     "explanation": "Mayor."
+    },
+    {
+     "id": "ss6-ch12-s3-03",
+     "q": "City divided into:",
+     "options": [
+      "Wards",
+      "Blocks only",
+      "Villages",
+      "Tehsils only"
+     ],
+     "answer": 0,
+     "explanation": "Wards."
+    },
+    {
+     "id": "ss6-ch12-s3-04",
+     "q": "Ward representative:",
+     "options": [
+      "Councillor",
+      "MP",
+      "MLA",
+      "Sarpanch"
+     ],
+     "answer": 0,
+     "explanation": "Councillor."
+    },
+    {
+     "id": "ss6-ch12-s3-05",
+     "q": "Smaller towns have a:",
+     "options": [
+      "Municipal Council",
+      "Zila Parishad",
+      "Gram Sabha",
+      "Lok Sabha"
+     ],
+     "answer": 0,
+     "explanation": "Council."
+    },
+    {
+     "id": "ss6-ch12-s3-06",
+     "q": "Municipal work includes:",
+     "options": [
+      "Garbage collection, streetlights, water",
+      "Defence",
+      "Foreign policy",
+      "Railways"
+     ],
+     "answer": 0,
+     "explanation": "Civic."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch12-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch12-s4-01",
+     "q": "The 74th Amendment deals with:",
+     "options": [
+      "Urban local bodies",
+      "Panchayats",
+      "Fundamental rights",
+      "Elections of PM"
+     ],
+     "answer": 0,
+     "explanation": "1992."
+    },
+    {
+     "id": "ss6-ch12-s4-02",
+     "q": "Municipal Commissioner is:",
+     "options": [
+      "An appointed officer who runs administration",
+      "Elected mayor",
+      "Judge",
+      "MP"
+     ],
+     "answer": 0,
+     "explanation": "Administrator."
+    },
+    {
+     "id": "ss6-ch12-s4-03",
+     "q": "Municipality earns from:",
+     "options": [
+      "Property tax, water tax",
+      "Selling land abroad",
+      "Only donations",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Taxes."
+    },
+    {
+     "id": "ss6-ch12-s4-04",
+     "q": "Citizens can complain about potholes to:",
+     "options": [
+      "Municipality",
+      "Supreme Court first",
+      "UN",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "Civic body."
+    },
+    {
+     "id": "ss6-ch12-s4-05",
+     "q": "Cleanliness drives in cities are run by:",
+     "options": [
+      "Municipal bodies with citizens",
+      "Only army",
+      "Only schools",
+      "Only police"
+     ],
+     "answer": 0,
+     "explanation": "Civic."
+    },
+    {
+     "id": "ss6-ch12-s4-06",
+     "q": "Urban local body elections are held every:",
+     "options": [
+      "5 years",
+      "3 years",
+      "7 years",
+      "1 year"
+     ],
+     "answer": 0,
+     "explanation": "5."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch12-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch12-s5-01",
+     "q": "A Nagar Panchayat is for:",
+     "options": [
+      "Areas changing from rural to urban",
+      "Big cities",
+      "Villages only",
+      "States"
+     ],
+     "answer": 0,
+     "explanation": "Transitional."
+    },
+    {
+     "id": "ss6-ch12-s5-02",
+     "q": "Citizens' duty in cities:",
+     "options": [
+      "Pay taxes and keep surroundings clean",
+      "Throw garbage",
+      "Waste water",
+      "Break rules"
+     ],
+     "answer": 0,
+     "explanation": "Duty."
+    },
+    {
+     "id": "ss6-ch12-s5-03",
+     "q": "Ward committee helps:",
+     "options": [
+      "People take part locally",
+      "Make national laws",
+      "Run airports",
+      "Print currency"
+     ],
+     "answer": 0,
+     "explanation": "Participation."
+    },
+    {
+     "id": "ss6-ch12-s5-04",
+     "q": "Public health in cities includes:",
+     "options": [
+      "Hospitals, sanitation",
+      "Army bases",
+      "Embassies",
+      "Space"
+     ],
+     "answer": 0,
+     "explanation": "Health."
+    },
+    {
+     "id": "ss6-ch12-s5-05",
+     "q": "Seats reserved for women in urban bodies (at least):",
+     "options": [
+      "One-third",
+      "One-fifth",
+      "None",
+      "All"
+     ],
+     "answer": 0,
+     "explanation": "Reservation."
+    },
+    {
+     "id": "ss6-ch12-s5-06",
+     "q": "Rural and urban local bodies together form:",
+     "options": [
+      "Grassroots democracy",
+      "Parliament",
+      "Judiciary",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "Local."
+    }
+   ]
   }
  ],
  "papers": [

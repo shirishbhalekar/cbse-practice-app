@@ -204,6 +204,237 @@
      "explanation": "Union, state, local."
     }
    ]
+  },
+  {
+   "id": "ss6-ch10-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch10-s3-01",
+     "q": "Democracy means rule by:",
+     "options": [
+      "The people",
+      "One king",
+      "Army",
+      "Foreigners"
+     ],
+     "answer": 0,
+     "explanation": "People."
+    },
+    {
+     "id": "ss6-ch10-s3-02",
+     "q": "Three organs of government:",
+     "options": [
+      "Legislature, executive, judiciary",
+      "Army, police, court",
+      "Village, town, city",
+      "Panch, sarpanch, gram"
+     ],
+     "answer": 0,
+     "explanation": "Organs."
+    },
+    {
+     "id": "ss6-ch10-s3-03",
+     "q": "Legislature mainly:",
+     "options": [
+      "Makes laws",
+      "Punishes",
+      "Collects taxes only",
+      "Builds roads"
+     ],
+     "answer": 0,
+     "explanation": "Law-making."
+    },
+    {
+     "id": "ss6-ch10-s3-04",
+     "q": "Executive mainly:",
+     "options": [
+      "Implements laws",
+      "Makes laws",
+      "Judges cases",
+      "Writes books"
+     ],
+     "answer": 0,
+     "explanation": "Implements."
+    },
+    {
+     "id": "ss6-ch10-s3-05",
+     "q": "Judiciary mainly:",
+     "options": [
+      "Interprets laws and gives justice",
+      "Makes laws",
+      "Runs schools",
+      "Collects garbage"
+     ],
+     "answer": 0,
+     "explanation": "Courts."
+    },
+    {
+     "id": "ss6-ch10-s3-06",
+     "q": "Levels of government in India:",
+     "options": [
+      "Central, state, local",
+      "Only central",
+      "Only local",
+      "Only state"
+     ],
+     "answer": 0,
+     "explanation": "Three levels."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch10-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch10-s4-01",
+     "q": "Separation of powers prevents:",
+     "options": [
+      "Misuse of power",
+      "Elections",
+      "Laws",
+      "Schools"
+     ],
+     "answer": 0,
+     "explanation": "Checks."
+    },
+    {
+     "id": "ss6-ch10-s4-02",
+     "q": "Voting age in India:",
+     "options": [
+      "18 years",
+      "21 years",
+      "16 years",
+      "25 years"
+     ],
+     "answer": 0,
+     "explanation": "18."
+    },
+    {
+     "id": "ss6-ch10-s4-03",
+     "q": "Parliament is the ___ legislature.",
+     "options": [
+      "Union",
+      "Village",
+      "City",
+      "School"
+     ],
+     "answer": 0,
+     "explanation": "Union."
+    },
+    {
+     "id": "ss6-ch10-s4-04",
+     "q": "Grassroots democracy means:",
+     "options": [
+      "Government at local level",
+      "Government on grass",
+      "Only Parliament",
+      "Army rule"
+     ],
+     "answer": 0,
+     "explanation": "Local."
+    },
+    {
+     "id": "ss6-ch10-s4-05",
+     "q": "Supreme Court is the highest:",
+     "options": [
+      "Court",
+      "School",
+      "Village body",
+      "Police station"
+     ],
+     "answer": 0,
+     "explanation": "Court."
+    },
+    {
+     "id": "ss6-ch10-s4-06",
+     "q": "Citizens take part in democracy by:",
+     "options": [
+      "Voting",
+      "Avoiding elections",
+      "Breaking laws",
+      "Ignoring news"
+     ],
+     "answer": 0,
+     "explanation": "Voting."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch10-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch10-s5-01",
+     "q": "Elections are held every:",
+     "options": [
+      "5 years (usually)",
+      "1 year",
+      "10 years",
+      "20 years"
+     ],
+     "answer": 0,
+     "explanation": "Five years."
+    },
+    {
+     "id": "ss6-ch10-s5-02",
+     "q": "Governance means:",
+     "options": [
+      "How a country is run and decisions are made",
+      "Only taxes",
+      "Only police",
+      "Only army"
+     ],
+     "answer": 0,
+     "explanation": "Running."
+    },
+    {
+     "id": "ss6-ch10-s5-03",
+     "q": "The Prime Minister heads the:",
+     "options": [
+      "Union executive (government)",
+      "Judiciary",
+      "Panchayat",
+      "Municipality"
+     ],
+     "answer": 0,
+     "explanation": "PM."
+    },
+    {
+     "id": "ss6-ch10-s5-04",
+     "q": "Laws are needed to:",
+     "options": [
+      "Maintain order and fairness",
+      "Create confusion",
+      "Help only rulers",
+      "Stop schools"
+     ],
+     "answer": 0,
+     "explanation": "Order."
+    },
+    {
+     "id": "ss6-ch10-s5-05",
+     "q": "Judges should be:",
+     "options": [
+      "Independent and fair",
+      "Biased",
+      "Political party members",
+      "Elected daily"
+     ],
+     "answer": 0,
+     "explanation": "Independence."
+    },
+    {
+     "id": "ss6-ch10-s5-06",
+     "q": "Chief Minister heads the:",
+     "options": [
+      "State government",
+      "Union government",
+      "Village panchayat",
+      "Supreme Court"
+     ],
+     "answer": 0,
+     "explanation": "State."
+    }
+   ]
   }
  ],
  "papers": [

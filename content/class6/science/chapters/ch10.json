@@ -228,6 +228,237 @@
      "explanation": "Life process."
     }
    ]
+  },
+  {
+   "id": "s6-ch10-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch10-s3-01",
+     "q": "Which is a characteristic of living things?",
+     "options": [
+      "Growth",
+      "Shine",
+      "Being hard",
+      "Colour"
+     ],
+     "answer": 0,
+     "explanation": "Growth."
+    },
+    {
+     "id": "s6-ch10-s3-02",
+     "q": "Seeds need ___ to germinate.",
+     "options": [
+      "Water, air, warmth",
+      "Only soil",
+      "Darkness only",
+      "Salt"
+     ],
+     "answer": 0,
+     "explanation": "Conditions."
+    },
+    {
+     "id": "s6-ch10-s3-03",
+     "q": "Plants make food by:",
+     "options": [
+      "Photosynthesis",
+      "Respiration only",
+      "Digestion",
+      "Excretion"
+     ],
+     "answer": 0,
+     "explanation": "Light."
+    },
+    {
+     "id": "s6-ch10-s3-04",
+     "q": "Breathing out carbon dioxide is part of:",
+     "options": [
+      "Respiration",
+      "Germination",
+      "Pollination",
+      "Melting"
+     ],
+     "answer": 0,
+     "explanation": "Respiration."
+    },
+    {
+     "id": "s6-ch10-s3-05",
+     "q": "Responding to touch is shown by:",
+     "options": [
+      "Touch-me-not (mimosa)",
+      "Stone",
+      "Chair",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Stimulus."
+    },
+    {
+     "id": "s6-ch10-s3-06",
+     "q": "Life cycle of a frog includes:",
+     "options": [
+      "Egg, tadpole, frog",
+      "Seed, plant",
+      "Egg, larva, pupa only",
+      "Calf, cow"
+     ],
+     "answer": 0,
+     "explanation": "Metamorphosis."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch10-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch10-s4-01",
+     "q": "Living things reproduce to:",
+     "options": [
+      "Continue their kind",
+      "Get heavy",
+      "Shine",
+      "Stop growing"
+     ],
+     "answer": 0,
+     "explanation": "Continuity."
+    },
+    {
+     "id": "s6-ch10-s4-02",
+     "q": "A seed growing into a seedling is:",
+     "options": [
+      "Germination",
+      "Pollination",
+      "Evaporation",
+      "Condensation"
+     ],
+     "answer": 0,
+     "explanation": "Germination."
+    },
+    {
+     "id": "s6-ch10-s4-03",
+     "q": "Removing waste from the body is:",
+     "options": [
+      "Excretion",
+      "Respiration",
+      "Digestion",
+      "Movement"
+     ],
+     "answer": 0,
+     "explanation": "Excretion."
+    },
+    {
+     "id": "s6-ch10-s4-04",
+     "q": "Plants show movement by:",
+     "options": [
+      "Bending towards light",
+      "Walking",
+      "Running",
+      "Flying"
+     ],
+     "answer": 0,
+     "explanation": "Growth movements."
+    },
+    {
+     "id": "s6-ch10-s4-05",
+     "q": "A car moves but is non-living because it:",
+     "options": [
+      "Does not grow or reproduce",
+      "Has wheels",
+      "Is red",
+      "Is fast"
+     ],
+     "answer": 0,
+     "explanation": "Not all features."
+    },
+    {
+     "id": "s6-ch10-s4-06",
+     "q": "Breathing in fish occurs through:",
+     "options": [
+      "Gills",
+      "Lungs",
+      "Leaves",
+      "Stomata"
+     ],
+     "answer": 0,
+     "explanation": "Gills."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch10-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch10-s5-01",
+     "q": "Plants take in gases through:",
+     "options": [
+      "Stomata",
+      "Roots only",
+      "Flowers",
+      "Bark only"
+     ],
+     "answer": 0,
+     "explanation": "Pores."
+    },
+    {
+     "id": "s6-ch10-s5-02",
+     "q": "Which is NOT a living thing?",
+     "options": [
+      "Mushroom",
+      "Ant",
+      "Rock",
+      "Tree"
+     ],
+     "answer": 2,
+     "explanation": "Rock."
+    },
+    {
+     "id": "s6-ch10-s5-03",
+     "q": "Life span means:",
+     "options": [
+      "How long an organism lives",
+      "Its weight",
+      "Its height",
+      "Its colour"
+     ],
+     "answer": 0,
+     "explanation": "Lifetime."
+    },
+    {
+     "id": "s6-ch10-s5-04",
+     "q": "Butterfly life cycle: egg, larva, ___, adult.",
+     "options": [
+      "Pupa",
+      "Tadpole",
+      "Seed",
+      "Calf"
+     ],
+     "answer": 0,
+     "explanation": "Pupa."
+    },
+    {
+     "id": "s6-ch10-s5-05",
+     "q": "Living things need food for:",
+     "options": [
+      "Energy and growth",
+      "Decoration",
+      "Colour only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Energy."
+    },
+    {
+     "id": "s6-ch10-s5-06",
+     "q": "Stimulus means:",
+     "options": [
+      "A change that causes a response",
+      "A type of food",
+      "A part of a cell",
+      "A seed"
+     ],
+     "answer": 0,
+     "explanation": "Change."
+    }
+   ]
   }
  ],
  "papers": [

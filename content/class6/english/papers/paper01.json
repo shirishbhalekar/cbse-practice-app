@@ -1,0 +1,71 @@
+{
+ "id": "e6-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Grammar: Nouns) and Chapter 2 (Grammar: Pronouns).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write the plural of: knife, sheep.",
+     "answer": "Knives, sheep.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Fill with suitable pronouns: ___ went to the park and ___ played there. (Ravi and I)",
+     "answer": "We, we.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Pick out the nouns and say their kind: 'The team of honest players visited Jaipur.'",
+     "answer": "team – collective; players – common; Jaipur – proper.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Replace the repeated nouns with pronouns: 'Meena has a dog. Meena loves the dog. The dog follows Meena everywhere.'",
+     "answer": "Meena has a dog. She loves it. It follows her everywhere.",
+     "scheme": [
+      "1 mark per sentence"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a short paragraph (5–6 sentences) about your family using at least two proper nouns, one collective noun, one abstract noun and three pronouns. Underline them.",
+     "answer": "Answers will vary. Check required noun types and pronouns are used correctly.",
+     "scheme": [
+      "1 mark proper nouns",
+      "1 mark collective",
+      "1 mark abstract",
+      "1 mark pronouns",
+      "1 mark coherence"
+     ]
+    }
+   ]
+  }
+ ]
+}

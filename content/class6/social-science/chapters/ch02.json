@@ -204,6 +204,237 @@
      "explanation": "Blue planet."
     }
    ]
+  },
+  {
+   "id": "ss6-ch02-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch02-s3-01",
+     "q": "The largest ocean is:",
+     "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+     ],
+     "answer": 0,
+     "explanation": "Pacific."
+    },
+    {
+     "id": "ss6-ch02-s3-02",
+     "q": "Number of continents:",
+     "options": [
+      "Seven",
+      "Five",
+      "Six",
+      "Nine"
+     ],
+     "answer": 0,
+     "explanation": "Seven."
+    },
+    {
+     "id": "ss6-ch02-s3-03",
+     "q": "The largest continent:",
+     "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Asia."
+    },
+    {
+     "id": "ss6-ch02-s3-04",
+     "q": "Ocean named after a country:",
+     "options": [
+      "Indian Ocean",
+      "Pacific",
+      "Atlantic",
+      "Arctic"
+     ],
+     "answer": 0,
+     "explanation": "India."
+    },
+    {
+     "id": "ss6-ch02-s3-05",
+     "q": "Smallest continent:",
+     "options": [
+      "Australia",
+      "Europe",
+      "Antarctica",
+      "South America"
+     ],
+     "answer": 0,
+     "explanation": "Australia."
+    },
+    {
+     "id": "ss6-ch02-s3-06",
+     "q": "Continent covered with ice:",
+     "options": [
+      "Antarctica",
+      "Asia",
+      "Africa",
+      "Europe"
+     ],
+     "answer": 0,
+     "explanation": "Ice sheet."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch02-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch02-s4-01",
+     "q": "About ___ of Earth's surface is water.",
+     "options": [
+      "71%",
+      "29%",
+      "50%",
+      "90%"
+     ],
+     "answer": 0,
+     "explanation": "Blue planet."
+    },
+    {
+     "id": "ss6-ch02-s4-02",
+     "q": "Rise and fall of sea water twice a day is:",
+     "options": [
+      "Tides",
+      "Waves",
+      "Currents",
+      "Floods"
+     ],
+     "answer": 0,
+     "explanation": "Tides."
+    },
+    {
+     "id": "ss6-ch02-s4-03",
+     "q": "Tides are mainly caused by the pull of the:",
+     "options": [
+      "Moon",
+      "Mars",
+      "Clouds",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Gravity."
+    },
+    {
+     "id": "ss6-ch02-s4-04",
+     "q": "Ocean currents are:",
+     "options": [
+      "Streams of water moving in a definite direction",
+      "Waves",
+      "Rain",
+      "Rivers on land"
+     ],
+     "answer": 0,
+     "explanation": "Currents."
+    },
+    {
+     "id": "ss6-ch02-s4-05",
+     "q": "Africa is crossed by:",
+     "options": [
+      "Equator, both tropics",
+      "Only Arctic Circle",
+      "No lines",
+      "Only Prime Meridian"
+     ],
+     "answer": 0,
+     "explanation": "All three."
+    },
+    {
+     "id": "ss6-ch02-s4-06",
+     "q": "The Sahara desert is in:",
+     "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Africa."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch02-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch02-s5-01",
+     "q": "Tsunami is caused by:",
+     "options": [
+      "Undersea earthquakes",
+      "Moonlight",
+      "Rain",
+      "Trees"
+     ],
+     "answer": 0,
+     "explanation": "Large waves."
+    },
+    {
+     "id": "ss6-ch02-s5-02",
+     "q": "The Himalayas are in:",
+     "options": [
+      "Asia",
+      "Europe",
+      "Africa",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Asia."
+    },
+    {
+     "id": "ss6-ch02-s5-03",
+     "q": "The Atlantic Ocean is shaped like:",
+     "options": [
+      "The letter S",
+      "A circle",
+      "A square",
+      "Triangle"
+     ],
+     "answer": 0,
+     "explanation": "S-shape."
+    },
+    {
+     "id": "ss6-ch02-s5-04",
+     "q": "Continent with most countries:",
+     "options": [
+      "Africa",
+      "Australia",
+      "Antarctica",
+      "South America"
+     ],
+     "answer": 0,
+     "explanation": "54."
+    },
+    {
+     "id": "ss6-ch02-s5-05",
+     "q": "Europe and Asia together are called:",
+     "options": [
+      "Eurasia",
+      "Gondwana",
+      "Pangaea",
+      "Oceania"
+     ],
+     "answer": 0,
+     "explanation": "Eurasia."
+    },
+    {
+     "id": "ss6-ch02-s5-06",
+     "q": "The Arctic Ocean is around the:",
+     "options": [
+      "North Pole",
+      "South Pole",
+      "Equator",
+      "India"
+     ],
+     "answer": 0,
+     "explanation": "North."
+    }
+   ]
   }
  ],
  "papers": [

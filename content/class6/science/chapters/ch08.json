@@ -228,6 +228,237 @@
      "explanation": "Evaporation, condensation, precipitation."
     }
    ]
+  },
+  {
+   "id": "s6-ch08-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch08-s3-01",
+     "q": "Three states of water:",
+     "options": [
+      "Solid, liquid, gas",
+      "Hot, cold, warm",
+      "Ice, snow, hail",
+      "Sea, river, lake"
+     ],
+     "answer": 0,
+     "explanation": "States."
+    },
+    {
+     "id": "s6-ch08-s3-02",
+     "q": "Water changing into vapour is:",
+     "options": [
+      "Condensation",
+      "Evaporation",
+      "Freezing",
+      "Melting"
+     ],
+     "answer": 1,
+     "explanation": "Evaporation."
+    },
+    {
+     "id": "s6-ch08-s3-03",
+     "q": "Vapour changing into water is:",
+     "options": [
+      "Condensation",
+      "Evaporation",
+      "Melting",
+      "Boiling"
+     ],
+     "answer": 0,
+     "explanation": "Condensation."
+    },
+    {
+     "id": "s6-ch08-s3-04",
+     "q": "Ice to water is:",
+     "options": [
+      "Freezing",
+      "Melting",
+      "Condensation",
+      "Evaporation"
+     ],
+     "answer": 1,
+     "explanation": "Melting."
+    },
+    {
+     "id": "s6-ch08-s3-05",
+     "q": "Clothes dry faster on a:",
+     "options": [
+      "Sunny, windy day",
+      "Cold, still day",
+      "Rainy day",
+      "Foggy day"
+     ],
+     "answer": 0,
+     "explanation": "Heat and wind."
+    },
+    {
+     "id": "s6-ch08-s3-06",
+     "q": "Water droplets outside a cold glass come from:",
+     "options": [
+      "Inside the glass",
+      "Water vapour in air condensing",
+      "The table",
+      "Ice melting through glass"
+     ],
+     "answer": 1,
+     "explanation": "Condensation."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch08-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch08-s4-01",
+     "q": "Freezing point of water:",
+     "options": [
+      "0 °C",
+      "100 °C",
+      "37 °C",
+      "10 °C"
+     ],
+     "answer": 0,
+     "explanation": "0 °C."
+    },
+    {
+     "id": "s6-ch08-s4-02",
+     "q": "Evaporation happens:",
+     "options": [
+      "Only at 100 °C",
+      "At all temperatures",
+      "Only in winter",
+      "Never"
+     ],
+     "answer": 1,
+     "explanation": "Surface."
+    },
+    {
+     "id": "s6-ch08-s4-03",
+     "q": "Spreading wet clothes increases:",
+     "options": [
+      "Surface area and evaporation",
+      "Weight",
+      "Colour",
+      "Temperature only"
+     ],
+     "answer": 0,
+     "explanation": "Area."
+    },
+    {
+     "id": "s6-ch08-s4-04",
+     "q": "Clouds are made of:",
+     "options": [
+      "Smoke",
+      "Tiny water droplets",
+      "Dust only",
+      "Cotton"
+     ],
+     "answer": 1,
+     "explanation": "Condensed."
+    },
+    {
+     "id": "s6-ch08-s4-05",
+     "q": "Water cycle is driven mainly by:",
+     "options": [
+      "The Sun",
+      "Moon",
+      "Wind only",
+      "Trees only"
+     ],
+     "answer": 0,
+     "explanation": "Heat."
+    },
+    {
+     "id": "s6-ch08-s4-06",
+     "q": "Rain, snow and hail are forms of:",
+     "options": [
+      "Precipitation",
+      "Evaporation",
+      "Transpiration",
+      "Condensation only"
+     ],
+     "answer": 0,
+     "explanation": "Falling water."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch08-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch08-s5-01",
+     "q": "Water in an earthen pot stays cool due to:",
+     "options": [
+      "Evaporation through pores",
+      "Magic",
+      "Colour of pot",
+      "Sunlight"
+     ],
+     "answer": 0,
+     "explanation": "Cooling."
+    },
+    {
+     "id": "s6-ch08-s5-02",
+     "q": "Sweating cools us because sweat:",
+     "options": [
+      "Evaporates taking heat",
+      "Freezes",
+      "Condenses",
+      "Is cold"
+     ],
+     "answer": 0,
+     "explanation": "Evaporative cooling."
+    },
+    {
+     "id": "s6-ch08-s5-03",
+     "q": "Water vapour is:",
+     "options": [
+      "Visible always",
+      "An invisible gas",
+      "A solid",
+      "Ice"
+     ],
+     "answer": 1,
+     "explanation": "Invisible."
+    },
+    {
+     "id": "s6-ch08-s5-04",
+     "q": "Water level in an open dish falls over days because of:",
+     "options": [
+      "Evaporation",
+      "Condensation",
+      "Freezing",
+      "Melting"
+     ],
+     "answer": 0,
+     "explanation": "Loss to air."
+    },
+    {
+     "id": "s6-ch08-s5-05",
+     "q": "Ice floats on water because it is:",
+     "options": [
+      "Less dense",
+      "More dense",
+      "Hotter",
+      "Salty"
+     ],
+     "answer": 0,
+     "explanation": "Less dense."
+    },
+    {
+     "id": "s6-ch08-s5-06",
+     "q": "Saving water is important because fresh water is:",
+     "options": [
+      "Limited",
+      "Unlimited",
+      "Useless",
+      "Salty"
+     ],
+     "answer": 0,
+     "explanation": "Scarce."
+    }
+   ]
   }
  ],
  "papers": [

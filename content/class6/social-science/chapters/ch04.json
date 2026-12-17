@@ -204,6 +204,237 @@
      "explanation": "Excavations."
     }
    ]
+  },
+  {
+   "id": "ss6-ch04-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch04-s3-01",
+     "q": "BCE means:",
+     "options": [
+      "Before Common Era",
+      "Before Current Event",
+      "Big Calendar Era",
+      "Before Christ Everyday"
+     ],
+     "answer": 0,
+     "explanation": "BCE."
+    },
+    {
+     "id": "ss6-ch04-s3-02",
+     "q": "A timeline shows events:",
+     "options": [
+      "In order of time",
+      "By size",
+      "By colour",
+      "Randomly"
+     ],
+     "answer": 0,
+     "explanation": "Chronology."
+    },
+    {
+     "id": "ss6-ch04-s3-03",
+     "q": "A century is:",
+     "options": [
+      "100 years",
+      "10 years",
+      "1000 years",
+      "50 years"
+     ],
+     "answer": 0,
+     "explanation": "100."
+    },
+    {
+     "id": "ss6-ch04-s3-04",
+     "q": "Coins are a ___ source.",
+     "options": [
+      "Archaeological",
+      "Oral only",
+      "Fictional",
+      "Imaginary"
+     ],
+     "answer": 0,
+     "explanation": "Material."
+    },
+    {
+     "id": "ss6-ch04-s3-05",
+     "q": "Inscriptions are writings on:",
+     "options": [
+      "Stone or metal",
+      "Paper only",
+      "Cloth only",
+      "Leaves only"
+     ],
+     "answer": 0,
+     "explanation": "Hard surfaces."
+    },
+    {
+     "id": "ss6-ch04-s3-06",
+     "q": "People who study the past through remains:",
+     "options": [
+      "Archaeologists",
+      "Astronauts",
+      "Doctors",
+      "Chefs"
+     ],
+     "answer": 0,
+     "explanation": "Archaeology."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch04-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch04-s4-01",
+     "q": "A millennium is:",
+     "options": [
+      "1000 years",
+      "100 years",
+      "10 years",
+      "10000 years"
+     ],
+     "answer": 0,
+     "explanation": "1000."
+    },
+    {
+     "id": "ss6-ch04-s4-02",
+     "q": "Year 500 BCE is ___ than 200 BCE.",
+     "options": [
+      "Older",
+      "Newer",
+      "Same",
+      "Future"
+     ],
+     "answer": 0,
+     "explanation": "Counting back."
+    },
+    {
+     "id": "ss6-ch04-s4-03",
+     "q": "Stories passed by word of mouth are:",
+     "options": [
+      "Oral traditions",
+      "Inscriptions",
+      "Coins",
+      "Fossils"
+     ],
+     "answer": 0,
+     "explanation": "Oral."
+    },
+    {
+     "id": "ss6-ch04-s4-04",
+     "q": "Manuscripts were often written on:",
+     "options": [
+      "Palm leaves and birch bark",
+      "Plastic",
+      "Glass",
+      "Steel"
+     ],
+     "answer": 0,
+     "explanation": "Old materials."
+    },
+    {
+     "id": "ss6-ch04-s4-05",
+     "q": "The decade 1990s means:",
+     "options": [
+      "1990 to 1999",
+      "1900 to 1999",
+      "1990 to 2000 only",
+      "1909"
+     ],
+     "answer": 0,
+     "explanation": "Decade."
+    },
+    {
+     "id": "ss6-ch04-s4-06",
+     "q": "Rock paintings at Bhimbetka are in:",
+     "options": [
+      "Madhya Pradesh",
+      "Kerala",
+      "Punjab",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "MP."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch04-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch04-s5-01",
+     "q": "CE stands for:",
+     "options": [
+      "Common Era",
+      "Current Event",
+      "Century End",
+      "Central Era"
+     ],
+     "answer": 0,
+     "explanation": "CE."
+    },
+    {
+     "id": "ss6-ch04-s5-02",
+     "q": "Years between 300 BCE and 200 CE:",
+     "options": [
+      "499",
+      "500",
+      "100",
+      "300"
+     ],
+     "answer": 0,
+     "explanation": "No year zero: 300+200−1."
+    },
+    {
+     "id": "ss6-ch04-s5-03",
+     "q": "Fossils help us know:",
+     "options": [
+      "Ancient life",
+      "Tomorrow's weather",
+      "Prices",
+      "Languages"
+     ],
+     "answer": 0,
+     "explanation": "Life forms."
+    },
+    {
+     "id": "ss6-ch04-s5-04",
+     "q": "Excavation means:",
+     "options": [
+      "Digging carefully to find remains",
+      "Building",
+      "Painting",
+      "Farming"
+     ],
+     "answer": 0,
+     "explanation": "Archaeology."
+    },
+    {
+     "id": "ss6-ch04-s5-05",
+     "q": "Early humans were:",
+     "options": [
+      "Hunter-gatherers",
+      "Factory workers",
+      "Pilots",
+      "Bankers"
+     ],
+     "answer": 0,
+     "explanation": "Hunting and gathering."
+    },
+    {
+     "id": "ss6-ch04-s5-06",
+     "q": "The 21st century began in:",
+     "options": [
+      "2001",
+      "2100",
+      "1901",
+      "2021"
+     ],
+     "answer": 0,
+     "explanation": "2001."
+    }
+   ]
   }
  ],
  "papers": [

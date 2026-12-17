@@ -204,6 +204,237 @@
      "explanation": "Regular elections."
     }
    ]
+  },
+  {
+   "id": "ss6-ch11-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch11-s3-01",
+     "q": "Gram Sabha includes:",
+     "options": [
+      "All adult voters of the village",
+      "Only sarpanch",
+      "Only men",
+      "Only officials"
+     ],
+     "answer": 0,
+     "explanation": "All adults."
+    },
+    {
+     "id": "ss6-ch11-s3-02",
+     "q": "Head of Gram Panchayat:",
+     "options": [
+      "Sarpanch/Pradhan",
+      "Mayor",
+      "Collector",
+      "MLA"
+     ],
+     "answer": 0,
+     "explanation": "Sarpanch."
+    },
+    {
+     "id": "ss6-ch11-s3-03",
+     "q": "Three-tier Panchayati Raj: village, block and:",
+     "options": [
+      "District",
+      "State",
+      "Nation",
+      "City"
+     ],
+     "answer": 0,
+     "explanation": "Zila Parishad."
+    },
+    {
+     "id": "ss6-ch11-s3-04",
+     "q": "Panchayat secretary keeps:",
+     "options": [
+      "Records of meetings",
+      "Army",
+      "Courts",
+      "Railways"
+     ],
+     "answer": 0,
+     "explanation": "Records."
+    },
+    {
+     "id": "ss6-ch11-s3-05",
+     "q": "Seats reserved for women in panchayats (at least):",
+     "options": [
+      "One-third",
+      "One-tenth",
+      "Half always",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "73rd Amendment."
+    },
+    {
+     "id": "ss6-ch11-s3-06",
+     "q": "Gram Panchayat work includes:",
+     "options": [
+      "Water, roads, cleanliness",
+      "Defence",
+      "Foreign policy",
+      "Currency"
+     ],
+     "answer": 0,
+     "explanation": "Local work."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch11-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch11-s4-01",
+     "q": "Block level body:",
+     "options": [
+      "Panchayat Samiti",
+      "Zila Parishad",
+      "Gram Sabha",
+      "Municipality"
+     ],
+     "answer": 0,
+     "explanation": "Block."
+    },
+    {
+     "id": "ss6-ch11-s4-02",
+     "q": "District level body:",
+     "options": [
+      "Zila Parishad",
+      "Gram Sabha",
+      "Ward",
+      "Lok Sabha"
+     ],
+     "answer": 0,
+     "explanation": "District."
+    },
+    {
+     "id": "ss6-ch11-s4-03",
+     "q": "Panchayat elections are held every:",
+     "options": [
+      "5 years",
+      "2 years",
+      "10 years",
+      "1 year"
+     ],
+     "answer": 0,
+     "explanation": "5."
+    },
+    {
+     "id": "ss6-ch11-s4-04",
+     "q": "Gram Sabha's role:",
+     "options": [
+      "Approve plans and check panchayat",
+      "Make national laws",
+      "Run army",
+      "Print money"
+     ],
+     "answer": 0,
+     "explanation": "Accountability."
+    },
+    {
+     "id": "ss6-ch11-s4-05",
+     "q": "Panchayati Raj became constitutional by the:",
+     "options": [
+      "73rd Amendment (1992)",
+      "42nd Amendment",
+      "1st Amendment",
+      "86th Amendment"
+     ],
+     "answer": 0,
+     "explanation": "1992."
+    },
+    {
+     "id": "ss6-ch11-s4-06",
+     "q": "Panchayat gets funds from:",
+     "options": [
+      "Taxes, government grants",
+      "Only donations",
+      "Nothing",
+      "Foreign countries"
+     ],
+     "answer": 0,
+     "explanation": "Funds."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch11-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch11-s5-01",
+     "q": "Members of Gram Panchayat are called:",
+     "options": [
+      "Panchs/ward members",
+      "MPs",
+      "Mayors",
+      "Councillors"
+     ],
+     "answer": 0,
+     "explanation": "Panch."
+    },
+    {
+     "id": "ss6-ch11-s5-02",
+     "q": "Gram Sabha meets:",
+     "options": [
+      "Regularly, a few times a year",
+      "Never",
+      "Once in 10 years",
+      "Daily"
+     ],
+     "answer": 0,
+     "explanation": "Meetings."
+    },
+    {
+     "id": "ss6-ch11-s5-03",
+     "q": "Local self-government helps:",
+     "options": [
+      "People solve local problems",
+      "Only cities",
+      "Nobody",
+      "Only the army"
+     ],
+     "answer": 0,
+     "explanation": "Local problems."
+    },
+    {
+     "id": "ss6-ch11-s5-04",
+     "q": "A village with a water problem should first go to the:",
+     "options": [
+      "Gram Panchayat",
+      "Supreme Court",
+      "Parliament",
+      "UN"
+     ],
+     "answer": 0,
+     "explanation": "Local."
+    },
+    {
+     "id": "ss6-ch11-s5-05",
+     "q": "Panchayati Raj ensures:",
+     "options": [
+      "People's participation",
+      "Rule by one person",
+      "No elections",
+      "Kingship"
+     ],
+     "answer": 0,
+     "explanation": "Participation."
+    },
+    {
+     "id": "ss6-ch11-s5-06",
+     "q": "Nyaya Panchayat deals with:",
+     "options": [
+      "Small local disputes",
+      "International cases",
+      "Space",
+      "Taxes only"
+     ],
+     "answer": 0,
+     "explanation": "Disputes."
+    }
+   ]
   }
  ],
  "papers": [

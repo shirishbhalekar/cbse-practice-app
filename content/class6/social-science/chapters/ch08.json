@@ -204,6 +204,237 @@
      "explanation": "Many bonds."
     }
    ]
+  },
+  {
+   "id": "ss6-ch08-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch08-s3-01",
+     "q": "Unity in diversity means:",
+     "options": [
+      "Many differences, yet one nation",
+      "Everyone is same",
+      "No differences",
+      "Separation"
+     ],
+     "answer": 0,
+     "explanation": "Unity."
+    },
+    {
+     "id": "ss6-ch08-s3-02",
+     "q": "India has many:",
+     "options": [
+      "Languages, foods and festivals",
+      "Only one language",
+      "One food",
+      "One festival"
+     ],
+     "answer": 0,
+     "explanation": "Diversity."
+    },
+    {
+     "id": "ss6-ch08-s3-03",
+     "q": "Saree is draped in:",
+     "options": [
+      "Many regional styles",
+      "Only one way",
+      "No way",
+      "Only in Delhi"
+     ],
+     "answer": 0,
+     "explanation": "Styles."
+    },
+    {
+     "id": "ss6-ch08-s3-04",
+     "q": "Festivals like harvest festivals are celebrated:",
+     "options": [
+      "Under different names across India",
+      "Only in one state",
+      "Nowhere",
+      "Only abroad"
+     ],
+     "answer": 0,
+     "explanation": "Pongal, Bihu, Lohri."
+    },
+    {
+     "id": "ss6-ch08-s3-05",
+     "q": "Our national motto 'Satyameva Jayate' means:",
+     "options": [
+      "Truth alone triumphs",
+      "Unity is strength",
+      "India first",
+      "Peace always"
+     ],
+     "answer": 0,
+     "explanation": "Motto."
+    },
+    {
+     "id": "ss6-ch08-s3-06",
+     "q": "Indian epics are retold in:",
+     "options": [
+      "Many languages and forms",
+      "Only Sanskrit",
+      "Only English",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Ramayana versions."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch08-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch08-s4-01",
+     "q": "Bihu is celebrated in:",
+     "options": [
+      "Assam",
+      "Punjab",
+      "Kerala",
+      "Gujarat"
+     ],
+     "answer": 0,
+     "explanation": "Assam."
+    },
+    {
+     "id": "ss6-ch08-s4-02",
+     "q": "Onam is celebrated in:",
+     "options": [
+      "Kerala",
+      "Assam",
+      "Bihar",
+      "Rajasthan"
+     ],
+     "answer": 0,
+     "explanation": "Kerala."
+    },
+    {
+     "id": "ss6-ch08-s4-03",
+     "q": "Lohri is mainly in:",
+     "options": [
+      "Punjab",
+      "Tamil Nadu",
+      "Odisha",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Punjab."
+    },
+    {
+     "id": "ss6-ch08-s4-04",
+     "q": "Pongal is in:",
+     "options": [
+      "Tamil Nadu",
+      "Punjab",
+      "Gujarat",
+      "Sikkim"
+     ],
+     "answer": 0,
+     "explanation": "TN."
+    },
+    {
+     "id": "ss6-ch08-s4-05",
+     "q": "Diversity in food is due to:",
+     "options": [
+      "Climate and local crops",
+      "Machines",
+      "TV",
+      "Laws"
+     ],
+     "answer": 0,
+     "explanation": "Geography."
+    },
+    {
+     "id": "ss6-ch08-s4-06",
+     "q": "Respecting other cultures builds:",
+     "options": [
+      "Harmony",
+      "Conflict",
+      "Fear",
+      "Anger"
+     ],
+     "answer": 0,
+     "explanation": "Harmony."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch08-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch08-s5-01",
+     "q": "Languages listed in the 8th Schedule:",
+     "options": [
+      "22",
+      "10",
+      "5",
+      "50"
+     ],
+     "answer": 0,
+     "explanation": "22."
+    },
+    {
+     "id": "ss6-ch08-s5-02",
+     "q": "Rice is the main food in:",
+     "options": [
+      "Eastern and southern India",
+      "Only deserts",
+      "Only Ladakh",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Rice regions."
+    },
+    {
+     "id": "ss6-ch08-s5-03",
+     "q": "Common threads in Indian diversity include:",
+     "options": [
+      "Shared stories and values",
+      "Same dress for all",
+      "One language",
+      "One food"
+     ],
+     "answer": 0,
+     "explanation": "Shared culture."
+    },
+    {
+     "id": "ss6-ch08-s5-04",
+     "q": "Textile traditions like weaving show:",
+     "options": [
+      "Regional variety",
+      "No variety",
+      "Only machines",
+      "Only one design"
+     ],
+     "answer": 0,
+     "explanation": "Variety."
+    },
+    {
+     "id": "ss6-ch08-s5-05",
+     "q": "Ramayana has versions in:",
+     "options": [
+      "Many Asian countries too",
+      "Only India",
+      "No country",
+      "Only Europe"
+     ],
+     "answer": 0,
+     "explanation": "Spread."
+    },
+    {
+     "id": "ss6-ch08-s5-06",
+     "q": "Diversity makes India:",
+     "options": [
+      "Rich and colourful",
+      "Weak",
+      "Boring",
+      "Small"
+     ],
+     "answer": 0,
+     "explanation": "Rich."
+    }
+   ]
   }
  ],
  "papers": [

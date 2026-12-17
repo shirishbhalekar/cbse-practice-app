@@ -204,6 +204,237 @@
      "explanation": "Culture."
     }
    ]
+  },
+  {
+   "id": "ss6-ch09-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch09-s3-01",
+     "q": "A family is the ___ unit of society.",
+     "options": [
+      "Basic",
+      "Largest",
+      "Least important",
+      "Political"
+     ],
+     "answer": 0,
+     "explanation": "Basic unit."
+    },
+    {
+     "id": "ss6-ch09-s3-02",
+     "q": "A joint family has:",
+     "options": [
+      "Several generations together",
+      "Only parents and children",
+      "One person",
+      "Only friends"
+     ],
+     "answer": 0,
+     "explanation": "Joint."
+    },
+    {
+     "id": "ss6-ch09-s3-03",
+     "q": "A nuclear family has:",
+     "options": [
+      "Parents and their children",
+      "Grandparents, uncles, cousins",
+      "Neighbours",
+      "Classmates"
+     ],
+     "answer": 0,
+     "explanation": "Nuclear."
+    },
+    {
+     "id": "ss6-ch09-s3-04",
+     "q": "Community means:",
+     "options": [
+      "Group of people living together sharing interests",
+      "One person",
+      "Only family",
+      "A building"
+     ],
+     "answer": 0,
+     "explanation": "Community."
+    },
+    {
+     "id": "ss6-ch09-s3-05",
+     "q": "Sharing household work teaches:",
+     "options": [
+      "Responsibility",
+      "Laziness",
+      "Anger",
+      "Fear"
+     ],
+     "answer": 0,
+     "explanation": "Values."
+    },
+    {
+     "id": "ss6-ch09-s3-06",
+     "q": "Elders in a family pass on:",
+     "options": [
+      "Values and traditions",
+      "Only money",
+      "Nothing",
+      "Pollution"
+     ],
+     "answer": 0,
+     "explanation": "Traditions."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch09-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch09-s4-01",
+     "q": "Community helps during:",
+     "options": [
+      "Festivals and emergencies",
+      "Only exams",
+      "Never",
+      "Only sleep"
+     ],
+     "answer": 0,
+     "explanation": "Support."
+    },
+    {
+     "id": "ss6-ch09-s4-02",
+     "q": "Mutual help in a village example:",
+     "options": [
+      "Helping in harvest",
+      "Fighting",
+      "Hoarding",
+      "Ignoring"
+     ],
+     "answer": 0,
+     "explanation": "Cooperation."
+    },
+    {
+     "id": "ss6-ch09-s4-03",
+     "q": "A community kitchen like a langar shows:",
+     "options": [
+      "Sharing and equality",
+      "Wealth",
+      "War",
+      "Competition"
+     ],
+     "answer": 0,
+     "explanation": "Langar."
+    },
+    {
+     "id": "ss6-ch09-s4-04",
+     "q": "Respecting elders is a:",
+     "options": [
+      "Family value",
+      "Rule of sport",
+      "Law of physics",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Value."
+    },
+    {
+     "id": "ss6-ch09-s4-05",
+     "q": "Neighbours are part of our:",
+     "options": [
+      "Community",
+      "Constitution",
+      "Ocean",
+      "Solar system"
+     ],
+     "answer": 0,
+     "explanation": "Community."
+    },
+    {
+     "id": "ss6-ch09-s4-06",
+     "q": "Children's duty in a family:",
+     "options": [
+      "Help and respect others",
+      "Only play",
+      "Nothing",
+      "Argue"
+     ],
+     "answer": 0,
+     "explanation": "Duty."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch09-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch09-s5-01",
+     "q": "Families change due to:",
+     "options": [
+      "Migration, jobs, education",
+      "Rain",
+      "Stars",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Change."
+    },
+    {
+     "id": "ss6-ch09-s5-02",
+     "q": "A community celebrates:",
+     "options": [
+      "Festivals together",
+      "Alone only",
+      "Never",
+      "Only at night"
+     ],
+     "answer": 0,
+     "explanation": "Together."
+    },
+    {
+     "id": "ss6-ch09-s5-03",
+     "q": "Interdependence means:",
+     "options": [
+      "Depending on each other",
+      "Living alone",
+      "Fighting",
+      "Ignoring"
+     ],
+     "answer": 0,
+     "explanation": "Depend."
+    },
+    {
+     "id": "ss6-ch09-s5-04",
+     "q": "Which is a community service?",
+     "options": [
+      "Cleaning the park together",
+      "Littering",
+      "Wasting water",
+      "Breaking lights"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch09-s5-05",
+     "q": "Family provides:",
+     "options": [
+      "Love, care and security",
+      "Only food",
+      "Only money",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Care."
+    },
+    {
+     "id": "ss6-ch09-s5-06",
+     "q": "Grandparents teach through:",
+     "options": [
+      "Stories and experience",
+      "Exams",
+      "Fines",
+      "Laws"
+     ],
+     "answer": 0,
+     "explanation": "Stories."
+    }
+   ]
   }
  ],
  "papers": [

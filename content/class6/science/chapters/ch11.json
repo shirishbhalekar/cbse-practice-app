@@ -228,6 +228,237 @@
      "explanation": "3 Rs."
     }
    ]
+  },
+  {
+   "id": "s6-ch11-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch11-s3-01",
+     "q": "Air is a mixture of gases, mostly:",
+     "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen"
+     ],
+     "answer": 0,
+     "explanation": "~78%."
+    },
+    {
+     "id": "s6-ch11-s3-02",
+     "q": "Gas needed for burning:",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Helium",
+      "Argon"
+     ],
+     "answer": 0,
+     "explanation": "Supports burning."
+    },
+    {
+     "id": "s6-ch11-s3-03",
+     "q": "Natural resources include:",
+     "options": [
+      "Air, water, soil",
+      "Plastic",
+      "Cars",
+      "Computers"
+     ],
+     "answer": 0,
+     "explanation": "Natural."
+    },
+    {
+     "id": "s6-ch11-s3-04",
+     "q": "Renewable resource:",
+     "options": [
+      "Sunlight",
+      "Coal",
+      "Petroleum",
+      "Natural gas"
+     ],
+     "answer": 0,
+     "explanation": "Unending."
+    },
+    {
+     "id": "s6-ch11-s3-05",
+     "q": "Coal is:",
+     "options": [
+      "Non-renewable",
+      "Renewable",
+      "Man-made",
+      "A gas"
+     ],
+     "answer": 0,
+     "explanation": "Takes millions of years."
+    },
+    {
+     "id": "s6-ch11-s3-06",
+     "q": "Soil is formed from:",
+     "options": [
+      "Weathering of rocks",
+      "Plastic",
+      "Sugar",
+      "Clouds"
+     ],
+     "answer": 0,
+     "explanation": "Weathering."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch11-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch11-s4-01",
+     "q": "Windmills use:",
+     "options": [
+      "Wind energy",
+      "Coal",
+      "Petrol",
+      "Gas"
+     ],
+     "answer": 0,
+     "explanation": "Wind."
+    },
+    {
+     "id": "s6-ch11-s4-02",
+     "q": "Forests give us:",
+     "options": [
+      "Wood, fruits, oxygen",
+      "Plastic",
+      "Steel",
+      "Petrol only"
+     ],
+     "answer": 0,
+     "explanation": "Products."
+    },
+    {
+     "id": "s6-ch11-s4-03",
+     "q": "Ground water is stored:",
+     "options": [
+      "Below the earth's surface",
+      "In clouds",
+      "In the sea only",
+      "In trees only"
+     ],
+     "answer": 0,
+     "explanation": "Underground."
+    },
+    {
+     "id": "s6-ch11-s4-04",
+     "q": "Over-use of resources leads to:",
+     "options": [
+      "Depletion",
+      "Increase",
+      "No change",
+      "Doubling"
+     ],
+     "answer": 0,
+     "explanation": "Running out."
+    },
+    {
+     "id": "s6-ch11-s4-05",
+     "q": "Solar panels convert sunlight to:",
+     "options": [
+      "Electricity",
+      "Water",
+      "Coal",
+      "Soil"
+     ],
+     "answer": 0,
+     "explanation": "Solar energy."
+    },
+    {
+     "id": "s6-ch11-s4-06",
+     "q": "Which gas do plants take in for food?",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+     ],
+     "answer": 0,
+     "explanation": "Photosynthesis."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch11-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch11-s5-01",
+     "q": "Burning candle under a glass goes out because:",
+     "options": [
+      "Oxygen gets used up",
+      "Glass is cold",
+      "Wax melts",
+      "Air is too much"
+     ],
+     "answer": 0,
+     "explanation": "No oxygen."
+    },
+    {
+     "id": "s6-ch11-s5-02",
+     "q": "Rainwater harvesting helps to:",
+     "options": [
+      "Save water",
+      "Waste water",
+      "Pollute",
+      "Dry wells"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "s6-ch11-s5-03",
+     "q": "Fossil fuels are formed from:",
+     "options": [
+      "Remains of ancient plants and animals",
+      "Plastic",
+      "Rocks only",
+      "Air"
+     ],
+     "answer": 0,
+     "explanation": "Fossils."
+    },
+    {
+     "id": "s6-ch11-s5-04",
+     "q": "The layer of air around Earth is:",
+     "options": [
+      "Atmosphere",
+      "Hydrosphere",
+      "Lithosphere",
+      "Biosphere"
+     ],
+     "answer": 0,
+     "explanation": "Atmosphere."
+    },
+    {
+     "id": "s6-ch11-s5-05",
+     "q": "Reduce, Reuse, Recycle helps:",
+     "options": [
+      "Conserve resources",
+      "Waste more",
+      "Increase pollution",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "3 Rs."
+    },
+    {
+     "id": "s6-ch11-s5-06",
+     "q": "Which is a non-renewable resource?",
+     "options": [
+      "Petroleum",
+      "Wind",
+      "Sunlight",
+      "Water (in cycle)"
+     ],
+     "answer": 0,
+     "explanation": "Limited."
+    }
+   ]
   }
  ],
  "papers": [

@@ -204,6 +204,237 @@
      "explanation": "Article 1."
     }
    ]
+  },
+  {
+   "id": "ss6-ch05-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch05-s3-01",
+     "q": "The Constitution says India, that is:",
+     "options": [
+      "Bharat",
+      "Hind only",
+      "Aryavarta",
+      "Jambudvipa only"
+     ],
+     "answer": 0,
+     "explanation": "Article 1."
+    },
+    {
+     "id": "ss6-ch05-s3-02",
+     "q": "Name 'Hindu' came from the river:",
+     "options": [
+      "Sindhu",
+      "Ganga",
+      "Kaveri",
+      "Narmada"
+     ],
+     "answer": 0,
+     "explanation": "Indus."
+    },
+    {
+     "id": "ss6-ch05-s3-03",
+     "q": "Jambudvipa means land of:",
+     "options": [
+      "Jamun trees",
+      "Mangoes",
+      "Rivers",
+      "Mountains"
+     ],
+     "answer": 0,
+     "explanation": "Jamun."
+    },
+    {
+     "id": "ss6-ch05-s3-04",
+     "q": "The Vishnu Purana describes Bharata as land north of:",
+     "options": [
+      "The ocean, south of the Himalayas",
+      "Russia",
+      "China",
+      "Africa"
+     ],
+     "answer": 0,
+     "explanation": "Location."
+    },
+    {
+     "id": "ss6-ch05-s3-05",
+     "q": "Greeks called the land:",
+     "options": [
+      "India/Indos",
+      "Bharat",
+      "Hindustan",
+      "Aryavarta"
+     ],
+     "answer": 0,
+     "explanation": "From Indus."
+    },
+    {
+     "id": "ss6-ch05-s3-06",
+     "q": "The Rig Veda names many:",
+     "options": [
+      "Rivers",
+      "Computers",
+      "Cars",
+      "Planes"
+     ],
+     "answer": 0,
+     "explanation": "Sapta Sindhu."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch05-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch05-s4-01",
+     "q": "'Hindustan' was used by:",
+     "options": [
+      "Persians and later rulers",
+      "Greeks only",
+      "Romans",
+      "Chinese only"
+     ],
+     "answer": 0,
+     "explanation": "Persian."
+    },
+    {
+     "id": "ss6-ch05-s4-02",
+     "q": "Chinese travellers called India:",
+     "options": [
+      "Yintu/Tianzhu",
+      "Bharat",
+      "Hind",
+      "Indos"
+     ],
+     "answer": 0,
+     "explanation": "Chinese names."
+    },
+    {
+     "id": "ss6-ch05-s4-03",
+     "q": "Bharata is linked to a group of people called:",
+     "options": [
+      "Bharatas",
+      "Mauryas",
+      "Guptas",
+      "Cholas"
+     ],
+     "answer": 0,
+     "explanation": "Rig Veda tribe."
+    },
+    {
+     "id": "ss6-ch05-s4-04",
+     "q": "Our country's names show its:",
+     "options": [
+      "Long history",
+      "Size only",
+      "Weather",
+      "Currency"
+     ],
+     "answer": 0,
+     "explanation": "History."
+    },
+    {
+     "id": "ss6-ch05-s4-05",
+     "q": "Sapta Sindhu means:",
+     "options": [
+      "Seven rivers",
+      "Seven seas",
+      "Seven hills",
+      "Seven kings"
+     ],
+     "answer": 0,
+     "explanation": "Rivers."
+    },
+    {
+     "id": "ss6-ch05-s4-06",
+     "q": "Mahabharata is an:",
+     "options": [
+      "Epic",
+      "Coin",
+      "Inscription",
+      "Map"
+     ],
+     "answer": 0,
+     "explanation": "Epic."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch05-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch05-s5-01",
+     "q": "The word 'India' is derived from:",
+     "options": [
+      "Indus",
+      "Ganga",
+      "Yamuna",
+      "Himalaya"
+     ],
+     "answer": 0,
+     "explanation": "Indus."
+    },
+    {
+     "id": "ss6-ch05-s5-02",
+     "q": "Bharatvarsha means:",
+     "options": [
+      "Land of Bharata",
+      "Land of rivers",
+      "Land of rain",
+      "Land of hills"
+     ],
+     "answer": 0,
+     "explanation": "Varsha = land."
+    },
+    {
+     "id": "ss6-ch05-s5-03",
+     "q": "Indian Constitution came into effect in:",
+     "options": [
+      "1950",
+      "1947",
+      "1935",
+      "1962"
+     ],
+     "answer": 0,
+     "explanation": "26 Jan 1950."
+    },
+    {
+     "id": "ss6-ch05-s5-04",
+     "q": "Names of a land often come from:",
+     "options": [
+      "Rivers, people and features",
+      "Random choice",
+      "Machines",
+      "Movies"
+     ],
+     "answer": 0,
+     "explanation": "Origins."
+    },
+    {
+     "id": "ss6-ch05-s5-05",
+     "q": "Kalidasa and Puranas describe:",
+     "options": [
+      "Geography of Bharata",
+      "Space",
+      "Cars",
+      "Computers"
+     ],
+     "answer": 0,
+     "explanation": "Texts."
+    },
+    {
+     "id": "ss6-ch05-s5-06",
+     "q": "The Himalayas lie to India's:",
+     "options": [
+      "North",
+      "South",
+      "West only",
+      "East only"
+     ],
+     "answer": 0,
+     "explanation": "North."
+    }
+   ]
   }
  ],
  "papers": [

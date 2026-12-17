@@ -228,6 +228,237 @@
      "explanation": "Lighter butter rises."
     }
    ]
+  },
+  {
+   "id": "s6-ch09-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch09-s3-01",
+     "q": "Separating husk from grain by wind is:",
+     "options": [
+      "Threshing",
+      "Winnowing",
+      "Sieving",
+      "Filtration"
+     ],
+     "answer": 1,
+     "explanation": "Winnowing."
+    },
+    {
+     "id": "s6-ch09-s3-02",
+     "q": "Separating stones from rice by hand is:",
+     "options": [
+      "Handpicking",
+      "Evaporation",
+      "Filtration",
+      "Churning"
+     ],
+     "answer": 0,
+     "explanation": "Handpicking."
+    },
+    {
+     "id": "s6-ch09-s3-03",
+     "q": "Flour and bran are separated by:",
+     "options": [
+      "Sieving",
+      "Magnet",
+      "Evaporation",
+      "Decantation"
+     ],
+     "answer": 0,
+     "explanation": "Sieve."
+    },
+    {
+     "id": "s6-ch09-s3-04",
+     "q": "Salt from sea water is obtained by:",
+     "options": [
+      "Evaporation",
+      "Sieving",
+      "Handpicking",
+      "Winnowing"
+     ],
+     "answer": 0,
+     "explanation": "Sun evaporates water."
+    },
+    {
+     "id": "s6-ch09-s3-05",
+     "q": "Pouring off liquid leaving solid behind is:",
+     "options": [
+      "Decantation",
+      "Sedimentation",
+      "Churning",
+      "Threshing"
+     ],
+     "answer": 0,
+     "explanation": "Decant."
+    },
+    {
+     "id": "s6-ch09-s3-06",
+     "q": "Butter from curd is separated by:",
+     "options": [
+      "Churning",
+      "Sieving",
+      "Magnet",
+      "Winnowing"
+     ],
+     "answer": 0,
+     "explanation": "Churning."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch09-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch09-s4-01",
+     "q": "Iron pins from sand are separated by:",
+     "options": [
+      "Magnet",
+      "Water",
+      "Sieve",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Magnetic."
+    },
+    {
+     "id": "s6-ch09-s4-02",
+     "q": "Settling of heavier particles is:",
+     "options": [
+      "Sedimentation",
+      "Evaporation",
+      "Condensation",
+      "Winnowing"
+     ],
+     "answer": 0,
+     "explanation": "Settling."
+    },
+    {
+     "id": "s6-ch09-s4-03",
+     "q": "Tea leaves are separated using a:",
+     "options": [
+      "Strainer",
+      "Magnet",
+      "Fan",
+      "Thermometer"
+     ],
+     "answer": 0,
+     "explanation": "Filtration."
+    },
+    {
+     "id": "s6-ch09-s4-04",
+     "q": "Beating stalks to separate grain is:",
+     "options": [
+      "Threshing",
+      "Winnowing",
+      "Sieving",
+      "Churning"
+     ],
+     "answer": 0,
+     "explanation": "Threshing."
+    },
+    {
+     "id": "s6-ch09-s4-05",
+     "q": "Filter paper is used to separate:",
+     "options": [
+      "Insoluble solids from liquids",
+      "Salt from water",
+      "Two gases",
+      "Oil from air"
+     ],
+     "answer": 0,
+     "explanation": "Filtration."
+    },
+    {
+     "id": "s6-ch09-s4-06",
+     "q": "Muddy water can be cleaned by:",
+     "options": [
+      "Sedimentation, decantation and filtration",
+      "Only shaking",
+      "Heating mud",
+      "Adding more mud"
+     ],
+     "answer": 0,
+     "explanation": "Steps."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch09-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch09-s5-01",
+     "q": "A mixture contains:",
+     "options": [
+      "Two or more substances",
+      "Only one substance",
+      "No substance",
+      "Only water"
+     ],
+     "answer": 0,
+     "explanation": "Mixture."
+    },
+    {
+     "id": "s6-ch09-s5-02",
+     "q": "Why do we separate mixtures?",
+     "options": [
+      "To remove unwanted or harmful parts",
+      "For fun only",
+      "To waste",
+      "To make them heavy"
+     ],
+     "answer": 0,
+     "explanation": "Purpose."
+    },
+    {
+     "id": "s6-ch09-s5-03",
+     "q": "Sand and salt can be separated by:",
+     "options": [
+      "Dissolving, filtering, evaporating",
+      "Magnet",
+      "Winnowing",
+      "Handpicking"
+     ],
+     "answer": 0,
+     "explanation": "Steps."
+    },
+    {
+     "id": "s6-ch09-s5-04",
+     "q": "Alum helps in:",
+     "options": [
+      "Loading (faster sedimentation)",
+      "Evaporation",
+      "Churning",
+      "Threshing"
+     ],
+     "answer": 0,
+     "explanation": "Loading."
+    },
+    {
+     "id": "s6-ch09-s5-05",
+     "q": "Separation of cream from milk uses:",
+     "options": [
+      "Churning/centrifuging",
+      "Magnet",
+      "Sieve",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Spinning."
+    },
+    {
+     "id": "s6-ch09-s5-06",
+     "q": "Sieve holes allow ___ to pass.",
+     "options": [
+      "Smaller particles",
+      "Bigger particles",
+      "No particles",
+      "Only stones"
+     ],
+     "answer": 0,
+     "explanation": "Size."
+    }
+   ]
   }
  ],
  "papers": [

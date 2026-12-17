@@ -204,6 +204,237 @@
      "explanation": "Auxiliary."
     }
    ]
+  },
+  {
+   "id": "e6-ch04-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch04-s3-01",
+     "q": "Past tense of 'go':",
+     "options": [
+      "Went",
+      "Goed",
+      "Gone",
+      "Going"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch04-s3-02",
+     "q": "'She ___ to school every day.'",
+     "options": [
+      "goes",
+      "go",
+      "going",
+      "gone"
+     ],
+     "answer": 0,
+     "explanation": "Simple present, 3rd person."
+    },
+    {
+     "id": "e6-ch04-s3-03",
+     "q": "Present continuous:",
+     "options": [
+      "I am reading.",
+      "I read.",
+      "I have read.",
+      "I will read."
+     ],
+     "answer": 0,
+     "explanation": "am + -ing."
+    },
+    {
+     "id": "e6-ch04-s3-04",
+     "q": "Future tense:",
+     "options": [
+      "They will come.",
+      "They came.",
+      "They come.",
+      "They are coming yesterday."
+     ],
+     "answer": 0,
+     "explanation": "will."
+    },
+    {
+     "id": "e6-ch04-s3-05",
+     "q": "'They ___ football yesterday.'",
+     "options": [
+      "played",
+      "play",
+      "plays",
+      "playing"
+     ],
+     "answer": 0,
+     "explanation": "Past."
+    },
+    {
+     "id": "e6-ch04-s3-06",
+     "q": "Past participle of 'write':",
+     "options": [
+      "Written",
+      "Wrote",
+      "Writed",
+      "Writing"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch04-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch04-s4-01",
+     "q": "Present perfect:",
+     "options": [
+      "I have finished.",
+      "I finished.",
+      "I finish.",
+      "I will finish."
+     ],
+     "answer": 0,
+     "explanation": "have + V3."
+    },
+    {
+     "id": "e6-ch04-s4-02",
+     "q": "'We ___ dinner when the bell rang.'",
+     "options": [
+      "were having",
+      "are having",
+      "have",
+      "will have"
+     ],
+     "answer": 0,
+     "explanation": "Past continuous."
+    },
+    {
+     "id": "e6-ch04-s4-03",
+     "q": "Helping verb in 'He is sleeping':",
+     "options": [
+      "is",
+      "he",
+      "sleeping",
+      "none"
+     ],
+     "answer": 0,
+     "explanation": "Auxiliary."
+    },
+    {
+     "id": "e6-ch04-s4-04",
+     "q": "Past of 'buy':",
+     "options": [
+      "Bought",
+      "Buyed",
+      "Brought",
+      "Buy"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch04-s4-05",
+     "q": "'The baby ___ since morning.'",
+     "options": [
+      "has been crying",
+      "cries",
+      "cried",
+      "is cry"
+     ],
+     "answer": 0,
+     "explanation": "Perfect continuous."
+    },
+    {
+     "id": "e6-ch04-s4-06",
+     "q": "Main verb in 'She can swim':",
+     "options": [
+      "swim",
+      "can",
+      "she",
+      "none"
+     ],
+     "answer": 0,
+     "explanation": "Main action."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch04-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch04-s5-01",
+     "q": "Past of 'eat':",
+     "options": [
+      "Ate",
+      "Eated",
+      "Eaten",
+      "Eat"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch04-s5-02",
+     "q": "'Water ___ at 100 °C.'",
+     "options": [
+      "boils",
+      "boil",
+      "is boiling always",
+      "boiled tomorrow"
+     ],
+     "answer": 0,
+     "explanation": "Universal truth: simple present."
+    },
+    {
+     "id": "e6-ch04-s5-03",
+     "q": "Modal verb:",
+     "options": [
+      "Must",
+      "Run",
+      "Happy",
+      "Quickly"
+     ],
+     "answer": 0,
+     "explanation": "Modal."
+    },
+    {
+     "id": "e6-ch04-s5-04",
+     "q": "'I ___ my homework already.'",
+     "options": [
+      "have done",
+      "do",
+      "did tomorrow",
+      "doing"
+     ],
+     "answer": 0,
+     "explanation": "Present perfect."
+    },
+    {
+     "id": "e6-ch04-s5-05",
+     "q": "Third form of 'see':",
+     "options": [
+      "Seen",
+      "Saw",
+      "Seed",
+      "Seeing"
+     ],
+     "answer": 0,
+     "explanation": "V3."
+    },
+    {
+     "id": "e6-ch04-s5-06",
+     "q": "'Look! It ___.'",
+     "options": [
+      "is raining",
+      "rains",
+      "rained",
+      "has rain"
+     ],
+     "answer": 0,
+     "explanation": "Happening now."
+    }
+   ]
   }
  ],
  "papers": [

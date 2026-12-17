@@ -204,6 +204,237 @@
      "explanation": "i before e."
     }
    ]
+  },
+  {
+   "id": "e6-ch07-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch07-s3-01",
+     "q": "Synonym of 'happy':",
+     "options": [
+      "Joyful",
+      "Sad",
+      "Angry",
+      "Tired"
+     ],
+     "answer": 0,
+     "explanation": "Same meaning."
+    },
+    {
+     "id": "e6-ch07-s3-02",
+     "q": "Antonym of 'ancient':",
+     "options": [
+      "Modern",
+      "Old",
+      "Aged",
+      "Antique"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e6-ch07-s3-03",
+     "q": "Correct spelling:",
+     "options": [
+      "Beautiful",
+      "Beautifull",
+      "Beutiful",
+      "Beautyful"
+     ],
+     "answer": 0,
+     "explanation": "Spelling."
+    },
+    {
+     "id": "e6-ch07-s3-04",
+     "q": "Synonym of 'big':",
+     "options": [
+      "Large",
+      "Tiny",
+      "Small",
+      "Thin"
+     ],
+     "answer": 0,
+     "explanation": "Same."
+    },
+    {
+     "id": "e6-ch07-s3-05",
+     "q": "Antonym of 'brave':",
+     "options": [
+      "Cowardly",
+      "Bold",
+      "Fearless",
+      "Strong"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e6-ch07-s3-06",
+     "q": "Correct spelling:",
+     "options": [
+      "Friend",
+      "Freind",
+      "Frend",
+      "Friand"
+     ],
+     "answer": 0,
+     "explanation": "i before e."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch07-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch07-s4-01",
+     "q": "Synonym of 'begin':",
+     "options": [
+      "Start",
+      "End",
+      "Stop",
+      "Close"
+     ],
+     "answer": 0,
+     "explanation": "Same."
+    },
+    {
+     "id": "e6-ch07-s4-02",
+     "q": "Antonym of 'generous':",
+     "options": [
+      "Selfish",
+      "Kind",
+      "Giving",
+      "Helpful"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e6-ch07-s4-03",
+     "q": "Correct spelling:",
+     "options": [
+      "Necessary",
+      "Neccessary",
+      "Necesary",
+      "Nesessary"
+     ],
+     "answer": 0,
+     "explanation": "One c, two s."
+    },
+    {
+     "id": "e6-ch07-s4-04",
+     "q": "Homophone of 'sea':",
+     "options": [
+      "See",
+      "Say",
+      "Sew",
+      "Sigh"
+     ],
+     "answer": 0,
+     "explanation": "Same sound."
+    },
+    {
+     "id": "e6-ch07-s4-05",
+     "q": "Synonym of 'quick':",
+     "options": [
+      "Fast",
+      "Slow",
+      "Lazy",
+      "Late"
+     ],
+     "answer": 0,
+     "explanation": "Same."
+    },
+    {
+     "id": "e6-ch07-s4-06",
+     "q": "Antonym of 'arrive':",
+     "options": [
+      "Depart",
+      "Reach",
+      "Come",
+      "Enter"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch07-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch07-s5-01",
+     "q": "Prefix to make opposite of 'happy':",
+     "options": [
+      "un-",
+      "dis-",
+      "im-",
+      "mis-"
+     ],
+     "answer": 0,
+     "explanation": "Unhappy."
+    },
+    {
+     "id": "e6-ch07-s5-02",
+     "q": "Prefix for 'possible' opposite:",
+     "options": [
+      "im-",
+      "un-",
+      "dis-",
+      "in-"
+     ],
+     "answer": 0,
+     "explanation": "Impossible."
+    },
+    {
+     "id": "e6-ch07-s5-03",
+     "q": "Synonym of 'silent':",
+     "options": [
+      "Quiet",
+      "Noisy",
+      "Loud",
+      "Busy"
+     ],
+     "answer": 0,
+     "explanation": "Same."
+    },
+    {
+     "id": "e6-ch07-s5-04",
+     "q": "Correct spelling:",
+     "options": [
+      "Library",
+      "Libary",
+      "Liberary",
+      "Librery"
+     ],
+     "answer": 0,
+     "explanation": "Spelling."
+    },
+    {
+     "id": "e6-ch07-s5-05",
+     "q": "Antonym of 'victory':",
+     "options": [
+      "Defeat",
+      "Win",
+      "Success",
+      "Triumph"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e6-ch07-s5-06",
+     "q": "Suffix to make 'care' an adjective meaning 'full of care':",
+     "options": [
+      "-ful",
+      "-ness",
+      "-ly",
+      "-ment"
+     ],
+     "answer": 0,
+     "explanation": "Careful."
+    }
+   ]
   }
  ],
  "papers": [

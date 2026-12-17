@@ -1,0 +1,68 @@
+{
+ "id": "s6-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (Methods of Separation in Everyday Life) and Chapter 10 (Living Creatures: Exploring their Characteristics).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the method: separating husk from grain; separating iron pins from sand.",
+     "answer": "Winnowing; magnet.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Write two characteristics of living things.",
+     "answer": "Growth, respiration, reproduction, response to stimulus, excretion (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How will you obtain clear water from muddy water?",
+     "answer": "Sedimentation (let mud settle), decantation (pour off), filtration (filter paper).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Draw or describe the life cycle of a frog.",
+     "answer": "Egg → tadpole → tadpole with legs → young frog → adult frog.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A mixture has salt, sand and iron filings. Describe step by step how you will separate all three. Also explain why a seed is called living even though it does not seem to move.",
+     "answer": "Use magnet to remove iron filings; add water to dissolve salt; filter to get sand; evaporate filtrate to get salt. Seed is living as it can germinate, grow and respire when conditions are right.",
+     "scheme": [
+      "3 marks separation",
+      "2 marks seed"
+     ]
+    }
+   ]
+  }
+ ]
+}

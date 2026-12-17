@@ -228,6 +228,237 @@
      "explanation": "Healthy habit."
     }
    ]
+  },
+  {
+   "id": "s6-ch03-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch03-s3-01",
+     "q": "Rice and wheat mainly give us:",
+     "options": [
+      "Carbohydrates",
+      "Vitamins only",
+      "Fats only",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Energy food."
+    },
+    {
+     "id": "s6-ch03-s3-02",
+     "q": "Pulses are rich in:",
+     "options": [
+      "Protein",
+      "Carbohydrate only",
+      "Fat only",
+      "Fibre only"
+     ],
+     "answer": 0,
+     "explanation": "Body-building."
+    },
+    {
+     "id": "s6-ch03-s3-03",
+     "q": "Iodine test turns starch:",
+     "options": [
+      "Red",
+      "Blue-black",
+      "Yellow",
+      "Green"
+     ],
+     "answer": 1,
+     "explanation": "Blue-black."
+    },
+    {
+     "id": "s6-ch03-s3-04",
+     "q": "Lack of vitamin C causes:",
+     "options": [
+      "Scurvy",
+      "Rickets",
+      "Night blindness",
+      "Goitre"
+     ],
+     "answer": 0,
+     "explanation": "Bleeding gums."
+    },
+    {
+     "id": "s6-ch03-s3-05",
+     "q": "Roughage helps in:",
+     "options": [
+      "Digestion and removing waste",
+      "Building muscles",
+      "Giving energy",
+      "Seeing at night"
+     ],
+     "answer": 0,
+     "explanation": "Fibre."
+    },
+    {
+     "id": "s6-ch03-s3-06",
+     "q": "Millets are:",
+     "options": [
+      "Unhealthy junk",
+      "Nutritious grains",
+      "Fruits",
+      "Oils"
+     ],
+     "answer": 1,
+     "explanation": "Shree Anna."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch03-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch03-s4-01",
+     "q": "Fat gives:",
+     "options": [
+      "Less energy than carbohydrate",
+      "More energy per gram than carbohydrate",
+      "No energy",
+      "Only vitamins"
+     ],
+     "answer": 1,
+     "explanation": "Energy rich."
+    },
+    {
+     "id": "s6-ch03-s4-02",
+     "q": "Lack of iron can cause:",
+     "options": [
+      "Anaemia",
+      "Scurvy",
+      "Goitre",
+      "Rickets"
+     ],
+     "answer": 0,
+     "explanation": "Blood."
+    },
+    {
+     "id": "s6-ch03-s4-03",
+     "q": "Calcium is needed for:",
+     "options": [
+      "Bones and teeth",
+      "Hair colour",
+      "Eyesight only",
+      "Smell"
+     ],
+     "answer": 0,
+     "explanation": "Bones."
+    },
+    {
+     "id": "s6-ch03-s4-04",
+     "q": "Fat leaves a ___ patch on paper.",
+     "options": [
+      "Translucent oily",
+      "Blue",
+      "Red",
+      "Black"
+     ],
+     "answer": 0,
+     "explanation": "Paper test."
+    },
+    {
+     "id": "s6-ch03-s4-05",
+     "q": "Eating too much junk food can lead to:",
+     "options": [
+      "Obesity",
+      "Better health",
+      "Strong bones",
+      "More vitamins"
+     ],
+     "answer": 0,
+     "explanation": "Excess fat/sugar."
+    },
+    {
+     "id": "s6-ch03-s4-06",
+     "q": "Water in our body helps to:",
+     "options": [
+      "Carry nutrients and remove waste",
+      "Make bones",
+      "Make hair",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Transport."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch03-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch03-s5-01",
+     "q": "Vitamin D is made when skin gets:",
+     "options": [
+      "Sunlight",
+      "Water",
+      "Soap",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Sunlight."
+    },
+    {
+     "id": "s6-ch03-s5-02",
+     "q": "Lack of vitamin A causes:",
+     "options": [
+      "Night blindness",
+      "Scurvy",
+      "Beriberi",
+      "Anaemia"
+     ],
+     "answer": 0,
+     "explanation": "Eyes."
+    },
+    {
+     "id": "s6-ch03-s5-03",
+     "q": "Protein test uses copper sulphate and:",
+     "options": [
+      "Iodine",
+      "Caustic soda",
+      "Salt",
+      "Sugar"
+     ],
+     "answer": 1,
+     "explanation": "Violet colour."
+    },
+    {
+     "id": "s6-ch03-s5-04",
+     "q": "Traditional food of a region depends on:",
+     "options": [
+      "Local crops and climate",
+      "TV ads",
+      "Random choice",
+      "Only taste"
+     ],
+     "answer": 0,
+     "explanation": "Local."
+    },
+    {
+     "id": "s6-ch03-s5-05",
+     "q": "Mindful eating means:",
+     "options": [
+      "Eating fast while watching TV",
+      "Eating slowly, paying attention to hunger",
+      "Skipping meals",
+      "Eating only sweets"
+     ],
+     "answer": 1,
+     "explanation": "Awareness."
+    },
+    {
+     "id": "s6-ch03-s5-06",
+     "q": "Which food is a good source of protein?",
+     "options": [
+      "Paneer",
+      "Sugar",
+      "Butter",
+      "Rice"
+     ],
+     "answer": 0,
+     "explanation": "Milk product."
+    }
+   ]
   }
  ],
  "papers": [

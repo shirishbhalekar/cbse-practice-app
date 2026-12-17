@@ -228,6 +228,237 @@
      "explanation": "Not uniform."
     }
    ]
+  },
+  {
+   "id": "s6-ch05-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch05-s3-01",
+     "q": "SI unit of length is:",
+     "options": [
+      "Centimetre",
+      "Metre",
+      "Kilometre",
+      "Inch"
+     ],
+     "answer": 1,
+     "explanation": "Metre."
+    },
+    {
+     "id": "s6-ch05-s3-02",
+     "q": "1 km =",
+     "options": [
+      "100 m",
+      "1000 m",
+      "10 m",
+      "10000 m"
+     ],
+     "answer": 1,
+     "explanation": "Kilo."
+    },
+    {
+     "id": "s6-ch05-s3-03",
+     "q": "Handspan is not a standard unit because:",
+     "options": [
+      "It varies from person to person",
+      "It is too big",
+      "It is too small",
+      "It is metric"
+     ],
+     "answer": 0,
+     "explanation": "Varies."
+    },
+    {
+     "id": "s6-ch05-s3-04",
+     "q": "Motion along a straight line is:",
+     "options": [
+      "Circular",
+      "Linear",
+      "Periodic",
+      "Oscillatory"
+     ],
+     "answer": 1,
+     "explanation": "Rectilinear."
+    },
+    {
+     "id": "s6-ch05-s3-05",
+     "q": "A swing shows ___ motion.",
+     "options": [
+      "Linear",
+      "Periodic",
+      "No",
+      "Random"
+     ],
+     "answer": 1,
+     "explanation": "Repeats."
+    },
+    {
+     "id": "s6-ch05-s3-06",
+     "q": "Measuring a curved line, we use a:",
+     "options": [
+      "Thread",
+      "Stick",
+      "Glass",
+      "Stone"
+     ],
+     "answer": 0,
+     "explanation": "Thread then ruler."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch05-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch05-s4-01",
+     "q": "1 m =",
+     "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "1 cm"
+     ],
+     "answer": 1,
+     "explanation": "100 cm."
+    },
+    {
+     "id": "s6-ch05-s4-02",
+     "q": "While measuring, the eye should be:",
+     "options": [
+      "To the left",
+      "Directly above the mark",
+      "To the right",
+      "Closed"
+     ],
+     "answer": 1,
+     "explanation": "Avoid parallax."
+    },
+    {
+     "id": "s6-ch05-s4-03",
+     "q": "The blades of a fan show ___ motion.",
+     "options": [
+      "Linear",
+      "Circular",
+      "Zigzag",
+      "No"
+     ],
+     "answer": 1,
+     "explanation": "Rotate about centre."
+    },
+    {
+     "id": "s6-ch05-s4-04",
+     "q": "A car on a straight road shows:",
+     "options": [
+      "Linear motion",
+      "Circular motion",
+      "Periodic motion",
+      "Rest"
+     ],
+     "answer": 0,
+     "explanation": "Straight."
+    },
+    {
+     "id": "s6-ch05-s4-05",
+     "q": "10 mm =",
+     "options": [
+      "1 cm",
+      "1 m",
+      "10 cm",
+      "1 km"
+     ],
+     "answer": 0,
+     "explanation": "mm to cm."
+    },
+    {
+     "id": "s6-ch05-s4-06",
+     "q": "If the ruler's zero is broken, we:",
+     "options": [
+      "Throw it",
+      "Start from another full mark and subtract",
+      "Guess",
+      "Use hand"
+     ],
+     "answer": 1,
+     "explanation": "Subtract."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch05-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch05-s5-01",
+     "q": "An object is in motion if its position:",
+     "options": [
+      "Stays same",
+      "Changes with time",
+      "Is fixed",
+      "Is dark"
+     ],
+     "answer": 1,
+     "explanation": "Changes."
+    },
+    {
+     "id": "s6-ch05-s5-02",
+     "q": "A pendulum shows ___ motion.",
+     "options": [
+      "Linear",
+      "Periodic",
+      "No",
+      "Spiral only"
+     ],
+     "answer": 1,
+     "explanation": "To and fro."
+    },
+    {
+     "id": "s6-ch05-s5-03",
+     "q": "Earth going round the Sun is:",
+     "options": [
+      "Circular/periodic motion",
+      "Linear motion",
+      "Rest",
+      "Zigzag"
+     ],
+     "answer": 0,
+     "explanation": "Repeats yearly."
+    },
+    {
+     "id": "s6-ch05-s5-04",
+     "q": "Length of a pencil is best measured in:",
+     "options": [
+      "km",
+      "cm",
+      "m",
+      "Light-years"
+     ],
+     "answer": 1,
+     "explanation": "Small."
+    },
+    {
+     "id": "s6-ch05-s5-05",
+     "q": "2.5 m =",
+     "options": [
+      "25 cm",
+      "250 cm",
+      "2500 cm",
+      "2.5 cm"
+     ],
+     "answer": 1,
+     "explanation": "×100."
+    },
+    {
+     "id": "s6-ch05-s5-06",
+     "q": "Which is a standard unit?",
+     "options": [
+      "Cubit",
+      "Foot of a person",
+      "Metre",
+      "Handspan"
+     ],
+     "answer": 2,
+     "explanation": "Metre."
+    }
+   ]
   }
  ],
  "papers": [

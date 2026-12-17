@@ -204,6 +204,237 @@
      "explanation": "Animal husbandry."
     }
    ]
+  },
+  {
+   "id": "ss6-ch14-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch14-s3-01",
+     "q": "Agriculture is a ___ activity.",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Natural resources."
+    },
+    {
+     "id": "ss6-ch14-s3-02",
+     "q": "Making cloth from cotton is:",
+     "options": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "Quaternary"
+     ],
+     "answer": 0,
+     "explanation": "Manufacturing."
+    },
+    {
+     "id": "ss6-ch14-s3-03",
+     "q": "Banking is a ___ activity.",
+     "options": [
+      "Tertiary (service)",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch14-s3-04",
+     "q": "Fishing is:",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Nature."
+    },
+    {
+     "id": "ss6-ch14-s3-05",
+     "q": "Transport is:",
+     "options": [
+      "Tertiary",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch14-s3-06",
+     "q": "Making furniture from wood:",
+     "options": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Manufacturing."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch14-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch14-s4-01",
+     "q": "Mining is:",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary"
+     ],
+     "answer": 0,
+     "explanation": "Extraction."
+    },
+    {
+     "id": "ss6-ch14-s4-02",
+     "q": "A teacher's work is:",
+     "options": [
+      "Tertiary",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch14-s4-03",
+     "q": "Sugarcane to sugar is:",
+     "options": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Processing."
+    },
+    {
+     "id": "ss6-ch14-s4-04",
+     "q": "The three sectors are:",
+     "options": [
+      "Interdependent",
+      "Unrelated",
+      "Competing only",
+      "Same"
+     ],
+     "answer": 0,
+     "explanation": "Linked."
+    },
+    {
+     "id": "ss6-ch14-s4-05",
+     "q": "Dairy farming is:",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Animal rearing."
+    },
+    {
+     "id": "ss6-ch14-s4-06",
+     "q": "Selling goods in a shop:",
+     "options": [
+      "Tertiary",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Trade."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch14-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch14-s5-01",
+     "q": "Cotton grown → cloth made → sold in market shows:",
+     "options": [
+      "Link of primary, secondary and tertiary",
+      "Only primary",
+      "Only tertiary",
+      "No link"
+     ],
+     "answer": 0,
+     "explanation": "Chain."
+    },
+    {
+     "id": "ss6-ch14-s5-02",
+     "q": "Factory work is in the:",
+     "options": [
+      "Secondary sector",
+      "Primary sector",
+      "Tertiary sector",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Industry."
+    },
+    {
+     "id": "ss6-ch14-s5-03",
+     "q": "Doctors and nurses are in:",
+     "options": [
+      "Tertiary",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Services."
+    },
+    {
+     "id": "ss6-ch14-s5-04",
+     "q": "Bread from wheat:",
+     "options": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Processed."
+    },
+    {
+     "id": "ss6-ch14-s5-05",
+     "q": "Forestry is:",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Nature."
+    },
+    {
+     "id": "ss6-ch14-s5-06",
+     "q": "Courier delivery is:",
+     "options": [
+      "Tertiary",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    }
+   ]
   }
  ],
  "papers": [

@@ -204,6 +204,237 @@
      "explanation": "Gender pair."
     }
    ]
+  },
+  {
+   "id": "e6-ch01-s3",
+   "mcqs": [
+    {
+     "id": "e6-ch01-s3-01",
+     "q": "Choose the proper noun:",
+     "options": [
+      "Ganga",
+      "river",
+      "water",
+      "bank"
+     ],
+     "answer": 0,
+     "explanation": "Name of a particular river."
+    },
+    {
+     "id": "e6-ch01-s3-02",
+     "q": "Plural of 'child':",
+     "options": [
+      "Children",
+      "Childs",
+      "Childes",
+      "Childrens"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch01-s3-03",
+     "q": "Collective noun: a ___ of fish.",
+     "options": [
+      "School",
+      "Herd",
+      "Flock",
+      "Pack"
+     ],
+     "answer": 0,
+     "explanation": "School of fish."
+    },
+    {
+     "id": "e6-ch01-s3-04",
+     "q": "Abstract noun:",
+     "options": [
+      "Honesty",
+      "Table",
+      "Delhi",
+      "Dog"
+     ],
+     "answer": 0,
+     "explanation": "Idea/quality."
+    },
+    {
+     "id": "e6-ch01-s3-05",
+     "q": "Plural of 'box':",
+     "options": [
+      "Boxes",
+      "Boxs",
+      "Boxen",
+      "Boxies"
+     ],
+     "answer": 0,
+     "explanation": "Add -es."
+    },
+    {
+     "id": "e6-ch01-s3-06",
+     "q": "Feminine of 'king':",
+     "options": [
+      "Queen",
+      "Princess",
+      "Lady",
+      "Kingess"
+     ],
+     "answer": 0,
+     "explanation": "Gender."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch01-s4",
+   "mcqs": [
+    {
+     "id": "e6-ch01-s4-01",
+     "q": "Possessive: the toys of the boys:",
+     "options": [
+      "The boys' toys",
+      "The boy's toys",
+      "The boys toys'",
+      "The boyss toys"
+     ],
+     "answer": 0,
+     "explanation": "Plural + apostrophe."
+    },
+    {
+     "id": "e6-ch01-s4-02",
+     "q": "Plural of 'leaf':",
+     "options": [
+      "Leaves",
+      "Leafs",
+      "Leafes",
+      "Leavs"
+     ],
+     "answer": 0,
+     "explanation": "f → ves."
+    },
+    {
+     "id": "e6-ch01-s4-03",
+     "q": "Common noun:",
+     "options": [
+      "City",
+      "Mumbai",
+      "Sunday",
+      "Ravi"
+     ],
+     "answer": 0,
+     "explanation": "General."
+    },
+    {
+     "id": "e6-ch01-s4-04",
+     "q": "Collective noun: a ___ of cattle.",
+     "options": [
+      "Herd",
+      "Swarm",
+      "Bunch",
+      "Choir"
+     ],
+     "answer": 0,
+     "explanation": "Herd."
+    },
+    {
+     "id": "e6-ch01-s4-05",
+     "q": "Noun form of 'brave':",
+     "options": [
+      "Bravery",
+      "Bravely",
+      "Braver",
+      "Braving"
+     ],
+     "answer": 0,
+     "explanation": "Abstract noun."
+    },
+    {
+     "id": "e6-ch01-s4-06",
+     "q": "Plural of 'mouse':",
+     "options": [
+      "Mice",
+      "Mouses",
+      "Mices",
+      "Mousen"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    }
+   ]
+  },
+  {
+   "id": "e6-ch01-s5",
+   "mcqs": [
+    {
+     "id": "e6-ch01-s5-01",
+     "q": "Uncountable noun:",
+     "options": [
+      "Milk",
+      "Apple",
+      "Chair",
+      "Pen"
+     ],
+     "answer": 0,
+     "explanation": "Cannot count."
+    },
+    {
+     "id": "e6-ch01-s5-02",
+     "q": "Plural of 'tooth':",
+     "options": [
+      "Teeth",
+      "Tooths",
+      "Teeths",
+      "Toothes"
+     ],
+     "answer": 0,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch01-s5-03",
+     "q": "Masculine of 'mare':",
+     "options": [
+      "Horse/stallion",
+      "Bull",
+      "Drake",
+      "Ram"
+     ],
+     "answer": 0,
+     "explanation": "Horse."
+    },
+    {
+     "id": "e6-ch01-s5-04",
+     "q": "Noun in: 'The sun rises early.'",
+     "options": [
+      "sun",
+      "rises",
+      "early",
+      "the"
+     ],
+     "answer": 0,
+     "explanation": "Thing."
+    },
+    {
+     "id": "e6-ch01-s5-05",
+     "q": "Collective noun: a ___ of bees.",
+     "options": [
+      "Swarm",
+      "Pride",
+      "Fleet",
+      "Team"
+     ],
+     "answer": 0,
+     "explanation": "Swarm."
+    },
+    {
+     "id": "e6-ch01-s5-06",
+     "q": "Plural of 'potato':",
+     "options": [
+      "Potatoes",
+      "Potatos",
+      "Potatoies",
+      "Potato"
+     ],
+     "answer": 0,
+     "explanation": "-oes."
+    }
+   ]
   }
  ],
  "papers": [

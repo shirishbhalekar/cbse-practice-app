@@ -1,0 +1,69 @@
+{
+ "id": "e6-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Grammar: Articles, Prepositions and Conjunctions) and Chapter 6 (Grammar: Sentences and Punctuation).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Fill in a/an/the: ___ elephant; ___ Taj Mahal.",
+     "answer": "an; the.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Identify the type of sentence: (a) Shut the window. (b) How tall he is!",
+     "answer": "(a) Imperative (b) Exclamatory.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Fill in the prepositions: The book is ___ the shelf. I will meet you ___ 5 pm. She lives ___ Chennai.",
+     "answer": "on; at; in.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Punctuate: 'where are you going asked mohan'",
+     "answer": "\"Where are you going?\" asked Mohan.",
+     "scheme": [
+      "1 mark capitals",
+      "1 mark question mark",
+      "1 mark quotation marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Join each pair using and/but/because/so/or: (a) It was cold. I wore a sweater. (b) He is rich. He is unhappy. (c) Hurry up. You will miss the bus. (d) She was ill. She did not come. (e) I like tea. I like coffee.",
+     "answer": "(a) It was cold, so I wore a sweater. (b) He is rich but unhappy. (c) Hurry up or you will miss the bus. (d) She did not come because she was ill. (e) I like tea and coffee.",
+     "scheme": [
+      "1 mark each"
+     ]
+    }
+   ]
+  }
+ ]
+}

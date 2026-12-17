@@ -1,0 +1,67 @@
+{
+ "id": "ss6-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (India's Cultural Roots) and Chapter 8 (Unity in Diversity, or 'Many in the One').",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the four Vedas.",
+     "answer": "Rig, Sama, Yajur, Atharva.",
+     "scheme": [
+      "½ mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two harvest festivals of India and their states.",
+     "answer": "Pongal – Tamil Nadu; Bihu – Assam; Lohri – Punjab; Onam – Kerala (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Write three teachings of the Buddha or Mahavira.",
+     "answer": "Ahimsa; middle path / right conduct; end of desire leads to end of suffering; simple living (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Give three examples of diversity in India.",
+     "answer": "Languages, food, clothing, festivals, religions, landscapes (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "'India's cultural roots help it stay united in its diversity.' Explain with examples.",
+     "answer": "Shared ideas like dharma, ahimsa, respect for many views; epics told in many languages; festivals with common themes (harvest); textiles and food differ but values are shared; national motto and symbols unite.",
+     "scheme": [
+      "5 marks: 1 per valid point"
+     ]
+    }
+   ]
+  }
+ ]
+}

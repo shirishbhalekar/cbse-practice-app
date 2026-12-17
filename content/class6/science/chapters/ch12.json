@@ -228,6 +228,237 @@
      "explanation": "August 2023."
     }
    ]
+  },
+  {
+   "id": "s6-ch12-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch12-s3-01",
+     "q": "The Sun is a:",
+     "options": [
+      "Star",
+      "Planet",
+      "Moon",
+      "Comet"
+     ],
+     "answer": 0,
+     "explanation": "Star."
+    },
+    {
+     "id": "s6-ch12-s3-02",
+     "q": "Planet closest to the Sun:",
+     "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+     ],
+     "answer": 0,
+     "explanation": "Mercury."
+    },
+    {
+     "id": "s6-ch12-s3-03",
+     "q": "Largest planet:",
+     "options": [
+      "Jupiter",
+      "Saturn",
+      "Earth",
+      "Neptune"
+     ],
+     "answer": 0,
+     "explanation": "Jupiter."
+    },
+    {
+     "id": "s6-ch12-s3-04",
+     "q": "The Moon shines because it:",
+     "options": [
+      "Reflects sunlight",
+      "Produces light",
+      "Burns",
+      "Is a star"
+     ],
+     "answer": 0,
+     "explanation": "Reflection."
+    },
+    {
+     "id": "s6-ch12-s3-05",
+     "q": "A group of stars forming a pattern:",
+     "options": [
+      "Constellation",
+      "Planet",
+      "Satellite",
+      "Comet"
+     ],
+     "answer": 0,
+     "explanation": "Constellation."
+    },
+    {
+     "id": "s6-ch12-s3-06",
+     "q": "Earth's natural satellite:",
+     "options": [
+      "Moon",
+      "Sun",
+      "Mars",
+      "Venus"
+     ],
+     "answer": 0,
+     "explanation": "Moon."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch12-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch12-s4-01",
+     "q": "The planet known as Red Planet:",
+     "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Mercury"
+     ],
+     "answer": 0,
+     "explanation": "Iron oxide."
+    },
+    {
+     "id": "s6-ch12-s4-02",
+     "q": "Saturn is famous for its:",
+     "options": [
+      "Rings",
+      "Red spot only",
+      "Life",
+      "Oceans"
+     ],
+     "answer": 0,
+     "explanation": "Rings."
+    },
+    {
+     "id": "s6-ch12-s4-03",
+     "q": "Stars appear to move from east to west because:",
+     "options": [
+      "Earth rotates west to east",
+      "Stars run",
+      "Moon pushes them",
+      "Sun moves them"
+     ],
+     "answer": 0,
+     "explanation": "Rotation."
+    },
+    {
+     "id": "s6-ch12-s4-04",
+     "q": "The Pole Star appears:",
+     "options": [
+      "Almost fixed in the north",
+      "To set daily",
+      "In the south",
+      "Only in summer"
+     ],
+     "answer": 0,
+     "explanation": "Above North Pole."
+    },
+    {
+     "id": "s6-ch12-s4-05",
+     "q": "Artificial satellites are used for:",
+     "options": [
+      "Communication and weather",
+      "Growing crops",
+      "Making rain",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Uses."
+    },
+    {
+     "id": "s6-ch12-s4-06",
+     "q": "Asteroids are found mainly between:",
+     "options": [
+      "Mars and Jupiter",
+      "Earth and Moon",
+      "Venus and Mercury",
+      "Saturn and Uranus"
+     ],
+     "answer": 0,
+     "explanation": "Asteroid belt."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch12-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch12-s5-01",
+     "q": "A light-year measures:",
+     "options": [
+      "Distance",
+      "Time",
+      "Mass",
+      "Temperature"
+     ],
+     "answer": 0,
+     "explanation": "Distance light travels in a year."
+    },
+    {
+     "id": "s6-ch12-s5-02",
+     "q": "Comets have a:",
+     "options": [
+      "Bright tail",
+      "Ring",
+      "Moon",
+      "Ocean"
+     ],
+     "answer": 0,
+     "explanation": "Tail near Sun."
+    },
+    {
+     "id": "s6-ch12-s5-03",
+     "q": "Saptarishi is also called:",
+     "options": [
+      "Big Dipper / Ursa Major",
+      "Orion",
+      "Milky Way",
+      "Pole Star"
+     ],
+     "answer": 0,
+     "explanation": "Great Bear."
+    },
+    {
+     "id": "s6-ch12-s5-04",
+     "q": "India's first satellite:",
+     "options": [
+      "Aryabhata",
+      "Chandrayaan",
+      "Mangalyaan",
+      "INSAT"
+     ],
+     "answer": 0,
+     "explanation": "1975."
+    },
+    {
+     "id": "s6-ch12-s5-05",
+     "q": "Our galaxy is:",
+     "options": [
+      "The Milky Way",
+      "Andromeda",
+      "Orion",
+      "Solar"
+     ],
+     "answer": 0,
+     "explanation": "Milky Way."
+    },
+    {
+     "id": "s6-ch12-s5-06",
+     "q": "The Moon's phases happen because we see:",
+     "options": [
+      "Different parts of its lit half",
+      "It changing size",
+      "Clouds covering it",
+      "It burning"
+     ],
+     "answer": 0,
+     "explanation": "Lit portion."
+    }
+   ]
   }
  ],
  "papers": [

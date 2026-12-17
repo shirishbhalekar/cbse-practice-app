@@ -228,6 +228,237 @@
      "explanation": "Points north."
     }
    ]
+  },
+  {
+   "id": "s6-ch04-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch04-s3-01",
+     "q": "Magnets attract:",
+     "options": [
+      "Wood",
+      "Iron",
+      "Plastic",
+      "Paper"
+     ],
+     "answer": 1,
+     "explanation": "Magnetic materials."
+    },
+    {
+     "id": "s6-ch04-s3-02",
+     "q": "Like poles:",
+     "options": [
+      "Attract",
+      "Repel",
+      "Do nothing",
+      "Melt"
+     ],
+     "answer": 1,
+     "explanation": "Repel."
+    },
+    {
+     "id": "s6-ch04-s3-03",
+     "q": "A freely suspended magnet points:",
+     "options": [
+      "East-West",
+      "North-South",
+      "Up-Down",
+      "Randomly"
+     ],
+     "answer": 1,
+     "explanation": "N-S."
+    },
+    {
+     "id": "s6-ch04-s3-04",
+     "q": "Attraction is strongest at:",
+     "options": [
+      "Middle",
+      "Poles",
+      "Everywhere equally",
+      "Nowhere"
+     ],
+     "answer": 1,
+     "explanation": "Poles."
+    },
+    {
+     "id": "s6-ch04-s3-05",
+     "q": "A compass uses a:",
+     "options": [
+      "Magnetic needle",
+      "Clock",
+      "Thermometer",
+      "Mirror"
+     ],
+     "answer": 0,
+     "explanation": "Needle."
+    },
+    {
+     "id": "s6-ch04-s3-06",
+     "q": "Which is magnetic?",
+     "options": [
+      "Nickel",
+      "Copper",
+      "Aluminium",
+      "Glass"
+     ],
+     "answer": 0,
+     "explanation": "Nickel."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch04-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch04-s4-01",
+     "q": "Magnets lose magnetism if:",
+     "options": [
+      "Heated or dropped often",
+      "Kept safely",
+      "Kept in pairs with keepers",
+      "Painted"
+     ],
+     "answer": 0,
+     "explanation": "Rough handling."
+    },
+    {
+     "id": "s6-ch04-s4-02",
+     "q": "The sure test of a magnet is:",
+     "options": [
+      "Attraction",
+      "Repulsion",
+      "Colour",
+      "Weight"
+     ],
+     "answer": 1,
+     "explanation": "Only magnets repel."
+    },
+    {
+     "id": "s6-ch04-s4-03",
+     "q": "Magnets are stored using:",
+     "options": [
+      "Keepers",
+      "Water",
+      "Fire",
+      "Paper"
+     ],
+     "answer": 0,
+     "explanation": "Soft iron."
+    },
+    {
+     "id": "s6-ch04-s4-04",
+     "q": "A magnet has ___ poles.",
+     "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 1,
+     "explanation": "N and S."
+    },
+    {
+     "id": "s6-ch04-s4-05",
+     "q": "Magnetic force can act through:",
+     "options": [
+      "Paper",
+      "Nothing",
+      "Only air",
+      "Only iron"
+     ],
+     "answer": 0,
+     "explanation": "Through non-magnetic materials."
+    },
+    {
+     "id": "s6-ch04-s4-06",
+     "q": "Ancient sailors found direction using:",
+     "options": [
+      "Lodestone",
+      "Gold",
+      "Silver",
+      "Coal"
+     ],
+     "answer": 0,
+     "explanation": "Natural magnet."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch04-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch04-s5-01",
+     "q": "If a magnet is broken into two, each piece has:",
+     "options": [
+      "One pole",
+      "Two poles",
+      "No poles",
+      "Three poles"
+     ],
+     "answer": 1,
+     "explanation": "Always two."
+    },
+    {
+     "id": "s6-ch04-s5-02",
+     "q": "North pole of a magnet attracts which pole of another?",
+     "options": [
+      "North",
+      "South",
+      "Both",
+      "Neither"
+     ],
+     "answer": 1,
+     "explanation": "Unlike attract."
+    },
+    {
+     "id": "s6-ch04-s5-03",
+     "q": "A refrigerator door seal uses a:",
+     "options": [
+      "Magnetic strip",
+      "Glue",
+      "Nail",
+      "Rope"
+     ],
+     "answer": 0,
+     "explanation": "Magnets."
+    },
+    {
+     "id": "s6-ch04-s5-04",
+     "q": "Iron filings around a bar magnet cluster at:",
+     "options": [
+      "The centre",
+      "The ends",
+      "Nowhere",
+      "Only one side"
+     ],
+     "answer": 1,
+     "explanation": "Poles."
+    },
+    {
+     "id": "s6-ch04-s5-05",
+     "q": "Which object will NOT stick to a magnet?",
+     "options": [
+      "Iron nail",
+      "Steel pin",
+      "Rubber eraser",
+      "Iron key"
+     ],
+     "answer": 2,
+     "explanation": "Rubber."
+    },
+    {
+     "id": "s6-ch04-s5-06",
+     "q": "A ring magnet is shaped like a:",
+     "options": [
+      "Horseshoe",
+      "Circle with a hole",
+      "Bar",
+      "Ball"
+     ],
+     "answer": 1,
+     "explanation": "Ring."
+    }
+   ]
   }
  ],
  "papers": [

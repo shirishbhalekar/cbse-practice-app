@@ -228,6 +228,237 @@
      "explanation": "Be safe."
     }
    ]
+  },
+  {
+   "id": "s6-ch01-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch01-s3-01",
+     "q": "Science begins with:",
+     "options": [
+      "Memorising facts",
+      "Curiosity and asking questions",
+      "Buying equipment",
+      "Reading only"
+     ],
+     "answer": 1,
+     "explanation": "Questions start inquiry."
+    },
+    {
+     "id": "s6-ch01-s3-02",
+     "q": "A guess that can be tested is a:",
+     "options": [
+      "Conclusion",
+      "Hypothesis",
+      "Law",
+      "Fact"
+     ],
+     "answer": 1,
+     "explanation": "Hypothesis."
+    },
+    {
+     "id": "s6-ch01-s3-03",
+     "q": "Recording what we observe is called:",
+     "options": [
+      "Guessing",
+      "Making observations",
+      "Predicting",
+      "Imagining"
+     ],
+     "answer": 1,
+     "explanation": "Observation."
+    },
+    {
+     "id": "s6-ch01-s3-04",
+     "q": "Which is NOT a step of the scientific method?",
+     "options": [
+      "Observe",
+      "Ask a question",
+      "Ignore results",
+      "Experiment"
+     ],
+     "answer": 2,
+     "explanation": "Results must be used."
+    },
+    {
+     "id": "s6-ch01-s3-05",
+     "q": "Science is found:",
+     "options": [
+      "Only in labs",
+      "Everywhere around us",
+      "Only in books",
+      "Only in space"
+     ],
+     "answer": 1,
+     "explanation": "Everyday life."
+    },
+    {
+     "id": "s6-ch01-s3-06",
+     "q": "Repeating an experiment helps to:",
+     "options": [
+      "Waste time",
+      "Check the results are reliable",
+      "Change the question",
+      "Avoid notes"
+     ],
+     "answer": 1,
+     "explanation": "Reliability."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch01-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch01-s4-01",
+     "q": "Why does a scientist keep a notebook?",
+     "options": [
+      "To draw cartoons",
+      "To record observations and results",
+      "To store money",
+      "For decoration"
+     ],
+     "answer": 1,
+     "explanation": "Records."
+    },
+    {
+     "id": "s6-ch01-s4-02",
+     "q": "After an experiment, we draw a:",
+     "options": [
+      "Map",
+      "Conclusion",
+      "Hypothesis only",
+      "Question only"
+     ],
+     "answer": 1,
+     "explanation": "Conclusion."
+    },
+    {
+     "id": "s6-ch01-s4-03",
+     "q": "Which helps us see tiny living things?",
+     "options": [
+      "Telescope",
+      "Magnifying glass/microscope",
+      "Thermometer",
+      "Compass"
+     ],
+     "answer": 1,
+     "explanation": "Magnification."
+    },
+    {
+     "id": "s6-ch01-s4-04",
+     "q": "A good scientific question is one that:",
+     "options": [
+      "Has no answer",
+      "Can be tested",
+      "Is about opinions only",
+      "Is very long"
+     ],
+     "answer": 1,
+     "explanation": "Testable."
+    },
+    {
+     "id": "s6-ch01-s4-05",
+     "q": "Which sense do we use to observe colour?",
+     "options": [
+      "Touch",
+      "Sight",
+      "Smell",
+      "Hearing"
+     ],
+     "answer": 1,
+     "explanation": "Eyes."
+    },
+    {
+     "id": "s6-ch01-s4-06",
+     "q": "Sharing results with others helps science:",
+     "options": [
+      "Stop",
+      "Grow and be checked",
+      "Become secret",
+      "Get harder"
+     ],
+     "answer": 1,
+     "explanation": "Peer checking."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch01-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch01-s5-01",
+     "q": "A fair test changes:",
+     "options": [
+      "Many things at once",
+      "Only one thing at a time",
+      "Nothing",
+      "Everything"
+     ],
+     "answer": 1,
+     "explanation": "One variable."
+    },
+    {
+     "id": "s6-ch01-s5-02",
+     "q": "A prediction is:",
+     "options": [
+      "A result already seen",
+      "What we think will happen",
+      "A drawing",
+      "A tool"
+     ],
+     "answer": 1,
+     "explanation": "Expectation."
+    },
+    {
+     "id": "s6-ch01-s5-03",
+     "q": "Which is an example of curiosity?",
+     "options": [
+      "Why do leaves fall?",
+      "Sleeping",
+      "Copying homework",
+      "Ignoring nature"
+     ],
+     "answer": 0,
+     "explanation": "A question."
+    },
+    {
+     "id": "s6-ch01-s5-04",
+     "q": "Making mistakes in science:",
+     "options": [
+      "Means you should quit",
+      "Helps us learn and improve",
+      "Is not allowed",
+      "Ends science"
+     ],
+     "answer": 1,
+     "explanation": "Learning."
+    },
+    {
+     "id": "s6-ch01-s5-05",
+     "q": "Which instrument measures time?",
+     "options": [
+      "Ruler",
+      "Stopwatch",
+      "Balance",
+      "Thermometer"
+     ],
+     "answer": 1,
+     "explanation": "Time."
+    },
+    {
+     "id": "s6-ch01-s5-06",
+     "q": "Science helps us to:",
+     "options": [
+      "Understand the world around us",
+      "Avoid thinking",
+      "Only pass exams",
+      "Stop asking"
+     ],
+     "answer": 0,
+     "explanation": "Understanding."
+    }
+   ]
   }
  ],
  "papers": [

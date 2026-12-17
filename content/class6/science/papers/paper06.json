@@ -1,0 +1,70 @@
+{
+ "id": "s6-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Nature's Treasures) and Chapter 12 (Beyond Earth).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give two examples each of renewable and non-renewable resources.",
+     "answer": "Renewable: sunlight, wind. Non-renewable: coal, petroleum.",
+     "scheme": [
+      "1 mark each type"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why does the Moon shine?",
+     "answer": "It reflects sunlight; it has no light of its own.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Name three gases present in air and one use of each.",
+     "answer": "Nitrogen – plant growth/proteins; oxygen – breathing, burning; carbon dioxide – photosynthesis.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What is a constellation? Name two.",
+     "answer": "Group of stars forming a recognisable pattern. Ursa Major (Saptarishi), Orion.",
+     "scheme": [
+      "1 mark definition",
+      "2 marks names"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write the names of the eight planets in order from the Sun. Why should we save natural resources like coal and petroleum? Suggest two ways.",
+     "answer": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. They are non-renewable and take millions of years to form; burning them pollutes. Ways: use public transport, switch off lights, use solar energy.",
+     "scheme": [
+      "2 marks planets",
+      "1 mark reason",
+      "2 marks ways"
+     ]
+    }
+   ]
+  }
+ ]
+}

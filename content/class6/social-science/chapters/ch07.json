@@ -204,6 +204,237 @@
      "explanation": "Atman, Brahman."
     }
    ]
+  },
+  {
+   "id": "ss6-ch07-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch07-s3-01",
+     "q": "The oldest Veda is:",
+     "options": [
+      "Rig Veda",
+      "Sama Veda",
+      "Yajur Veda",
+      "Atharva Veda"
+     ],
+     "answer": 0,
+     "explanation": "Rig."
+    },
+    {
+     "id": "ss6-ch07-s3-02",
+     "q": "Vedas were passed on:",
+     "options": [
+      "Orally",
+      "On computers",
+      "In newspapers",
+      "On TV"
+     ],
+     "answer": 0,
+     "explanation": "Oral."
+    },
+    {
+     "id": "ss6-ch07-s3-03",
+     "q": "Buddhism was founded by:",
+     "options": [
+      "Gautama Buddha",
+      "Mahavira",
+      "Ashoka",
+      "Kalidasa"
+     ],
+     "answer": 0,
+     "explanation": "Buddha."
+    },
+    {
+     "id": "ss6-ch07-s3-04",
+     "q": "Jainism's 24th tirthankara:",
+     "options": [
+      "Mahavira",
+      "Buddha",
+      "Rishabhanatha",
+      "Ashoka"
+     ],
+     "answer": 0,
+     "explanation": "Mahavira."
+    },
+    {
+     "id": "ss6-ch07-s3-05",
+     "q": "Ahimsa means:",
+     "options": [
+      "Non-violence",
+      "Wealth",
+      "War",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Non-violence."
+    },
+    {
+     "id": "ss6-ch07-s3-06",
+     "q": "Upanishads discuss:",
+     "options": [
+      "Deep questions about life and self",
+      "Recipes",
+      "Trade",
+      "Maps"
+     ],
+     "answer": 0,
+     "explanation": "Philosophy."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch07-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch07-s4-01",
+     "q": "'Vasudhaiva Kutumbakam' means:",
+     "options": [
+      "The world is one family",
+      "Wealth is power",
+      "India is big",
+      "Truth wins"
+     ],
+     "answer": 0,
+     "explanation": "One family."
+    },
+    {
+     "id": "ss6-ch07-s4-02",
+     "q": "Buddha gave his first sermon at:",
+     "options": [
+      "Sarnath",
+      "Bodh Gaya",
+      "Patna",
+      "Delhi"
+     ],
+     "answer": 0,
+     "explanation": "Sarnath."
+    },
+    {
+     "id": "ss6-ch07-s4-03",
+     "q": "The Buddha attained enlightenment at:",
+     "options": [
+      "Bodh Gaya",
+      "Sarnath",
+      "Lumbini",
+      "Kushinagar"
+     ],
+     "answer": 0,
+     "explanation": "Bodh Gaya."
+    },
+    {
+     "id": "ss6-ch07-s4-04",
+     "q": "Folk and tribal traditions often worship:",
+     "options": [
+      "Nature",
+      "Machines",
+      "Money",
+      "Cars"
+     ],
+     "answer": 0,
+     "explanation": "Nature."
+    },
+    {
+     "id": "ss6-ch07-s4-05",
+     "q": "Dharma broadly means:",
+     "options": [
+      "Duty and right conduct",
+      "Money",
+      "War",
+      "Food"
+     ],
+     "answer": 0,
+     "explanation": "Duty."
+    },
+    {
+     "id": "ss6-ch07-s4-06",
+     "q": "The Vedas are in the language:",
+     "options": [
+      "Sanskrit",
+      "English",
+      "Persian",
+      "Tamil only"
+     ],
+     "answer": 0,
+     "explanation": "Sanskrit."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch07-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch07-s5-01",
+     "q": "Rishis were:",
+     "options": [
+      "Sages/seers",
+      "Kings",
+      "Traders",
+      "Soldiers"
+     ],
+     "answer": 0,
+     "explanation": "Sages."
+    },
+    {
+     "id": "ss6-ch07-s5-02",
+     "q": "Jainism stresses:",
+     "options": [
+      "Ahimsa and simple living",
+      "Wars",
+      "Luxury",
+      "Hunting"
+     ],
+     "answer": 0,
+     "explanation": "Non-violence."
+    },
+    {
+     "id": "ss6-ch07-s5-03",
+     "q": "Buddha taught the:",
+     "options": [
+      "Middle path",
+      "Path of luxury",
+      "Path of war",
+      "Hard path only"
+     ],
+     "answer": 0,
+     "explanation": "Moderation."
+    },
+    {
+     "id": "ss6-ch07-s5-04",
+     "q": "Yoga has roots in:",
+     "options": [
+      "Ancient Indian traditions",
+      "Modern Europe",
+      "America",
+      "Africa"
+     ],
+     "answer": 0,
+     "explanation": "India."
+    },
+    {
+     "id": "ss6-ch07-s5-05",
+     "q": "Sangha refers to:",
+     "options": [
+      "Community of monks",
+      "A palace",
+      "A coin",
+      "A river"
+     ],
+     "answer": 0,
+     "explanation": "Buddhist order."
+    },
+    {
+     "id": "ss6-ch07-s5-06",
+     "q": "Indian cultural roots value:",
+     "options": [
+      "Respect for diversity of views",
+      "One view only",
+      "No questions",
+      "Silence"
+     ],
+     "answer": 0,
+     "explanation": "Pluralism."
+    }
+   ]
   }
  ],
  "papers": [

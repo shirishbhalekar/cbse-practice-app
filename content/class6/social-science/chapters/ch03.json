@@ -204,6 +204,237 @@
      "explanation": "Often with rivers."
     }
    ]
+  },
+  {
+   "id": "ss6-ch03-s3",
+   "mcqs": [
+    {
+     "id": "ss6-ch03-s3-01",
+     "q": "Large flat land at a height:",
+     "options": [
+      "Plateau",
+      "Plain",
+      "Valley",
+      "Delta"
+     ],
+     "answer": 0,
+     "explanation": "Tableland."
+    },
+    {
+     "id": "ss6-ch03-s3-02",
+     "q": "Low flat land formed by rivers:",
+     "options": [
+      "Plain",
+      "Mountain",
+      "Plateau",
+      "Glacier"
+     ],
+     "answer": 0,
+     "explanation": "Plains."
+    },
+    {
+     "id": "ss6-ch03-s3-03",
+     "q": "Most people live in:",
+     "options": [
+      "Plains",
+      "High mountains",
+      "Deserts",
+      "Glaciers"
+     ],
+     "answer": 0,
+     "explanation": "Fertile."
+    },
+    {
+     "id": "ss6-ch03-s3-04",
+     "q": "The Deccan is a:",
+     "options": [
+      "Plateau",
+      "Plain",
+      "Mountain range",
+      "Desert"
+     ],
+     "answer": 0,
+     "explanation": "Plateau."
+    },
+    {
+     "id": "ss6-ch03-s3-05",
+     "q": "Mountain people often do:",
+     "options": [
+      "Terrace farming",
+      "Rice in deltas only",
+      "Fishing in sea",
+      "Shipbuilding"
+     ],
+     "answer": 0,
+     "explanation": "Steps on slopes."
+    },
+    {
+     "id": "ss6-ch03-s3-06",
+     "q": "Rivers of ice are:",
+     "options": [
+      "Glaciers",
+      "Plateaus",
+      "Deltas",
+      "Dunes"
+     ],
+     "answer": 0,
+     "explanation": "Glaciers."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch03-s4",
+   "mcqs": [
+    {
+     "id": "ss6-ch03-s4-01",
+     "q": "The Indo-Gangetic plain is formed by:",
+     "options": [
+      "River deposits",
+      "Glaciers only",
+      "Volcanoes",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Alluvium."
+    },
+    {
+     "id": "ss6-ch03-s4-02",
+     "q": "Plateaus are rich in:",
+     "options": [
+      "Minerals",
+      "Ice",
+      "Sand only",
+      "Salt only"
+     ],
+     "answer": 0,
+     "explanation": "Chota Nagpur."
+    },
+    {
+     "id": "ss6-ch03-s4-03",
+     "q": "A mountain is:",
+     "options": [
+      "A natural raised part higher than surroundings",
+      "A flat area",
+      "A river",
+      "A lake"
+     ],
+     "answer": 0,
+     "explanation": "Raised."
+    },
+    {
+     "id": "ss6-ch03-s4-04",
+     "q": "Life in mountains is hard because of:",
+     "options": [
+      "Steep slopes, cold, less farmland",
+      "Too many roads",
+      "Flat land",
+      "Heat"
+     ],
+     "answer": 0,
+     "explanation": "Conditions."
+    },
+    {
+     "id": "ss6-ch03-s4-05",
+     "q": "Tourism is common in mountains because of:",
+     "options": [
+      "Scenic beauty and cool climate",
+      "Factories",
+      "Deserts",
+      "Plains"
+     ],
+     "answer": 0,
+     "explanation": "Hill stations."
+    },
+    {
+     "id": "ss6-ch03-s4-06",
+     "q": "Rivers in plains help in:",
+     "options": [
+      "Farming and transport",
+      "Making mountains",
+      "Snow",
+      "Mining only"
+     ],
+     "answer": 0,
+     "explanation": "Fertile."
+    }
+   ]
+  },
+  {
+   "id": "ss6-ch03-s5",
+   "mcqs": [
+    {
+     "id": "ss6-ch03-s5-01",
+     "q": "The Andes are in:",
+     "options": [
+      "South America",
+      "Asia",
+      "Africa",
+      "Europe"
+     ],
+     "answer": 0,
+     "explanation": "West coast."
+    },
+    {
+     "id": "ss6-ch03-s5-02",
+     "q": "Ladakh is a:",
+     "options": [
+      "Cold desert",
+      "Hot desert",
+      "Plain",
+      "Delta"
+     ],
+     "answer": 0,
+     "explanation": "Cold, dry."
+    },
+    {
+     "id": "ss6-ch03-s5-03",
+     "q": "Fold mountains example:",
+     "options": [
+      "Himalayas",
+      "Deccan",
+      "Thar",
+      "Ganga plain"
+     ],
+     "answer": 0,
+     "explanation": "Young fold."
+    },
+    {
+     "id": "ss6-ch03-s5-04",
+     "q": "Rivers start mostly in:",
+     "options": [
+      "Mountains",
+      "Oceans",
+      "Deserts",
+      "Plains"
+     ],
+     "answer": 0,
+     "explanation": "Source."
+    },
+    {
+     "id": "ss6-ch03-s5-05",
+     "q": "Landforms affect:",
+     "options": [
+      "How people live and work",
+      "Nothing",
+      "Only animals",
+      "Only weather"
+     ],
+     "answer": 0,
+     "explanation": "Life."
+    },
+    {
+     "id": "ss6-ch03-s5-06",
+     "q": "Deposits at a river mouth form a:",
+     "options": [
+      "Delta",
+      "Plateau",
+      "Mountain",
+      "Glacier"
+     ],
+     "answer": 0,
+     "explanation": "Delta."
+    }
+   ]
   }
  ],
  "papers": [

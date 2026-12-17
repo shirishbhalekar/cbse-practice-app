@@ -228,6 +228,237 @@
      "explanation": "Sorting."
     }
    ]
+  },
+  {
+   "id": "s6-ch02-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch02-s3-01",
+     "q": "Plants with weak stems that climb using support are:",
+     "options": [
+      "Trees",
+      "Climbers",
+      "Shrubs",
+      "Herbs"
+     ],
+     "answer": 1,
+     "explanation": "Climbers."
+    },
+    {
+     "id": "s6-ch02-s3-02",
+     "q": "A leaf with net-like veins is said to have:",
+     "options": [
+      "Parallel venation",
+      "Reticulate venation",
+      "No venation",
+      "Spiral venation"
+     ],
+     "answer": 1,
+     "explanation": "Reticulate."
+    },
+    {
+     "id": "s6-ch02-s3-03",
+     "q": "Grass has:",
+     "options": [
+      "Taproot",
+      "Fibrous roots",
+      "No roots",
+      "Prop roots only"
+     ],
+     "answer": 1,
+     "explanation": "Monocot."
+    },
+    {
+     "id": "s6-ch02-s3-04",
+     "q": "Dicot seeds have:",
+     "options": [
+      "One cotyledon",
+      "Two cotyledons",
+      "No cotyledon",
+      "Four cotyledons"
+     ],
+     "answer": 1,
+     "explanation": "Di = two."
+    },
+    {
+     "id": "s6-ch02-s3-05",
+     "q": "Animals living in water are:",
+     "options": [
+      "Terrestrial",
+      "Aquatic",
+      "Aerial",
+      "Arboreal"
+     ],
+     "answer": 1,
+     "explanation": "Aquatic."
+    },
+    {
+     "id": "s6-ch02-s3-06",
+     "q": "Grouping living things by similarities is called:",
+     "options": [
+      "Mixing",
+      "Classification",
+      "Measuring",
+      "Counting"
+     ],
+     "answer": 1,
+     "explanation": "Classification."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch02-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch02-s4-01",
+     "q": "A mango tree is a:",
+     "options": [
+      "Herb",
+      "Tree",
+      "Climber",
+      "Creeper"
+     ],
+     "answer": 1,
+     "explanation": "Thick woody trunk."
+    },
+    {
+     "id": "s6-ch02-s4-02",
+     "q": "Tulsi is an example of a:",
+     "options": [
+      "Tree",
+      "Shrub",
+      "Climber",
+      "Creeper"
+     ],
+     "answer": 1,
+     "explanation": "Bushy, branches near base."
+    },
+    {
+     "id": "s6-ch02-s4-03",
+     "q": "Pumpkin plant that spreads on the ground is a:",
+     "options": [
+      "Creeper",
+      "Tree",
+      "Shrub",
+      "Climber"
+     ],
+     "answer": 0,
+     "explanation": "Creeper."
+    },
+    {
+     "id": "s6-ch02-s4-04",
+     "q": "Leaves with parallel veins usually have:",
+     "options": [
+      "Taproots",
+      "Fibrous roots",
+      "No roots",
+      "Woody roots"
+     ],
+     "answer": 1,
+     "explanation": "Monocot link."
+    },
+    {
+     "id": "s6-ch02-s4-05",
+     "q": "The camel is adapted to:",
+     "options": [
+      "Deserts",
+      "Snow",
+      "Oceans",
+      "Rainforests"
+     ],
+     "answer": 0,
+     "explanation": "Desert."
+    },
+    {
+     "id": "s6-ch02-s4-06",
+     "q": "Biodiversity means:",
+     "options": [
+      "One kind of plant",
+      "Variety of living things",
+      "Only animals",
+      "Non-living things"
+     ],
+     "answer": 1,
+     "explanation": "Variety."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch02-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch02-s5-01",
+     "q": "Which plant has a taproot?",
+     "options": [
+      "Wheat",
+      "Mustard",
+      "Maize",
+      "Grass"
+     ],
+     "answer": 1,
+     "explanation": "Dicot."
+    },
+    {
+     "id": "s6-ch02-s5-02",
+     "q": "Fish breathe using:",
+     "options": [
+      "Lungs",
+      "Gills",
+      "Skin only",
+      "Nose"
+     ],
+     "answer": 1,
+     "explanation": "Gills."
+    },
+    {
+     "id": "s6-ch02-s5-03",
+     "q": "The place where an organism lives naturally is its:",
+     "options": [
+      "Habitat",
+      "Shell",
+      "Nest only",
+      "Food"
+     ],
+     "answer": 0,
+     "explanation": "Habitat."
+    },
+    {
+     "id": "s6-ch02-s5-04",
+     "q": "Which has a woody, thick stem?",
+     "options": [
+      "Banyan",
+      "Money plant",
+      "Grass",
+      "Wheat"
+     ],
+     "answer": 0,
+     "explanation": "Tree."
+    },
+    {
+     "id": "s6-ch02-s5-05",
+     "q": "Wheat grains are:",
+     "options": [
+      "Dicot",
+      "Monocot",
+      "Not seeds",
+      "Fruits only"
+     ],
+     "answer": 1,
+     "explanation": "One cotyledon."
+    },
+    {
+     "id": "s6-ch02-s5-06",
+     "q": "Conserving biodiversity is important because:",
+     "options": [
+      "All living things depend on each other",
+      "It is a hobby",
+      "Plants are useless",
+      "It reduces food"
+     ],
+     "answer": 0,
+     "explanation": "Interdependence."
+    }
+   ]
   }
  ],
  "papers": [

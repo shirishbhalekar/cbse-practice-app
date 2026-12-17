@@ -1,0 +1,68 @@
+{
+ "id": "s6-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Temperature and its Measurement) and Chapter 8 (A Journey through States of Water).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write the range of a clinical and a laboratory thermometer.",
+     "answer": "Clinical 35–42 °C; laboratory −10 to 110 °C.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Define evaporation and condensation.",
+     "answer": "Evaporation: liquid to vapour. Condensation: vapour to liquid.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Write three precautions while using a clinical thermometer.",
+     "answer": "Wash before/after; shake below 35 °C; hold by stem not bulb; read at eye level (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Give three factors that make wet clothes dry faster.",
+     "answer": "More heat/sun, wind, larger surface area (spread out), low humidity.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the water cycle with the help of evaporation, condensation and precipitation. Why does water in an earthen pot stay cool?",
+     "answer": "Sun heats water bodies → water evaporates → vapour rises, cools and condenses into droplets forming clouds → droplets combine and fall as rain/snow → water returns to seas and ground. Earthen pot: water seeps through pores and evaporates, taking heat and cooling the water.",
+     "scheme": [
+      "3 marks cycle",
+      "2 marks pot"
+     ]
+    }
+   ]
+  }
+ ]
+}

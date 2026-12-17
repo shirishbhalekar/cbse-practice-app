@@ -228,6 +228,237 @@
      "explanation": "Lighter."
     }
    ]
+  },
+  {
+   "id": "s6-ch06-s3",
+   "mcqs": [
+    {
+     "id": "s6-ch06-s3-01",
+     "q": "Materials that let light pass fully are:",
+     "options": [
+      "Opaque",
+      "Transparent",
+      "Translucent",
+      "Dark"
+     ],
+     "answer": 1,
+     "explanation": "Clear."
+    },
+    {
+     "id": "s6-ch06-s3-02",
+     "q": "Butter paper is:",
+     "options": [
+      "Transparent",
+      "Translucent",
+      "Opaque",
+      "Shiny metal"
+     ],
+     "answer": 1,
+     "explanation": "Partially."
+    },
+    {
+     "id": "s6-ch06-s3-03",
+     "q": "Wood is:",
+     "options": [
+      "Opaque",
+      "Transparent",
+      "Translucent",
+      "Lustrous"
+     ],
+     "answer": 0,
+     "explanation": "Blocks light."
+    },
+    {
+     "id": "s6-ch06-s3-04",
+     "q": "Metals generally are:",
+     "options": [
+      "Dull",
+      "Lustrous",
+      "Soluble",
+      "Transparent"
+     ],
+     "answer": 1,
+     "explanation": "Shine."
+    },
+    {
+     "id": "s6-ch06-s3-05",
+     "q": "Sugar in water is:",
+     "options": [
+      "Insoluble",
+      "Soluble",
+      "Floats always",
+      "Magnetic"
+     ],
+     "answer": 1,
+     "explanation": "Dissolves."
+    },
+    {
+     "id": "s6-ch06-s3-06",
+     "q": "Things that sink in water are ___ than water.",
+     "options": [
+      "Lighter",
+      "Denser",
+      "Hotter",
+      "Softer"
+     ],
+     "answer": 1,
+     "explanation": "Density."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch06-s4",
+   "mcqs": [
+    {
+     "id": "s6-ch06-s4-01",
+     "q": "Sand in water is:",
+     "options": [
+      "Soluble",
+      "Insoluble",
+      "Melting",
+      "Gas"
+     ],
+     "answer": 1,
+     "explanation": "Settles."
+    },
+    {
+     "id": "s6-ch06-s4-02",
+     "q": "Oil in water:",
+     "options": [
+      "Mixes",
+      "Floats on top",
+      "Dissolves",
+      "Sinks"
+     ],
+     "answer": 1,
+     "explanation": "Less dense."
+    },
+    {
+     "id": "s6-ch06-s4-03",
+     "q": "Which is hard?",
+     "options": [
+      "Sponge",
+      "Iron",
+      "Cotton",
+      "Rubber band"
+     ],
+     "answer": 1,
+     "explanation": "Hard."
+    },
+    {
+     "id": "s6-ch06-s4-04",
+     "q": "Objects made from the same material:",
+     "options": [
+      "Iron nail and iron rod",
+      "Book and cup",
+      "Glass and wood",
+      "Rubber and steel"
+     ],
+     "answer": 0,
+     "explanation": "Iron."
+    },
+    {
+     "id": "s6-ch06-s4-05",
+     "q": "Which is a material?",
+     "options": [
+      "Plastic",
+      "Chair",
+      "Bottle",
+      "Ball"
+     ],
+     "answer": 0,
+     "explanation": "Objects are made of materials."
+    },
+    {
+     "id": "s6-ch06-s4-06",
+     "q": "Frosted glass is:",
+     "options": [
+      "Opaque",
+      "Translucent",
+      "Transparent",
+      "Metal"
+     ],
+     "answer": 1,
+     "explanation": "Blurred view."
+    }
+   ]
+  },
+  {
+   "id": "s6-ch06-s5",
+   "mcqs": [
+    {
+     "id": "s6-ch06-s5-01",
+     "q": "Which floats on water?",
+     "options": [
+      "Stone",
+      "Wooden block",
+      "Iron nail",
+      "Coin"
+     ],
+     "answer": 1,
+     "explanation": "Less dense."
+    },
+    {
+     "id": "s6-ch06-s5-02",
+     "q": "Rough surface example:",
+     "options": [
+      "Mirror",
+      "Sandpaper",
+      "Glass",
+      "Polished steel"
+     ],
+     "answer": 1,
+     "explanation": "Rough."
+    },
+    {
+     "id": "s6-ch06-s5-03",
+     "q": "Why are cooking pans made of metal?",
+     "options": [
+      "They conduct heat well",
+      "They are transparent",
+      "They float",
+      "They dissolve"
+     ],
+     "answer": 0,
+     "explanation": "Conduction."
+    },
+    {
+     "id": "s6-ch06-s5-04",
+     "q": "Salt in water:",
+     "options": [
+      "Dissolves",
+      "Floats",
+      "Stays as crystals",
+      "Burns"
+     ],
+     "answer": 0,
+     "explanation": "Soluble."
+    },
+    {
+     "id": "s6-ch06-s5-05",
+     "q": "Chalk powder in water:",
+     "options": [
+      "Dissolves",
+      "Does not dissolve",
+      "Evaporates",
+      "Floats like oil"
+     ],
+     "answer": 1,
+     "explanation": "Insoluble."
+    },
+    {
+     "id": "s6-ch06-s5-06",
+     "q": "Grouping materials helps to:",
+     "options": [
+      "Study their properties easily",
+      "Confuse",
+      "Waste them",
+      "Burn them"
+     ],
+     "answer": 0,
+     "explanation": "Organise."
+    }
+   ]
   }
  ],
  "papers": [
