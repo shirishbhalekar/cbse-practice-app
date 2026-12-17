@@ -1,0 +1,220 @@
+{
+ "id": "m10-ch06",
+ "number": 6,
+ "name": "Triangles",
+ "sets": [
+  {
+   "id": "m10-ch06-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch06-s1-01",
+     "q": "Two triangles are similar if their corresponding angles are:",
+     "options": [
+      "Unequal",
+      "Equal",
+      "Supplementary",
+      "Right angles"
+     ],
+     "answer": 1,
+     "explanation": "AAA similarity."
+    },
+    {
+     "id": "m10-ch06-s1-02",
+     "q": "Basic Proportionality Theorem is also called:",
+     "options": [
+      "Pythagoras theorem",
+      "Thales theorem",
+      "Euclid's lemma",
+      "Mid-point theorem"
+     ],
+     "answer": 1,
+     "explanation": "BPT = Thales."
+    },
+    {
+     "id": "m10-ch06-s1-03",
+     "q": "All ____ triangles are similar.",
+     "options": [
+      "Isosceles",
+      "Equilateral",
+      "Scalene",
+      "Right"
+     ],
+     "answer": 1,
+     "explanation": "All angles 60°."
+    },
+    {
+     "id": "m10-ch06-s1-04",
+     "q": "In △ABC, DE ∥ BC with AD = 2, DB = 3, AE = 4. Then EC =",
+     "options": [
+      "6",
+      "5",
+      "8",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "2/3 = 4/EC."
+    },
+    {
+     "id": "m10-ch06-s1-05",
+     "q": "If △ABC ~ △PQR, then AB/PQ =",
+     "options": [
+      "BC/QR",
+      "BC/PR",
+      "AC/QR",
+      "AB/QR"
+     ],
+     "answer": 0,
+     "explanation": "Corresponding sides in proportion."
+    },
+    {
+     "id": "m10-ch06-s1-06",
+     "q": "Which criterion is NOT for similarity?",
+     "options": [
+      "AA",
+      "SSS",
+      "SAS",
+      "RHS congruence of areas"
+     ],
+     "answer": 3,
+     "explanation": "AA, SSS, SAS are similarity criteria."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch06-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch06-s2-01",
+     "q": "Sides 3, 4, 5 and 6, 8, 10 form triangles that are:",
+     "options": [
+      "Congruent",
+      "Similar",
+      "Neither",
+      "Equal in area"
+     ],
+     "answer": 1,
+     "explanation": "Ratios are equal (1 : 2)."
+    },
+    {
+     "id": "m10-ch06-s2-02",
+     "q": "A 6 m pole casts a 4 m shadow. At the same time a tower casts a 28 m shadow. Tower height:",
+     "options": [
+      "42 m",
+      "36 m",
+      "18.7 m",
+      "24 m"
+     ],
+     "answer": 0,
+     "explanation": "6/4 = h/28."
+    },
+    {
+     "id": "m10-ch06-s2-03",
+     "q": "In similar triangles, the ratio of perimeters equals the ratio of:",
+     "options": [
+      "Areas",
+      "Corresponding sides",
+      "Angles",
+      "Squares of sides"
+     ],
+     "answer": 1,
+     "explanation": "Perimeters scale linearly."
+    },
+    {
+     "id": "m10-ch06-s2-04",
+     "q": "If DE ∥ BC in △ABC, then △ADE is similar to:",
+     "options": [
+      "△ABC",
+      "△DEB",
+      "△CED",
+      "No triangle"
+     ],
+     "answer": 0,
+     "explanation": "AA similarity."
+    },
+    {
+     "id": "m10-ch06-s2-05",
+     "q": "Two squares are always:",
+     "options": [
+      "Congruent",
+      "Similar",
+      "Not similar",
+      "Equal"
+     ],
+     "answer": 1,
+     "explanation": "Same shape."
+    },
+    {
+     "id": "m10-ch06-s2-06",
+     "q": "In △ABC, ∠A = ∠D and ∠B = ∠E in △DEF. Then:",
+     "options": [
+      "△ABC ~ △DEF",
+      "△ABC ≅ △DEF always",
+      "No relation",
+      "△ABC ~ △EFD"
+     ],
+     "answer": 0,
+     "explanation": "AA criterion."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch06-p1",
+   "title": "Chapter 6: Triangles — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State the Basic Proportionality Theorem.",
+       "answer": "If a line is drawn parallel to one side of a triangle intersecting the other two sides at distinct points, it divides those sides in the same ratio.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "In △ABC, DE ∥ BC, AD = 1.5 cm, DB = 3 cm, AE = 1 cm. Find EC.",
+       "answer": "AD/DB = AE/EC → 1.5/3 = 1/EC → EC = 2 cm.",
+       "scheme": [
+        "1 mark BPT",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A girl 1.6 m tall walks away from a lamp post 4.8 m high at 1.2 m/s. Find the length of her shadow after 4 s.",
+       "answer": "Distance from post = 4.8 m. Similar triangles: 4.8/(4.8 + s) = 1.6/s → 4.8s = 1.6(4.8 + s) → 3.2s = 7.68 → s = 2.4 m.",
+       "scheme": [
+        "1 mark distance",
+        "1 mark proportion",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write the three criteria for similarity of triangles.",
+       "answer": "AA (or AAA): two angles equal; SSS: corresponding sides in the same ratio; SAS: one angle equal and the sides including it in the same ratio.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

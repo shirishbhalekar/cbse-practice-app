@@ -1,0 +1,222 @@
+{
+ "id": "m10-ch01",
+ "number": 1,
+ "name": "Real Numbers",
+ "sets": [
+  {
+   "id": "m10-ch01-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch01-s1-01",
+     "q": "HCF of 12 and 18 is:",
+     "options": [
+      "3",
+      "6",
+      "9",
+      "36"
+     ],
+     "answer": 1,
+     "explanation": "12 = 2²·3, 18 = 2·3² → 2·3."
+    },
+    {
+     "id": "m10-ch01-s1-02",
+     "q": "LCM of 12 and 18 is:",
+     "options": [
+      "36",
+      "72",
+      "6",
+      "216"
+     ],
+     "answer": 0,
+     "explanation": "2²·3² = 36."
+    },
+    {
+     "id": "m10-ch01-s1-03",
+     "q": "For any two positive integers, HCF × LCM =",
+     "options": [
+      "Their sum",
+      "Their product",
+      "Their difference",
+      "1"
+     ],
+     "answer": 1,
+     "explanation": "HCF × LCM = a × b."
+    },
+    {
+     "id": "m10-ch01-s1-04",
+     "q": "Which is irrational?",
+     "options": [
+      "√9",
+      "√5",
+      "0.5",
+      "2/3"
+     ],
+     "answer": 1,
+     "explanation": "5 is not a perfect square."
+    },
+    {
+     "id": "m10-ch01-s1-05",
+     "q": "The prime factorisation of 140 is:",
+     "options": [
+      "2² × 5 × 7",
+      "2 × 5 × 14",
+      "2³ × 5 × 7",
+      "4 × 35"
+     ],
+     "answer": 0,
+     "explanation": "140 = 4 × 35."
+    },
+    {
+     "id": "m10-ch01-s1-06",
+     "q": "Fundamental Theorem of Arithmetic says every composite number can be expressed as a product of primes:",
+     "options": [
+      "In many ways",
+      "Uniquely (apart from order)",
+      "Only as squares",
+      "Never"
+     ],
+     "answer": 1,
+     "explanation": "Unique factorisation."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch01-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch01-s2-01",
+     "q": "HCF of two co-prime numbers is:",
+     "options": [
+      "0",
+      "1",
+      "Their product",
+      "Their sum"
+     ],
+     "answer": 1,
+     "explanation": "Co-prime → no common factor but 1."
+    },
+    {
+     "id": "m10-ch01-s2-02",
+     "q": "If HCF(a, b) = 9 and a × b = 1620, LCM =",
+     "options": [
+      "180",
+      "160",
+      "1611",
+      "14580"
+     ],
+     "answer": 0,
+     "explanation": "1620 ÷ 9."
+    },
+    {
+     "id": "m10-ch01-s2-03",
+     "q": "3 + 2√5 is:",
+     "options": [
+      "Rational",
+      "Irrational",
+      "An integer",
+      "Natural"
+     ],
+     "answer": 1,
+     "explanation": "Rational + irrational is irrational."
+    },
+    {
+     "id": "m10-ch01-s2-04",
+     "q": "Smallest number divisible by 6, 8 and 12 is:",
+     "options": [
+      "24",
+      "48",
+      "72",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "LCM = 24."
+    },
+    {
+     "id": "m10-ch01-s2-05",
+     "q": "For a natural number n, 6ⁿ can never end with the digit:",
+     "options": [
+      "6",
+      "0",
+      "It can end with any digit",
+      "It ends with 4 for even n"
+     ],
+     "answer": 1,
+     "explanation": "6ⁿ has no factor 5, so cannot end in 0."
+    },
+    {
+     "id": "m10-ch01-s2-06",
+     "q": "HCF of 96 and 404 is:",
+     "options": [
+      "4",
+      "12",
+      "8",
+      "16"
+     ],
+     "answer": 0,
+     "explanation": "96 = 2⁵·3, 404 = 2²·101 → 4."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch01-p1",
+   "title": "Chapter 1: Real Numbers — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the HCF and LCM of 26 and 91 by prime factorisation and verify HCF × LCM = product.",
+       "answer": "26 = 2 × 13, 91 = 7 × 13. HCF = 13, LCM = 182. 13 × 182 = 2366 = 26 × 91.",
+       "scheme": [
+        "1 mark HCF/LCM",
+        "1 mark verification"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Explain why 7 × 11 × 13 + 13 is a composite number.",
+       "answer": "= 13(7 × 11 + 1) = 13 × 78; it has factors other than 1 and itself, so composite.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Prove that √3 is irrational.",
+       "answer": "Assume √3 = a/b in lowest terms. Then 3b² = a², so 3 divides a; let a = 3c, giving 3b² = 9c², b² = 3c², so 3 divides b. Then 3 divides both a and b — contradiction. Hence √3 is irrational.",
+       "scheme": [
+        "1 mark assumption",
+        "1 mark showing 3 | a and 3 | b",
+        "1 mark contradiction"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Two bells ring at intervals of 18 and 24 minutes. If they ring together at 8:00 am, when will they next ring together?",
+       "answer": "LCM(18, 24) = 72 minutes. Next together at 9:12 am.",
+       "scheme": [
+        "1 mark LCM method",
+        "1 mark 72",
+        "1 mark time"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

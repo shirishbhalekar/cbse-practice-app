@@ -1,0 +1,223 @@
+{
+ "id": "m10-ch10",
+ "number": 10,
+ "name": "Circles",
+ "sets": [
+  {
+   "id": "m10-ch10-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch10-s1-01",
+     "q": "A tangent to a circle touches it at:",
+     "options": [
+      "Two points",
+      "One point",
+      "No point",
+      "Three points"
+     ],
+     "answer": 1,
+     "explanation": "Definition of tangent."
+    },
+    {
+     "id": "m10-ch10-s1-02",
+     "q": "The tangent at any point is ____ to the radius through that point.",
+     "options": [
+      "Parallel",
+      "Perpendicular",
+      "Equal",
+      "At 45°"
+     ],
+     "answer": 1,
+     "explanation": "Key theorem."
+    },
+    {
+     "id": "m10-ch10-s1-03",
+     "q": "Number of tangents from a point outside a circle:",
+     "options": [
+      "1",
+      "2",
+      "0",
+      "Infinite"
+     ],
+     "answer": 1,
+     "explanation": "Two tangents."
+    },
+    {
+     "id": "m10-ch10-s1-04",
+     "q": "Lengths of tangents from an external point are:",
+     "options": [
+      "Unequal",
+      "Equal",
+      "Double",
+      "Zero"
+     ],
+     "answer": 1,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m10-ch10-s1-05",
+     "q": "A line intersecting a circle at two points is a:",
+     "options": [
+      "Tangent",
+      "Secant",
+      "Radius",
+      "Chord only"
+     ],
+     "answer": 1,
+     "explanation": "Secant."
+    },
+    {
+     "id": "m10-ch10-s1-06",
+     "q": "Number of tangents at a point on the circle:",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "Infinite"
+     ],
+     "answer": 1,
+     "explanation": "Exactly one."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch10-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch10-s2-01",
+     "q": "From a point 13 cm from the centre, tangent length to a circle of radius 5 cm is:",
+     "options": [
+      "12 cm",
+      "8 cm",
+      "18 cm",
+      "√194 cm"
+     ],
+     "answer": 0,
+     "explanation": "√(169 − 25)."
+    },
+    {
+     "id": "m10-ch10-s2-02",
+     "q": "Tangents at the ends of a diameter are:",
+     "options": [
+      "Perpendicular",
+      "Parallel",
+      "Intersecting",
+      "Equal to radius"
+     ],
+     "answer": 1,
+     "explanation": "Both perpendicular to the diameter."
+    },
+    {
+     "id": "m10-ch10-s2-03",
+     "q": "If two tangents from P make 80° between them, the angle at the centre between the radii is:",
+     "options": [
+      "80°",
+      "100°",
+      "160°",
+      "90°"
+     ],
+     "answer": 1,
+     "explanation": "Quadrilateral angles: 360 − 90 − 90 − 80."
+    },
+    {
+     "id": "m10-ch10-s2-04",
+     "q": "A tangent length is 24 cm from a point 25 cm from the centre. Radius:",
+     "options": [
+      "7 cm",
+      "1 cm",
+      "49 cm",
+      "12 cm"
+     ],
+     "answer": 0,
+     "explanation": "√(625 − 576)."
+    },
+    {
+     "id": "m10-ch10-s2-05",
+     "q": "A circle can have ____ parallel tangents at most.",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "Infinitely many pairs but 2 in a direction"
+     ],
+     "answer": 1,
+     "explanation": "Two in any one direction."
+    },
+    {
+     "id": "m10-ch10-s2-06",
+     "q": "The centre lies on the bisector of the angle between two tangents. This is because:",
+     "options": [
+      "Tangents are equal",
+      "Triangles formed are congruent",
+      "Radius is perpendicular",
+      "All of these"
+     ],
+     "answer": 3,
+     "explanation": "Congruent right triangles show it."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch10-p1",
+   "title": "Chapter 10: Circles — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+       "answer": "Let PA, PB be tangents, O centre. △OAP and △OBP: OA = OB (radii), OP common, ∠OAP = ∠OBP = 90°. By RHS, triangles congruent, so PA = PB.",
+       "scheme": [
+        "1 mark setup",
+        "1 mark congruence/result"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A tangent PQ at point P of a circle of radius 5 cm meets a line through centre O at Q, with OQ = 12 cm. Find PQ.",
+       "answer": "PQ = √(144 − 25) = √119 cm.",
+       "scheme": [
+        "1 mark right angle",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.",
+       "answer": "Half-chord = √(25 − 9) = 4 cm; chord = 8 cm.",
+       "scheme": [
+        "1 mark perpendicular",
+        "1 mark half chord",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A quadrilateral ABCD is drawn to circumscribe a circle. Prove that AB + CD = AD + BC.",
+       "answer": "Tangents from each vertex are equal: AP = AS, BP = BQ, CR = CQ, DR = DS. Adding: AB + CD = AP + PB + CR + RD = AS + BQ + CQ + DS = AD + BC.",
+       "scheme": [
+        "1 mark equal tangents",
+        "1 mark adding",
+        "1 mark conclusion"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

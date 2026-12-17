@@ -1,0 +1,222 @@
+{
+ "id": "m10-ch03",
+ "number": 3,
+ "name": "Pair of Linear Equations in Two Variables",
+ "sets": [
+  {
+   "id": "m10-ch03-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch03-s1-01",
+     "q": "The pair x + y = 5, x − y = 1 has solution:",
+     "options": [
+      "(3, 2)",
+      "(2, 3)",
+      "(4, 1)",
+      "(1, 4)"
+     ],
+     "answer": 0,
+     "explanation": "Adding: 2x = 6."
+    },
+    {
+     "id": "m10-ch03-s1-02",
+     "q": "Two lines that intersect at one point give a system that is:",
+     "options": [
+      "Inconsistent",
+      "Consistent with a unique solution",
+      "Dependent",
+      "Has no solution"
+     ],
+     "answer": 1,
+     "explanation": "One intersection point."
+    },
+    {
+     "id": "m10-ch03-s1-03",
+     "q": "Parallel lines represent equations with:",
+     "options": [
+      "Unique solution",
+      "No solution",
+      "Infinitely many",
+      "Two solutions"
+     ],
+     "answer": 1,
+     "explanation": "They never meet."
+    },
+    {
+     "id": "m10-ch03-s1-04",
+     "q": "For a₁/a₂ = b₁/b₂ = c₁/c₂, the lines are:",
+     "options": [
+      "Intersecting",
+      "Parallel",
+      "Coincident",
+      "Perpendicular"
+     ],
+     "answer": 2,
+     "explanation": "Infinitely many solutions."
+    },
+    {
+     "id": "m10-ch03-s1-05",
+     "q": "2x + 3y = 7 and 4x + 6y = 10 have:",
+     "options": [
+      "One solution",
+      "No solution",
+      "Infinite solutions",
+      "Two solutions"
+     ],
+     "answer": 1,
+     "explanation": "2/4 = 3/6 ≠ 7/10."
+    },
+    {
+     "id": "m10-ch03-s1-06",
+     "q": "Solve: 2x = 8, y = x + 1:",
+     "options": [
+      "(4, 5)",
+      "(5, 4)",
+      "(4, 3)",
+      "(8, 9)"
+     ],
+     "answer": 0,
+     "explanation": "x = 4, y = 5."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch03-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch03-s2-01",
+     "q": "Elimination of y from x + 2y = 8 and x − 2y = 0 gives x =",
+     "options": [
+      "2",
+      "4",
+      "8",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "Add: 2x = 8."
+    },
+    {
+     "id": "m10-ch03-s2-02",
+     "q": "Value of k for which kx + 3y = 5, 6x + 9y = 7 have no solution:",
+     "options": [
+      "2",
+      "3",
+      "6",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "k/6 = 3/9 → k = 2."
+    },
+    {
+     "id": "m10-ch03-s2-03",
+     "q": "Sum of two numbers is 20 and difference is 4. The larger number is:",
+     "options": [
+      "8",
+      "12",
+      "16",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "x + y = 20, x − y = 4."
+    },
+    {
+     "id": "m10-ch03-s2-04",
+     "q": "The solution of 3x + 2y = 11 and 2x + 3y = 4 is:",
+     "options": [
+      "(5, −2)",
+      "(−2, 5)",
+      "(3, 1)",
+      "(1, 4)"
+     ],
+     "answer": 0,
+     "explanation": "Check: 15 − 4 = 11; 10 − 6 = 4."
+    },
+    {
+     "id": "m10-ch03-s2-05",
+     "q": "Graphically, x = 2 and y = 3 intersect at:",
+     "options": [
+      "(3, 2)",
+      "(2, 3)",
+      "(0, 0)",
+      "No point"
+     ],
+     "answer": 1,
+     "explanation": "Vertical and horizontal lines."
+    },
+    {
+     "id": "m10-ch03-s2-06",
+     "q": "x + y = 4 and 2x + 2y = 8 are:",
+     "options": [
+      "Parallel",
+      "Coincident",
+      "Intersecting",
+      "Perpendicular"
+     ],
+     "answer": 1,
+     "explanation": "Same line."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch03-p1",
+   "title": "Chapter 3: Pair of Linear Equations in Two Variables — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Solve by substitution: x + y = 14, x − y = 4.",
+       "answer": "x = 4 + y → 4 + 2y = 14 → y = 5, x = 9.",
+       "scheme": [
+        "1 mark method",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Check whether 3x + 2y = 5, 2x − 3y = 7 are consistent.",
+       "answer": "3/2 ≠ 2/−3, so lines intersect; consistent with a unique solution.",
+       "scheme": [
+        "1 mark ratios",
+        "1 mark conclusion"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "5 pencils and 7 pens cost ₹50; 7 pencils and 5 pens cost ₹46. Find the cost of one pencil and one pen.",
+       "answer": "5x + 7y = 50, 7x + 5y = 46. Add: 12(x + y) = 96 → x + y = 8. Subtract: 2(y − x) = 4 → y − x = 2. y = 5, x = 3. Pencil ₹3, pen ₹5.",
+       "scheme": [
+        "1 mark equations",
+        "1 mark solving",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A fraction becomes 9/11 if 2 is added to both numerator and denominator, and 5/6 if 3 is added to both. Find the fraction.",
+       "answer": "(x + 2)/(y + 2) = 9/11 → 11x − 9y = −4; (x + 3)/(y + 3) = 5/6 → 6x − 5y = −3. Solving: x = 7, y = 9. Fraction 7/9.",
+       "scheme": [
+        "1 mark each equation",
+        "1 mark answer"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

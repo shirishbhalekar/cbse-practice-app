@@ -1,0 +1,223 @@
+{
+ "id": "m10-ch05",
+ "number": 5,
+ "name": "Arithmetic Progressions",
+ "sets": [
+  {
+   "id": "m10-ch05-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch05-s1-01",
+     "q": "Common difference of 2, 7, 12, 17 is:",
+     "options": [
+      "2",
+      "5",
+      "7",
+      "−5"
+     ],
+     "answer": 1,
+     "explanation": "7 − 2."
+    },
+    {
+     "id": "m10-ch05-s1-02",
+     "q": "nth term of an AP: aₙ =",
+     "options": [
+      "a + nd",
+      "a + (n − 1)d",
+      "nd",
+      "a − d"
+     ],
+     "answer": 1,
+     "explanation": "Standard formula."
+    },
+    {
+     "id": "m10-ch05-s1-03",
+     "q": "10th term of 3, 7, 11, … is:",
+     "options": [
+      "39",
+      "43",
+      "40",
+      "36"
+     ],
+     "answer": 0,
+     "explanation": "3 + 9 × 4."
+    },
+    {
+     "id": "m10-ch05-s1-04",
+     "q": "Sum of first n terms Sₙ =",
+     "options": [
+      "n/2 [2a + (n − 1)d]",
+      "n[a + d]",
+      "a + (n − 1)d",
+      "n/2 (a − l)"
+     ],
+     "answer": 0,
+     "explanation": "Standard formula."
+    },
+    {
+     "id": "m10-ch05-s1-05",
+     "q": "Sum of first 20 natural numbers is:",
+     "options": [
+      "200",
+      "210",
+      "190",
+      "420"
+     ],
+     "answer": 1,
+     "explanation": "20 × 21 ÷ 2."
+    },
+    {
+     "id": "m10-ch05-s1-06",
+     "q": "Which is an AP?",
+     "options": [
+      "1, 3, 9, 27",
+      "5, 10, 15, 20",
+      "1, 4, 9, 16",
+      "2, 4, 8, 16"
+     ],
+     "answer": 1,
+     "explanation": "Constant difference 5."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch05-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch05-s2-01",
+     "q": "Which term of the AP 21, 18, 15, … is −81?",
+     "options": [
+      "35th",
+      "34th",
+      "36th",
+      "30th"
+     ],
+     "answer": 0,
+     "explanation": "21 − 3(n − 1) = −81 → n = 35."
+    },
+    {
+     "id": "m10-ch05-s2-02",
+     "q": "Sum of 10 terms of 2, 7, 12, … is:",
+     "options": [
+      "245",
+      "255",
+      "250",
+      "235"
+     ],
+     "answer": 0,
+     "explanation": "5[4 + 45] = 245."
+    },
+    {
+     "id": "m10-ch05-s2-03",
+     "q": "If 2k − 1, 7, 3k are in AP, k =",
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "2 × 7 = 2k − 1 + 3k → k = 3."
+    },
+    {
+     "id": "m10-ch05-s2-04",
+     "q": "How many two-digit numbers are divisible by 3?",
+     "options": [
+      "30",
+      "29",
+      "31",
+      "33"
+     ],
+     "answer": 0,
+     "explanation": "12 to 99: (99 − 12)/3 + 1."
+    },
+    {
+     "id": "m10-ch05-s2-05",
+     "q": "The sum of an AP with first term 5, last term 45 and 9 terms is:",
+     "options": [
+      "225",
+      "250",
+      "200",
+      "450"
+     ],
+     "answer": 0,
+     "explanation": "9/2 × 50."
+    },
+    {
+     "id": "m10-ch05-s2-06",
+     "q": "Common difference of an AP with a₃ = 12 and a₇ = 24 is:",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "4d = 12."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch05-p1",
+   "title": "Chapter 5: Arithmetic Progressions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the 25th term of the AP 5, 9, 13, …",
+       "answer": "a = 5, d = 4; a₂₅ = 5 + 24 × 4 = 101.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the sum of the first 15 multiples of 8.",
+       "answer": "8 + 16 + … + 120 = 15/2 × (8 + 120) = 960.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "The 3rd term of an AP is 16 and the 7th term exceeds the 5th term by 12. Find the AP.",
+       "answer": "2d = 12 → d = 6; a + 12 = 16 → a = 4. AP: 4, 10, 16, 22, …",
+       "scheme": [
+        "1 mark d",
+        "1 mark a",
+        "1 mark AP"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A man saves ₹100 in the first month, ₹150 in the second, ₹200 in the third, and so on. How much will he save in a year?",
+       "answer": "a = 100, d = 50, n = 12. S = 6[200 + 550] = ₹4500.",
+       "scheme": [
+        "1 mark identification",
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

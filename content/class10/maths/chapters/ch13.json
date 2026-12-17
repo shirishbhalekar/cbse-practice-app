@@ -1,0 +1,223 @@
+{
+ "id": "m10-ch13",
+ "number": 13,
+ "name": "Statistics",
+ "sets": [
+  {
+   "id": "m10-ch13-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch13-s1-01",
+     "q": "Mean of grouped data by the direct method:",
+     "options": [
+      "Σfᵢxᵢ/Σfᵢ",
+      "Σxᵢ/n",
+      "Σfᵢ/Σxᵢ",
+      "Median/2"
+     ],
+     "answer": 0,
+     "explanation": "x̄ = Σfx/Σf."
+    },
+    {
+     "id": "m10-ch13-s1-02",
+     "q": "The class mark of 20–30 is:",
+     "options": [
+      "20",
+      "25",
+      "30",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "Mid-value."
+    },
+    {
+     "id": "m10-ch13-s1-03",
+     "q": "Mode is the value with:",
+     "options": [
+      "Highest frequency",
+      "Lowest frequency",
+      "Middle position",
+      "Average value"
+     ],
+     "answer": 0,
+     "explanation": "Most frequent."
+    },
+    {
+     "id": "m10-ch13-s1-04",
+     "q": "The class with maximum frequency is the:",
+     "options": [
+      "Median class",
+      "Modal class",
+      "Mean class",
+      "Cumulative class"
+     ],
+     "answer": 1,
+     "explanation": "Modal class."
+    },
+    {
+     "id": "m10-ch13-s1-05",
+     "q": "Median of grouped data uses:",
+     "options": [
+      "Cumulative frequency",
+      "Only class marks",
+      "Only mode",
+      "Range"
+     ],
+     "answer": 0,
+     "explanation": "Locate the n/2 position."
+    },
+    {
+     "id": "m10-ch13-s1-06",
+     "q": "Empirical relation: 3 Median =",
+     "options": [
+      "Mode + 2 Mean",
+      "Mean + 2 Mode",
+      "Mode − Mean",
+      "2 Mode + Mean"
+     ],
+     "answer": 0,
+     "explanation": "Standard relation."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch13-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch13-s2-01",
+     "q": "If mean = 20 and median = 22, mode (empirical) =",
+     "options": [
+      "26",
+      "24",
+      "18",
+      "21"
+     ],
+     "answer": 0,
+     "explanation": "3(22) − 2(20) = 26."
+    },
+    {
+     "id": "m10-ch13-s2-02",
+     "q": "The median class is where cumulative frequency first reaches:",
+     "options": [
+      "n",
+      "n/2",
+      "n/4",
+      "1"
+     ],
+     "answer": 1,
+     "explanation": "Middle value."
+    },
+    {
+     "id": "m10-ch13-s2-03",
+     "q": "Mode formula: l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h. Here f₁ is:",
+     "options": [
+      "Frequency of modal class",
+      "Total frequency",
+      "Class width",
+      "Lower limit"
+     ],
+     "answer": 0,
+     "explanation": "f₁ = modal class frequency."
+    },
+    {
+     "id": "m10-ch13-s2-04",
+     "q": "In the assumed mean method, dᵢ =",
+     "options": [
+      "xᵢ − a",
+      "xᵢ + a",
+      "xᵢ/a",
+      "a − fᵢ"
+     ],
+     "answer": 0,
+     "explanation": "Deviation from assumed mean."
+    },
+    {
+     "id": "m10-ch13-s2-05",
+     "q": "Sum of frequencies is 50; median position is the:",
+     "options": [
+      "25th value",
+      "50th value",
+      "10th value",
+      "5th value"
+     ],
+     "answer": 0,
+     "explanation": "n/2."
+    },
+    {
+     "id": "m10-ch13-s2-06",
+     "q": "Which measure is not affected by extreme values?",
+     "options": [
+      "Mean",
+      "Median",
+      "Sum",
+      "Total"
+     ],
+     "answer": 1,
+     "explanation": "Median is robust."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch13-p1",
+   "title": "Chapter 13: Statistics — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the mean: class marks 5, 15, 25 with frequencies 4, 6, 10.",
+       "answer": "Σfx = 20 + 90 + 250 = 360; Σf = 20; mean = 18.",
+       "scheme": [
+        "1 mark Σfx",
+        "1 mark mean"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Given median 25 and mode 24, find the mean using the empirical relation.",
+       "answer": "3(25) = 24 + 2 mean → mean = 25.5.",
+       "scheme": [
+        "1 mark relation",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Find the mode: classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 15, 7, 5.",
+       "answer": "Modal class 20–30: l = 20, f₁ = 15, f₀ = 8, f₂ = 7, h = 10. Mode = 20 + (7/(30 − 15)) × 10 = 20 + 4.67 = 24.67.",
+       "scheme": [
+        "1 mark identify",
+        "1 mark substitution",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Find the median: classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 3, 7, 10, 6, 4.",
+       "answer": "n = 30, n/2 = 15; cf: 3, 10, 20 → median class 20–30, cf = 10, f = 10. Median = 20 + ((15 − 10)/10) × 10 = 25.",
+       "scheme": [
+        "1 mark cf",
+        "1 mark median class",
+        "1 mark answer"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

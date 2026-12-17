@@ -1,0 +1,222 @@
+{
+ "id": "m10-ch12",
+ "number": 12,
+ "name": "Surface Areas and Volumes",
+ "sets": [
+  {
+   "id": "m10-ch12-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch12-s1-01",
+     "q": "Volume of a hemisphere is:",
+     "options": [
+      "(2/3)πr³",
+      "(4/3)πr³",
+      "2πr²",
+      "3πr²"
+     ],
+     "answer": 0,
+     "explanation": "Half of sphere."
+    },
+    {
+     "id": "m10-ch12-s1-02",
+     "q": "Total surface area of a hemisphere:",
+     "options": [
+      "2πr²",
+      "3πr²",
+      "4πr²",
+      "πr²"
+     ],
+     "answer": 1,
+     "explanation": "Curved 2πr² + base πr²."
+    },
+    {
+     "id": "m10-ch12-s1-03",
+     "q": "A cone and cylinder have the same base and height. Volume of cone is ___ of cylinder.",
+     "options": [
+      "Half",
+      "One-third",
+      "Double",
+      "Equal"
+     ],
+     "answer": 1,
+     "explanation": "⅓πr²h."
+    },
+    {
+     "id": "m10-ch12-s1-04",
+     "q": "Surface area of a combined solid excludes:",
+     "options": [
+      "Outer surfaces",
+      "The joined (hidden) surfaces",
+      "Curved surfaces",
+      "Nothing"
+     ],
+     "answer": 1,
+     "explanation": "Only visible surfaces count."
+    },
+    {
+     "id": "m10-ch12-s1-05",
+     "q": "Volume of a cylinder r = 7, h = 10 (π = 22/7):",
+     "options": [
+      "1540",
+      "770",
+      "440",
+      "154"
+     ],
+     "answer": 0,
+     "explanation": "22/7 × 49 × 10."
+    },
+    {
+     "id": "m10-ch12-s1-06",
+     "q": "A toy is a cone on a hemisphere. Its volume is:",
+     "options": [
+      "Cone + hemisphere",
+      "Cone − hemisphere",
+      "Cone only",
+      "Sphere"
+     ],
+     "answer": 0,
+     "explanation": "Add volumes."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch12-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch12-s2-01",
+     "q": "A metallic sphere of radius 3 cm is melted into a cylinder of radius 2 cm. Height of cylinder:",
+     "options": [
+      "9 cm",
+      "6 cm",
+      "12 cm",
+      "4.5 cm"
+     ],
+     "answer": 0,
+     "explanation": "(4/3)π27 = π4h → h = 9."
+    },
+    {
+     "id": "m10-ch12-s2-02",
+     "q": "Curved surface area of a cylinder r = 7, h = 12 (π = 22/7):",
+     "options": [
+      "528",
+      "264",
+      "616",
+      "1056"
+     ],
+     "answer": 0,
+     "explanation": "2 × 22/7 × 7 × 12."
+    },
+    {
+     "id": "m10-ch12-s2-03",
+     "q": "A capsule is a cylinder with two hemispheres. Its surface area is:",
+     "options": [
+      "CSA cylinder + 2 CSA hemispheres",
+      "TSA cylinder + 2 TSA hemispheres",
+      "CSA cylinder only",
+      "Sphere area only"
+     ],
+     "answer": 0,
+     "explanation": "Only outer curved surfaces."
+    },
+    {
+     "id": "m10-ch12-s2-04",
+     "q": "Volume of a cone r = 3, h = 7 (π = 22/7):",
+     "options": [
+      "66",
+      "198",
+      "22",
+      "132"
+     ],
+     "answer": 0,
+     "explanation": "⅓ × 22/7 × 9 × 7."
+    },
+    {
+     "id": "m10-ch12-s2-05",
+     "q": "When a solid is melted and recast, what stays the same?",
+     "options": [
+      "Surface area",
+      "Volume",
+      "Shape",
+      "Height"
+     ],
+     "answer": 1,
+     "explanation": "Volume is conserved."
+    },
+    {
+     "id": "m10-ch12-s2-06",
+     "q": "Two cubes of side 4 cm joined end to end. Surface area of the cuboid:",
+     "options": [
+      "160 cm²",
+      "192 cm²",
+      "96 cm²",
+      "128 cm²"
+     ],
+     "answer": 0,
+     "explanation": "8×4×4 cuboid: 2(32 + 16 + 32)."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch12-p1",
+   "title": "Chapter 12: Surface Areas and Volumes — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the cuboid.",
+       "answer": "Side 4; cuboid 8 × 4 × 4. SA = 2(32 + 16 + 32) = 160 cm².",
+       "scheme": [
+        "1 mark dimensions",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A cone of height 24 cm and radius 6 cm is made of clay. It is reshaped into a sphere. Find the radius of the sphere.",
+       "answer": "⅓π36 × 24 = (4/3)πr³ → 288 = (4/3) r³ → r³ = 216 → r = 6 cm.",
+       "scheme": [
+        "1 mark equation",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A toy is a cone of radius 3.5 cm on a hemisphere of the same radius. Total height is 15.5 cm. Find its total surface area (π = 22/7).",
+       "answer": "Cone height = 12, slant = √(144 + 12.25) = 12.5. CSA cone = 22/7 × 3.5 × 12.5 = 137.5; CSA hemisphere = 2 × 22/7 × 12.25 = 77. Total = 214.5 cm².",
+       "scheme": [
+        "1 mark slant",
+        "1 mark each area"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A cylindrical bucket of radius 14 cm and height 20 cm is filled with sand and emptied to form a conical heap of height 24 cm. Find the radius of the heap.",
+       "answer": "π × 196 × 20 = ⅓πr² × 24 → 3920 = 8r² → r² = 490 → r = 7√10 ≈ 22.14 cm.",
+       "scheme": [
+        "1 mark equation",
+        "1 mark r²",
+        "1 mark answer"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

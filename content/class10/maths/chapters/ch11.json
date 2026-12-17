@@ -1,0 +1,223 @@
+{
+ "id": "m10-ch11",
+ "number": 11,
+ "name": "Areas Related to Circles",
+ "sets": [
+  {
+   "id": "m10-ch11-s1",
+   "mcqs": [
+    {
+     "id": "m10-ch11-s1-01",
+     "q": "Area of a sector with angle θ is:",
+     "options": [
+      "(θ/360) × πr²",
+      "(θ/180) × πr",
+      "πr²",
+      "2πr"
+     ],
+     "answer": 0,
+     "explanation": "Fraction of full circle."
+    },
+    {
+     "id": "m10-ch11-s1-02",
+     "q": "Length of an arc of angle θ:",
+     "options": [
+      "(θ/360) × 2πr",
+      "(θ/360) × πr²",
+      "θr²",
+      "2πrθ"
+     ],
+     "answer": 0,
+     "explanation": "Fraction of circumference."
+    },
+    {
+     "id": "m10-ch11-s1-03",
+     "q": "Area of a circle of radius 14 cm (π = 22/7):",
+     "options": [
+      "616 cm²",
+      "88 cm²",
+      "308 cm²",
+      "1232 cm²"
+     ],
+     "answer": 0,
+     "explanation": "22/7 × 196."
+    },
+    {
+     "id": "m10-ch11-s1-04",
+     "q": "Area of a quadrant of a circle of radius 7 cm:",
+     "options": [
+      "38.5 cm²",
+      "154 cm²",
+      "77 cm²",
+      "11 cm²"
+     ],
+     "answer": 0,
+     "explanation": "154 ÷ 4."
+    },
+    {
+     "id": "m10-ch11-s1-05",
+     "q": "Circumference of a circle of diameter 14 cm:",
+     "options": [
+      "44 cm",
+      "22 cm",
+      "88 cm",
+      "154 cm"
+     ],
+     "answer": 0,
+     "explanation": "πd."
+    },
+    {
+     "id": "m10-ch11-s1-06",
+     "q": "A minor segment's area = ",
+     "options": [
+      "Sector area − triangle area",
+      "Sector area + triangle area",
+      "Circle area",
+      "Triangle area"
+     ],
+     "answer": 0,
+     "explanation": "Subtract the triangle."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch11-s2",
+   "mcqs": [
+    {
+     "id": "m10-ch11-s2-01",
+     "q": "Area of a sector of angle 60°, radius 6 cm (in π):",
+     "options": [
+      "6π cm²",
+      "12π cm²",
+      "36π cm²",
+      "3π cm²"
+     ],
+     "answer": 0,
+     "explanation": "(60/360) × 36π."
+    },
+    {
+     "id": "m10-ch11-s2-02",
+     "q": "Arc length for 90° in a circle of radius 14 cm:",
+     "options": [
+      "22 cm",
+      "44 cm",
+      "11 cm",
+      "88 cm"
+     ],
+     "answer": 0,
+     "explanation": "(1/4) × 88."
+    },
+    {
+     "id": "m10-ch11-s2-03",
+     "q": "The minute hand of a clock is 14 cm long. Area swept in 5 minutes:",
+     "options": [
+      "51.33 cm²",
+      "154 cm²",
+      "616 cm²",
+      "30 cm²"
+     ],
+     "answer": 0,
+     "explanation": "30° sector: (1/12) × 616."
+    },
+    {
+     "id": "m10-ch11-s2-04",
+     "q": "If the circumference of a circle is 44 cm, its area is:",
+     "options": [
+      "154 cm²",
+      "616 cm²",
+      "77 cm²",
+      "44 cm²"
+     ],
+     "answer": 0,
+     "explanation": "r = 7."
+    },
+    {
+     "id": "m10-ch11-s2-05",
+     "q": "Area of a semicircle of radius 7 cm:",
+     "options": [
+      "77 cm²",
+      "154 cm²",
+      "38.5 cm²",
+      "22 cm²"
+     ],
+     "answer": 0,
+     "explanation": "154 ÷ 2."
+    },
+    {
+     "id": "m10-ch11-s2-06",
+     "q": "If radius is doubled, area becomes:",
+     "options": [
+      "2 times",
+      "4 times",
+      "8 times",
+      "Same"
+     ],
+     "answer": 1,
+     "explanation": "r² scales by 4."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m10-ch11-p1",
+   "title": "Chapter 11: Areas Related to Circles — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the area of a sector of radius 21 cm and angle 120° (π = 22/7).",
+       "answer": "(120/360) × 22/7 × 441 = 462 cm².",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the arc length of a sector of radius 7 cm and angle 60°.",
+       "answer": "(60/360) × 2 × 22/7 × 7 = 22/3 ≈ 7.33 cm.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the minor segment (π = 3.14).",
+       "answer": "Sector = (90/360) × 3.14 × 100 = 78.5 cm². Triangle = ½ × 10 × 10 = 50 cm². Segment = 28.5 cm².",
+       "scheme": [
+        "1 mark sector",
+        "1 mark triangle",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A horse is tied to a corner of a square field of side 15 m with a 5 m rope. Find the area it can graze (π = 3.14).",
+       "answer": "Quadrant: (1/4) × 3.14 × 25 = 19.625 m².",
+       "scheme": [
+        "1 mark quadrant idea",
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
