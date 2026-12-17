@@ -41,6 +41,7 @@ export default function Home() {
       })}
 
       <Button title="View my progress" onPress={() => router.push('/progress')} />
+      <Button title="Settings" onPress={() => router.push('/settings')} color="#64748B" />
     </ScrollView>
   );
 }

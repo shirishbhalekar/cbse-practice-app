@@ -8,6 +8,7 @@ export default function RootLayout() {
       <Stack screenOptions={{ headerTitleStyle: { fontWeight: '600' }, contentStyle: { backgroundColor: '#F8FAFC' } }}>
         <Stack.Screen name="index" options={{ title: 'CBSE Practice' }} />
         <Stack.Screen name="progress" options={{ title: 'My progress' }} />
+        <Stack.Screen name="settings" options={{ title: 'Settings' }} />
       </Stack>
     </>
   );

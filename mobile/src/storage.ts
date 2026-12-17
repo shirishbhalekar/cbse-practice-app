@@ -29,6 +29,8 @@ export type PaperSubmission = {
 
 export type AppData = {
   grade: string;
+  /** Address of the grading server, e.g. http://192.168.1.5:8787. Empty = default. */
+  graderUrl?: string;
   attempts: QuizAttempt[];
   submissions: PaperSubmission[];
 };
@@ -37,6 +39,10 @@ const KEY = 'cbse-practice:v1';
 const DEFAULT: AppData = { grade: '6', attempts: [], submissions: [] };
 
 let cache: AppData | null = null;
+
+export function getCached() {
+  return cache;
+}
 const listeners = new Set<(d: AppData) => void>();
 
 async function load(): Promise<AppData> {

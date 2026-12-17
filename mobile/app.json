@@ -25,7 +25,22 @@
       "output": "single"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CBSE Practice to choose photos of your answer sheets.",
+          "cameraPermission": "Allow CBSE Practice to take photos of your answer sheets."
+        }
+      ]
     ],
     "scheme": "cbsepractice"
   }

@@ -11,7 +11,8 @@ A free Android app for CBSE students: chapter-wise MCQs, full question papers, A
   - Hindi: 7 व्याकरण units, 70 MCQs, 30-mark paper
 - App (Expo, Android + web): `mobile/`. MCQ quizzes, question papers with answer-sheet upload, and a progress dashboard work today. Progress is saved on the device.
 - AI grading (`server/`): a small Node server sends the uploaded pages and the paper's marking scheme to Claude and returns marks and feedback per question
-- Next: student sign-in and cloud sync, a hosted grader with a daily limit per student; chapter questions for the English (*Poorvi*) and Hindi (*Malhar*) textbook lessons
+- Progress stays on the device (no sign-in for now)
+- Next: host the grader online before public release; chapter questions for the English (*Poorvi*) and Hindi (*Malhar*) textbook lessons
 
 ## Content format
 - `content/class6/<subject>/chapters/chNN.json`: chapter MCQs (`options` has 4 items, `answer` is the 0-based index of the correct option)
@@ -47,6 +48,20 @@ You need an Anthropic API key from [console.anthropic.com](https://console.anthr
    It prints `Grader listening on http://localhost:8787`.
 2. In the app (`npm run web` in `mobile\`), open a paper, upload photos or a PDF of the answer sheet and press Submit. Marks and feedback appear in about a minute.
 3. The server terminal shows the score and the tokens used for every paper, so you can work out the cost.
+
+## Build a test APK for Android phones
+
+The APK is built in the cloud by Expo (free account at [expo.dev/signup](https://expo.dev/signup)).
+
+```
+cd cbse-practice-app\mobile
+npx eas-cli@latest login
+npx eas-cli@latest build -p android --profile preview
+```
+
+When it finishes (10 to 20 minutes), it prints a link and QR code. Open it on the phone to download and install the APK. Android asks you to allow installs from this source.
+
+**AI grading on the phone during testing:** run the grader on your laptop (`npm start` in `server\`), find the laptop's Wi-Fi address with `ipconfig` (IPv4 Address, e.g. 192.168.1.5), then in the app open **Settings** and enter `http://192.168.1.5:8787`. The phone and laptop must be on the same Wi-Fi, and Windows may ask you to allow Node.js through the firewall: allow it on private networks.
 
 ## Adding questions
 Add or edit JSON files under `content/`, then run `npm run content` in `mobile/` (it runs automatically on `npm start` and `npm run web`).
