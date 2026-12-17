@@ -1,0 +1,218 @@
+{
+ "id": "ss10-ch05",
+ "number": 5,
+ "name": "History: Print Culture and the Modern World",
+ "sets": [
+  {
+   "id": "ss10-ch05-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch05-s1-01",
+     "q": "The earliest print technology developed in:",
+     "options": [
+      "China, Japan and Korea",
+      "India",
+      "Europe",
+      "America"
+     ],
+     "answer": 0,
+     "explanation": "Hand printing with wooden blocks."
+    },
+    {
+     "id": "ss10-ch05-s1-02",
+     "q": "Johann Gutenberg developed the printing press in the:",
+     "options": [
+      "1430s",
+      "1780s",
+      "1900s",
+      "1600s"
+     ],
+     "answer": 0,
+     "explanation": "Around 1430s–1450s."
+    },
+    {
+     "id": "ss10-ch05-s1-03",
+     "q": "The first book printed by Gutenberg was the:",
+     "options": [
+      "Bible",
+      "Quran",
+      "Gita",
+      "Dictionary"
+     ],
+     "answer": 0,
+     "explanation": "About 180 copies."
+    },
+    {
+     "id": "ss10-ch05-s1-04",
+     "q": "Martin Luther's ninety-five theses criticised the:",
+     "options": [
+      "Roman Catholic Church",
+      "King of England",
+      "Mughals",
+      "Ottomans"
+     ],
+     "answer": 0,
+     "explanation": "Led to the Protestant Reformation."
+    },
+    {
+     "id": "ss10-ch05-s1-05",
+     "q": "The Vernacular Press Act (1878) gave the government power to:",
+     "options": [
+      "Censor Indian-language newspapers",
+      "Print books",
+      "Ban English",
+      "Open schools"
+     ],
+     "answer": 0,
+     "explanation": "Modelled on Irish Press Laws."
+    },
+    {
+     "id": "ss10-ch05-s1-06",
+     "q": "Penny chapbooks in England were sold by:",
+     "options": [
+      "Chapmen",
+      "Priests",
+      "Kings",
+      "Soldiers"
+     ],
+     "answer": 0,
+     "explanation": "Pedlars sold cheap books."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch05-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch05-s2-01",
+     "q": "Print helped the spread of ideas of the Enlightenment thinkers like:",
+     "options": [
+      "Voltaire and Rousseau",
+      "Akbar",
+      "Ashoka",
+      "Gutenberg"
+     ],
+     "answer": 0,
+     "explanation": "Their writings were widely read."
+    },
+    {
+     "id": "ss10-ch05-s2-02",
+     "q": "The first printing press in India was brought by:",
+     "options": [
+      "Portuguese missionaries to Goa",
+      "The Mughals",
+      "British in Delhi",
+      "The French"
+     ],
+     "answer": 0,
+     "explanation": "Mid-16th century."
+    },
+    {
+     "id": "ss10-ch05-s2-03",
+     "q": "Rashsundari Debi wrote:",
+     "options": [
+      "Amar Jiban (autobiography)",
+      "Gitanjali",
+      "Kesari",
+      "Stri Dharma Vichar"
+     ],
+     "answer": 0,
+     "explanation": "First full-length autobiography in Bengali."
+    },
+    {
+     "id": "ss10-ch05-s2-04",
+     "q": "Jyotiba Phule wrote about caste in:",
+     "options": [
+      "Gulamgiri",
+      "Anandamath",
+      "Kesari",
+      "Hind Swaraj"
+     ],
+     "answer": 0,
+     "explanation": "1871."
+    },
+    {
+     "id": "ss10-ch05-s2-05",
+     "q": "'Print popularised the ideas of the Enlightenment and helped the French Revolution' — this view suggests print:",
+     "options": [
+      "Had no role",
+      "Spread criticism of the old order",
+      "Only printed novels",
+      "Was banned"
+     ],
+     "answer": 1,
+     "explanation": "Created a culture of dialogue."
+    },
+    {
+     "id": "ss10-ch05-s2-06",
+     "q": "Bal Gangadhar Tilak edited:",
+     "options": [
+      "Kesari",
+      "Young India",
+      "The Hindu only",
+      "Navjivan only"
+     ],
+     "answer": 0,
+     "explanation": "Marathi newspaper."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch05-p1",
+   "title": "Chapter 5: History: Print Culture and the Modern World — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why did some people in 18th-century Europe think print would bring the end of despotism?",
+       "answer": "Print spread ideas of reason and rationality; books reached common people; critical writings on tyranny and the church circulated widely, encouraging people to question authority.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why were the Catholic Church and the government worried about print?",
+       "answer": "Fear that unorthodox and irreligious ideas would spread among readers; challenge to their authority; they imposed bans and the Index of Prohibited Books.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How did print help women in 19th-century India?",
+       "answer": "Women learnt to read and write; journals by women discussed education and widowhood; women wrote autobiographies (Rashsundari Debi), and novels; books on women's rights spread.",
+       "scheme": [
+        "1 mark each, any 3"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What was the Vernacular Press Act? How did nationalists respond?",
+       "answer": "1878 Act allowing the government to censor reports and editorials in Indian-language papers and seize presses. Nationalist papers continued to criticise colonial rule; leaders like Tilak wrote boldly and were jailed, leading to protests.",
+       "scheme": [
+        "1 mark act",
+        "2 marks response"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

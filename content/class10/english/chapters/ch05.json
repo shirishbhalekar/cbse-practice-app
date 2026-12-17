@@ -1,0 +1,221 @@
+{
+ "id": "e10-ch05",
+ "number": 5,
+ "name": "Writing: Formal Letters (Complaint, Enquiry, Order)",
+ "sets": [
+  {
+   "id": "e10-ch05-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch05-s1-01",
+     "q": "A letter placing an order with a supplier should include:",
+     "options": [
+      "Item details, quantity, delivery and payment terms",
+      "Personal feelings",
+      "Jokes",
+      "Poems"
+     ],
+     "answer": 0,
+     "explanation": "Clear specifications."
+    },
+    {
+     "id": "e10-ch05-s1-02",
+     "q": "A letter of enquiry asks for:",
+     "options": [
+      "Information about products or services",
+      "Payment",
+      "Apology",
+      "Invitation"
+     ],
+     "answer": 0,
+     "explanation": "e.g. course details."
+    },
+    {
+     "id": "e10-ch05-s1-03",
+     "q": "The correct closing for a formal business letter:",
+     "options": [
+      "Yours faithfully",
+      "Your loving son",
+      "Cheers",
+      "Bye"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    },
+    {
+     "id": "e10-ch05-s1-04",
+     "q": "The subject line should be:",
+     "options": [
+      "Brief and specific",
+      "Very long",
+      "Absent",
+      "In a different language"
+     ],
+     "answer": 0,
+     "explanation": "States purpose."
+    },
+    {
+     "id": "e10-ch05-s1-05",
+     "q": "A complaint letter should mention:",
+     "options": [
+      "Details of the problem and the action expected",
+      "Only anger",
+      "Nothing specific",
+      "Unrelated issues"
+     ],
+     "answer": 0,
+     "explanation": "Clarity."
+    },
+    {
+     "id": "e10-ch05-s1-06",
+     "q": "The sender's address in a formal letter is written:",
+     "options": [
+      "At the top left",
+      "At the bottom",
+      "In the subject",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Standard CBSE format."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch05-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch05-s2-01",
+     "q": "The salutation 'Dear Sir/Madam' is followed by a:",
+     "options": [
+      "Comma",
+      "Full stop",
+      "Question mark",
+      "Exclamation"
+     ],
+     "answer": 0,
+     "explanation": "Standard."
+    },
+    {
+     "id": "e10-ch05-s2-02",
+     "q": "Which tone suits a complaint letter?",
+     "options": [
+      "Polite but firm",
+      "Rude",
+      "Casual",
+      "Humorous"
+     ],
+     "answer": 0,
+     "explanation": "Professional."
+    },
+    {
+     "id": "e10-ch05-s2-03",
+     "q": "A letter to the editor is written to:",
+     "options": [
+      "Draw public attention to an issue",
+      "Order goods",
+      "Apply for leave only",
+      "Invite friends"
+     ],
+     "answer": 0,
+     "explanation": "Civic issues."
+    },
+    {
+     "id": "e10-ch05-s2-04",
+     "q": "The body of a formal letter is usually divided into:",
+     "options": [
+      "Introduction, details, conclusion",
+      "One long sentence",
+      "Only lists",
+      "Only greetings"
+     ],
+     "answer": 0,
+     "explanation": "Organised paragraphs."
+    },
+    {
+     "id": "e10-ch05-s2-05",
+     "q": "Word limit for a letter in CBSE Class 10 is about:",
+     "options": [
+      "100–120 words",
+      "20 words",
+      "500 words",
+      "1000 words"
+     ],
+     "answer": 0,
+     "explanation": "Exam pattern."
+    },
+    {
+     "id": "e10-ch05-s2-06",
+     "q": "Which is NOT needed in a formal letter?",
+     "options": [
+      "Date",
+      "Subject",
+      "Emojis",
+      "Receiver's address"
+     ],
+     "answer": 2,
+     "explanation": "Avoid informal elements."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch05-p1",
+   "title": "Chapter 5: Writing: Formal Letters (Complaint, Enquiry, Order) — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the subject lines for: (a) a complaint about a defective mixer (b) an enquiry about summer camp.",
+       "answer": "(a) Complaint regarding defective mixer-grinder (b) Enquiry about summer camp for students",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "List four parts of a formal letter in order.",
+       "answer": "Sender's address, date, receiver's address, subject, salutation, body, closing, name/signature (any four in order).",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write a letter (about 100 words) to the manager of a shop complaining about a defective water purifier.",
+       "answer": "Formal format; subject; details (date of purchase, bill number, defect); action requested (replacement/repair); polite close.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content",
+        "1 mark language"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write a letter (about 100 words) to a bookseller placing an order for books for your school library.",
+       "answer": "Formal format; subject; table/list of titles, authors, quantity; delivery date, discount, mode of payment; close.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content",
+        "1 mark language"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

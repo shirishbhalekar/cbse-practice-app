@@ -1,0 +1,221 @@
+{
+ "id": "e10-ch06",
+ "number": 6,
+ "name": "Writing: Analytical Paragraph",
+ "sets": [
+  {
+   "id": "e10-ch06-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch06-s1-01",
+     "q": "An analytical paragraph is based on:",
+     "options": [
+      "Data, charts or graphs",
+      "Personal stories",
+      "Poems",
+      "Letters"
+     ],
+     "answer": 0,
+     "explanation": "Interpreting information."
+    },
+    {
+     "id": "e10-ch06-s1-02",
+     "q": "The opening of an analytical paragraph should:",
+     "options": [
+      "Introduce what the data shows",
+      "Give personal opinion",
+      "Tell a story",
+      "Ask questions"
+     ],
+     "answer": 0,
+     "explanation": "Overview."
+    },
+    {
+     "id": "e10-ch06-s1-03",
+     "q": "Which phrase suits describing a rise?",
+     "options": [
+      "Increased sharply",
+      "Fell steadily",
+      "Remained constant",
+      "Declined"
+     ],
+     "answer": 0,
+     "explanation": "Describes increase."
+    },
+    {
+     "id": "e10-ch06-s1-04",
+     "q": "An analytical paragraph uses mostly:",
+     "options": [
+      "Objective, formal language",
+      "Slang",
+      "Emotional language",
+      "Dialogue"
+     ],
+     "answer": 0,
+     "explanation": "Factual tone."
+    },
+    {
+     "id": "e10-ch06-s1-05",
+     "q": "A good conclusion in an analytical paragraph:",
+     "options": [
+      "Summarises key trends",
+      "Introduces new data",
+      "Is a question",
+      "Is a story"
+     ],
+     "answer": 0,
+     "explanation": "Wrap-up."
+    },
+    {
+     "id": "e10-ch06-s1-06",
+     "q": "Comparing two years of data, we can use words like:",
+     "options": [
+      "Whereas, while, compared to",
+      "Once upon a time",
+      "Dear Sir",
+      "Yours faithfully"
+     ],
+     "answer": 0,
+     "explanation": "Comparison language."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch06-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch06-s2-01",
+     "q": "If sales went from 200 to 300, the increase is:",
+     "options": [
+      "50%",
+      "100%",
+      "30%",
+      "150%"
+     ],
+     "answer": 0,
+     "explanation": "100 ÷ 200."
+    },
+    {
+     "id": "e10-ch06-s2-02",
+     "q": "Which word describes no change?",
+     "options": [
+      "Plateaued / remained stable",
+      "Soared",
+      "Plummeted",
+      "Doubled"
+     ],
+     "answer": 0,
+     "explanation": "Stable trend."
+    },
+    {
+     "id": "e10-ch06-s2-03",
+     "q": "The word limit for an analytical paragraph is about:",
+     "options": [
+      "100–120 words",
+      "20 words",
+      "300 words",
+      "1000 words"
+     ],
+     "answer": 0,
+     "explanation": "CBSE pattern."
+    },
+    {
+     "id": "e10-ch06-s2-04",
+     "q": "Analytical paragraphs should NOT include:",
+     "options": [
+      "Data not given in the chart",
+      "Key numbers",
+      "Comparisons",
+      "Trends"
+     ],
+     "answer": 0,
+     "explanation": "Stay with given data."
+    },
+    {
+     "id": "e10-ch06-s2-05",
+     "q": "A pie chart shows:",
+     "options": [
+      "Parts of a whole",
+      "Change over time only",
+      "Maps",
+      "Stories"
+     ],
+     "answer": 0,
+     "explanation": "Proportions."
+    },
+    {
+     "id": "e10-ch06-s2-06",
+     "q": "'Fell drastically' describes a:",
+     "options": [
+      "Sharp decrease",
+      "Small rise",
+      "No change",
+      "Gradual increase"
+     ],
+     "answer": 0,
+     "explanation": "Big fall."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch06-p1",
+   "title": "Chapter 6: Writing: Analytical Paragraph — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write two sentences describing a line graph showing internet users in India rising from 100 million in 2010 to 800 million in 2023.",
+       "answer": "e.g. The number of internet users in India rose sharply from 100 million in 2010 to 800 million in 2023. This is an eightfold increase in just thirteen years.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give four words/phrases to describe trends in data.",
+       "answer": "Rose steadily, declined sharply, remained stable, peaked at, fluctuated, doubled.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write an analytical paragraph (about 100 words): Favourite sports of 200 students — Cricket 90, Football 50, Badminton 40, Others 20.",
+       "answer": "Introduction; cricket most popular (45%); football 25%; badminton 20%; others 10%; comparison; conclusion on cricket's dominance.",
+       "scheme": [
+        "1 mark content",
+        "1 mark organisation",
+        "1 mark language"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write an analytical paragraph (about 100 words) on a bar chart showing rainfall in a city: June 120 mm, July 300 mm, August 260 mm, September 90 mm.",
+       "answer": "Overview; July highest (300 mm); August close; June and September lower; trend rises then falls; total about 770 mm; conclusion about monsoon peak.",
+       "scheme": [
+        "1 mark content",
+        "1 mark organisation",
+        "1 mark language"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

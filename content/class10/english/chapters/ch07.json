@@ -1,0 +1,217 @@
+{
+ "id": "e10-ch07",
+ "number": 7,
+ "name": "Vocabulary: Idioms, Phrasal Verbs and Word Usage",
+ "sets": [
+  {
+   "id": "e10-ch07-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch07-s1-01",
+     "q": "'Break the ice' means:",
+     "options": [
+      "Start a conversation in an awkward situation",
+      "Break something",
+      "Feel cold",
+      "Fight"
+     ],
+     "answer": 0,
+     "explanation": "Ease tension."
+    },
+    {
+     "id": "e10-ch07-s1-02",
+     "q": "'A piece of cake' means:",
+     "options": [
+      "Very easy",
+      "A dessert",
+      "Very hard",
+      "Expensive"
+     ],
+     "answer": 0,
+     "explanation": "Simple task."
+    },
+    {
+     "id": "e10-ch07-s1-03",
+     "q": "'Call off' means:",
+     "options": [
+      "Cancel",
+      "Phone",
+      "Shout",
+      "Begin"
+     ],
+     "answer": 0,
+     "explanation": "The match was called off."
+    },
+    {
+     "id": "e10-ch07-s1-04",
+     "q": "'Hit the books' means:",
+     "options": [
+      "Study hard",
+      "Throw books",
+      "Buy books",
+      "Read a story"
+     ],
+     "answer": 0,
+     "explanation": "Study."
+    },
+    {
+     "id": "e10-ch07-s1-05",
+     "q": "'Look into' means:",
+     "options": [
+      "Investigate",
+      "Stare",
+      "Enter",
+      "Search a room"
+     ],
+     "answer": 0,
+     "explanation": "The police will look into it."
+    },
+    {
+     "id": "e10-ch07-s1-06",
+     "q": "'Once in a blue moon' means:",
+     "options": [
+      "Very rarely",
+      "Every month",
+      "At night",
+      "Often"
+     ],
+     "answer": 0,
+     "explanation": "Rarely."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch07-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch07-s2-01",
+     "q": "'Bring up' a child means to:",
+     "options": [
+      "Raise",
+      "Lift",
+      "Mention",
+      "Scold"
+     ],
+     "answer": 0,
+     "explanation": "Nurture."
+    },
+    {
+     "id": "e10-ch07-s2-02",
+     "q": "'Spill the beans' means:",
+     "options": [
+      "Reveal a secret",
+      "Waste food",
+      "Cook",
+      "Fall"
+     ],
+     "answer": 0,
+     "explanation": "Tell secrets."
+    },
+    {
+     "id": "e10-ch07-s2-03",
+     "q": "'Get over' an illness means:",
+     "options": [
+      "Recover from",
+      "Catch",
+      "Ignore",
+      "Spread"
+     ],
+     "answer": 0,
+     "explanation": "Recover."
+    },
+    {
+     "id": "e10-ch07-s2-04",
+     "q": "'Under the weather' means:",
+     "options": [
+      "Feeling ill",
+      "In the rain",
+      "Happy",
+      "Outdoors"
+     ],
+     "answer": 0,
+     "explanation": "Unwell."
+    },
+    {
+     "id": "e10-ch07-s2-05",
+     "q": "'Make up for' means:",
+     "options": [
+      "Compensate",
+      "Apply makeup",
+      "Invent",
+      "Forgive"
+     ],
+     "answer": 0,
+     "explanation": "He worked late to make up for lost time."
+    },
+    {
+     "id": "e10-ch07-s2-06",
+     "q": "'Burn the midnight oil' means:",
+     "options": [
+      "Work late into the night",
+      "Waste oil",
+      "Cook at night",
+      "Sleep early"
+     ],
+     "answer": 0,
+     "explanation": "Late work."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch07-p1",
+   "title": "Chapter 7: Vocabulary: Idioms, Phrasal Verbs and Word Usage — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Use in sentences: (a) at the eleventh hour (b) turn down",
+       "answer": "(a) He submitted the project at the eleventh hour. (b) She turned down the job offer.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give the meaning of: (a) a blessing in disguise (b) cost an arm and a leg",
+       "answer": "(a) something that seems bad but turns out good (b) very expensive",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Replace the words in brackets with phrasal verbs: (a) The meeting was (postponed). (b) I (met by chance) my old teacher. (c) Please don't stop; (continue) your story.",
+       "answer": "(a) put off (b) ran into / came across (c) go on / carry on",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write a short paragraph (4–5 lines) using any three idioms correctly.",
+       "answer": "Any coherent paragraph using three idioms correctly in context.",
+       "scheme": [
+        "1 mark each idiom used correctly"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

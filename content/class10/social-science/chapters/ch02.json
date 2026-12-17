@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch02",
+ "number": 2,
+ "name": "History: Nationalism in India",
+ "sets": [
+  {
+   "id": "ss10-ch02-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch02-s1-01",
+     "q": "The Non-Cooperation Movement was launched in:",
+     "options": [
+      "1915",
+      "1920",
+      "1930",
+      "1942"
+     ],
+     "answer": 1,
+     "explanation": "Led by Gandhi."
+    },
+    {
+     "id": "ss10-ch02-s1-02",
+     "q": "The Khilafat Movement was led by:",
+     "options": [
+      "Ali brothers (Muhammad Ali and Shaukat Ali)",
+      "Gandhi alone",
+      "Nehru",
+      "Bhagat Singh"
+     ],
+     "answer": 0,
+     "explanation": "Supported the Khalifa."
+    },
+    {
+     "id": "ss10-ch02-s1-03",
+     "q": "Satyagraha emphasises:",
+     "options": [
+      "Violence",
+      "Power of truth and non-violence",
+      "Revenge",
+      "War"
+     ],
+     "answer": 1,
+     "explanation": "Gandhi's method."
+    },
+    {
+     "id": "ss10-ch02-s1-04",
+     "q": "The Simon Commission was boycotted because:",
+     "options": [
+      "It was too large",
+      "It had no Indian member",
+      "It was led by Gandhi",
+      "It came in summer"
+     ],
+     "answer": 1,
+     "explanation": "All-white commission."
+    },
+    {
+     "id": "ss10-ch02-s1-05",
+     "q": "The Salt March began from:",
+     "options": [
+      "Dandi",
+      "Sabarmati Ashram",
+      "Champaran",
+      "Bombay"
+     ],
+     "answer": 1,
+     "explanation": "Walked to Dandi."
+    },
+    {
+     "id": "ss10-ch02-s1-06",
+     "q": "'Purna Swaraj' was demanded at the Lahore session of:",
+     "options": [
+      "1919",
+      "1929",
+      "1935",
+      "1942"
+     ],
+     "answer": 1,
+     "explanation": "Under Nehru's presidency."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch02-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch02-s2-01",
+     "q": "The Jallianwala Bagh massacre took place in:",
+     "options": [
+      "1919",
+      "1920",
+      "1930",
+      "1909"
+     ],
+     "answer": 0,
+     "explanation": "13 April 1919."
+    },
+    {
+     "id": "ss10-ch02-s2-02",
+     "q": "The Poona Pact (1932) was between Gandhi and:",
+     "options": [
+      "Jinnah",
+      "Dr B. R. Ambedkar",
+      "Nehru",
+      "Patel"
+     ],
+     "answer": 1,
+     "explanation": "On depressed classes' representation."
+    },
+    {
+     "id": "ss10-ch02-s2-03",
+     "q": "Who painted the image of Bharat Mata?",
+     "options": [
+      "Abanindranath Tagore",
+      "Raja Ravi Varma",
+      "Nandalal Bose",
+      "Amrita Sher-Gil"
+     ],
+     "answer": 0,
+     "explanation": "1905."
+    },
+    {
+     "id": "ss10-ch02-s2-04",
+     "q": "The Non-Cooperation Movement was withdrawn after:",
+     "options": [
+      "Chauri Chaura incident",
+      "Dandi March",
+      "Poona Pact",
+      "Round Table"
+     ],
+     "answer": 0,
+     "explanation": "Violence in 1922."
+    },
+    {
+     "id": "ss10-ch02-s2-05",
+     "q": "Plantation workers in Assam understood Swaraj as:",
+     "options": [
+      "Paying taxes",
+      "Freedom to move in and out of the plantations",
+      "Joining the army",
+      "Buying land"
+     ],
+     "answer": 1,
+     "explanation": "Inland Emigration Act restrictions."
+    },
+    {
+     "id": "ss10-ch02-s2-06",
+     "q": "The Civil Disobedience Movement began in:",
+     "options": [
+      "1920",
+      "1930",
+      "1942",
+      "1919"
+     ],
+     "answer": 1,
+     "explanation": "With the Salt March."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch02-p1",
+   "title": "Chapter 2: History: Nationalism in India — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why did Gandhi choose salt to start the Civil Disobedience Movement?",
+       "answer": "Salt was consumed by rich and poor; the salt tax and government monopoly hurt everyone, so it could unite all Indians.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "How did the First World War create a new economic and political situation in India?",
+       "answer": "Defence expenditure raised taxes; prices doubled; forced recruitment in villages; crop failures and influenza caused hardship, increasing anger against the British.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe three ways in which different social groups participated in the Civil Disobedience Movement.",
+       "answer": "Rich peasants (against revenue); poor peasants (wanted rent remission); business classes (against colonial policies); industrial workers (selectively); women (picketing, marching).",
+       "scheme": [
+        "1 mark each group"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How did a sense of collective belonging develop in India? Give three factors.",
+       "answer": "Images like Bharat Mata; folklore and songs (Vande Mataram); icons and symbols like the tricolour flag; reinterpretation of history; shared struggles.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

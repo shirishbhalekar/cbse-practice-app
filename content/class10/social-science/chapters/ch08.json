@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch08",
+ "number": 8,
+ "name": "Geography: Water Resources",
+ "sets": [
+  {
+   "id": "ss10-ch08-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch08-s1-01",
+     "q": "About how much of Earth's water is fresh water?",
+     "options": [
+      "2.5%",
+      "25%",
+      "50%",
+      "97%"
+     ],
+     "answer": 0,
+     "explanation": "Mostly in ice."
+    },
+    {
+     "id": "ss10-ch08-s1-02",
+     "q": "Multipurpose river projects were called 'temples of modern India' by:",
+     "options": [
+      "Gandhi",
+      "Jawaharlal Nehru",
+      "Ambedkar",
+      "Patel"
+     ],
+     "answer": 1,
+     "explanation": "Dams for development."
+    },
+    {
+     "id": "ss10-ch08-s1-03",
+     "q": "Rooftop rainwater harvesting is common in:",
+     "options": [
+      "Shillong and Rajasthan",
+      "Antarctica",
+      "Sahara",
+      "Siberia"
+     ],
+     "answer": 0,
+     "explanation": "Collecting rain from roofs."
+    },
+    {
+     "id": "ss10-ch08-s1-04",
+     "q": "Narmada Bachao Andolan opposed:",
+     "options": [
+      "Sardar Sarovar Dam",
+      "Bhakra Nangal",
+      "Hirakud",
+      "Tehri only"
+     ],
+     "answer": 0,
+     "explanation": "Displacement issues."
+    },
+    {
+     "id": "ss10-ch08-s1-05",
+     "q": "Bamboo drip irrigation is practised in:",
+     "options": [
+      "Meghalaya",
+      "Punjab",
+      "Rajasthan",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Traditional system."
+    },
+    {
+     "id": "ss10-ch08-s1-06",
+     "q": "Water scarcity can be caused by:",
+     "options": [
+      "Overuse and pollution",
+      "Rainfall only",
+      "Clouds",
+      "Oceans"
+     ],
+     "answer": 0,
+     "explanation": "Quality and quantity issues."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch08-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch08-s2-01",
+     "q": "Tankas in Rajasthan are:",
+     "options": [
+      "Underground tanks to store rainwater",
+      "Wells",
+      "Dams",
+      "Rivers"
+     ],
+     "answer": 0,
+     "explanation": "Part of houses."
+    },
+    {
+     "id": "ss10-ch08-s2-02",
+     "q": "Guls or kuls are found in:",
+     "options": [
+      "Western Himalayas",
+      "Thar",
+      "Deccan",
+      "Coastal plains"
+     ],
+     "answer": 0,
+     "explanation": "Diversion channels."
+    },
+    {
+     "id": "ss10-ch08-s2-03",
+     "q": "Hirakud Dam is on the river:",
+     "options": [
+      "Mahanadi",
+      "Ganga",
+      "Krishna",
+      "Narmada"
+     ],
+     "answer": 0,
+     "explanation": "In Odisha."
+    },
+    {
+     "id": "ss10-ch08-s2-04",
+     "q": "A disadvantage of large dams is:",
+     "options": [
+      "Electricity",
+      "Displacement of people and loss of habitats",
+      "Irrigation",
+      "Flood control"
+     ],
+     "answer": 1,
+     "explanation": "Social and environmental costs."
+    },
+    {
+     "id": "ss10-ch08-s2-05",
+     "q": "Bhakra Nangal Dam is on the:",
+     "options": [
+      "Sutlej",
+      "Yamuna",
+      "Godavari",
+      "Kaveri"
+     ],
+     "answer": 0,
+     "explanation": "In Himachal/Punjab."
+    },
+    {
+     "id": "ss10-ch08-s2-06",
+     "q": "Palar pani in Rajasthan refers to:",
+     "options": [
+      "Rainwater",
+      "River water",
+      "Groundwater",
+      "Seawater"
+     ],
+     "answer": 0,
+     "explanation": "Purest form of water."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch08-p1",
+   "title": "Chapter 8: Geography: Water Resources — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is water scarcity a concern even in areas with plenty of rainfall?",
+       "answer": "Overuse due to large population, industries and agriculture; pollution makes water unusable; unequal access.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two advantages of multipurpose river projects.",
+       "answer": "Irrigation, electricity generation, flood control, water supply, fishing, inland navigation, tourism.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three disadvantages of building large dams.",
+       "answer": "Displacement of local communities; loss of forests and wildlife; sedimentation; earthquakes and floods; water-borne diseases; affects aquatic life.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe rooftop rainwater harvesting in Rajasthan.",
+       "answer": "Rainwater from roofs is channelled through pipes into underground tanks (tankas); the first rain is not collected to clean roofs; stored water is used for drinking in summer and keeps rooms cool.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

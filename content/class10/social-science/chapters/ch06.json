@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch06",
+ "number": 6,
+ "name": "Geography: Resources and Development",
+ "sets": [
+  {
+   "id": "ss10-ch06-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch06-s1-01",
+     "q": "Resources that are found everywhere are:",
+     "options": [
+      "Localised",
+      "Ubiquitous",
+      "Potential",
+      "Reserves"
+     ],
+     "answer": 1,
+     "explanation": "e.g. air."
+    },
+    {
+     "id": "ss10-ch06-s1-02",
+     "q": "The most widespread soil in India is:",
+     "options": [
+      "Black soil",
+      "Alluvial soil",
+      "Laterite soil",
+      "Desert soil"
+     ],
+     "answer": 1,
+     "explanation": "Northern plains."
+    },
+    {
+     "id": "ss10-ch06-s1-03",
+     "q": "Black soil is ideal for growing:",
+     "options": [
+      "Cotton",
+      "Tea",
+      "Rice",
+      "Wheat only"
+     ],
+     "answer": 0,
+     "explanation": "Regur soil."
+    },
+    {
+     "id": "ss10-ch06-s1-04",
+     "q": "The Rio de Janeiro Earth Summit was held in:",
+     "options": [
+      "1992",
+      "2002",
+      "1972",
+      "1987"
+     ],
+     "answer": 0,
+     "explanation": "Agenda 21."
+    },
+    {
+     "id": "ss10-ch06-s1-05",
+     "q": "Soil erosion by water forming deep channels is:",
+     "options": [
+      "Sheet erosion",
+      "Gullies",
+      "Wind erosion",
+      "Leaching"
+     ],
+     "answer": 1,
+     "explanation": "Bad land / ravines."
+    },
+    {
+     "id": "ss10-ch06-s1-06",
+     "q": "Resource planning is important because:",
+     "options": [
+      "Resources are unlimited",
+      "Resources are limited and unevenly distributed",
+      "No one uses them",
+      "It is a law"
+     ],
+     "answer": 1,
+     "explanation": "Ensures sustainable use."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch06-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch06-s2-01",
+     "q": "Laterite soil develops in areas of:",
+     "options": [
+      "High temperature and heavy rainfall",
+      "Deserts",
+      "Snow",
+      "Low rainfall"
+     ],
+     "answer": 0,
+     "explanation": "Intense leaching."
+    },
+    {
+     "id": "ss10-ch06-s2-02",
+     "q": "Contour ploughing helps:",
+     "options": [
+      "Increase erosion",
+      "Reduce soil erosion on slopes",
+      "Make soil saline",
+      "Plant trees"
+     ],
+     "answer": 1,
+     "explanation": "Ploughing along contours."
+    },
+    {
+     "id": "ss10-ch06-s2-03",
+     "q": "Net sown area in India is about:",
+     "options": [
+      "54%",
+      "33%",
+      "20%",
+      "80%"
+     ],
+     "answer": 0,
+     "explanation": "Of total geographical area."
+    },
+    {
+     "id": "ss10-ch06-s2-04",
+     "q": "Overgrazing is a major cause of land degradation in:",
+     "options": [
+      "Gujarat, Rajasthan, MP, Maharashtra",
+      "Kerala",
+      "Assam",
+      "Sikkim"
+     ],
+     "answer": 0,
+     "explanation": "Dry regions."
+    },
+    {
+     "id": "ss10-ch06-s2-05",
+     "q": "Red soil is red due to:",
+     "options": [
+      "Iron diffusion",
+      "Calcium",
+      "Humus",
+      "Salt"
+     ],
+     "answer": 0,
+     "explanation": "Iron in crystalline rocks."
+    },
+    {
+     "id": "ss10-ch06-s2-06",
+     "q": "Shelter belts are rows of trees planted to:",
+     "options": [
+      "Increase wind",
+      "Check wind erosion",
+      "Grow fruit",
+      "Block rain"
+     ],
+     "answer": 1,
+     "explanation": "Common in deserts."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch06-p1",
+   "title": "Chapter 6: Geography: Resources and Development — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Classify resources on the basis of origin and exhaustibility with examples.",
+       "answer": "Origin: biotic (forests, animals) and abiotic (rocks, metals). Exhaustibility: renewable (solar, water) and non-renewable (coal, petroleum).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is Agenda 21?",
+       "answer": "A declaration signed at the 1992 Rio Earth Summit to achieve global sustainable development, combating environmental damage, poverty and disease through cooperation at local levels.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe three features of alluvial soil.",
+       "answer": "Formed by river deposits; very fertile with potash, phosphoric acid and lime; found in northern plains and deltas; classified as khadar (new) and bangar (old).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three methods of soil conservation.",
+       "answer": "Contour ploughing; terrace farming; strip cropping; shelter belts; afforestation; controlled grazing.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

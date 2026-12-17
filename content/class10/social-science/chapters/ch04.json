@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch04",
+ "number": 4,
+ "name": "History: The Age of Industrialisation",
+ "sets": [
+  {
+   "id": "ss10-ch04-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch04-s1-01",
+     "q": "Proto-industrialisation refers to:",
+     "options": [
+      "Factory production",
+      "Large-scale production for international markets before factories",
+      "Farming",
+      "Railways"
+     ],
+     "answer": 1,
+     "explanation": "Merchant-organised rural production."
+    },
+    {
+     "id": "ss10-ch04-s1-02",
+     "q": "The first symbol of the new industrial era was:",
+     "options": [
+      "Cotton",
+      "Steel",
+      "Gold",
+      "Silk"
+     ],
+     "answer": 0,
+     "explanation": "Cotton mills."
+    },
+    {
+     "id": "ss10-ch04-s1-03",
+     "q": "Spinning Jenny was invented by:",
+     "options": [
+      "James Watt",
+      "James Hargreaves",
+      "Richard Arkwright",
+      "Edison"
+     ],
+     "answer": 1,
+     "explanation": "1764."
+    },
+    {
+     "id": "ss10-ch04-s1-04",
+     "q": "Gomasthas were:",
+     "options": [
+      "Paid servants of the East India Company who supervised weavers",
+      "Merchants",
+      "Kings",
+      "Workers"
+     ],
+     "answer": 0,
+     "explanation": "Collected cloth and controlled weavers."
+    },
+    {
+     "id": "ss10-ch04-s1-05",
+     "q": "The first cotton mill in Bombay came up in:",
+     "options": [
+      "1854",
+      "1900",
+      "1757",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Bombay 1854."
+    },
+    {
+     "id": "ss10-ch04-s1-06",
+     "q": "Jamsetji Tata set up the first iron and steel plant at:",
+     "options": [
+      "Bombay",
+      "Jamshedpur",
+      "Calcutta",
+      "Madras"
+     ],
+     "answer": 1,
+     "explanation": "1912."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch04-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch04-s2-01",
+     "q": "Many British industrialists preferred hand labour because:",
+     "options": [
+      "Machines were costly and labour was cheap",
+      "They disliked machines",
+      "Laws banned machines",
+      "Machines were illegal"
+     ],
+     "answer": 0,
+     "explanation": "Seasonal demand and cheap labour."
+    },
+    {
+     "id": "ss10-ch04-s2-02",
+     "q": "Jobbers in Indian factories:",
+     "options": [
+      "Recruited workers",
+      "Owned mills",
+      "Exported goods",
+      "Built railways"
+     ],
+     "answer": 0,
+     "explanation": "Trusted workers who brought villagers."
+    },
+    {
+     "id": "ss10-ch04-s2-03",
+     "q": "During WWI, Indian industries:",
+     "options": [
+      "Collapsed",
+      "Grew as imports from Britain fell",
+      "Closed",
+      "Stopped production"
+     ],
+     "answer": 1,
+     "explanation": "Supplying war needs."
+    },
+    {
+     "id": "ss10-ch04-s2-04",
+     "q": "Advertisements helped:",
+     "options": [
+      "Create new consumers and markets",
+      "Reduce sales",
+      "Close factories",
+      "Lower wages"
+     ],
+     "answer": 0,
+     "explanation": "Labels and calendars promoted products."
+    },
+    {
+     "id": "ss10-ch04-s2-05",
+     "q": "Dwarkanath Tagore was an early:",
+     "options": [
+      "Industrialist in Bengal",
+      "Freedom fighter only",
+      "Poet",
+      "Scientist"
+     ],
+     "answer": 0,
+     "explanation": "Invested in industry in 1830s–40s."
+    },
+    {
+     "id": "ss10-ch04-s2-06",
+     "q": "The Fly shuttle helped weavers to:",
+     "options": [
+      "Weave wider cloth faster",
+      "Spin yarn",
+      "Dye cloth",
+      "Sell cloth"
+     ],
+     "answer": 0,
+     "explanation": "Increased productivity."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch04-p1",
+   "title": "Chapter 4: History: The Age of Industrialisation — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why did the Indian weavers suffer in the 19th century? Give two reasons.",
+       "answer": "Cheap machine-made British cloth flooded Indian markets; export markets collapsed; raw cotton became expensive due to exports; Company control through gomasthas.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Who were the jobbers? Why did they become powerful?",
+       "answer": "Old trusted workers employed by industrialists to recruit workers from villages; they controlled jobs, demanded money and gifts, and controlled workers' lives.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain how British manufacturers used advertisements to take over the Indian market.",
+       "answer": "Labels with Indian gods, goddesses and figures gave goods familiarity and approval; calendars hung in homes and shops; images of nawabs and royalty showed quality.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why did industrial production in India increase during the First World War?",
+       "answer": "British mills were busy with war production, so imports to India fell; Indian mills supplied army needs (jute bags, uniforms, tents); new factories opened and old ones worked multiple shifts.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

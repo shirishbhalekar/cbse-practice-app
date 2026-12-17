@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch13",
+ "number": 13,
+ "name": "Political Science: Power Sharing",
+ "sets": [
+  {
+   "id": "ss10-ch13-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch13-s1-01",
+     "q": "Belgium's model of power sharing was adopted to accommodate:",
+     "options": [
+      "Dutch and French speakers",
+      "Hindus and Muslims",
+      "Sinhala and Tamil",
+      "English and Spanish"
+     ],
+     "answer": 0,
+     "explanation": "Linguistic groups."
+    },
+    {
+     "id": "ss10-ch13-s1-02",
+     "q": "Majoritarianism was followed in:",
+     "options": [
+      "Belgium",
+      "Sri Lanka",
+      "Switzerland",
+      "India"
+     ],
+     "answer": 1,
+     "explanation": "Sinhala dominance policies of 1956."
+    },
+    {
+     "id": "ss10-ch13-s1-03",
+     "q": "Horizontal power sharing is among:",
+     "options": [
+      "Different organs of government",
+      "Levels of government",
+      "Social groups",
+      "Parties"
+     ],
+     "answer": 0,
+     "explanation": "Legislature, executive, judiciary."
+    },
+    {
+     "id": "ss10-ch13-s1-04",
+     "q": "Vertical division of power is among:",
+     "options": [
+      "Levels of government (central, state, local)",
+      "Courts",
+      "Parties",
+      "Communities"
+     ],
+     "answer": 0,
+     "explanation": "Federalism."
+    },
+    {
+     "id": "ss10-ch13-s1-05",
+     "q": "Power sharing is desirable because it:",
+     "options": [
+      "Reduces conflict and is the spirit of democracy",
+      "Creates conflict",
+      "Weakens a nation",
+      "Delays decisions only"
+     ],
+     "answer": 0,
+     "explanation": "Prudential and moral reasons."
+    },
+    {
+     "id": "ss10-ch13-s1-06",
+     "q": "Checks and balances ensure:",
+     "options": [
+      "No organ has unlimited power",
+      "One organ rules",
+      "No elections",
+      "Judges make laws"
+     ],
+     "answer": 0,
+     "explanation": "Mutual control."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch13-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch13-s2-01",
+     "q": "The 1956 Act in Sri Lanka recognised ____ as the only official language.",
+     "options": [
+      "Tamil",
+      "Sinhala",
+      "English",
+      "Hindi"
+     ],
+     "answer": 1,
+     "explanation": "Majoritarian measure."
+    },
+    {
+     "id": "ss10-ch13-s2-02",
+     "q": "Brussels has a separate government in which:",
+     "options": [
+      "Both communities have equal representation",
+      "Only Dutch speakers rule",
+      "Only French speakers rule",
+      "No elections"
+     ],
+     "answer": 0,
+     "explanation": "Belgian model."
+    },
+    {
+     "id": "ss10-ch13-s2-03",
+     "q": "Community government in Belgium is elected by:",
+     "options": [
+      "People of one language community",
+      "All Europeans",
+      "The King",
+      "Judges"
+     ],
+     "answer": 0,
+     "explanation": "Handles cultural, educational, language issues."
+    },
+    {
+     "id": "ss10-ch13-s2-04",
+     "q": "Coalition government is an example of power sharing among:",
+     "options": [
+      "Political parties",
+      "Courts",
+      "States",
+      "Ministers only"
+     ],
+     "answer": 0,
+     "explanation": "Parties share power."
+    },
+    {
+     "id": "ss10-ch13-s2-05",
+     "q": "Pressure groups share power by:",
+     "options": [
+      "Influencing decision-making",
+      "Forming government",
+      "Making laws",
+      "Judging cases"
+     ],
+     "answer": 0,
+     "explanation": "Interest groups."
+    },
+    {
+     "id": "ss10-ch13-s2-06",
+     "q": "The prudential reason for power sharing is that it:",
+     "options": [
+      "Ensures political stability by reducing conflict",
+      "Is ordered by courts",
+      "Is cheaper",
+      "Is traditional"
+     ],
+     "answer": 0,
+     "explanation": "Practical benefit."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch13-p1",
+   "title": "Chapter 13: Political Science: Power Sharing — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two differences between the Belgian and Sri Lankan approaches.",
+       "answer": "Belgium accommodated both communities through power sharing (equal ministers, community government); Sri Lanka followed majoritarianism favouring Sinhala, leading to civil war.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "State the prudential and moral reasons for power sharing.",
+       "answer": "Prudential: reduces conflict between social groups, ensures stability. Moral: it is the spirit of democracy—people have a right to be consulted.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe three forms of power sharing in modern democracies.",
+       "answer": "Horizontal (organs of government); vertical (levels of government/federalism); among social groups (reserved seats, community government); among parties and pressure groups (coalitions, lobbying).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What were the main features of the Belgian accommodation model?",
+       "answer": "Equal Dutch and French ministers in central government; state governments not subordinate; separate Brussels government with equal representation; community government for culture, education and language.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch09",
+ "number": 9,
+ "name": "Geography: Agriculture",
+ "sets": [
+  {
+   "id": "ss10-ch09-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch09-s1-01",
+     "q": "Slash and burn agriculture in the north-east is called:",
+     "options": [
+      "Jhumming",
+      "Plantation",
+      "Commercial",
+      "Intensive"
+     ],
+     "answer": 0,
+     "explanation": "Shifting cultivation."
+    },
+    {
+     "id": "ss10-ch09-s1-02",
+     "q": "Rabi crops are sown in:",
+     "options": [
+      "Winter (Oct–Dec)",
+      "Monsoon",
+      "Summer",
+      "Spring only"
+     ],
+     "answer": 0,
+     "explanation": "Harvested in summer."
+    },
+    {
+     "id": "ss10-ch09-s1-03",
+     "q": "Rice is a ____ crop.",
+     "options": [
+      "Rabi",
+      "Kharif",
+      "Zaid",
+      "Plantation"
+     ],
+     "answer": 1,
+     "explanation": "Grown in monsoon."
+    },
+    {
+     "id": "ss10-ch09-s1-04",
+     "q": "India is the largest producer of:",
+     "options": [
+      "Pulses",
+      "Wool",
+      "Coffee",
+      "Rubber"
+     ],
+     "answer": 0,
+     "explanation": "And largest consumer."
+    },
+    {
+     "id": "ss10-ch09-s1-05",
+     "q": "Tea is a ____ crop.",
+     "options": [
+      "Plantation",
+      "Kharif",
+      "Zaid",
+      "Pulses"
+     ],
+     "answer": 0,
+     "explanation": "Grown on estates."
+    },
+    {
+     "id": "ss10-ch09-s1-06",
+     "q": "The Green Revolution mainly increased production of:",
+     "options": [
+      "Wheat and rice",
+      "Tea",
+      "Cotton only",
+      "Spices"
+     ],
+     "answer": 0,
+     "explanation": "HYV seeds."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch09-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch09-s2-01",
+     "q": "Zaid crops are grown:",
+     "options": [
+      "Between rabi and kharif",
+      "Only in winter",
+      "Only in monsoon",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "e.g. watermelon."
+    },
+    {
+     "id": "ss10-ch09-s2-02",
+     "q": "Wheat needs:",
+     "options": [
+      "Cool growing season and bright sunshine at ripening",
+      "Very hot weather",
+      "Heavy rainfall",
+      "Snow"
+     ],
+     "answer": 0,
+     "explanation": "Rabi crop."
+    },
+    {
+     "id": "ss10-ch09-s2-03",
+     "q": "Jute is known as the:",
+     "options": [
+      "Golden fibre",
+      "White gold",
+      "Black gold",
+      "Silver fibre"
+     ],
+     "answer": 0,
+     "explanation": "Grown in West Bengal."
+    },
+    {
+     "id": "ss10-ch09-s2-04",
+     "q": "Intensive subsistence farming is practised in areas of:",
+     "options": [
+      "High population",
+      "Deserts",
+      "Ice",
+      "Low population"
+     ],
+     "answer": 0,
+     "explanation": "Small land holdings."
+    },
+    {
+     "id": "ss10-ch09-s2-05",
+     "q": "Cotton grows best in:",
+     "options": [
+      "Black soil of the Deccan",
+      "Alluvial delta only",
+      "Desert soil",
+      "Mountain soil"
+     ],
+     "answer": 0,
+     "explanation": "Needs high temperature."
+    },
+    {
+     "id": "ss10-ch09-s2-06",
+     "q": "Kisan Credit Card is meant to:",
+     "options": [
+      "Give farmers easy credit",
+      "Tax farmers",
+      "Ban crops",
+      "Export food"
+     ],
+     "answer": 0,
+     "explanation": "Institutional reform."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch09-p1",
+   "title": "Chapter 9: Geography: Agriculture — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between rabi and kharif crops with examples.",
+       "answer": "Rabi: sown in winter, harvested in summer (wheat, barley, peas, mustard). Kharif: sown with monsoon, harvested Sept–Oct (rice, maize, cotton, jowar).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is primitive subsistence farming?",
+       "answer": "Farming on small patches using primitive tools and family labour, depending on monsoon and natural fertility, producing for own use (e.g. slash and burn).",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the geographical conditions for growing rice.",
+       "answer": "High temperature (above 25 °C), high humidity, annual rainfall above 100 cm (or irrigation), alluvial clayey soil.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three institutional reforms introduced to improve Indian agriculture.",
+       "answer": "Land reforms (abolition of zamindari), crop insurance, Grameen banks and cooperatives, Kisan Credit Card, minimum support price, weather bulletins.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

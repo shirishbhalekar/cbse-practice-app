@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch20",
+ "number": 20,
+ "name": "Economics: Money and Credit",
+ "sets": [
+  {
+   "id": "ss10-ch20-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch20-s1-01",
+     "q": "Money acts as a medium of exchange, which removes the need for:",
+     "options": [
+      "Double coincidence of wants",
+      "Banks",
+      "Credit",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Barter problem."
+    },
+    {
+     "id": "ss10-ch20-s1-02",
+     "q": "The modern currency in India is issued by the:",
+     "options": [
+      "State Bank of India",
+      "Reserve Bank of India",
+      "Government of each state",
+      "Private banks"
+     ],
+     "answer": 1,
+     "explanation": "RBI."
+    },
+    {
+     "id": "ss10-ch20-s1-03",
+     "q": "Collateral is:",
+     "options": [
+      "An asset pledged against a loan",
+      "Interest",
+      "A deposit",
+      "A currency"
+     ],
+     "answer": 0,
+     "explanation": "Security for lender."
+    },
+    {
+     "id": "ss10-ch20-s1-04",
+     "q": "Self-Help Groups usually have:",
+     "options": [
+      "15–20 members, mostly women",
+      "1000 members",
+      "Only men",
+      "No savings"
+     ],
+     "answer": 0,
+     "explanation": "Rural credit."
+    },
+    {
+     "id": "ss10-ch20-s1-05",
+     "q": "Formal sources of credit include:",
+     "options": [
+      "Banks and cooperatives",
+      "Moneylenders",
+      "Relatives",
+      "Traders"
+     ],
+     "answer": 0,
+     "explanation": "Regulated by RBI."
+    },
+    {
+     "id": "ss10-ch20-s1-06",
+     "q": "Demand deposits can be withdrawn:",
+     "options": [
+      "On demand",
+      "After 10 years",
+      "Never",
+      "Only by RBI"
+     ],
+     "answer": 0,
+     "explanation": "Cheque facility."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch20-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch20-s2-01",
+     "q": "The Grameen Bank of Bangladesh was founded by:",
+     "options": [
+      "Muhammad Yunus",
+      "Amartya Sen",
+      "Raghuram Rajan",
+      "Manmohan Singh"
+     ],
+     "answer": 0,
+     "explanation": "Nobel Peace Prize 2006."
+    },
+    {
+     "id": "ss10-ch20-s2-02",
+     "q": "A debt trap occurs when:",
+     "options": [
+      "A borrower cannot repay and must sell assets/borrow more",
+      "Interest is zero",
+      "Banks give gifts",
+      "Loans are repaid early"
+     ],
+     "answer": 0,
+     "explanation": "Credit becomes a burden."
+    },
+    {
+     "id": "ss10-ch20-s2-03",
+     "q": "Informal lenders usually charge:",
+     "options": [
+      "Higher interest rates",
+      "Zero interest",
+      "Lower interest than banks",
+      "Fixed RBI rates"
+     ],
+     "answer": 0,
+     "explanation": "Unregulated."
+    },
+    {
+     "id": "ss10-ch20-s2-04",
+     "q": "Terms of credit include:",
+     "options": [
+      "Interest rate, collateral, documentation, mode of repayment",
+      "Only colour of notes",
+      "Bank's name only",
+      "Weather"
+     ],
+     "answer": 0,
+     "explanation": "Loan conditions."
+    },
+    {
+     "id": "ss10-ch20-s2-05",
+     "q": "Rupee is accepted as a medium of exchange because:",
+     "options": [
+      "It is authorised by the government",
+      "It is made of gold",
+      "People like paper",
+      "Banks print it freely"
+     ],
+     "answer": 0,
+     "explanation": "Legal tender."
+    },
+    {
+     "id": "ss10-ch20-s2-06",
+     "q": "Banks earn mainly from:",
+     "options": [
+      "Difference between interest charged on loans and paid on deposits",
+      "Selling notes",
+      "Taxes",
+      "Donations"
+     ],
+     "answer": 0,
+     "explanation": "Interest spread."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch20-p1",
+   "title": "Chapter 20: Economics: Money and Credit — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "How does money solve the problem of double coincidence of wants?",
+       "answer": "Money is accepted by everyone, so a person can sell goods for money and use it to buy what they want, without needing someone who wants exactly what they have.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why should formal sources of credit be expanded? Give two reasons.",
+       "answer": "Lower interest rates; RBI regulation protects borrowers; reduces dependence on moneylenders; more income stays with borrowers for development.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three features of Self-Help Groups.",
+       "answer": "15–20 members, mostly women, pool savings; give small loans to members; after regular savings, banks lend to the group; group decides terms and repayment; builds women's confidence.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How can credit both help and hurt borrowers? Give an example of each.",
+       "answer": "Help: farmer borrows for seeds at low interest, harvests well, repays and earns profit. Hurt: crop fails, cannot repay high-interest moneylender loan, sells land – debt trap.",
+       "scheme": [
+        "1½ marks each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

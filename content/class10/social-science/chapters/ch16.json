@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch16",
+ "number": 16,
+ "name": "Political Science: Political Parties",
+ "sets": [
+  {
+   "id": "ss10-ch16-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch16-s1-01",
+     "q": "A political party is a group of people who come together to:",
+     "options": [
+      "Contest elections and hold power",
+      "Play sports",
+      "Run businesses",
+      "Make films"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss10-ch16-s1-02",
+     "q": "India has a ____ party system.",
+     "options": [
+      "One-party",
+      "Two-party",
+      "Multi-party",
+      "No-party"
+     ],
+     "answer": 2,
+     "explanation": "Many parties."
+    },
+    {
+     "id": "ss10-ch16-s1-03",
+     "q": "Parties are recognised by the:",
+     "options": [
+      "Election Commission",
+      "Supreme Court",
+      "Prime Minister",
+      "President"
+     ],
+     "answer": 0,
+     "explanation": "Allots symbols."
+    },
+    {
+     "id": "ss10-ch16-s1-04",
+     "q": "The USA and UK have mainly a ____ system.",
+     "options": [
+      "Two-party",
+      "Multi-party",
+      "One-party",
+      "No-party"
+     ],
+     "answer": 0,
+     "explanation": "Two main parties."
+    },
+    {
+     "id": "ss10-ch16-s1-05",
+     "q": "An alliance of parties forming a government is a:",
+     "options": [
+      "Coalition",
+      "Opposition",
+      "Monopoly",
+      "Pressure group"
+     ],
+     "answer": 0,
+     "explanation": "e.g. NDA, UPA."
+    },
+    {
+     "id": "ss10-ch16-s1-06",
+     "q": "Anti-defection law prevents:",
+     "options": [
+      "Elected members from changing parties",
+      "Elections",
+      "Free speech",
+      "Voting"
+     ],
+     "answer": 0,
+     "explanation": "Disqualification."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch16-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch16-s2-01",
+     "q": "Which is a function of political parties?",
+     "options": [
+      "Contest elections, form policies and government, act as opposition",
+      "Run courts",
+      "Print money",
+      "Command army"
+     ],
+     "answer": 0,
+     "explanation": "Key functions."
+    },
+    {
+     "id": "ss10-ch16-s2-02",
+     "q": "A challenge faced by parties is:",
+     "options": [
+      "Lack of internal democracy",
+      "Too many elections",
+      "No voters",
+      "No money ever"
+     ],
+     "answer": 0,
+     "explanation": "Concentration of power."
+    },
+    {
+     "id": "ss10-ch16-s2-03",
+     "q": "Candidates must file affidavits giving details of:",
+     "options": [
+      "Criminal cases and assets",
+      "Hobbies",
+      "Favourite food",
+      "Relatives abroad"
+     ],
+     "answer": 0,
+     "explanation": "Supreme Court order."
+    },
+    {
+     "id": "ss10-ch16-s2-04",
+     "q": "State parties are also called:",
+     "options": [
+      "Regional parties",
+      "National parties",
+      "Pressure groups",
+      "Coalitions"
+     ],
+     "answer": 0,
+     "explanation": "Recognised in states."
+    },
+    {
+     "id": "ss10-ch16-s2-05",
+     "q": "Dynastic succession in parties means:",
+     "options": [
+      "Leadership passes within a family",
+      "Elections inside party",
+      "No leaders",
+      "Rotation"
+     ],
+     "answer": 0,
+     "explanation": "A challenge."
+    },
+    {
+     "id": "ss10-ch16-s2-06",
+     "q": "Parties shape public opinion by:",
+     "options": [
+      "Raising and highlighting issues",
+      "Hiding issues",
+      "Avoiding media",
+      "Banning debate"
+     ],
+     "answer": 0,
+     "explanation": "Mobilise people."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch16-p1",
+   "title": "Chapter 16: Political Science: Political Parties — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two functions of political parties.",
+       "answer": "Contest elections; put forward policies and programmes; make laws; form and run government; play opposition; shape public opinion; provide access to welfare schemes.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does India have a multi-party system?",
+       "answer": "Large social and geographical diversity; many communities and regions; multiple parties represent different interests.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe three challenges faced by political parties.",
+       "answer": "Lack of internal democracy; dynastic succession; growing role of money and muscle power; lack of meaningful choice between parties.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three reforms to strengthen political parties.",
+       "answer": "Anti-defection law; affidavits on assets and criminal cases; internal elections and party organisation rules; reservation of tickets for women; state funding of elections.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch15",
+ "number": 15,
+ "name": "Political Science: Gender, Religion and Caste",
+ "sets": [
+  {
+   "id": "ss10-ch15-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch15-s1-01",
+     "q": "Feminist movements aim for:",
+     "options": [
+      "Equality between women and men",
+      "Male dominance",
+      "No voting",
+      "Only jobs for women"
+     ],
+     "answer": 0,
+     "explanation": "Equality in all spheres."
+    },
+    {
+     "id": "ss10-ch15-s1-02",
+     "q": "The ratio of women in the Lok Sabha has generally been:",
+     "options": [
+      "Very low (below 15–16%)",
+      "Above 50%",
+      "Exactly 33%",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Under-representation."
+    },
+    {
+     "id": "ss10-ch15-s1-03",
+     "q": "Communalism is when:",
+     "options": [
+      "Religion is seen as the basis of a nation and used to divide people",
+      "People follow their faith",
+      "Festivals are celebrated",
+      "Religion is taught"
+     ],
+     "answer": 0,
+     "explanation": "Political use of religion."
+    },
+    {
+     "id": "ss10-ch15-s1-04",
+     "q": "India is a secular state, meaning:",
+     "options": [
+      "No official religion",
+      "Hindu state",
+      "Muslim state",
+      "No religion allowed"
+     ],
+     "answer": 0,
+     "explanation": "Equal respect."
+    },
+    {
+     "id": "ss10-ch15-s1-05",
+     "q": "Caste inequality persists despite:",
+     "options": [
+      "Constitutional prohibition of caste discrimination",
+      "Lack of laws",
+      "No education",
+      "No elections"
+     ],
+     "answer": 0,
+     "explanation": "Social change is slow."
+    },
+    {
+     "id": "ss10-ch15-s1-06",
+     "q": "The sex ratio in India is:",
+     "options": [
+      "Below 1000 females per 1000 males",
+      "Exactly 1000",
+      "Above 1100",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Child sex ratio declining."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch15-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch15-s2-01",
+     "q": "Sexual division of labour means:",
+     "options": [
+      "Housework assigned mainly to women",
+      "Equal pay",
+      "Women in politics",
+      "Men cooking always"
+     ],
+     "answer": 0,
+     "explanation": "Gender roles."
+    },
+    {
+     "id": "ss10-ch15-s2-02",
+     "q": "Family laws deal with:",
+     "options": [
+      "Marriage, divorce, adoption, inheritance",
+      "Crime",
+      "Taxes",
+      "Traffic"
+     ],
+     "answer": 0,
+     "explanation": "Personal laws."
+    },
+    {
+     "id": "ss10-ch15-s2-03",
+     "q": "The Equal Remuneration Act provides for:",
+     "options": [
+      "Equal wages for equal work",
+      "Equal land",
+      "Equal votes",
+      "Equal taxes"
+     ],
+     "answer": 0,
+     "explanation": "Gender pay equality."
+    },
+    {
+     "id": "ss10-ch15-s2-04",
+     "q": "Caste can take various forms in politics, like:",
+     "options": [
+      "Choosing candidates based on caste composition",
+      "Ignoring caste",
+      "Only economics",
+      "No voting"
+     ],
+     "answer": 0,
+     "explanation": "Caste in politics."
+    },
+    {
+     "id": "ss10-ch15-s2-05",
+     "q": "Which is a form of communalism in politics?",
+     "options": [
+      "Using religious symbols to mobilise votes",
+      "Secular campaigns",
+      "Development plans",
+      "Education policies"
+     ],
+     "answer": 0,
+     "explanation": "Political mobilisation on religion."
+    },
+    {
+     "id": "ss10-ch15-s2-06",
+     "q": "Which is NOT a feature of India's secularism?",
+     "options": [
+      "Official religion of the state",
+      "Freedom to profess any religion",
+      "No discrimination on religion",
+      "State can intervene for equality"
+     ],
+     "answer": 0,
+     "explanation": "India has no official religion."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch15-p1",
+   "title": "Chapter 15: Political Science: Gender, Religion and Caste — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two ways in which women face discrimination in India.",
+       "answer": "Lower literacy; lower wages for same work; preference for sons, sex-selective abortion; domestic violence; less representation in politics.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is communalism? Give one example of its political expression.",
+       "answer": "Belief that religion is the main basis of social community and that followers of one religion have common interests opposed to others. Example: communal riots, political mobilisation on religious lines.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three provisions that make India a secular state.",
+       "answer": "No official religion; freedom to profess, practise and propagate any religion; prohibits discrimination on grounds of religion; state can intervene to ensure equality (e.g. ban untouchability).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How is caste politicised and how does politics influence caste?",
+       "answer": "Parties choose candidates on caste composition, appeal to caste sentiments; caste groups form coalitions; politics brings new caste groups into mainstream and new kinds of caste identities.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

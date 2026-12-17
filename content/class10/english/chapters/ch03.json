@@ -1,0 +1,217 @@
+{
+ "id": "e10-ch03",
+ "number": 3,
+ "name": "Grammar: Reported Speech in Dialogues",
+ "sets": [
+  {
+   "id": "e10-ch03-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch03-s1-01",
+     "q": "The doctor said to me, \"You should exercise daily.\" → The doctor ____ me to exercise daily.",
+     "options": [
+      "advised",
+      "ordered",
+      "asked if",
+      "told that"
+     ],
+     "answer": 0,
+     "explanation": "Advice → advised."
+    },
+    {
+     "id": "e10-ch03-s1-02",
+     "q": "\"Have you finished?\" asked the teacher. → The teacher asked if I ____.",
+     "options": [
+      "have finished",
+      "had finished",
+      "finished",
+      "finish"
+     ],
+     "answer": 1,
+     "explanation": "Backshift."
+    },
+    {
+     "id": "e10-ch03-s1-03",
+     "q": "He said, \"I can't come today.\" → He said that he ____ come that day.",
+     "options": [
+      "can't",
+      "couldn't",
+      "won't",
+      "didn't"
+     ],
+     "answer": 1,
+     "explanation": "Can → could."
+    },
+    {
+     "id": "e10-ch03-s1-04",
+     "q": "\"Please sit down,\" she said to him. → She ____ him to sit down.",
+     "options": [
+      "requested",
+      "ordered",
+      "said",
+      "exclaimed"
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    },
+    {
+     "id": "e10-ch03-s1-05",
+     "q": "\"Where did you go?\" Mom asked. → Mom asked where I ____.",
+     "options": [
+      "went",
+      "had gone",
+      "go",
+      "have gone"
+     ],
+     "answer": 1,
+     "explanation": "Simple past → past perfect."
+    },
+    {
+     "id": "e10-ch03-s1-06",
+     "q": "He said, \"Hurrah! We have won.\" → He exclaimed with joy that they ____.",
+     "options": [
+      "have won",
+      "had won",
+      "won",
+      "win"
+     ],
+     "answer": 1,
+     "explanation": "Exclamation, backshift."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch03-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch03-s2-01",
+     "q": "She said, \"I am leaving now.\" → She said that she was leaving ____.",
+     "options": [
+      "now",
+      "then",
+      "today",
+      "here"
+     ],
+     "answer": 1,
+     "explanation": "Now → then."
+    },
+    {
+     "id": "e10-ch03-s2-02",
+     "q": "\"Shall we start?\" he asked. → He asked whether they ____ start.",
+     "options": [
+      "shall",
+      "should",
+      "will",
+      "can"
+     ],
+     "answer": 1,
+     "explanation": "Shall (suggestion) → should."
+    },
+    {
+     "id": "e10-ch03-s2-03",
+     "q": "\"Don't make noise,\" the librarian told us. → The librarian ____ us not to make noise.",
+     "options": [
+      "told",
+      "said",
+      "asked that",
+      "requested that"
+     ],
+     "answer": 0,
+     "explanation": "Told + not to."
+    },
+    {
+     "id": "e10-ch03-s2-04",
+     "q": "He said, \"I visited Agra last month.\" → He said that he had visited Agra ____.",
+     "options": [
+      "last month",
+      "the previous month",
+      "next month",
+      "this month"
+     ],
+     "answer": 1,
+     "explanation": "Last month → the previous month."
+    },
+    {
+     "id": "e10-ch03-s2-05",
+     "q": "\"What is your name?\" he asked her. → He asked her what ____ name was.",
+     "options": [
+      "your",
+      "her",
+      "my",
+      "his"
+     ],
+     "answer": 1,
+     "explanation": "Pronoun change."
+    },
+    {
+     "id": "e10-ch03-s2-06",
+     "q": "\"Will you help me?\" Riya asked Sam. → Riya asked Sam if he ____ help her.",
+     "options": [
+      "will",
+      "would",
+      "shall",
+      "can"
+     ],
+     "answer": 1,
+     "explanation": "Will → would."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch03-p1",
+   "title": "Chapter 3: Grammar: Reported Speech in Dialogues — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Report the dialogue: Teacher: \"Why are you late?\" Student: \"I missed the bus.\"",
+       "answer": "The teacher asked the student why he/she was late. The student replied that he/she had missed the bus.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Report: (a) The coach said to the players, \"Practise every morning.\" (b) Meena said, \"What a lovely garden!\"",
+       "answer": "(a) The coach told/advised the players to practise every morning. (b) Meena exclaimed that it was a very lovely garden.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Report the conversation: Shopkeeper: \"What do you want?\" Customer: \"I want a pen.\" Shopkeeper: \"We have only blue pens.\"",
+       "answer": "The shopkeeper asked the customer what he/she wanted. The customer replied that he/she wanted a pen. The shopkeeper said that they had only blue pens.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Complete the report: Sita: \"Can you lend me your notes?\" Gita: \"Sure, I'll bring them tomorrow.\" → Sita asked Gita ____ (1). Gita agreed and said ____ (2) ____ (3).",
+       "answer": "(1) if she could lend her her notes (2) that she would bring them (3) the next day",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

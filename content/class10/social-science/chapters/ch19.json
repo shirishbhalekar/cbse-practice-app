@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch19",
+ "number": 19,
+ "name": "Economics: Sectors of the Indian Economy",
+ "sets": [
+  {
+   "id": "ss10-ch19-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch19-s1-01",
+     "q": "Agriculture, fishing and mining are part of the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Organised sector only"
+     ],
+     "answer": 0,
+     "explanation": "Natural resources."
+    },
+    {
+     "id": "ss10-ch19-s1-02",
+     "q": "Manufacturing belongs to the:",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary"
+     ],
+     "answer": 1,
+     "explanation": "Industrial sector."
+    },
+    {
+     "id": "ss10-ch19-s1-03",
+     "q": "Banking and transport are part of the:",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary (service) sector",
+      "None"
+     ],
+     "answer": 2,
+     "explanation": "Services."
+    },
+    {
+     "id": "ss10-ch19-s1-04",
+     "q": "GDP is the value of all ____ goods and services produced in a year.",
+     "options": [
+      "Intermediate",
+      "Final",
+      "Raw",
+      "Imported"
+     ],
+     "answer": 1,
+     "explanation": "Avoids double counting."
+    },
+    {
+     "id": "ss10-ch19-s1-05",
+     "q": "MGNREGA guarantees ____ days of work in a year.",
+     "options": [
+      "100",
+      "50",
+      "200",
+      "365"
+     ],
+     "answer": 0,
+     "explanation": "Right to work."
+    },
+    {
+     "id": "ss10-ch19-s1-06",
+     "q": "Disguised unemployment is common in:",
+     "options": [
+      "Agriculture",
+      "IT companies",
+      "Banks",
+      "Government offices"
+     ],
+     "answer": 0,
+     "explanation": "More workers than needed."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch19-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch19-s2-01",
+     "q": "The largest share of GDP in India today comes from the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Agriculture only"
+     ],
+     "answer": 2,
+     "explanation": "Services grew fastest."
+    },
+    {
+     "id": "ss10-ch19-s2-02",
+     "q": "The largest employer in India is the:",
+     "options": [
+      "Primary sector",
+      "Tertiary sector",
+      "Secondary sector",
+      "Public sector"
+     ],
+     "answer": 0,
+     "explanation": "Agriculture still employs most."
+    },
+    {
+     "id": "ss10-ch19-s2-03",
+     "q": "The organised sector offers:",
+     "options": [
+      "Regular jobs, fixed hours, benefits",
+      "No security",
+      "Low wages always",
+      "No rules"
+     ],
+     "answer": 0,
+     "explanation": "Registered with government."
+    },
+    {
+     "id": "ss10-ch19-s2-04",
+     "q": "Workers in small shops without job security are in the:",
+     "options": [
+      "Unorganised sector",
+      "Organised sector",
+      "Public sector",
+      "Joint sector"
+     ],
+     "answer": 0,
+     "explanation": "Informal."
+    },
+    {
+     "id": "ss10-ch19-s2-05",
+     "q": "Railways and post office are in the:",
+     "options": [
+      "Public sector",
+      "Private sector",
+      "Unorganised",
+      "Primary"
+     ],
+     "answer": 0,
+     "explanation": "Government owned."
+    },
+    {
+     "id": "ss10-ch19-s2-06",
+     "q": "Tertiary sector grows because:",
+     "options": [
+      "Basic services, development of other sectors and rising income demand services",
+      "Farming increases",
+      "Mines expand",
+      "Less trade"
+     ],
+     "answer": 0,
+     "explanation": "Reasons for service growth."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch19-p1",
+   "title": "Chapter 19: Economics: Sectors of the Indian Economy — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between organised and unorganised sectors.",
+       "answer": "Organised: registered, regular employment, fixed hours, paid leave, social security. Unorganised: small scattered units, irregular jobs, low pay, no security.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is disguised unemployment? Give an example.",
+       "answer": "More people work than needed; removing some doesn't reduce output. E.g. five family members working on a small farm needing only three.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain the interdependence of the three sectors with an example.",
+       "answer": "Cotton grown (primary) is spun into cloth in mills (secondary), transported and sold through shops and banks (tertiary). Each depends on the others.",
+       "scheme": [
+        "1 mark each sector"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three ways to create more employment in rural areas.",
+       "answer": "Improve irrigation (more crops); cheap credit; cold storage and agro-processing; rural roads; small-scale industries; tourism; MGNREGA works.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

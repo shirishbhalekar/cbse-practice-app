@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch14",
+ "number": 14,
+ "name": "Political Science: Federalism",
+ "sets": [
+  {
+   "id": "ss10-ch14-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch14-s1-01",
+     "q": "Federalism is a system where power is divided between:",
+     "options": [
+      "Central authority and constituent units",
+      "Judges and police",
+      "Parties only",
+      "Citizens only"
+     ],
+     "answer": 0,
+     "explanation": "Two or more levels."
+    },
+    {
+     "id": "ss10-ch14-s1-02",
+     "q": "Subjects like defence and foreign affairs are in the:",
+     "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "Residuary"
+     ],
+     "answer": 0,
+     "explanation": "Central subjects."
+    },
+    {
+     "id": "ss10-ch14-s1-03",
+     "q": "Police and agriculture are in the:",
+     "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "None"
+     ],
+     "answer": 1,
+     "explanation": "State subjects."
+    },
+    {
+     "id": "ss10-ch14-s1-04",
+     "q": "Education and forests are in the:",
+     "options": [
+      "Concurrent List",
+      "Union List",
+      "State List",
+      "Residuary"
+     ],
+     "answer": 0,
+     "explanation": "Both can legislate."
+    },
+    {
+     "id": "ss10-ch14-s1-05",
+     "q": "Panchayati Raj gives power to:",
+     "options": [
+      "Local government",
+      "The army",
+      "Courts",
+      "Ministers"
+     ],
+     "answer": 0,
+     "explanation": "Third tier."
+    },
+    {
+     "id": "ss10-ch14-s1-06",
+     "q": "Union Territories are governed by the:",
+     "options": [
+      "Union Government",
+      "States",
+      "Panchayats",
+      "Courts only"
+     ],
+     "answer": 0,
+     "explanation": "Not full states."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch14-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch14-s2-01",
+     "q": "Residuary subjects (like computer software) are under:",
+     "options": [
+      "Union Government",
+      "States",
+      "Panchayats",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "Not in any list."
+    },
+    {
+     "id": "ss10-ch14-s2-02",
+     "q": "States reorganised on linguistic basis began in:",
+     "options": [
+      "1947",
+      "1956",
+      "1971",
+      "1990"
+     ],
+     "answer": 1,
+     "explanation": "States Reorganisation."
+    },
+    {
+     "id": "ss10-ch14-s2-03",
+     "q": "'Coming together' federations include:",
+     "options": [
+      "USA, Switzerland, Australia",
+      "India, Spain, Belgium",
+      "Only India",
+      "Only UK"
+     ],
+     "answer": 0,
+     "explanation": "Independent states joined."
+    },
+    {
+     "id": "ss10-ch14-s2-04",
+     "q": "The 1992 amendment made local government:",
+     "options": [
+      "More powerful and constitutionally recognised",
+      "Abolished",
+      "Optional",
+      "Part of courts"
+     ],
+     "answer": 0,
+     "explanation": "73rd and 74th amendments."
+    },
+    {
+     "id": "ss10-ch14-s2-05",
+     "q": "One-third of seats in local bodies are reserved for:",
+     "options": [
+      "Women",
+      "Men",
+      "Children",
+      "Judges"
+     ],
+     "answer": 0,
+     "explanation": "Gender equality."
+    },
+    {
+     "id": "ss10-ch14-s2-06",
+     "q": "In a federation, disputes between centre and states are settled by:",
+     "options": [
+      "Courts",
+      "Army",
+      "Police",
+      "Media"
+     ],
+     "answer": 0,
+     "explanation": "Judiciary as umpire."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch14-p1",
+   "title": "Chapter 14: Political Science: Federalism — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two key features of federalism.",
+       "answer": "Two or more levels of government; each level has its own jurisdiction; jurisdiction guaranteed by the constitution; courts settle disputes; sources of revenue specified.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Differentiate between 'coming together' and 'holding together' federations.",
+       "answer": "Coming together: independent states join (USA), states are equally strong. Holding together: a large country divides power among units (India), centre is more powerful.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three steps taken in 1992 to strengthen local government.",
+       "answer": "Regular elections mandatory; seats reserved for SCs, STs, OBCs; one-third seats for women; State Election Commission; states share powers and revenue with local bodies.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How has language policy strengthened Indian federalism?",
+       "answer": "No national language; Hindi as official language with 22 scheduled languages; English continued; states use their own languages; avoided conflicts of the Sri Lanka kind.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

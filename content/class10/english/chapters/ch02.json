@@ -1,0 +1,217 @@
+{
+ "id": "e10-ch02",
+ "number": 2,
+ "name": "Grammar: Modals, Determiners and Subject–Verb Concord",
+ "sets": [
+  {
+   "id": "e10-ch02-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch02-s1-01",
+     "q": "You ____ not worry; everything is fine.",
+     "options": [
+      "need",
+      "must",
+      "ought",
+      "could"
+     ],
+     "answer": 0,
+     "explanation": "No necessity."
+    },
+    {
+     "id": "e10-ch02-s1-02",
+     "q": "Neither the students nor the teacher ____ present.",
+     "options": [
+      "were",
+      "was",
+      "are",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "Nearer subject 'teacher'."
+    },
+    {
+     "id": "e10-ch02-s1-03",
+     "q": "____ of the two answers is correct.",
+     "options": [
+      "Either",
+      "Both",
+      "All",
+      "Every"
+     ],
+     "answer": 0,
+     "explanation": "One of two."
+    },
+    {
+     "id": "e10-ch02-s1-04",
+     "q": "We ____ obey traffic rules.",
+     "options": [
+      "must",
+      "may",
+      "might",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Obligation."
+    },
+    {
+     "id": "e10-ch02-s1-05",
+     "q": "The number of students ____ increasing.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "'The number' is singular."
+    },
+    {
+     "id": "e10-ch02-s1-06",
+     "q": "There is ____ water in the bottle; fill it up.",
+     "options": [
+      "little",
+      "few",
+      "many",
+      "a few"
+     ],
+     "answer": 0,
+     "explanation": "Hardly any."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch02-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch02-s2-01",
+     "q": "A number of students ____ absent today.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "'A number of' is plural."
+    },
+    {
+     "id": "e10-ch02-s2-02",
+     "q": "You ____ have told me earlier!",
+     "options": [
+      "should",
+      "must",
+      "can",
+      "will"
+     ],
+     "answer": 0,
+     "explanation": "Criticism of past action."
+    },
+    {
+     "id": "e10-ch02-s2-03",
+     "q": "____ boy and girl was given a prize.",
+     "options": [
+      "Every",
+      "All",
+      "Both",
+      "Many"
+     ],
+     "answer": 0,
+     "explanation": "Every + singular."
+    },
+    {
+     "id": "e10-ch02-s2-04",
+     "q": "The committee ____ divided in their opinions.",
+     "options": [
+      "is",
+      "are",
+      "was being",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "Members acting individually."
+    },
+    {
+     "id": "e10-ch02-s2-05",
+     "q": "____ I use your phone?",
+     "options": [
+      "May",
+      "Must",
+      "Need",
+      "Ought"
+     ],
+     "answer": 0,
+     "explanation": "Permission."
+    },
+    {
+     "id": "e10-ch02-s2-06",
+     "q": "I have ____ friends in this city.",
+     "options": [
+      "much",
+      "a few",
+      "a little",
+      "little"
+     ],
+     "answer": 1,
+     "explanation": "Countable, positive."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch02-p1",
+   "title": "Chapter 2: Grammar: Modals, Determiners and Subject–Verb Concord — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in with suitable modals: (a) ____ you help me with this box? (b) Students ____ submit the form by Friday.",
+       "answer": "(a) Could/Would/Can (b) must/should",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Choose the correct verb: (a) The jury (has/have) given its verdict. (b) Bread and jam (is/are) my breakfast.",
+       "answer": "(a) has (b) is",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Fill in with determiners: '____ (1) apple a day keeps ____ (2) doctor away. ____ (3) people know this saying.'",
+       "answer": "(1) An (2) the (3) Many/Most",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Correct the errors: (a) Each of the players have a kit. (b) He need not to come. (c) There are much books here.",
+       "answer": "(a) Each of the players has a kit. (b) He need not come. (c) There are many books here.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch11",
+ "number": 11,
+ "name": "Geography: Manufacturing Industries",
+ "sets": [
+  {
+   "id": "ss10-ch11-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch11-s1-01",
+     "q": "Manufacturing is part of the ____ sector.",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary"
+     ],
+     "answer": 1,
+     "explanation": "Processing raw materials."
+    },
+    {
+     "id": "ss10-ch11-s1-02",
+     "q": "The cotton textile industry is concentrated in:",
+     "options": [
+      "Maharashtra and Gujarat",
+      "Kerala",
+      "Assam",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "Near cotton-growing areas."
+    },
+    {
+     "id": "ss10-ch11-s1-03",
+     "q": "Industries owned by the government are:",
+     "options": [
+      "Private sector",
+      "Public sector",
+      "Joint sector",
+      "Cooperative"
+     ],
+     "answer": 1,
+     "explanation": "e.g. BHEL, SAIL."
+    },
+    {
+     "id": "ss10-ch11-s1-04",
+     "q": "Iron and steel is a ____ industry.",
+     "options": [
+      "Basic",
+      "Consumer",
+      "Light",
+      "Cottage"
+     ],
+     "answer": 0,
+     "explanation": "Other industries depend on it."
+    },
+    {
+     "id": "ss10-ch11-s1-05",
+     "q": "Jute industry is concentrated along the:",
+     "options": [
+      "Hugli river",
+      "Yamuna",
+      "Narmada",
+      "Krishna"
+     ],
+     "answer": 0,
+     "explanation": "West Bengal."
+    },
+    {
+     "id": "ss10-ch11-s1-06",
+     "q": "Silicon Valley of India is:",
+     "options": [
+      "Bengaluru",
+      "Delhi",
+      "Kolkata",
+      "Chennai"
+     ],
+     "answer": 0,
+     "explanation": "IT hub."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch11-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch11-s2-01",
+     "q": "Sugar mills are located near:",
+     "options": [
+      "Sugarcane fields",
+      "Coastal areas",
+      "Mountains",
+      "Deserts"
+     ],
+     "answer": 0,
+     "explanation": "Raw material is perishable/bulky."
+    },
+    {
+     "id": "ss10-ch11-s2-02",
+     "q": "Industries run by suppliers of raw materials are:",
+     "options": [
+      "Cooperative sector",
+      "Public sector",
+      "Private sector",
+      "Joint sector"
+     ],
+     "answer": 0,
+     "explanation": "e.g. sugar in Maharashtra."
+    },
+    {
+     "id": "ss10-ch11-s2-03",
+     "q": "Industrial pollution includes:",
+     "options": [
+      "Air, water, land and noise pollution",
+      "Only noise",
+      "Only smoke",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "All forms."
+    },
+    {
+     "id": "ss10-ch11-s2-04",
+     "q": "NTPC is known for:",
+     "options": [
+      "Environment-friendly power generation practices",
+      "Textile production",
+      "Software",
+      "Cars"
+     ],
+     "answer": 0,
+     "explanation": "Ash utilisation, green belts."
+    },
+    {
+     "id": "ss10-ch11-s2-05",
+     "q": "Chemical industry in India is:",
+     "options": [
+      "Very small",
+      "Among the largest and diversified",
+      "Non-existent",
+      "Only fertilisers"
+     ],
+     "answer": 1,
+     "explanation": "Organic and inorganic chemicals."
+    },
+    {
+     "id": "ss10-ch11-s2-06",
+     "q": "Agglomeration economies refer to:",
+     "options": [
+      "Industries benefiting from being located together",
+      "Farms",
+      "Single factories",
+      "Mines"
+     ],
+     "answer": 0,
+     "explanation": "Shared infrastructure."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch11-p1",
+   "title": "Chapter 11: Geography: Manufacturing Industries — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is manufacturing considered the backbone of development?",
+       "answer": "Modernises agriculture; reduces dependence on agriculture by giving jobs; helps remove poverty and unemployment; earns foreign exchange through exports.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Classify industries on the basis of ownership with examples.",
+       "answer": "Public (SAIL, BHEL), private (TISCO, Reliance), joint (Oil India Ltd), cooperative (sugar, Amul).",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Name three factors that influence the location of an industry.",
+       "answer": "Availability of raw materials, labour, capital, power, market, transport and government policies.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three measures to reduce industrial pollution.",
+       "answer": "Treat effluents before discharge; use electrostatic precipitators and scrubbers; recycle water; plant green belts; use cleaner fuels; proper waste disposal.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

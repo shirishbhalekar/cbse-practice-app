@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch03",
+ "number": 3,
+ "name": "History: The Making of a Global World",
+ "sets": [
+  {
+   "id": "ss10-ch03-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch03-s1-01",
+     "q": "The Silk Routes linked:",
+     "options": [
+      "Asia, Europe and northern Africa",
+      "Only India and China",
+      "America and Europe",
+      "Australia and Asia"
+     ],
+     "answer": 0,
+     "explanation": "Trade and cultural links."
+    },
+    {
+     "id": "ss10-ch03-s1-02",
+     "q": "Potatoes came to Europe from:",
+     "options": [
+      "India",
+      "America",
+      "Africa",
+      "Australia"
+     ],
+     "answer": 1,
+     "explanation": "After Columbus's voyages."
+    },
+    {
+     "id": "ss10-ch03-s1-03",
+     "q": "Rinderpest in Africa in the 1890s was a:",
+     "options": [
+      "Cattle disease",
+      "Crop",
+      "Trade route",
+      "Mineral"
+     ],
+     "answer": 0,
+     "explanation": "Killed 90% of cattle."
+    },
+    {
+     "id": "ss10-ch03-s1-04",
+     "q": "Indentured labourers from India went to:",
+     "options": [
+      "Caribbean islands, Fiji, Mauritius",
+      "Europe only",
+      "Japan",
+      "Russia"
+     ],
+     "answer": 0,
+     "explanation": "Under contracts."
+    },
+    {
+     "id": "ss10-ch03-s1-05",
+     "q": "The Great Depression began in:",
+     "options": [
+      "1914",
+      "1929",
+      "1945",
+      "1950"
+     ],
+     "answer": 1,
+     "explanation": "With the Wall Street crash."
+    },
+    {
+     "id": "ss10-ch03-s1-06",
+     "q": "The Bretton Woods conference established the:",
+     "options": [
+      "UN",
+      "IMF and World Bank",
+      "WTO",
+      "NATO"
+     ],
+     "answer": 1,
+     "explanation": "1944."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch03-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch03-s2-01",
+     "q": "The Corn Laws in Britain restricted:",
+     "options": [
+      "Export of corn",
+      "Import of corn",
+      "Corn farming",
+      "Corn prices"
+     ],
+     "answer": 1,
+     "explanation": "Abolished to allow cheap imports."
+    },
+    {
+     "id": "ss10-ch03-s2-02",
+     "q": "Which disease reached the Americas with Europeans and killed many?",
+     "options": [
+      "Smallpox",
+      "Rinderpest",
+      "Malaria",
+      "Plague only in Asia"
+     ],
+     "answer": 0,
+     "explanation": "Natives had no immunity."
+    },
+    {
+     "id": "ss10-ch03-s2-03",
+     "q": "The G-77 demanded a:",
+     "options": [
+      "New International Economic Order",
+      "World war",
+      "Single currency",
+      "Colonial rule"
+     ],
+     "answer": 0,
+     "explanation": "Fair system for developing countries."
+    },
+    {
+     "id": "ss10-ch03-s2-04",
+     "q": "Hosay in Trinidad was a/an:",
+     "options": [
+      "Annual Muharram procession carnival",
+      "Song",
+      "Trade agreement",
+      "Dance form from Europe"
+     ],
+     "answer": 0,
+     "explanation": "Indentured migrants' festival."
+    },
+    {
+     "id": "ss10-ch03-s2-05",
+     "q": "MNCs grew rapidly after the:",
+     "options": [
+      "1950s–60s",
+      "1700s",
+      "1850s",
+      "1920s only"
+     ],
+     "answer": 0,
+     "explanation": "Post-war period."
+    },
+    {
+     "id": "ss10-ch03-s2-06",
+     "q": "Technology that helped global food trade in the 19th century:",
+     "options": [
+      "Railways, steamships, refrigeration",
+      "Internet",
+      "Aeroplanes",
+      "Satellites"
+     ],
+     "answer": 0,
+     "explanation": "Faster and long-distance transport."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch03-p1",
+   "title": "Chapter 3: History: The Making of a Global World — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two examples of how food travelled and changed lives in the pre-modern world.",
+       "answer": "Noodles from China became spaghetti in Italy; potatoes from America became staple in Europe; chillies, maize and tomatoes spread worldwide.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What was the impact of rinderpest on Africa?",
+       "answer": "It killed about 90% of cattle, destroying livelihoods; Africans were forced to work for wages on European plantations and mines.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three effects of the Great Depression on India.",
+       "answer": "Exports and imports nearly halved; agricultural prices fell sharply; peasants' indebtedness rose; gold exports increased; rural unrest grew.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What were the main aims of the Bretton Woods system?",
+       "answer": "Maintain economic stability and full employment; IMF to deal with balance of payments; World Bank to finance post-war reconstruction; fixed exchange rates linked to the US dollar.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

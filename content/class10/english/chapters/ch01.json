@@ -1,0 +1,217 @@
+{
+ "id": "e10-ch01",
+ "number": 1,
+ "name": "Grammar: Tenses in Context",
+ "sets": [
+  {
+   "id": "e10-ch01-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch01-s1-01",
+     "q": "By the time the guests arrived, we ____ the food.",
+     "options": [
+      "cooked",
+      "had cooked",
+      "have cooked",
+      "cook"
+     ],
+     "answer": 1,
+     "explanation": "Earlier past action → past perfect."
+    },
+    {
+     "id": "e10-ch01-s1-02",
+     "q": "She ____ for the company since 2019.",
+     "options": [
+      "works",
+      "has been working",
+      "worked",
+      "is working"
+     ],
+     "answer": 1,
+     "explanation": "Since + ongoing → present perfect continuous."
+    },
+    {
+     "id": "e10-ch01-s1-03",
+     "q": "The train ____ at 6 pm tomorrow.",
+     "options": [
+      "leaves",
+      "left",
+      "has left",
+      "had left"
+     ],
+     "answer": 0,
+     "explanation": "Timetabled future → simple present."
+    },
+    {
+     "id": "e10-ch01-s1-04",
+     "q": "I ____ my keys. I can't find them anywhere.",
+     "options": [
+      "lost",
+      "have lost",
+      "had lost",
+      "lose"
+     ],
+     "answer": 1,
+     "explanation": "Present result → present perfect."
+    },
+    {
+     "id": "e10-ch01-s1-05",
+     "q": "While I ____, the phone rang.",
+     "options": [
+      "studied",
+      "was studying",
+      "have studied",
+      "study"
+     ],
+     "answer": 1,
+     "explanation": "Interrupted past action."
+    },
+    {
+     "id": "e10-ch01-s1-06",
+     "q": "Water ____ at 100 °C.",
+     "options": [
+      "boil",
+      "boils",
+      "is boiling",
+      "boiled"
+     ],
+     "answer": 1,
+     "explanation": "Universal truth."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch01-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch01-s2-01",
+     "q": "This time next week, we ____ on the beach.",
+     "options": [
+      "will lie",
+      "will be lying",
+      "lie",
+      "lay"
+     ],
+     "answer": 1,
+     "explanation": "Future continuous."
+    },
+    {
+     "id": "e10-ch01-s2-02",
+     "q": "He ____ the letter before he went to bed.",
+     "options": [
+      "writes",
+      "had written",
+      "has written",
+      "will write"
+     ],
+     "answer": 1,
+     "explanation": "Past perfect."
+    },
+    {
+     "id": "e10-ch01-s2-03",
+     "q": "Look! The baby ____.",
+     "options": [
+      "sleeps",
+      "is sleeping",
+      "slept",
+      "has slept"
+     ],
+     "answer": 1,
+     "explanation": "Action now."
+    },
+    {
+     "id": "e10-ch01-s2-04",
+     "q": "They ____ in Delhi for ten years before moving to Pune.",
+     "options": [
+      "lived",
+      "had lived",
+      "have lived",
+      "live"
+     ],
+     "answer": 1,
+     "explanation": "Duration before a past event."
+    },
+    {
+     "id": "e10-ch01-s2-05",
+     "q": "By 2030, scientists ____ a cure.",
+     "options": [
+      "will find",
+      "will have found",
+      "found",
+      "find"
+     ],
+     "answer": 1,
+     "explanation": "Future perfect."
+    },
+    {
+     "id": "e10-ch01-s2-06",
+     "q": "I ____ to Goa twice.",
+     "options": [
+      "have been",
+      "had been",
+      "was",
+      "am"
+     ],
+     "answer": 0,
+     "explanation": "Experience → present perfect."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch01-p1",
+   "title": "Chapter 1: Grammar: Tenses in Context — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in the blanks: Last year our school ____ (organise) a science fair. Students ____ (work) on projects for weeks before it.",
+       "answer": "organised; had been working / had worked",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Correct the errors: (a) I am knowing him for years. (b) She did not went to school.",
+       "answer": "(a) I have known him for years. (b) She did not go to school.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Complete the passage with correct verb forms: 'Ravi ____ (wake) up late yesterday. By the time he ____ (reach) the station, the train ____ (leave).'",
+       "answer": "woke; reached; had left",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three sentences about your plans for the coming holidays using three different future forms.",
+       "answer": "e.g. I will visit my grandparents. I am going to learn swimming. I will be travelling to Shimla next week.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

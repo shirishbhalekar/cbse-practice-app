@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch12",
+ "number": 12,
+ "name": "Geography: Lifelines of National Economy",
+ "sets": [
+  {
+   "id": "ss10-ch12-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch12-s1-01",
+     "q": "The Golden Quadrilateral connects:",
+     "options": [
+      "Delhi, Mumbai, Chennai, Kolkata",
+      "Delhi, Agra, Jaipur, Lucknow",
+      "Only port cities",
+      "Hill stations"
+     ],
+     "answer": 0,
+     "explanation": "Super highways."
+    },
+    {
+     "id": "ss10-ch12-s1-02",
+     "q": "The largest public sector undertaking in India (by employment) is:",
+     "options": [
+      "Indian Railways",
+      "Air India",
+      "BSNL",
+      "ONGC"
+     ],
+     "answer": 0,
+     "explanation": "Railways."
+    },
+    {
+     "id": "ss10-ch12-s1-03",
+     "q": "The deepest landlocked and well-protected port is:",
+     "options": [
+      "Visakhapatnam",
+      "Kolkata",
+      "Mumbai",
+      "Kandla"
+     ],
+     "answer": 0,
+     "explanation": "On the east coast."
+    },
+    {
+     "id": "ss10-ch12-s1-04",
+     "q": "National Highways are maintained by the:",
+     "options": [
+      "CPWD/NHAI",
+      "State PWD",
+      "Village panchayat",
+      "Railways"
+     ],
+     "answer": 0,
+     "explanation": "Central agencies."
+    },
+    {
+     "id": "ss10-ch12-s1-05",
+     "q": "Pipelines are used mainly for transporting:",
+     "options": [
+      "Crude oil, gas and petroleum products",
+      "Coal",
+      "Passengers",
+      "Food grains"
+     ],
+     "answer": 0,
+     "explanation": "Efficient for fluids."
+    },
+    {
+     "id": "ss10-ch12-s1-06",
+     "q": "Trade between two or more countries is:",
+     "options": [
+      "Local trade",
+      "International trade",
+      "State trade",
+      "Barter only"
+     ],
+     "answer": 1,
+     "explanation": "Exports and imports."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch12-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch12-s2-01",
+     "q": "The North-South corridor links:",
+     "options": [
+      "Srinagar and Kanyakumari",
+      "Silchar and Porbandar",
+      "Delhi and Mumbai",
+      "Kolkata and Chennai"
+     ],
+     "answer": 0,
+     "explanation": "Super highway."
+    },
+    {
+     "id": "ss10-ch12-s2-02",
+     "q": "Kandla port (Deendayal Port) is in:",
+     "options": [
+      "Gujarat",
+      "Kerala",
+      "Odisha",
+      "Tamil Nadu"
+     ],
+     "answer": 0,
+     "explanation": "Tidal port."
+    },
+    {
+     "id": "ss10-ch12-s2-03",
+     "q": "Balance of trade is favourable when:",
+     "options": [
+      "Exports > imports",
+      "Imports > exports",
+      "Both zero",
+      "Equal"
+     ],
+     "answer": 0,
+     "explanation": "Surplus."
+    },
+    {
+     "id": "ss10-ch12-s2-04",
+     "q": "Air transport is especially important for:",
+     "options": [
+      "North-eastern and remote areas",
+      "Coastal shipping",
+      "Heavy ores",
+      "Pipelines"
+     ],
+     "answer": 0,
+     "explanation": "Difficult terrain."
+    },
+    {
+     "id": "ss10-ch12-s2-05",
+     "q": "Border roads are built by the:",
+     "options": [
+      "Border Roads Organisation",
+      "Railways",
+      "Municipalities",
+      "Private firms"
+     ],
+     "answer": 0,
+     "explanation": "Strategic roads."
+    },
+    {
+     "id": "ss10-ch12-s2-06",
+     "q": "Mass communication includes:",
+     "options": [
+      "Radio, TV, newspapers, films",
+      "Letters only",
+      "Phones only",
+      "Telegraph only"
+     ],
+     "answer": 0,
+     "explanation": "Reaches large audiences."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch12-p1",
+   "title": "Chapter 12: Geography: Lifelines of National Economy — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why are means of transport and communication called lifelines of the economy?",
+       "answer": "They connect producers to markets, move goods and people, help trade, link remote areas and support development and unity.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two advantages of pipeline transport.",
+       "answer": "Reduces transport delays and losses; low running cost once laid; can carry fluids and slurry over long distances; less pollution.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Classify roads in India based on capacity and name the authority for each (any three).",
+       "answer": "Golden Quadrilateral super highways (NHAI); National Highways (CPWD/NHAI); State Highways (State PWD); District roads (Zila Parishad); Other/rural roads (PMGSY); Border roads (BRO).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is international trade called the economic barometer of a country?",
+       "answer": "It reflects economic health: favourable balance shows strong production and earnings; exports earn foreign exchange; trade shows how developed industries and agriculture are.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

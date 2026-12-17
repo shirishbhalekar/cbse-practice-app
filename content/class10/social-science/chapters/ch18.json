@@ -1,0 +1,219 @@
+{
+ "id": "ss10-ch18",
+ "number": 18,
+ "name": "Economics: Development",
+ "sets": [
+  {
+   "id": "ss10-ch18-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch18-s1-01",
+     "q": "Per capita income = ",
+     "options": [
+      "Total income ÷ population",
+      "Total income × population",
+      "Population ÷ income",
+      "Income of richest"
+     ],
+     "answer": 0,
+     "explanation": "Average income."
+    },
+    {
+     "id": "ss10-ch18-s1-02",
+     "q": "The Human Development Index (HDI) is published by:",
+     "options": [
+      "UNDP",
+      "World Bank",
+      "IMF",
+      "WTO"
+     ],
+     "answer": 0,
+     "explanation": "Human Development Report."
+    },
+    {
+     "id": "ss10-ch18-s1-03",
+     "q": "HDI considers:",
+     "options": [
+      "Health, education and income",
+      "Only income",
+      "Only population",
+      "Only GDP"
+     ],
+     "answer": 0,
+     "explanation": "Three dimensions."
+    },
+    {
+     "id": "ss10-ch18-s1-04",
+     "q": "Infant mortality rate measures deaths of children under:",
+     "options": [
+      "1 year per 1000 live births",
+      "5 years",
+      "10 years",
+      "1 month only"
+     ],
+     "answer": 0,
+     "explanation": "Health indicator."
+    },
+    {
+     "id": "ss10-ch18-s1-05",
+     "q": "Sustainable development means:",
+     "options": [
+      "Development without harming future generations",
+      "Fast growth at any cost",
+      "Using all resources now",
+      "No growth"
+     ],
+     "answer": 0,
+     "explanation": "Long-term."
+    },
+    {
+     "id": "ss10-ch18-s1-06",
+     "q": "Different people can have ____ development goals.",
+     "options": [
+      "Different or conflicting",
+      "Same always",
+      "No",
+      "Identical"
+     ],
+     "answer": 0,
+     "explanation": "Depends on situation."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch18-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch18-s2-01",
+     "q": "Kerala has a lower infant mortality rate because of:",
+     "options": [
+      "Adequate health and education facilities",
+      "High income only",
+      "Low population",
+      "Cold climate"
+     ],
+     "answer": 0,
+     "explanation": "Public services."
+    },
+    {
+     "id": "ss10-ch18-s2-02",
+     "q": "The World Bank classifies countries by:",
+     "options": [
+      "Per capita income",
+      "Population",
+      "Area",
+      "Literacy"
+     ],
+     "answer": 0,
+     "explanation": "Income groups."
+    },
+    {
+     "id": "ss10-ch18-s2-03",
+     "q": "Groundwater overuse is a threat to:",
+     "options": [
+      "Sustainability",
+      "Education",
+      "Income only",
+      "Democracy"
+     ],
+     "answer": 0,
+     "explanation": "Depletion."
+    },
+    {
+     "id": "ss10-ch18-s2-04",
+     "q": "Public Distribution System (PDS) provides:",
+     "options": [
+      "Subsidised food grains",
+      "Free cars",
+      "Jobs only",
+      "Loans"
+     ],
+     "answer": 0,
+     "explanation": "Ration shops."
+    },
+    {
+     "id": "ss10-ch18-s2-05",
+     "q": "Literacy rate measures the proportion of literate population aged:",
+     "options": [
+      "7 years and above",
+      "All ages",
+      "Above 18",
+      "Below 7"
+     ],
+     "answer": 0,
+     "explanation": "Census definition."
+    },
+    {
+     "id": "ss10-ch18-s2-06",
+     "q": "Net attendance ratio relates to:",
+     "options": [
+      "Children attending school in their age group",
+      "Teachers",
+      "Hospitals",
+      "Factories"
+     ],
+     "answer": 0,
+     "explanation": "Education indicator."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch18-p1",
+   "title": "Chapter 18: Economics: Development — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is average income an important but limited criterion for development?",
+       "answer": "It helps compare countries, but hides inequality in distribution and ignores health, education, safety and environment.",
+       "scheme": [
+        "1 mark importance",
+        "1 mark limitation"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two examples of conflicting development goals.",
+       "answer": "Dam for electricity vs displacement of tribals; industrial growth vs clean environment; landowners vs landless labourers wanting higher wages.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What is HDI? Name its three indicators.",
+       "answer": "Human Development Index measures development using life expectancy (health), education (mean and expected years of schooling) and per capita income (standard of living).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is sustainability of development important? Give an example.",
+       "answer": "Resources like groundwater and fossil fuels are limited; overuse harms future generations; e.g. overuse of groundwater in Punjab causing water table to fall.",
+       "scheme": [
+        "2 marks explanation",
+        "1 mark example"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

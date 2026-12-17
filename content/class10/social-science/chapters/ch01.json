@@ -1,0 +1,218 @@
+{
+ "id": "ss10-ch01",
+ "number": 1,
+ "name": "History: The Rise of Nationalism in Europe",
+ "sets": [
+  {
+   "id": "ss10-ch01-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch01-s1-01",
+     "q": "Frédéric Sorrieu's 1848 prints showed a dream of:",
+     "options": [
+      "Colonial empires",
+      "A world of democratic and social republics",
+      "Monarchies",
+      "Industrial cities"
+     ],
+     "answer": 1,
+     "explanation": "Nations marching towards liberty."
+    },
+    {
+     "id": "ss10-ch01-s1-02",
+     "q": "The French Revolution (1789) transferred sovereignty from the monarchy to:",
+     "options": [
+      "The church",
+      "French citizens",
+      "The army",
+      "Britain"
+     ],
+     "answer": 1,
+     "explanation": "Idea of la patrie and le citoyen."
+    },
+    {
+     "id": "ss10-ch01-s1-03",
+     "q": "The Civil Code of 1804 is also called the:",
+     "options": [
+      "Napoleonic Code",
+      "Treaty of Vienna",
+      "Zollverein",
+      "Magna Carta"
+     ],
+     "answer": 0,
+     "explanation": "Introduced by Napoleon."
+    },
+    {
+     "id": "ss10-ch01-s1-04",
+     "q": "Zollverein (1834) was a:",
+     "options": [
+      "Secret society",
+      "Customs union in German states",
+      "Army",
+      "Parliament"
+     ],
+     "answer": 1,
+     "explanation": "Abolished tariff barriers."
+    },
+    {
+     "id": "ss10-ch01-s1-05",
+     "q": "Giuseppe Mazzini founded:",
+     "options": [
+      "Young Italy",
+      "Red Shirts",
+      "Zollverein",
+      "Frankfurt Parliament"
+     ],
+     "answer": 0,
+     "explanation": "A secret society for Italian unity."
+    },
+    {
+     "id": "ss10-ch01-s1-06",
+     "q": "Germany was unified in 1871 under the leadership of:",
+     "options": [
+      "Mazzini",
+      "Otto von Bismarck",
+      "Garibaldi",
+      "Napoleon"
+     ],
+     "answer": 1,
+     "explanation": "Prussian chief minister."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch01-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch01-s2-01",
+     "q": "The Treaty of Vienna (1815) aimed to:",
+     "options": [
+      "Spread democracy",
+      "Undo changes brought by Napoleon and restore monarchies",
+      "Unify Italy",
+      "Free colonies"
+     ],
+     "answer": 1,
+     "explanation": "Conservative settlement led by Metternich."
+    },
+    {
+     "id": "ss10-ch01-s2-02",
+     "q": "Garibaldi's volunteers were called:",
+     "options": [
+      "Young Italy",
+      "Red Shirts",
+      "Carbonari",
+      "Jacobins"
+     ],
+     "answer": 1,
+     "explanation": "They helped unify southern Italy."
+    },
+    {
+     "id": "ss10-ch01-s2-03",
+     "q": "The first king of unified Italy was:",
+     "options": [
+      "Victor Emmanuel II",
+      "Cavour",
+      "Mazzini",
+      "William I"
+     ],
+     "answer": 0,
+     "explanation": "Proclaimed in 1861."
+    },
+    {
+     "id": "ss10-ch01-s2-04",
+     "q": "Greece won independence from the:",
+     "options": [
+      "British",
+      "Ottoman Empire",
+      "French",
+      "Russians"
+     ],
+     "answer": 1,
+     "explanation": "Treaty of Constantinople, 1832."
+    },
+    {
+     "id": "ss10-ch01-s2-05",
+     "q": "Marianne and Germania were:",
+     "options": [
+      "Generals",
+      "Female allegories of France and Germany",
+      "Ships",
+      "Treaties"
+     ],
+     "answer": 1,
+     "explanation": "Symbols of the nation."
+    },
+    {
+     "id": "ss10-ch01-s2-06",
+     "q": "The Balkans became a source of tension before WWI because of:",
+     "options": [
+      "Peaceful trade",
+      "Nationalism and rivalry among European powers",
+      "Unification",
+      "Industrial growth"
+     ],
+     "answer": 1,
+     "explanation": "Powder keg of Europe."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch01-p1",
+   "title": "Chapter 1: History: The Rise of Nationalism in Europe — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What was the Napoleonic Code? Give two of its features.",
+       "answer": "The Civil Code of 1804: abolished privileges by birth, established equality before law, secured right to property, simplified administration, removed feudal dues.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark features"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Who were the liberal nationalists? State two of their ideas.",
+       "answer": "Educated middle-class Europeans who wanted freedom of the individual, equality before law, government by consent, constitution, freedom of markets.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the process of German unification.",
+       "answer": "Liberal Frankfurt Parliament (1848) failed; Prussia under Bismarck led unification through three wars with Austria, Denmark and France (1864–71); William I proclaimed German emperor at Versailles in 1871.",
+       "scheme": [
+        "1 mark each stage"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How did culture help create nationalism in Europe? Give three examples.",
+       "answer": "Romanticism stressed folk culture and language (Grimm brothers' folktales); music (Polish composers); use of national language (Polish in churches); art and allegories (Marianne, Germania).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

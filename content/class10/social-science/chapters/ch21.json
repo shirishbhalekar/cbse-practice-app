@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch21",
+ "number": 21,
+ "name": "Economics: Globalisation and the Indian Economy",
+ "sets": [
+  {
+   "id": "ss10-ch21-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch21-s1-01",
+     "q": "Globalisation means:",
+     "options": [
+      "Rapid integration of countries' economies",
+      "Closing borders",
+      "Only farming",
+      "Ban on trade"
+     ],
+     "answer": 0,
+     "explanation": "Trade, investment, technology flows."
+    },
+    {
+     "id": "ss10-ch21-s1-02",
+     "q": "A Multinational Corporation (MNC) owns or controls production in:",
+     "options": [
+      "More than one country",
+      "Only one city",
+      "Only one state",
+      "Only villages"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss10-ch21-s1-03",
+     "q": "Foreign investment is investment made by:",
+     "options": [
+      "MNCs",
+      "Local farmers",
+      "Village panchayats",
+      "Schools"
+     ],
+     "answer": 0,
+     "explanation": "Cross-border."
+    },
+    {
+     "id": "ss10-ch21-s1-04",
+     "q": "Liberalisation means:",
+     "options": [
+      "Removing barriers and restrictions set by government",
+      "Adding more taxes",
+      "Banning imports",
+      "Closing factories"
+     ],
+     "answer": 0,
+     "explanation": "1991 reforms."
+    },
+    {
+     "id": "ss10-ch21-s1-05",
+     "q": "The WTO aims to:",
+     "options": [
+      "Liberalise international trade",
+      "Ban trade",
+      "Print currency",
+      "Fight wars"
+     ],
+     "answer": 0,
+     "explanation": "World Trade Organization."
+    },
+    {
+     "id": "ss10-ch21-s1-06",
+     "q": "Technology that greatly helped globalisation:",
+     "options": [
+      "IT and telecommunications",
+      "Bullock carts",
+      "Telegraph only",
+      "Steam engines only"
+     ],
+     "answer": 0,
+     "explanation": "Faster communication."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch21-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch21-s2-01",
+     "q": "A trade barrier example is:",
+     "options": [
+      "Tax on imports",
+      "Free trade",
+      "Internet",
+      "Shipping"
+     ],
+     "answer": 0,
+     "explanation": "Tariffs."
+    },
+    {
+     "id": "ss10-ch21-s2-02",
+     "q": "Special Economic Zones (SEZs) are set up to:",
+     "options": [
+      "Attract foreign investment with good facilities",
+      "Reduce industry",
+      "Ban exports",
+      "Build villages"
+     ],
+     "answer": 0,
+     "explanation": "Tax holidays."
+    },
+    {
+     "id": "ss10-ch21-s2-03",
+     "q": "Ford Motors set up a plant in India near:",
+     "options": [
+      "Chennai",
+      "Kolkata",
+      "Delhi",
+      "Jaipur"
+     ],
+     "answer": 0,
+     "explanation": "In 1995."
+    },
+    {
+     "id": "ss10-ch21-s2-04",
+     "q": "Small producers face problems from globalisation due to:",
+     "options": [
+      "Competition from cheap imports and MNCs",
+      "No competition",
+      "Government protection",
+      "No markets"
+     ],
+     "answer": 0,
+     "explanation": "e.g. toy makers, batteries."
+    },
+    {
+     "id": "ss10-ch21-s2-05",
+     "q": "Fair globalisation means:",
+     "options": [
+      "Creating opportunities for all and sharing benefits fairly",
+      "Only MNC benefits",
+      "No trade",
+      "Closed borders"
+     ],
+     "answer": 0,
+     "explanation": "Policies for fairness."
+    },
+    {
+     "id": "ss10-ch21-s2-06",
+     "q": "India removed many trade barriers in:",
+     "options": [
+      "1991",
+      "1947",
+      "1971",
+      "2010"
+     ],
+     "answer": 0,
+     "explanation": "New Economic Policy."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch21-p1",
+   "title": "Chapter 21: Economics: Globalisation and the Indian Economy — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "How do MNCs spread production across countries? Give two ways.",
+       "answer": "Set up factories; buy local companies; joint ventures with local firms; place orders with small producers.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is the role of the WTO? Why is it criticised?",
+       "answer": "It sets rules for international trade to liberalise it. Criticised because developed countries retain barriers (e.g. farm subsidies) while forcing developing countries to remove theirs.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "State three positive effects of globalisation on Indian consumers and producers.",
+       "answer": "More choice and better quality at lower prices for consumers; new jobs in industries and services; Indian companies like Tata and Infosys became MNCs; foreign investment in electronics, automobiles.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three ways the government can make globalisation fairer.",
+       "answer": "Protect workers' rights and labour laws; support small producers with credit and technology; use trade barriers where needed; negotiate fairer WTO rules.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

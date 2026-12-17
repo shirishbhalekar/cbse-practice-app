@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch17",
+ "number": 17,
+ "name": "Political Science: Outcomes of Democracy",
+ "sets": [
+  {
+   "id": "ss10-ch17-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch17-s1-01",
+     "q": "Democracy produces a government that is:",
+     "options": [
+      "Accountable, responsive and legitimate",
+      "Always fastest",
+      "Undemocratic",
+      "Unpopular"
+     ],
+     "answer": 0,
+     "explanation": "Key outcome."
+    },
+    {
+     "id": "ss10-ch17-s1-02",
+     "q": "Transparency in democracy means:",
+     "options": [
+      "Citizens can examine decision-making",
+      "Secret decisions",
+      "No information",
+      "No elections"
+     ],
+     "answer": 0,
+     "explanation": "Right to information."
+    },
+    {
+     "id": "ss10-ch17-s1-03",
+     "q": "Economic growth in democracies compared to dictatorships:",
+     "options": [
+      "Slightly lower but not significantly",
+      "Always much higher",
+      "Zero",
+      "Unrelated"
+     ],
+     "answer": 0,
+     "explanation": "Evidence shows small difference."
+    },
+    {
+     "id": "ss10-ch17-s1-04",
+     "q": "Democracy is better at accommodating:",
+     "options": [
+      "Social diversity",
+      "Single opinion",
+      "Dictatorship",
+      "Censorship"
+     ],
+     "answer": 0,
+     "explanation": "Negotiation."
+    },
+    {
+     "id": "ss10-ch17-s1-05",
+     "q": "Dignity of women improves in democracy because:",
+     "options": [
+      "Equal rights are recognised and can be demanded",
+      "Women cannot vote",
+      "Laws are absent",
+      "Courts are closed"
+     ],
+     "answer": 0,
+     "explanation": "Legal and moral backing."
+    },
+    {
+     "id": "ss10-ch17-s1-06",
+     "q": "Democracy's legitimacy comes from:",
+     "options": [
+      "People's choice",
+      "Military power",
+      "Wealth",
+      "Religion"
+     ],
+     "answer": 0,
+     "explanation": "Our own government."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch17-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch17-s2-01",
+     "q": "A challenge for democracy is:",
+     "options": [
+      "Economic inequality persists",
+      "Too many rights",
+      "No elections",
+      "Free press"
+     ],
+     "answer": 0,
+     "explanation": "Gap between rich and poor."
+    },
+    {
+     "id": "ss10-ch17-s2-02",
+     "q": "Right to Information Act helps:",
+     "options": [
+      "Citizens obtain information from government",
+      "Ban newspapers",
+      "Hide records",
+      "Stop elections"
+     ],
+     "answer": 0,
+     "explanation": "Transparency."
+    },
+    {
+     "id": "ss10-ch17-s2-03",
+     "q": "In democracy, decisions may take longer because:",
+     "options": [
+      "Of deliberation and negotiation",
+      "Of laziness",
+      "Of no rules",
+      "Of the army"
+     ],
+     "answer": 0,
+     "explanation": "Better quality decisions."
+    },
+    {
+     "id": "ss10-ch17-s2-04",
+     "q": "Democracy reduces the possibility of:",
+     "options": [
+      "Tensions becoming explosive or violent",
+      "Debate",
+      "Elections",
+      "Opposition"
+     ],
+     "answer": 0,
+     "explanation": "Peaceful conflict resolution."
+    },
+    {
+     "id": "ss10-ch17-s2-05",
+     "q": "Caste discrimination has weakened in democracy because:",
+     "options": [
+      "Of legal equality and political participation",
+      "Of dictatorship",
+      "Of colonial rule",
+      "Of monarchy"
+     ],
+     "answer": 0,
+     "explanation": "Democratic principles."
+    },
+    {
+     "id": "ss10-ch17-s2-06",
+     "q": "Which is an expected outcome of democracy?",
+     "options": [
+      "Respect for dignity and freedom of citizens",
+      "Censorship",
+      "Inequality as policy",
+      "One-party rule"
+     ],
+     "answer": 0,
+     "explanation": "Central outcome."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch17-p1",
+   "title": "Chapter 17: Political Science: Outcomes of Democracy — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is democracy considered better than other forms of government?",
+       "answer": "Promotes equality; enhances dignity; improves decision-making; allows correction of mistakes; accommodates diversity; government is accountable.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "How does democracy produce an accountable government?",
+       "answer": "Regular free elections; open public debate; citizens' right to information; government follows procedures and can be questioned.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Assess the economic outcomes of democracy.",
+       "answer": "Growth rates of democracies are not much lower than dictatorships; but economic inequality persists in many democracies; poverty reduction is slow; democracy is still preferable for its other outcomes.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How does democracy accommodate social diversity? Give three points.",
+       "answer": "Majority works with minority; majority is not always the same group; rights for minorities; power sharing; peaceful negotiation of differences.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

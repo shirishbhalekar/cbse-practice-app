@@ -1,0 +1,217 @@
+{
+ "id": "ss10-ch10",
+ "number": 10,
+ "name": "Geography: Minerals and Energy Resources",
+ "sets": [
+  {
+   "id": "ss10-ch10-s1",
+   "mcqs": [
+    {
+     "id": "ss10-ch10-s1-01",
+     "q": "Mica is used mainly in the:",
+     "options": [
+      "Electrical and electronics industry",
+      "Food industry",
+      "Textile industry",
+      "Leather industry"
+     ],
+     "answer": 0,
+     "explanation": "Insulating."
+    },
+    {
+     "id": "ss10-ch10-s1-02",
+     "q": "Best quality iron ore with highest iron content:",
+     "options": [
+      "Magnetite",
+      "Haematite",
+      "Limonite",
+      "Siderite"
+     ],
+     "answer": 0,
+     "explanation": "Up to 70% iron."
+    },
+    {
+     "id": "ss10-ch10-s1-03",
+     "q": "Bauxite is the ore of:",
+     "options": [
+      "Iron",
+      "Aluminium",
+      "Copper",
+      "Zinc"
+     ],
+     "answer": 1,
+     "explanation": "Aluminium ore."
+    },
+    {
+     "id": "ss10-ch10-s1-04",
+     "q": "Most important coal type in India:",
+     "options": [
+      "Bituminous",
+      "Peat",
+      "Lignite",
+      "Anthracite"
+     ],
+     "answer": 0,
+     "explanation": "Used in industries."
+    },
+    {
+     "id": "ss10-ch10-s1-05",
+     "q": "Which is a non-conventional energy source?",
+     "options": [
+      "Coal",
+      "Solar",
+      "Petroleum",
+      "Natural gas"
+     ],
+     "answer": 1,
+     "explanation": "Renewable."
+    },
+    {
+     "id": "ss10-ch10-s1-06",
+     "q": "The largest wind farm clusters are in:",
+     "options": [
+      "Tamil Nadu",
+      "Bihar",
+      "Punjab",
+      "Haryana"
+     ],
+     "answer": 0,
+     "explanation": "Nagarcoil to Madurai."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch10-s2",
+   "mcqs": [
+    {
+     "id": "ss10-ch10-s2-01",
+     "q": "Ferrous minerals contain:",
+     "options": [
+      "Iron",
+      "Copper",
+      "Gold",
+      "Lead"
+     ],
+     "answer": 0,
+     "explanation": "e.g. iron ore, manganese."
+    },
+    {
+     "id": "ss10-ch10-s2-02",
+     "q": "Kudremukh mines in Karnataka are known for:",
+     "options": [
+      "Iron ore",
+      "Coal",
+      "Mica",
+      "Gold"
+     ],
+     "answer": 0,
+     "explanation": "100% export unit."
+    },
+    {
+     "id": "ss10-ch10-s2-03",
+     "q": "Jharia and Raniganj are famous for:",
+     "options": [
+      "Coal",
+      "Iron",
+      "Petroleum",
+      "Bauxite"
+     ],
+     "answer": 0,
+     "explanation": "Gondwana coal."
+    },
+    {
+     "id": "ss10-ch10-s2-04",
+     "q": "Mumbai High is known for:",
+     "options": [
+      "Petroleum",
+      "Coal",
+      "Iron ore",
+      "Mica"
+     ],
+     "answer": 0,
+     "explanation": "Offshore oil field."
+    },
+    {
+     "id": "ss10-ch10-s2-05",
+     "q": "Nuclear energy uses:",
+     "options": [
+      "Uranium and thorium",
+      "Coal",
+      "Wind",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Atomic minerals."
+    },
+    {
+     "id": "ss10-ch10-s2-06",
+     "q": "Geothermal energy plants are in:",
+     "options": [
+      "Parvati valley and Puga valley",
+      "Thar",
+      "Goa",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Experimental projects."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss10-ch10-p1",
+   "title": "Chapter 10: Geography: Minerals and Energy Resources — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between conventional and non-conventional sources of energy.",
+       "answer": "Conventional: used for long, mostly exhaustible, polluting (coal, petroleum). Non-conventional: renewable, less polluting (solar, wind, tidal, biogas).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is conservation of minerals important?",
+       "answer": "Minerals are finite and non-renewable; they take millions of years to form; rapid use will exhaust them.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give three ways to conserve energy resources.",
+       "answer": "Use public transport; switch off lights and fans when not needed; use energy-efficient appliances; use renewable energy; avoid wastage.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is solar energy considered to have a bright future in India?",
+       "answer": "India is a tropical country with abundant sunshine; it is renewable and non-polluting; reduces dependence on fossil fuels and firewood; useful in rural areas; costs are falling.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

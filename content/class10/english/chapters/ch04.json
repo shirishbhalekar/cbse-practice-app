@@ -1,0 +1,217 @@
+{
+ "id": "e10-ch04",
+ "number": 4,
+ "name": "Grammar: Gap Filling and Editing",
+ "sets": [
+  {
+   "id": "e10-ch04-s1",
+   "mcqs": [
+    {
+     "id": "e10-ch04-s1-01",
+     "q": "Find the error: 'One of my friend is a doctor.'",
+     "options": [
+      "One",
+      "friend → friends",
+      "is",
+      "doctor"
+     ],
+     "answer": 1,
+     "explanation": "One of + plural noun."
+    },
+    {
+     "id": "e10-ch04-s1-02",
+     "q": "Fill in: 'He has been living here ___ 2015.'",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "answer": 1,
+     "explanation": "Point of time."
+    },
+    {
+     "id": "e10-ch04-s1-03",
+     "q": "Find the error: 'She is senior than me.'",
+     "options": [
+      "She",
+      "senior than → senior to",
+      "is",
+      "me"
+     ],
+     "answer": 1,
+     "explanation": "Senior to."
+    },
+    {
+     "id": "e10-ch04-s1-04",
+     "q": "Fill in: 'I look forward ___ meeting you.'",
+     "options": [
+      "for",
+      "to",
+      "at",
+      "in"
+     ],
+     "answer": 1,
+     "explanation": "Look forward to + -ing."
+    },
+    {
+     "id": "e10-ch04-s1-05",
+     "q": "Find the error: 'The furnitures are new.'",
+     "options": [
+      "furnitures → furniture is",
+      "The",
+      "new",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Furniture is uncountable."
+    },
+    {
+     "id": "e10-ch04-s1-06",
+     "q": "Fill in: 'She is good ___ painting.'",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "with"
+     ],
+     "answer": 1,
+     "explanation": "Good at."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch04-s2",
+   "mcqs": [
+    {
+     "id": "e10-ch04-s2-01",
+     "q": "Find the error: 'He did not came yesterday.'",
+     "options": [
+      "did not",
+      "came → come",
+      "yesterday",
+      "He"
+     ],
+     "answer": 1,
+     "explanation": "Did + base verb."
+    },
+    {
+     "id": "e10-ch04-s2-02",
+     "q": "Fill in: 'The river flows ___ the bridge.'",
+     "options": [
+      "under",
+      "on",
+      "at",
+      "into"
+     ],
+     "answer": 0,
+     "explanation": "Beneath the bridge."
+    },
+    {
+     "id": "e10-ch04-s2-03",
+     "q": "Find the error: 'I prefer tea than coffee.'",
+     "options": [
+      "prefer",
+      "than → to",
+      "tea",
+      "coffee"
+     ],
+     "answer": 1,
+     "explanation": "Prefer A to B."
+    },
+    {
+     "id": "e10-ch04-s2-04",
+     "q": "Fill in: 'Neither Ram ___ Shyam came.'",
+     "options": [
+      "or",
+      "nor",
+      "and",
+      "but"
+     ],
+     "answer": 1,
+     "explanation": "Neither…nor."
+    },
+    {
+     "id": "e10-ch04-s2-05",
+     "q": "Find the error: 'Each students must bring a pencil.'",
+     "options": [
+      "Each students → Each student",
+      "must",
+      "bring",
+      "pencil"
+     ],
+     "answer": 0,
+     "explanation": "Each + singular."
+    },
+    {
+     "id": "e10-ch04-s2-06",
+     "q": "Fill in: 'He is the ___ boy in the class.'",
+     "options": [
+      "tall",
+      "taller",
+      "tallest",
+      "most tall"
+     ],
+     "answer": 2,
+     "explanation": "Superlative."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e10-ch04-p1",
+   "title": "Chapter 4: Grammar: Gap Filling and Editing — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Edit (one error per line): 'Yesterday I go to the market. / I buyed some fruits.'",
+       "answer": "go → went; buyed → bought",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Fill in the blanks: 'Mount Everest is ___ (1) highest peak ___ (2) the world.'",
+       "answer": "(1) the (2) in",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Correct the three errors: 'Rahul and his friends was playing cricket when it start raining. They runs home.'",
+       "answer": "was → were; start → started; runs → ran",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Fill in suitable words: 'Plants ___ (1) their food by photosynthesis. They need sunlight, water ___ (2) carbon dioxide. Oxygen is released ___ (3) a by-product.'",
+       "answer": "(1) make (2) and (3) as",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
