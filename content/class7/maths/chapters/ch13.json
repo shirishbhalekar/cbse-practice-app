@@ -2,102 +2,267 @@
  "id": "m7-ch13",
  "number": 13,
  "name": "Connecting the Dots",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-13-01",
-   "q": "The mean of 4, 6 and 8 is:",
-   "options": [
-    "5",
-    "6",
-    "7",
-    "18"
-   ],
-   "answer": 1,
-   "explanation": "(4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6."
+   "id": "m7-ch13-s1",
+   "mcqs": [
+    {
+     "id": "m7-13-01",
+     "q": "The mean of 4, 6 and 8 is:",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "18"
+     ],
+     "answer": 1,
+     "explanation": "(4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6."
+    },
+    {
+     "id": "m7-13-02",
+     "q": "The median of 3, 9, 5, 7, 1 is:",
+     "options": [
+      "5",
+      "7",
+      "9",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "Arrange: 1, 3, 5, 7, 9. The middle value is 5."
+    },
+    {
+     "id": "m7-13-03",
+     "q": "The mode of 2, 3, 3, 5, 3, 6 is:",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "3 occurs most often."
+    },
+    {
+     "id": "m7-13-04",
+     "q": "The range of 12, 7, 20, 15 is:",
+     "options": [
+      "8",
+      "13",
+      "20",
+      "7"
+     ],
+     "answer": 1,
+     "explanation": "20 − 7 = 13."
+    },
+    {
+     "id": "m7-13-05",
+     "q": "The mean of five numbers is 10. Their sum is:",
+     "options": [
+      "2",
+      "15",
+      "50",
+      "10"
+     ],
+     "answer": 2,
+     "explanation": "Sum = mean × count = 10 × 5 = 50."
+    },
+    {
+     "id": "m7-13-06",
+     "q": "Which graph best shows how a quantity changes over time?",
+     "options": [
+      "Pictograph",
+      "Line graph",
+      "Tally table",
+      "Pie of a single value"
+     ],
+     "answer": 1,
+     "explanation": "A line graph connects points over time."
+    },
+    {
+     "id": "m7-13-07",
+     "q": "The median of 2, 4, 6, 8 is:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "20"
+     ],
+     "answer": 1,
+     "explanation": "Even count: average of the middle two, (4 + 6) ÷ 2 = 5."
+    },
+    {
+     "id": "m7-13-08",
+     "q": "Runs scored: 30, 45, 30, 60. The mean is:",
+     "options": [
+      "30",
+      "41.25",
+      "45",
+      "165"
+     ],
+     "answer": 1,
+     "explanation": "165 ÷ 4 = 41.25."
+    }
+   ]
   },
   {
-   "id": "m7-13-02",
-   "q": "The median of 3, 9, 5, 7, 1 is:",
-   "options": [
-    "5",
-    "7",
-    "9",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "Arrange: 1, 3, 5, 7, 9. The middle value is 5."
-  },
+   "id": "m7-ch13-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch13-s2-01",
+     "q": "The mean of 10, 20, 30, 40 is:",
+     "options": [
+      "20",
+      "25",
+      "30",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "100 ÷ 4 = 25."
+    },
+    {
+     "id": "m7-ch13-s2-02",
+     "q": "The median of 7, 3, 9, 1, 5, 11, 13 is:",
+     "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+     ],
+     "answer": 1,
+     "explanation": "Arrange: 1, 3, 5, 7, 9, 11, 13. Middle is 7."
+    },
+    {
+     "id": "m7-ch13-s2-03",
+     "q": "The mode of 4, 4, 5, 6, 6, 6, 7 is:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 2,
+     "explanation": "6 occurs three times."
+    },
+    {
+     "id": "m7-ch13-s2-04",
+     "q": "Marks: 35, 42, 28, 50. The range is:",
+     "options": [
+      "22",
+      "15",
+      "50",
+      "28"
+     ],
+     "answer": 0,
+     "explanation": "50 − 28 = 22."
+    },
+    {
+     "id": "m7-ch13-s2-05",
+     "q": "If each value in a data set increases by 5, the mean:",
+     "options": [
+      "Stays the same",
+      "Increases by 5",
+      "Doubles",
+      "Decreases by 5"
+     ],
+     "answer": 1,
+     "explanation": "Adding 5 to every value adds 5 to the mean."
+    },
+    {
+     "id": "m7-ch13-s2-06",
+     "q": "Which average is best for 'most popular shoe size'?",
+     "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+     ],
+     "answer": 2,
+     "explanation": "The mode tells the most frequent value."
+    },
+    {
+     "id": "m7-ch13-s2-07",
+     "q": "The mean of 6 numbers is 15. One number is removed and the mean of the rest is 14. The removed number is:",
+     "options": [
+      "15",
+      "20",
+      "14",
+      "1"
+     ],
+     "answer": 1,
+     "explanation": "90 − 70 = 20."
+    },
+    {
+     "id": "m7-ch13-s2-08",
+     "q": "A bar graph uses scale 1 cm = 10 students. A bar of 4.5 cm shows:",
+     "options": [
+      "45 students",
+      "4.5 students",
+      "450 students",
+      "14.5 students"
+     ],
+     "answer": 0,
+     "explanation": "4.5 × 10 = 45."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-13-03",
-   "q": "The mode of 2, 3, 3, 5, 3, 6 is:",
-   "options": [
-    "2",
-    "3",
-    "5",
-    "6"
+   "id": "m7-ch13-p1",
+   "title": "Chapter 13: Connecting the Dots — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "3 occurs most often."
-  },
-  {
-   "id": "m7-13-04",
-   "q": "The range of 12, 7, 20, 15 is:",
-   "options": [
-    "8",
-    "13",
-    "20",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "20 − 7 = 13."
-  },
-  {
-   "id": "m7-13-05",
-   "q": "The mean of five numbers is 10. Their sum is:",
-   "options": [
-    "2",
-    "15",
-    "50",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "Sum = mean × count = 10 × 5 = 50."
-  },
-  {
-   "id": "m7-13-06",
-   "q": "Which graph best shows how a quantity changes over time?",
-   "options": [
-    "Pictograph",
-    "Line graph",
-    "Tally table",
-    "Pie of a single value"
-   ],
-   "answer": 1,
-   "explanation": "A line graph connects points over time."
-  },
-  {
-   "id": "m7-13-07",
-   "q": "The median of 2, 4, 6, 8 is:",
-   "options": [
-    "4",
-    "5",
-    "6",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "Even count: average of the middle two, (4 + 6) ÷ 2 = 5."
-  },
-  {
-   "id": "m7-13-08",
-   "q": "Runs scored: 30, 45, 30, 60. The mean is:",
-   "options": [
-    "30",
-    "41.25",
-    "45",
-    "165"
-   ],
-   "answer": 1,
-   "explanation": "165 ÷ 4 = 41.25."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the mean of 12, 15, 18, 20, 25.",
+       "answer": "Sum = 90; mean = 18",
+       "scheme": [
+        "1 mark for sum",
+        "1 mark for 18"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the median and mode of: 3, 5, 5, 6, 8, 9, 5.",
+       "answer": "Arranged: 3, 5, 5, 5, 6, 8, 9. Median 5, mode 5.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Rainfall (mm) for a week: 12, 0, 8, 20, 4, 0, 6. Find the mean rainfall and the range. On how many days was rainfall above the mean?",
+       "answer": "Mean = 50 ÷ 7 ≈ 7.14 mm; range = 20; days above mean: 12, 8, 20 = 3 days",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "The mean age of 5 children is 10 years. A child of 16 years joins. Find the new mean age.",
+       "answer": "Total = 50; new total = 66; new mean = 11 years",
+       "scheme": [
+        "1 mark for 50",
+        "1 mark for 66",
+        "1 mark for 11"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

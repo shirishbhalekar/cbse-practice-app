@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch15",
+ "number": 15,
+ "name": "Empires and Kingdoms: 6th to 10th Centuries",
+ "sets": [
+  {
+   "id": "ss7-ch15-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch15-s1-01",
+     "q": "Harshavardhana ruled from his capital at:",
+     "options": [
+      "Kannauj",
+      "Delhi",
+      "Madurai",
+      "Kanchi"
+     ],
+     "answer": 0,
+     "explanation": "Harsha's capital was Kannauj (earlier Thanesar)."
+    },
+    {
+     "id": "ss7-ch15-s1-02",
+     "q": "Who wrote Harshacharita, a biography of Harsha?",
+     "options": [
+      "Banabhatta",
+      "Kalidasa",
+      "Kautilya",
+      "Tulsidas"
+     ],
+     "answer": 0,
+     "explanation": "Banabhatta was Harsha's court poet."
+    },
+    {
+     "id": "ss7-ch15-s1-03",
+     "q": "The Chinese pilgrim who visited Harsha's court was:",
+     "options": [
+      "Xuanzang",
+      "Faxian",
+      "Marco Polo",
+      "Ibn Battuta"
+     ],
+     "answer": 0,
+     "explanation": "Xuanzang stayed at Nalanda."
+    },
+    {
+     "id": "ss7-ch15-s1-04",
+     "q": "The Pallavas ruled from:",
+     "options": [
+      "Kanchipuram",
+      "Delhi",
+      "Patna",
+      "Ujjain"
+     ],
+     "answer": 0,
+     "explanation": "Kanchipuram was their capital."
+    },
+    {
+     "id": "ss7-ch15-s1-05",
+     "q": "The shore temple at Mahabalipuram was built by the:",
+     "options": [
+      "Pallavas",
+      "Mughals",
+      "British",
+      "Guptas"
+     ],
+     "answer": 0,
+     "explanation": "Pallava rulers built it."
+    },
+    {
+     "id": "ss7-ch15-s1-06",
+     "q": "The Chalukyas of Badami ruled in present-day:",
+     "options": [
+      "Karnataka",
+      "Punjab",
+      "Bengal",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Badami is in Karnataka."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch15-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch15-s2-01",
+     "q": "Pulakeshin II of the Chalukyas defeated:",
+     "options": [
+      "Harsha",
+      "Ashoka",
+      "Akbar",
+      "Babur"
+     ],
+     "answer": 0,
+     "explanation": "He stopped Harsha's advance south of the Narmada."
+    },
+    {
+     "id": "ss7-ch15-s2-02",
+     "q": "The 'tripartite struggle' for Kannauj was among the Palas, Pratiharas and:",
+     "options": [
+      "Rashtrakutas",
+      "Mughals",
+      "Cholas",
+      "Marathas"
+     ],
+     "answer": 0,
+     "explanation": "Three powers fought over Kannauj."
+    },
+    {
+     "id": "ss7-ch15-s2-03",
+     "q": "The Kailash temple at Ellora was built by the:",
+     "options": [
+      "Rashtrakutas",
+      "Guptas",
+      "Mauryas",
+      "Mughals"
+     ],
+     "answer": 0,
+     "explanation": "Cut from a single rock."
+    },
+    {
+     "id": "ss7-ch15-s2-04",
+     "q": "The Pala kings ruled mainly in:",
+     "options": [
+      "Bengal and Bihar",
+      "Tamil Nadu",
+      "Gujarat",
+      "Kashmir"
+     ],
+     "answer": 0,
+     "explanation": "They supported Buddhist learning."
+    },
+    {
+     "id": "ss7-ch15-s2-05",
+     "q": "Vikramashila was a famous centre of:",
+     "options": [
+      "Buddhist learning",
+      "Shipbuilding",
+      "Mining",
+      "Trade only"
+     ],
+     "answer": 0,
+     "explanation": "Founded by the Pala king Dharmapala."
+    },
+    {
+     "id": "ss7-ch15-s2-06",
+     "q": "Rock-cut temples are carved:",
+     "options": [
+      "Out of solid rock",
+      "With bricks",
+      "With glass",
+      "With wood only"
+     ],
+     "answer": 0,
+     "explanation": "For example, Ellora and Mahabalipuram."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch15-p1",
+   "title": "Chapter 15: Empires and Kingdoms: 6th to 10th Centuries — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Who was Xuanzang? Why is his account important?",
+       "answer": "A Chinese Buddhist pilgrim who visited India in Harsha's time; his writings describe Harsha's rule, Nalanda and Indian society.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two dynasties of South India of this period and one monument of each.",
+       "answer": "Pallavas – Shore temple, Mahabalipuram. Chalukyas – Badami/Aihole/Pattadakal temples. Rashtrakutas – Kailash temple, Ellora.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What was the tripartite struggle? Why was Kannauj important?",
+       "answer": "A long fight among the Palas, Pratiharas and Rashtrakutas to control Kannauj, which was a rich city on the Ganga plain and a symbol of power.",
+       "scheme": [
+        "1 mark for the three powers",
+        "2 marks for reasons"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three features of temple architecture in this period.",
+       "answer": "Rock-cut temples, structural stone temples, carvings of gods and stories, towers (shikhara/vimana), temples as centres of town life.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

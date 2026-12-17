@@ -2,102 +2,268 @@
  "id": "s7-ch10",
  "number": 10,
  "name": "Life Processes in Plants",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-10-01",
-   "q": "Plants make food by the process of:",
-   "options": [
-    "Respiration",
-    "Photosynthesis",
-    "Transpiration",
-    "Digestion"
-   ],
-   "answer": 1,
-   "explanation": "Using sunlight, water and carbon dioxide."
+   "id": "s7-ch10-s1",
+   "mcqs": [
+    {
+     "id": "s7-10-01",
+     "q": "Plants make food by the process of:",
+     "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Transpiration",
+      "Digestion"
+     ],
+     "answer": 1,
+     "explanation": "Using sunlight, water and carbon dioxide."
+    },
+    {
+     "id": "s7-10-02",
+     "q": "The green pigment that traps sunlight is:",
+     "options": [
+      "Haemoglobin",
+      "Chlorophyll",
+      "Melanin",
+      "Starch"
+     ],
+     "answer": 1,
+     "explanation": "Chlorophyll is in the chloroplasts of leaves."
+    },
+    {
+     "id": "s7-10-03",
+     "q": "Which gas do plants take in for photosynthesis?",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "answer": 1,
+     "explanation": "Carbon dioxide enters through the stomata."
+    },
+    {
+     "id": "s7-10-04",
+     "q": "Which gas is released during photosynthesis?",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Methane"
+     ],
+     "answer": 1,
+     "explanation": "Oxygen is given out."
+    },
+    {
+     "id": "s7-10-05",
+     "q": "Food made in leaves is stored mainly as:",
+     "options": [
+      "Protein",
+      "Starch",
+      "Fat",
+      "Water"
+     ],
+     "answer": 1,
+     "explanation": "Plants store extra glucose as starch."
+    },
+    {
+     "id": "s7-10-06",
+     "q": "Water is carried from roots to leaves through:",
+     "options": [
+      "Phloem",
+      "Xylem",
+      "Stomata",
+      "Petals"
+     ],
+     "answer": 1,
+     "explanation": "Xylem tubes carry water and minerals upward."
+    },
+    {
+     "id": "s7-10-07",
+     "q": "Food is carried from leaves to other parts through:",
+     "options": [
+      "Xylem",
+      "Phloem",
+      "Roots",
+      "Root hairs"
+     ],
+     "answer": 1,
+     "explanation": "Phloem transports food."
+    },
+    {
+     "id": "s7-10-08",
+     "q": "Loss of water vapour from leaves is called:",
+     "options": [
+      "Photosynthesis",
+      "Transpiration",
+      "Respiration",
+      "Germination"
+     ],
+     "answer": 1,
+     "explanation": "Transpiration happens through stomata."
+    }
+   ]
   },
   {
-   "id": "s7-10-02",
-   "q": "The green pigment that traps sunlight is:",
-   "options": [
-    "Haemoglobin",
-    "Chlorophyll",
-    "Melanin",
-    "Starch"
-   ],
-   "answer": 1,
-   "explanation": "Chlorophyll is in the chloroplasts of leaves."
-  },
+   "id": "s7-ch10-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch10-s2-01",
+     "q": "Tiny pores on the leaf surface are called:",
+     "options": [
+      "Veins",
+      "Stomata",
+      "Roots",
+      "Xylem"
+     ],
+     "answer": 1,
+     "explanation": "Stomata allow gas exchange."
+    },
+    {
+     "id": "s7-ch10-s2-02",
+     "q": "Plants that cannot make their own food and live on other plants, like Cuscuta, are:",
+     "options": [
+      "Autotrophs",
+      "Parasites",
+      "Saprotrophs",
+      "Insectivores"
+     ],
+     "answer": 1,
+     "explanation": "Cuscuta takes food from its host."
+    },
+    {
+     "id": "s7-ch10-s2-03",
+     "q": "Pitcher plant traps insects to get:",
+     "options": [
+      "Water",
+      "Nitrogen",
+      "Sunlight",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "explanation": "It grows in soil poor in nitrogen."
+    },
+    {
+     "id": "s7-ch10-s2-04",
+     "q": "Mushrooms get food from dead and decaying matter. They are:",
+     "options": [
+      "Parasites",
+      "Saprotrophs",
+      "Autotrophs",
+      "Producers"
+     ],
+     "answer": 1,
+     "explanation": "Saprotrophs feed on dead matter."
+    },
+    {
+     "id": "s7-ch10-s2-05",
+     "q": "Lichens show a partnership between:",
+     "options": [
+      "Alga and fungus",
+      "Two trees",
+      "Insect and plant",
+      "Bacteria and virus"
+     ],
+     "answer": 0,
+     "explanation": "This is symbiosis."
+    },
+    {
+     "id": "s7-ch10-s2-06",
+     "q": "Plants respire:",
+     "options": [
+      "Only at night",
+      "Day and night",
+      "Only in sunlight",
+      "Never"
+     ],
+     "answer": 1,
+     "explanation": "Respiration happens all the time."
+    },
+    {
+     "id": "s7-ch10-s2-07",
+     "q": "The test for starch in a leaf uses:",
+     "options": [
+      "Litmus",
+      "Iodine solution",
+      "Turmeric",
+      "Phenolphthalein"
+     ],
+     "answer": 1,
+     "explanation": "Starch turns blue-black with iodine."
+    },
+    {
+     "id": "s7-ch10-s2-08",
+     "q": "Root hairs help in:",
+     "options": [
+      "Making food",
+      "Absorbing water and minerals",
+      "Releasing oxygen",
+      "Making flowers"
+     ],
+     "answer": 1,
+     "explanation": "They increase surface area for absorption."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-10-03",
-   "q": "Which gas do plants take in for photosynthesis?",
-   "options": [
-    "Oxygen",
-    "Carbon dioxide",
-    "Nitrogen",
-    "Hydrogen"
+   "id": "s7-ch10-p1",
+   "title": "Chapter 10: Life Processes in Plants — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Carbon dioxide enters through the stomata."
-  },
-  {
-   "id": "s7-10-04",
-   "q": "Which gas is released during photosynthesis?",
-   "options": [
-    "Carbon dioxide",
-    "Oxygen",
-    "Nitrogen",
-    "Methane"
-   ],
-   "answer": 1,
-   "explanation": "Oxygen is given out."
-  },
-  {
-   "id": "s7-10-05",
-   "q": "Food made in leaves is stored mainly as:",
-   "options": [
-    "Protein",
-    "Starch",
-    "Fat",
-    "Water"
-   ],
-   "answer": 1,
-   "explanation": "Plants store extra glucose as starch."
-  },
-  {
-   "id": "s7-10-06",
-   "q": "Water is carried from roots to leaves through:",
-   "options": [
-    "Phloem",
-    "Xylem",
-    "Stomata",
-    "Petals"
-   ],
-   "answer": 1,
-   "explanation": "Xylem tubes carry water and minerals upward."
-  },
-  {
-   "id": "s7-10-07",
-   "q": "Food is carried from leaves to other parts through:",
-   "options": [
-    "Xylem",
-    "Phloem",
-    "Roots",
-    "Root hairs"
-   ],
-   "answer": 1,
-   "explanation": "Phloem transports food."
-  },
-  {
-   "id": "s7-10-08",
-   "q": "Loss of water vapour from leaves is called:",
-   "options": [
-    "Photosynthesis",
-    "Transpiration",
-    "Respiration",
-    "Germination"
-   ],
-   "answer": 1,
-   "explanation": "Transpiration happens through stomata."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write a word equation for photosynthesis.",
+       "answer": "Carbon dioxide + water → (sunlight, chlorophyll) → glucose + oxygen",
+       "scheme": [
+        "1 mark for reactants",
+        "1 mark for products and conditions"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Distinguish between autotrophs and heterotrophs with one example each.",
+       "answer": "Autotrophs make their own food (green plants). Heterotrophs depend on others (animals, fungi).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe an experiment to show that sunlight is necessary for photosynthesis.",
+       "answer": "Keep a potted plant in dark for 2 days, cover part of a leaf with black paper, keep in sunlight, then test the leaf with iodine: covered part does not turn blue-black.",
+       "scheme": [
+        "1 mark for destarching",
+        "1 mark for partial covering",
+        "1 mark for result"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain transpiration and give two of its uses to the plant.",
+       "answer": "Loss of water vapour through stomata. Uses: cools the plant, helps pull water and minerals up from roots.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark each use"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

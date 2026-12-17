@@ -2,102 +2,267 @@
  "id": "m7-ch14",
  "number": 14,
  "name": "Constructions and Tilings",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-14-01",
-   "q": "Which regular polygon can tile a floor with no gaps on its own?",
-   "options": [
-    "Regular pentagon",
-    "Regular hexagon",
-    "Regular octagon",
-    "Circle"
-   ],
-   "answer": 1,
-   "explanation": "Three hexagons meet at a point: 3 × 120° = 360°."
+   "id": "m7-ch14-s1",
+   "mcqs": [
+    {
+     "id": "m7-14-01",
+     "q": "Which regular polygon can tile a floor with no gaps on its own?",
+     "options": [
+      "Regular pentagon",
+      "Regular hexagon",
+      "Regular octagon",
+      "Circle"
+     ],
+     "answer": 1,
+     "explanation": "Three hexagons meet at a point: 3 × 120° = 360°."
+    },
+    {
+     "id": "m7-14-02",
+     "q": "Square tiles fit together without gaps because four angles of 90° make:",
+     "options": [
+      "180°",
+      "270°",
+      "360°",
+      "450°"
+     ],
+     "answer": 2,
+     "explanation": "4 × 90° = 360°, a full turn."
+    },
+    {
+     "id": "m7-14-03",
+     "q": "How many equilateral triangles meet at a point in a triangle tiling?",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "6 × 60° = 360°."
+    },
+    {
+     "id": "m7-14-04",
+     "q": "Each interior angle of a regular hexagon is:",
+     "options": [
+      "90°",
+      "108°",
+      "120°",
+      "135°"
+     ],
+     "answer": 2,
+     "explanation": "Regular hexagon angles are 120°."
+    },
+    {
+     "id": "m7-14-05",
+     "q": "Regular pentagons cannot tile a floor alone because 108° does not divide:",
+     "options": [
+      "90°",
+      "180°",
+      "360°",
+      "540°"
+     ],
+     "answer": 2,
+     "explanation": "360 ÷ 108 is not a whole number."
+    },
+    {
+     "id": "m7-14-06",
+     "q": "To draw a perpendicular bisector of a line segment, we use a:",
+     "options": [
+      "Protractor only",
+      "Compass and ruler",
+      "Thermometer",
+      "Set square only"
+     ],
+     "answer": 1,
+     "explanation": "Arcs from both ends with a compass, then join with a ruler."
+    },
+    {
+     "id": "m7-14-07",
+     "q": "The perpendicular bisector of AB cuts AB:",
+     "options": [
+      "At A",
+      "At its midpoint at 90°",
+      "At B",
+      "At 45°"
+     ],
+     "answer": 1,
+     "explanation": "It passes through the midpoint and is perpendicular."
+    },
+    {
+     "id": "m7-14-08",
+     "q": "Each interior angle of a square is:",
+     "options": [
+      "60°",
+      "90°",
+      "108°",
+      "120°"
+     ],
+     "answer": 1,
+     "explanation": "All four angles are right angles."
+    }
+   ]
   },
   {
-   "id": "m7-14-02",
-   "q": "Square tiles fit together without gaps because four angles of 90° make:",
-   "options": [
-    "180°",
-    "270°",
-    "360°",
-    "450°"
-   ],
-   "answer": 2,
-   "explanation": "4 × 90° = 360°, a full turn."
-  },
+   "id": "m7-ch14-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch14-s2-01",
+     "q": "Each interior angle of a regular octagon is:",
+     "options": [
+      "108°",
+      "120°",
+      "135°",
+      "140°"
+     ],
+     "answer": 2,
+     "explanation": "Regular octagon angles are 135°."
+    },
+    {
+     "id": "m7-ch14-s2-02",
+     "q": "A regular octagon and a square can tile together because 135° + 135° + 90° =",
+     "options": [
+      "300°",
+      "360°",
+      "270°",
+      "180°"
+     ],
+     "answer": 1,
+     "explanation": "They fill a full turn."
+    },
+    {
+     "id": "m7-ch14-s2-03",
+     "q": "How many squares meet at each corner in a square tiling?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "4 × 90° = 360°."
+    },
+    {
+     "id": "m7-ch14-s2-04",
+     "q": "To bisect an angle, we use a:",
+     "options": [
+      "Compass and ruler",
+      "Thermometer",
+      "Clock",
+      "Calculator"
+     ],
+     "answer": 0,
+     "explanation": "Arcs from the vertex and arms, then join."
+    },
+    {
+     "id": "m7-ch14-s2-05",
+     "q": "An angle of 60° can be constructed with a compass by drawing:",
+     "options": [
+      "An equilateral triangle",
+      "A square",
+      "A circle only",
+      "A hexagon only"
+     ],
+     "answer": 0,
+     "explanation": "Equal arcs make an equilateral triangle with 60° angles."
+    },
+    {
+     "id": "m7-ch14-s2-06",
+     "q": "Bisecting a 60° angle gives:",
+     "options": [
+      "120°",
+      "30°",
+      "45°",
+      "15°"
+     ],
+     "answer": 1,
+     "explanation": "Half of 60° is 30°."
+    },
+    {
+     "id": "m7-ch14-s2-07",
+     "q": "A tiling with no gaps or overlaps is called a:",
+     "options": [
+      "Tessellation",
+      "Reflection",
+      "Rotation",
+      "Translation"
+     ],
+     "answer": 0,
+     "explanation": "Tessellation covers a plane completely."
+    },
+    {
+     "id": "m7-ch14-s2-08",
+     "q": "Can regular hexagons and equilateral triangles tile together?",
+     "options": [
+      "No",
+      "Yes, e.g. 120 + 120 + 60 + 60 = 360",
+      "Only hexagons",
+      "Only triangles"
+     ],
+     "answer": 1,
+     "explanation": "Their angles can make 360°."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-14-03",
-   "q": "How many equilateral triangles meet at a point in a triangle tiling?",
-   "options": [
-    "3",
-    "4",
-    "6",
-    "8"
+   "id": "m7-ch14-p1",
+   "title": "Chapter 14: Constructions and Tilings — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "6 × 60° = 360°."
-  },
-  {
-   "id": "m7-14-04",
-   "q": "Each interior angle of a regular hexagon is:",
-   "options": [
-    "90°",
-    "108°",
-    "120°",
-    "135°"
-   ],
-   "answer": 2,
-   "explanation": "Regular hexagon angles are 120°."
-  },
-  {
-   "id": "m7-14-05",
-   "q": "Regular pentagons cannot tile a floor alone because 108° does not divide:",
-   "options": [
-    "90°",
-    "180°",
-    "360°",
-    "540°"
-   ],
-   "answer": 2,
-   "explanation": "360 ÷ 108 is not a whole number."
-  },
-  {
-   "id": "m7-14-06",
-   "q": "To draw a perpendicular bisector of a line segment, we use a:",
-   "options": [
-    "Protractor only",
-    "Compass and ruler",
-    "Thermometer",
-    "Set square only"
-   ],
-   "answer": 1,
-   "explanation": "Arcs from both ends with a compass, then join with a ruler."
-  },
-  {
-   "id": "m7-14-07",
-   "q": "The perpendicular bisector of AB cuts AB:",
-   "options": [
-    "At A",
-    "At its midpoint at 90°",
-    "At B",
-    "At 45°"
-   ],
-   "answer": 1,
-   "explanation": "It passes through the midpoint and is perpendicular."
-  },
-  {
-   "id": "m7-14-08",
-   "q": "Each interior angle of a square is:",
-   "options": [
-    "60°",
-    "90°",
-    "108°",
-    "120°"
-   ],
-   "answer": 1,
-   "explanation": "All four angles are right angles."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Construct an angle of 60° using only a ruler and compass. Write the steps.",
+       "answer": "Draw ray OA; with centre O draw an arc cutting OA at P; with centre P same radius cut the arc at Q; join OQ. ∠QOA = 60°.",
+       "scheme": [
+        "1 mark for correct construction",
+        "1 mark for steps"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why can regular pentagons not tile a floor by themselves?",
+       "answer": "Each angle is 108°; 360 ÷ 108 is not a whole number, so gaps or overlaps occur.",
+       "scheme": [
+        "1 mark for 108°",
+        "1 mark for reasoning"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Draw a line segment AB = 7 cm and construct its perpendicular bisector. Measure AM, where M is the midpoint.",
+       "answer": "Correct construction; AM = 3.5 cm",
+       "scheme": [
+        "2 marks for construction",
+        "1 mark for AM = 3.5 cm"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Show by angle sums that squares, equilateral triangles and regular hexagons can each tile a floor on their own.",
+       "answer": "Square: 4 × 90 = 360; triangle: 6 × 60 = 360; hexagon: 3 × 120 = 360",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

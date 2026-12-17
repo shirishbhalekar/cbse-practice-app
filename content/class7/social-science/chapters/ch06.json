@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch06",
+ "number": 6,
+ "name": "The Age of Reorganisation",
+ "sets": [
+  {
+   "id": "ss7-ch06-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch06-s1-01",
+     "q": "After the Mauryas declined, which dynasty ruled in Magadha?",
+     "options": [
+      "Shunga",
+      "Mughal",
+      "Chola",
+      "Rajput"
+     ],
+     "answer": 0,
+     "explanation": "The Shungas followed the Mauryas."
+    },
+    {
+     "id": "ss7-ch06-s1-02",
+     "q": "The Kushanas were famous for which ruler?",
+     "options": [
+      "Kanishka",
+      "Akbar",
+      "Harsha",
+      "Shivaji"
+     ],
+     "answer": 0,
+     "explanation": "Kanishka was a great Kushana king."
+    },
+    {
+     "id": "ss7-ch06-s1-03",
+     "q": "The Satavahanas ruled mainly in the:",
+     "options": [
+      "Deccan",
+      "Kashmir",
+      "Bengal",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "They ruled parts of the Deccan."
+    },
+    {
+     "id": "ss7-ch06-s1-04",
+     "q": "The Silk Route connected India with:",
+     "options": [
+      "China and Central Asia",
+      "America",
+      "Australia",
+      "Antarctica"
+     ],
+     "answer": 0,
+     "explanation": "It was a trade route across Asia."
+    },
+    {
+     "id": "ss7-ch06-s1-05",
+     "q": "Mahayana Buddhism spread widely during the rule of the:",
+     "options": [
+      "Kushanas",
+      "British",
+      "Mughals",
+      "Marathas"
+     ],
+     "answer": 0,
+     "explanation": "Kanishka supported Buddhism."
+    },
+    {
+     "id": "ss7-ch06-s1-06",
+     "q": "Gandhara art shows a mix of Indian and:",
+     "options": [
+      "Greek styles",
+      "Chinese styles only",
+      "African styles",
+      "American styles"
+     ],
+     "answer": 0,
+     "explanation": "Greek influence is visible in Gandhara sculpture."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch06-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch06-s2-01",
+     "q": "The Cheras, Cholas and Pandyas ruled in:",
+     "options": [
+      "South India",
+      "North-west",
+      "Kashmir",
+      "Bengal"
+     ],
+     "answer": 0,
+     "explanation": "They were early southern kingdoms."
+    },
+    {
+     "id": "ss7-ch06-s2-02",
+     "q": "Sangam literature is in which language?",
+     "options": [
+      "Tamil",
+      "Sanskrit",
+      "Persian",
+      "Pali"
+     ],
+     "answer": 0,
+     "explanation": "Sangam poems are early Tamil literature."
+    },
+    {
+     "id": "ss7-ch06-s2-03",
+     "q": "Trade with the Roman Empire brought to India:",
+     "options": [
+      "Gold coins",
+      "Potatoes",
+      "Tea",
+      "Tobacco"
+     ],
+     "answer": 0,
+     "explanation": "Roman coins have been found in South India."
+    },
+    {
+     "id": "ss7-ch06-s2-04",
+     "q": "Kharavela was a king of:",
+     "options": [
+      "Kalinga",
+      "Gujarat",
+      "Punjab",
+      "Kashmir"
+     ],
+     "answer": 0,
+     "explanation": "Hathigumpha inscription tells about him."
+    },
+    {
+     "id": "ss7-ch06-s2-05",
+     "q": "Mathura was a centre of:",
+     "options": [
+      "Sculpture",
+      "Shipbuilding only",
+      "Coal mining",
+      "Tea"
+     ],
+     "answer": 0,
+     "explanation": "Mathura school of art."
+    },
+    {
+     "id": "ss7-ch06-s2-06",
+     "q": "Ports like Arikamedu were important for:",
+     "options": [
+      "Sea trade",
+      "Mountaineering",
+      "Desert farming",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Goods were traded across the seas."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch06-p1",
+   "title": "Chapter 6: The Age of Reorganisation — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two kingdoms that rose after the Mauryan Empire declined.",
+       "answer": "Any two: Shungas, Kushanas, Satavahanas, Indo-Greeks, Kalinga (Kharavela), Cheras/Cholas/Pandyas.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What was the Silk Route? Why was it important?",
+       "answer": "A network of trade routes linking China with Central Asia, India and Europe; it carried silk, spices, ideas and religions.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three features of Gandhara or Mathura art.",
+       "answer": "Gandhara: Greek-style faces, wavy hair, grey stone. Mathura: red sandstone, Indian style, Buddha and Jain figures.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How did trade help the Satavahanas and southern kingdoms?",
+       "answer": "Ports traded with Rome and South-East Asia; brought gold, wealth, growth of towns and crafts.",
+       "scheme": [
+        "1 mark each point"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

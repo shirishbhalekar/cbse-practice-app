@@ -2,102 +2,269 @@
  "id": "m7-ch04",
  "number": 4,
  "name": "Expressions Using Letter-Numbers",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-04-01",
-   "q": "If a pen costs ₹p, what is the cost of 5 pens?",
-   "options": [
-    "5 + p",
-    "5p",
-    "p − 5",
-    "p ÷ 5"
-   ],
-   "answer": 1,
-   "explanation": "5 pens cost 5 × p = 5p."
+   "id": "m7-ch04-s1",
+   "mcqs": [
+    {
+     "id": "m7-04-01",
+     "q": "If a pen costs ₹p, what is the cost of 5 pens?",
+     "options": [
+      "5 + p",
+      "5p",
+      "p − 5",
+      "p ÷ 5"
+     ],
+     "answer": 1,
+     "explanation": "5 pens cost 5 × p = 5p."
+    },
+    {
+     "id": "m7-04-02",
+     "q": "Find the value of 3x + 2 when x = 4.",
+     "options": [
+      "9",
+      "14",
+      "12",
+      "20"
+     ],
+     "answer": 1,
+     "explanation": "3 × 4 + 2 = 14."
+    },
+    {
+     "id": "m7-04-03",
+     "q": "Ravi is r years old. His sister is 3 years older. Her age is:",
+     "options": [
+      "r − 3",
+      "3r",
+      "r + 3",
+      "r ÷ 3"
+     ],
+     "answer": 2,
+     "explanation": "Older by 3 means add 3."
+    },
+    {
+     "id": "m7-04-04",
+     "q": "Simplify 4a + 3a − 2a.",
+     "options": [
+      "5a",
+      "9a",
+      "4a",
+      "a"
+     ],
+     "answer": 0,
+     "explanation": "4 + 3 − 2 = 5, so 5a."
+    },
+    {
+     "id": "m7-04-05",
+     "q": "Which are like terms?",
+     "options": [
+      "3x and 3y",
+      "5m and −2m",
+      "2a and a²",
+      "7 and 7p"
+     ],
+     "answer": 1,
+     "explanation": "Like terms have the same letter part."
+    },
+    {
+     "id": "m7-04-06",
+     "q": "The perimeter of a square of side s is:",
+     "options": [
+      "s + 4",
+      "4s",
+      "s²",
+      "2s"
+     ],
+     "answer": 1,
+     "explanation": "Four equal sides: s + s + s + s = 4s."
+    },
+    {
+     "id": "m7-04-07",
+     "q": "Simplify (5k + 3) + (2k − 1).",
+     "options": [
+      "7k + 2",
+      "7k + 4",
+      "3k + 2",
+      "10k"
+     ],
+     "answer": 0,
+     "explanation": "5k + 2k = 7k and 3 − 1 = 2."
+    },
+    {
+     "id": "m7-04-08",
+     "q": "If n = 6, what is the value of n² − n?",
+     "options": [
+      "30",
+      "36",
+      "6",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "36 − 6 = 30."
+    }
+   ]
   },
   {
-   "id": "m7-04-02",
-   "q": "Find the value of 3x + 2 when x = 4.",
-   "options": [
-    "9",
-    "14",
-    "12",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "3 × 4 + 2 = 14."
-  },
+   "id": "m7-ch04-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch04-s2-01",
+     "q": "If x = 3 and y = 5, what is 2x + y?",
+     "options": [
+      "11",
+      "13",
+      "16",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "2 × 3 + 5 = 11."
+    },
+    {
+     "id": "m7-ch04-s2-02",
+     "q": "Which expression means 'seven less than t'?",
+     "options": [
+      "7 − t",
+      "t − 7",
+      "7t",
+      "t + 7"
+     ],
+     "answer": 1,
+     "explanation": "Start with t and take away 7."
+    },
+    {
+     "id": "m7-ch04-s2-03",
+     "q": "Simplify 6p − 2p + 3.",
+     "options": [
+      "4p + 3",
+      "7p",
+      "8p + 3",
+      "4p − 3"
+     ],
+     "answer": 0,
+     "explanation": "6p − 2p = 4p."
+    },
+    {
+     "id": "m7-ch04-s2-04",
+     "q": "The number of sides on n squares is:",
+     "options": [
+      "n + 4",
+      "4n",
+      "n − 4",
+      "n ÷ 4"
+     ],
+     "answer": 1,
+     "explanation": "Each square has 4 sides."
+    },
+    {
+     "id": "m7-ch04-s2-05",
+     "q": "Which pair are unlike terms?",
+     "options": [
+      "3a and 7a",
+      "−b and 4b",
+      "2x and 2y",
+      "5m and m"
+     ],
+     "answer": 2,
+     "explanation": "x and y are different letters."
+    },
+    {
+     "id": "m7-ch04-s2-06",
+     "q": "If a = 2, the value of a³ is:",
+     "options": [
+      "6",
+      "8",
+      "9",
+      "5"
+     ],
+     "answer": 1,
+     "explanation": "2 × 2 × 2 = 8."
+    },
+    {
+     "id": "m7-ch04-s2-07",
+     "q": "Simplify 3(x + 2).",
+     "options": [
+      "3x + 2",
+      "3x + 6",
+      "x + 6",
+      "3x + 5"
+     ],
+     "answer": 1,
+     "explanation": "Distribute: 3x + 6."
+    },
+    {
+     "id": "m7-ch04-s2-08",
+     "q": "A rectangle has length l and breadth b. Its perimeter is:",
+     "options": [
+      "l + b",
+      "2(l + b)",
+      "l × b",
+      "2l + b"
+     ],
+     "answer": 1,
+     "explanation": "Perimeter = 2(l + b)."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-04-03",
-   "q": "Ravi is r years old. His sister is 3 years older. Her age is:",
-   "options": [
-    "r − 3",
-    "3r",
-    "r + 3",
-    "r ÷ 3"
+   "id": "m7-ch04-p1",
+   "title": "Chapter 4: Expressions Using Letter-Numbers — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "Older by 3 means add 3."
-  },
-  {
-   "id": "m7-04-04",
-   "q": "Simplify 4a + 3a − 2a.",
-   "options": [
-    "5a",
-    "9a",
-    "4a",
-    "a"
-   ],
-   "answer": 0,
-   "explanation": "4 + 3 − 2 = 5, so 5a."
-  },
-  {
-   "id": "m7-04-05",
-   "q": "Which are like terms?",
-   "options": [
-    "3x and 3y",
-    "5m and −2m",
-    "2a and a²",
-    "7 and 7p"
-   ],
-   "answer": 1,
-   "explanation": "Like terms have the same letter part."
-  },
-  {
-   "id": "m7-04-06",
-   "q": "The perimeter of a square of side s is:",
-   "options": [
-    "s + 4",
-    "4s",
-    "s²",
-    "2s"
-   ],
-   "answer": 1,
-   "explanation": "Four equal sides: s + s + s + s = 4s."
-  },
-  {
-   "id": "m7-04-07",
-   "q": "Simplify (5k + 3) + (2k − 1).",
-   "options": [
-    "7k + 2",
-    "7k + 4",
-    "3k + 2",
-    "10k"
-   ],
-   "answer": 0,
-   "explanation": "5k + 2k = 7k and 3 − 1 = 2."
-  },
-  {
-   "id": "m7-04-08",
-   "q": "If n = 6, what is the value of n² − n?",
-   "options": [
-    "30",
-    "36",
-    "6",
-    "0"
-   ],
-   "answer": 0,
-   "explanation": "36 − 6 = 30."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write expressions: (a) 5 more than twice a number n (b) a number y divided by 4, minus 1.",
+       "answer": "(a) 2n + 5 (b) y/4 − 1",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the value of 4m − 3n when m = 5 and n = 2.",
+       "answer": "20 − 6 = 14",
+       "scheme": [
+        "1 mark for substitution",
+        "1 mark for 14"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Simplify: (7a + 4b − 2) − (3a − b + 5).",
+       "answer": "7a − 3a + 4b + b − 2 − 5 = 4a + 5b − 7",
+       "scheme": [
+        "1 mark for changing signs correctly",
+        "1 mark for combining like terms",
+        "1 mark for 4a + 5b − 7"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Matchstick pattern: 1 triangle uses 3 sticks, 2 joined triangles use 5, 3 use 7. Write an expression for n triangles and find sticks for 10 triangles.",
+       "answer": "2n + 1; for n = 10: 21 sticks",
+       "scheme": [
+        "1 mark for noticing +2 each time",
+        "1 mark for 2n + 1",
+        "1 mark for 21"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

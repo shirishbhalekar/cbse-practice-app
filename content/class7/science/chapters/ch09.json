@@ -2,102 +2,264 @@
  "id": "s7-ch09",
  "number": 9,
  "name": "Life Processes in Animals",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-09-01",
-   "q": "Digestion of food begins in the:",
-   "options": [
-    "Stomach",
-    "Mouth",
-    "Small intestine",
-    "Large intestine"
-   ],
-   "answer": 1,
-   "explanation": "Saliva starts breaking down starch in the mouth."
+   "id": "s7-ch09-s1",
+   "mcqs": [
+    {
+     "id": "s7-09-01",
+     "q": "Digestion of food begins in the:",
+     "options": [
+      "Stomach",
+      "Mouth",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "answer": 1,
+     "explanation": "Saliva starts breaking down starch in the mouth."
+    },
+    {
+     "id": "s7-09-02",
+     "q": "Most digestion and absorption of food takes place in the:",
+     "options": [
+      "Food pipe",
+      "Small intestine",
+      "Large intestine",
+      "Mouth"
+     ],
+     "answer": 1,
+     "explanation": "The small intestine completes digestion and absorbs nutrients."
+    },
+    {
+     "id": "s7-09-03",
+     "q": "The finger-like projections in the small intestine are called:",
+     "options": [
+      "Villi",
+      "Teeth",
+      "Alveoli",
+      "Stomata"
+     ],
+     "answer": 0,
+     "explanation": "Villi increase the surface for absorption."
+    },
+    {
+     "id": "s7-09-04",
+     "q": "Bile is made by the:",
+     "options": [
+      "Stomach",
+      "Liver",
+      "Pancreas",
+      "Kidney"
+     ],
+     "answer": 1,
+     "explanation": "The liver makes bile, which helps digest fats."
+    },
+    {
+     "id": "s7-09-05",
+     "q": "Exchange of gases in human lungs happens in tiny air sacs called:",
+     "options": [
+      "Villi",
+      "Alveoli",
+      "Nephrons",
+      "Stomata"
+     ],
+     "answer": 1,
+     "explanation": "Oxygen enters blood through the alveoli."
+    },
+    {
+     "id": "s7-09-06",
+     "q": "Fish breathe using:",
+     "options": [
+      "Lungs",
+      "Gills",
+      "Skin only",
+      "Spiracles"
+     ],
+     "answer": 1,
+     "explanation": "Gills take oxygen dissolved in water."
+    },
+    {
+     "id": "s7-09-07",
+     "q": "Insects like cockroaches breathe through small openings called:",
+     "options": [
+      "Gills",
+      "Spiracles",
+      "Lungs",
+      "Nostrils"
+     ],
+     "answer": 1,
+     "explanation": "Air enters through spiracles and tracheae."
+    },
+    {
+     "id": "s7-09-08",
+     "q": "Water is mainly absorbed from undigested food in the:",
+     "options": [
+      "Small intestine",
+      "Large intestine",
+      "Stomach",
+      "Mouth"
+     ],
+     "answer": 1,
+     "explanation": "The large intestine absorbs water."
+    }
+   ]
   },
   {
-   "id": "s7-09-02",
-   "q": "Most digestion and absorption of food takes place in the:",
-   "options": [
-    "Food pipe",
-    "Small intestine",
-    "Large intestine",
-    "Mouth"
-   ],
-   "answer": 1,
-   "explanation": "The small intestine completes digestion and absorbs nutrients."
-  },
+   "id": "s7-ch09-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch09-s2-01",
+     "q": "The process of breaking down food into simple substances is:",
+     "options": [
+      "Absorption",
+      "Digestion",
+      "Respiration",
+      "Excretion"
+     ],
+     "answer": 1,
+     "explanation": "Digestion breaks food into absorbable forms."
+    },
+    {
+     "id": "s7-ch09-s2-02",
+     "q": "Saliva helps digest:",
+     "options": [
+      "Proteins",
+      "Starch",
+      "Fats",
+      "Vitamins"
+     ],
+     "answer": 1,
+     "explanation": "Saliva breaks starch into sugar."
+    },
+    {
+     "id": "s7-ch09-s2-03",
+     "q": "The stomach makes:",
+     "options": [
+      "Bile",
+      "Hydrochloric acid and digestive juices",
+      "Saliva",
+      "Insulin only"
+     ],
+     "answer": 1,
+     "explanation": "Acid and juices digest proteins and kill germs."
+    },
+    {
+     "id": "s7-ch09-s2-04",
+     "q": "Grass-eating animals like cows chew the cud. They are called:",
+     "options": [
+      "Carnivores",
+      "Ruminants",
+      "Parasites",
+      "Omnivores"
+     ],
+     "answer": 1,
+     "explanation": "Ruminants bring food back to chew again."
+    },
+    {
+     "id": "s7-ch09-s2-05",
+     "q": "Amoeba captures food using:",
+     "options": [
+      "Teeth",
+      "False feet (pseudopodia)",
+      "Tongue",
+      "Gills"
+     ],
+     "answer": 1,
+     "explanation": "It surrounds food with pseudopodia."
+    },
+    {
+     "id": "s7-ch09-s2-06",
+     "q": "During breathing in, the chest:",
+     "options": [
+      "Contracts",
+      "Expands",
+      "Stays the same",
+      "Shrinks"
+     ],
+     "answer": 1,
+     "explanation": "Ribs move up and out; diaphragm moves down."
+    },
+    {
+     "id": "s7-ch09-s2-07",
+     "q": "Earthworms breathe through their:",
+     "options": [
+      "Lungs",
+      "Moist skin",
+      "Gills",
+      "Spiracles"
+     ],
+     "answer": 1,
+     "explanation": "Gas exchange happens across moist skin."
+    },
+    {
+     "id": "s7-ch09-s2-08",
+     "q": "Absorbed food reaches all body parts through the:",
+     "options": [
+      "Blood",
+      "Bones",
+      "Air",
+      "Nerves"
+     ],
+     "answer": 0,
+     "explanation": "Blood carries nutrients."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-09-03",
-   "q": "The finger-like projections in the small intestine are called:",
-   "options": [
-    "Villi",
-    "Teeth",
-    "Alveoli",
-    "Stomata"
+   "id": "s7-ch09-p1",
+   "title": "Chapter 9: Life Processes in Animals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "Villi increase the surface for absorption."
-  },
-  {
-   "id": "s7-09-04",
-   "q": "Bile is made by the:",
-   "options": [
-    "Stomach",
-    "Liver",
-    "Pancreas",
-    "Kidney"
-   ],
-   "answer": 1,
-   "explanation": "The liver makes bile, which helps digest fats."
-  },
-  {
-   "id": "s7-09-05",
-   "q": "Exchange of gases in human lungs happens in tiny air sacs called:",
-   "options": [
-    "Villi",
-    "Alveoli",
-    "Nephrons",
-    "Stomata"
-   ],
-   "answer": 1,
-   "explanation": "Oxygen enters blood through the alveoli."
-  },
-  {
-   "id": "s7-09-06",
-   "q": "Fish breathe using:",
-   "options": [
-    "Lungs",
-    "Gills",
-    "Skin only",
-    "Spiracles"
-   ],
-   "answer": 1,
-   "explanation": "Gills take oxygen dissolved in water."
-  },
-  {
-   "id": "s7-09-07",
-   "q": "Insects like cockroaches breathe through small openings called:",
-   "options": [
-    "Gills",
-    "Spiracles",
-    "Lungs",
-    "Nostrils"
-   ],
-   "answer": 1,
-   "explanation": "Air enters through spiracles and tracheae."
-  },
-  {
-   "id": "s7-09-08",
-   "q": "Water is mainly absorbed from undigested food in the:",
-   "options": [
-    "Small intestine",
-    "Large intestine",
-    "Stomach",
-    "Mouth"
-   ],
-   "answer": 1,
-   "explanation": "The large intestine absorbs water."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the organs of the human digestive system in order from mouth.",
+       "answer": "Mouth → food pipe (oesophagus) → stomach → small intestine → large intestine → rectum → anus.",
+       "scheme": [
+        "2 marks for correct order; 1 mark if one misplaced"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is the role of the liver and pancreas in digestion?",
+       "answer": "Liver makes bile, which breaks fats into droplets. Pancreas releases juice that digests carbohydrates, proteins and fats.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain how the small intestine is suited for absorption.",
+       "answer": "It is very long, its inner wall has millions of villi that increase surface area, and villi have blood vessels to take in digested food.",
+       "scheme": [
+        "1 mark each point"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe breathing in and breathing out in humans.",
+       "answer": "In: ribs move up and out, diaphragm moves down, chest expands, air enters. Out: ribs move down and in, diaphragm moves up, chest contracts, air pushed out.",
+       "scheme": [
+        "1½ marks each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

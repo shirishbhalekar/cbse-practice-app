@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch19",
+ "number": 19,
+ "name": "Infrastructure: Engine of India's Development",
+ "sets": [
+  {
+   "id": "ss7-ch19-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch19-s1-01",
+     "q": "Infrastructure includes:",
+     "options": [
+      "Roads, railways, power and water supply",
+      "Only films",
+      "Only clothes",
+      "Only food"
+     ],
+     "answer": 0,
+     "explanation": "Basic facilities for the economy."
+    },
+    {
+     "id": "ss7-ch19-s1-02",
+     "q": "Indian Railways is one of the:",
+     "options": [
+      "Largest rail networks in the world",
+      "Smallest networks",
+      "Private companies only",
+      "Air services"
+     ],
+     "answer": 0,
+     "explanation": "It carries millions daily."
+    },
+    {
+     "id": "ss7-ch19-s1-03",
+     "q": "Electricity from the Sun is called:",
+     "options": [
+      "Solar power",
+      "Thermal power",
+      "Nuclear power",
+      "Hydro power"
+     ],
+     "answer": 0,
+     "explanation": "Solar panels convert sunlight."
+    },
+    {
+     "id": "ss7-ch19-s1-04",
+     "q": "Power from flowing water is:",
+     "options": [
+      "Hydroelectric power",
+      "Solar power",
+      "Wind power",
+      "Thermal power"
+     ],
+     "answer": 0,
+     "explanation": "Dams use water to turn turbines."
+    },
+    {
+     "id": "ss7-ch19-s1-05",
+     "q": "Good roads in villages help farmers to:",
+     "options": [
+      "Reach markets faster",
+      "Grow less",
+      "Stop selling",
+      "Lose crops"
+     ],
+     "answer": 0,
+     "explanation": "Transport costs fall."
+    },
+    {
+     "id": "ss7-ch19-s1-06",
+     "q": "Mobile and internet networks are part of:",
+     "options": [
+      "Communication infrastructure",
+      "Water supply",
+      "Farming only",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "They connect people."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch19-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch19-s2-01",
+     "q": "The Golden Quadrilateral highway connects:",
+     "options": [
+      "Delhi, Mumbai, Chennai and Kolkata",
+      "Only Delhi and Agra",
+      "Islands",
+      "Villages only"
+     ],
+     "answer": 0,
+     "explanation": "It links the four metros."
+    },
+    {
+     "id": "ss7-ch19-s2-02",
+     "q": "Metro rail systems help cities by:",
+     "options": [
+      "Reducing traffic and pollution",
+      "Increasing traffic",
+      "Stopping travel",
+      "Using no electricity"
+     ],
+     "answer": 0,
+     "explanation": "Fast mass transport."
+    },
+    {
+     "id": "ss7-ch19-s2-03",
+     "q": "Ports are important for:",
+     "options": [
+      "Sea trade",
+      "Mountaineering",
+      "Desert farming",
+      "Space travel"
+     ],
+     "answer": 0,
+     "explanation": "Goods are shipped through ports."
+    },
+    {
+     "id": "ss7-ch19-s2-04",
+     "q": "Social infrastructure includes:",
+     "options": [
+      "Schools and hospitals",
+      "Only factories",
+      "Only mines",
+      "Only shops"
+     ],
+     "answer": 0,
+     "explanation": "Services for people's well-being."
+    },
+    {
+     "id": "ss7-ch19-s2-05",
+     "q": "Renewable energy sources include:",
+     "options": [
+      "Solar and wind",
+      "Coal and petrol",
+      "Diesel",
+      "Natural gas"
+     ],
+     "answer": 0,
+     "explanation": "They do not run out."
+    },
+    {
+     "id": "ss7-ch19-s2-06",
+     "q": "Clean drinking water supply reduces:",
+     "options": [
+      "Water-borne diseases",
+      "Crop yield",
+      "Rainfall",
+      "Population"
+     ],
+     "answer": 0,
+     "explanation": "Fewer diseases like cholera."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch19-p1",
+   "title": "Chapter 19: Infrastructure: Engine of India's Development — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is infrastructure? Give two examples.",
+       "answer": "Basic facilities needed for development and daily life, e.g. roads, railways, electricity, water supply, schools.",
+       "scheme": [
+        "1 mark for meaning",
+        "1 mark for examples"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two renewable sources of electricity used in India.",
+       "answer": "Solar, wind, hydroelectric, biomass.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How does good infrastructure help a village? Give three points.",
+       "answer": "Roads connect to markets and hospitals, electricity for lights and pumps, clean water improves health, internet for education and banking.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why should India use more renewable energy? Give three reasons.",
+       "answer": "It does not run out, causes less pollution, reduces climate change, reduces import of fuels.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

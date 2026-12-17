@@ -2,102 +2,264 @@
  "id": "s7-ch06",
  "number": 6,
  "name": "Adolescence: A Stage of Growth and Change",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-06-01",
-   "q": "Adolescence is the period of life between:",
-   "options": [
-    "Birth and 5 years",
-    "Childhood and adulthood",
-    "Old age and death",
-    "Infancy and childhood"
-   ],
-   "answer": 1,
-   "explanation": "It usually spans about 10 to 19 years of age."
+   "id": "s7-ch06-s1",
+   "mcqs": [
+    {
+     "id": "s7-06-01",
+     "q": "Adolescence is the period of life between:",
+     "options": [
+      "Birth and 5 years",
+      "Childhood and adulthood",
+      "Old age and death",
+      "Infancy and childhood"
+     ],
+     "answer": 1,
+     "explanation": "It usually spans about 10 to 19 years of age."
+    },
+    {
+     "id": "s7-06-02",
+     "q": "Changes during adolescence are controlled by chemicals called:",
+     "options": [
+      "Enzymes",
+      "Hormones",
+      "Vitamins",
+      "Minerals"
+     ],
+     "answer": 1,
+     "explanation": "Hormones signal the body to change."
+    },
+    {
+     "id": "s7-06-03",
+     "q": "Which is a common change during adolescence?",
+     "options": [
+      "Sudden increase in height",
+      "Loss of all teeth",
+      "Stopping growth",
+      "Shrinking bones"
+     ],
+     "answer": 0,
+     "explanation": "A growth spurt is common."
+    },
+    {
+     "id": "s7-06-04",
+     "q": "A balanced diet during adolescence is important because:",
+     "options": [
+      "The body grows rapidly",
+      "It is not needed",
+      "Only sweets are required",
+      "It stops growth"
+     ],
+     "answer": 0,
+     "explanation": "Growth needs proteins, minerals and vitamins."
+    },
+    {
+     "id": "s7-06-05",
+     "q": "Which habit is good for adolescents?",
+     "options": [
+      "Skipping meals",
+      "Regular exercise and enough sleep",
+      "Eating only junk food",
+      "Staying up all night"
+     ],
+     "answer": 1,
+     "explanation": "Exercise and sleep support healthy growth."
+    },
+    {
+     "id": "s7-06-06",
+     "q": "Feeling many emotions during adolescence is:",
+     "options": [
+      "Unusual and wrong",
+      "Normal, and talking to trusted adults helps",
+      "A disease",
+      "Something to hide always"
+     ],
+     "answer": 1,
+     "explanation": "Emotional changes are normal."
+    },
+    {
+     "id": "s7-06-07",
+     "q": "Personal hygiene is important in adolescence because:",
+     "options": [
+      "Sweat glands become more active",
+      "It is fashionable only",
+      "Bathing is harmful",
+      "It is not needed"
+     ],
+     "answer": 0,
+     "explanation": "More sweat means bathing daily matters."
+    },
+    {
+     "id": "s7-06-08",
+     "q": "Iron-rich foods help adolescents to avoid:",
+     "options": [
+      "Anaemia",
+      "Goitre",
+      "Scurvy",
+      "Rickets"
+     ],
+     "answer": 0,
+     "explanation": "Iron is needed to make blood."
+    }
+   ]
   },
   {
-   "id": "s7-06-02",
-   "q": "Changes during adolescence are controlled by chemicals called:",
-   "options": [
-    "Enzymes",
-    "Hormones",
-    "Vitamins",
-    "Minerals"
-   ],
-   "answer": 1,
-   "explanation": "Hormones signal the body to change."
-  },
+   "id": "s7-ch06-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch06-s2-01",
+     "q": "The age group of adolescence is roughly:",
+     "options": [
+      "1 to 5 years",
+      "10 to 19 years",
+      "20 to 30 years",
+      "40 to 50 years"
+     ],
+     "answer": 1,
+     "explanation": "WHO defines adolescents as 10–19 years."
+    },
+    {
+     "id": "s7-ch06-s2-02",
+     "q": "A sudden increase in height during adolescence is called a:",
+     "options": [
+      "Growth spurt",
+      "Fever",
+      "Metamorphosis",
+      "Cell division only"
+     ],
+     "answer": 0,
+     "explanation": "Bodies grow quickly at this stage."
+    },
+    {
+     "id": "s7-ch06-s2-03",
+     "q": "Which nutrient helps build muscles during growth?",
+     "options": [
+      "Proteins",
+      "Fats only",
+      "Sugar",
+      "Salt"
+     ],
+     "answer": 0,
+     "explanation": "Proteins are body-building nutrients."
+    },
+    {
+     "id": "s7-ch06-s2-04",
+     "q": "Calcium is important for adolescents because it builds:",
+     "options": [
+      "Strong bones and teeth",
+      "Hair only",
+      "Fat",
+      "Eyesight only"
+     ],
+     "answer": 0,
+     "explanation": "Bones grow rapidly in adolescence."
+    },
+    {
+     "id": "s7-ch06-s2-05",
+     "q": "Which is a healthy way to handle stress?",
+     "options": [
+      "Talking to a trusted adult and exercising",
+      "Skipping meals",
+      "Isolating completely",
+      "Using drugs"
+     ],
+     "answer": 0,
+     "explanation": "Support and activity help."
+    },
+    {
+     "id": "s7-ch06-s2-06",
+     "q": "Pimples (acne) in adolescence are linked to:",
+     "options": [
+      "More active oil and sweat glands",
+      "Eating fruit",
+      "Drinking water",
+      "Sleeping well"
+     ],
+     "answer": 0,
+     "explanation": "Hormonal changes make glands active."
+    },
+    {
+     "id": "s7-ch06-s2-07",
+     "q": "Saying 'No' to drugs is important because they:",
+     "options": [
+      "Harm health and can cause addiction",
+      "Improve marks",
+      "Are vitamins",
+      "Help growth"
+     ],
+     "answer": 0,
+     "explanation": "Drugs damage the body and mind."
+    },
+    {
+     "id": "s7-ch06-s2-08",
+     "q": "How many hours of sleep do adolescents generally need?",
+     "options": [
+      "3 to 4",
+      "8 to 10",
+      "14 to 16",
+      "1 to 2"
+     ],
+     "answer": 1,
+     "explanation": "Most need about 8–10 hours."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-06-03",
-   "q": "Which is a common change during adolescence?",
-   "options": [
-    "Sudden increase in height",
-    "Loss of all teeth",
-    "Stopping growth",
-    "Shrinking bones"
+   "id": "s7-ch06-p1",
+   "title": "Chapter 6: Adolescence: A Stage of Growth and Change — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "A growth spurt is common."
-  },
-  {
-   "id": "s7-06-04",
-   "q": "A balanced diet during adolescence is important because:",
-   "options": [
-    "The body grows rapidly",
-    "It is not needed",
-    "Only sweets are required",
-    "It stops growth"
-   ],
-   "answer": 0,
-   "explanation": "Growth needs proteins, minerals and vitamins."
-  },
-  {
-   "id": "s7-06-05",
-   "q": "Which habit is good for adolescents?",
-   "options": [
-    "Skipping meals",
-    "Regular exercise and enough sleep",
-    "Eating only junk food",
-    "Staying up all night"
-   ],
-   "answer": 1,
-   "explanation": "Exercise and sleep support healthy growth."
-  },
-  {
-   "id": "s7-06-06",
-   "q": "Feeling many emotions during adolescence is:",
-   "options": [
-    "Unusual and wrong",
-    "Normal, and talking to trusted adults helps",
-    "A disease",
-    "Something to hide always"
-   ],
-   "answer": 1,
-   "explanation": "Emotional changes are normal."
-  },
-  {
-   "id": "s7-06-07",
-   "q": "Personal hygiene is important in adolescence because:",
-   "options": [
-    "Sweat glands become more active",
-    "It is fashionable only",
-    "Bathing is harmful",
-    "It is not needed"
-   ],
-   "answer": 0,
-   "explanation": "More sweat means bathing daily matters."
-  },
-  {
-   "id": "s7-06-08",
-   "q": "Iron-rich foods help adolescents to avoid:",
-   "options": [
-    "Anaemia",
-    "Goitre",
-    "Scurvy",
-    "Rickets"
-   ],
-   "answer": 0,
-   "explanation": "Iron is needed to make blood."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "List two physical changes and two emotional changes during adolescence.",
+       "answer": "Physical: growth spurt, voice change, body hair. Emotional: mood swings, wanting independence, self-consciousness.",
+       "scheme": [
+        "1 mark for each pair"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why should adolescents avoid junk food?",
+       "answer": "It has little nutrition and too much fat, sugar and salt, which can lead to obesity and poor growth.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Plan a one-day balanced diet for an adolescent: breakfast, lunch and dinner.",
+       "answer": "Example: Breakfast – milk, poha with vegetables, fruit. Lunch – roti, dal, sabzi, curd, salad. Dinner – rice, rajma or paneer, vegetables.",
+       "scheme": [
+        "1 mark per meal with variety of nutrients"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three tips for personal hygiene during adolescence and explain why each is important.",
+       "answer": "Bathe daily (sweat), wash face (acne), clean clothes/undergarments daily (infections), brush teeth (oral health).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

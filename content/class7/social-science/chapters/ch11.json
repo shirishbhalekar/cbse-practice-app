@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch11",
+ "number": 11,
+ "name": "From Barter to Money",
+ "sets": [
+  {
+   "id": "ss7-ch11-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch11-s1-01",
+     "q": "Exchanging goods for goods without money is called:",
+     "options": [
+      "Barter",
+      "Banking",
+      "Saving",
+      "Taxing"
+     ],
+     "answer": 0,
+     "explanation": "Barter is direct exchange."
+    },
+    {
+     "id": "ss7-ch11-s1-02",
+     "q": "A major problem of barter is:",
+     "options": [
+      "Double coincidence of wants",
+      "Too much money",
+      "Banks closing",
+      "Inflation only"
+     ],
+     "answer": 0,
+     "explanation": "Both people must want what the other has."
+    },
+    {
+     "id": "ss7-ch11-s1-03",
+     "q": "Money acts as a:",
+     "options": [
+      "Medium of exchange",
+      "Type of food",
+      "Kind of tool only",
+      "Building"
+     ],
+     "answer": 0,
+     "explanation": "It makes buying and selling easy."
+    },
+    {
+     "id": "ss7-ch11-s1-04",
+     "q": "Which is the currency of India?",
+     "options": [
+      "Dollar",
+      "Rupee",
+      "Yen",
+      "Euro"
+     ],
+     "answer": 1,
+     "explanation": "The Indian rupee (₹)."
+    },
+    {
+     "id": "ss7-ch11-s1-05",
+     "q": "Indian currency notes are issued by the:",
+     "options": [
+      "State Bank of India",
+      "Reserve Bank of India",
+      "Post office",
+      "Parliament"
+     ],
+     "answer": 1,
+     "explanation": "RBI issues currency notes (except ₹1)."
+    },
+    {
+     "id": "ss7-ch11-s1-06",
+     "q": "UPI payments are an example of:",
+     "options": [
+      "Barter",
+      "Digital money",
+      "Coins",
+      "Gold"
+     ],
+     "answer": 1,
+     "explanation": "Money moves electronically."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch11-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch11-s2-01",
+     "q": "Money helps to store value because it:",
+     "options": [
+      "Can be saved and used later",
+      "Rots quickly",
+      "Has no use",
+      "Cannot be counted"
+     ],
+     "answer": 0,
+     "explanation": "Unlike vegetables, it does not spoil."
+    },
+    {
+     "id": "ss7-ch11-s2-02",
+     "q": "Before coins, some societies used which items as money?",
+     "options": [
+      "Cowrie shells",
+      "Mobile phones",
+      "Credit cards",
+      "Cheques"
+     ],
+     "answer": 0,
+     "explanation": "Cowries were used in many places."
+    },
+    {
+     "id": "ss7-ch11-s2-03",
+     "q": "The symbol ₹ was adopted in:",
+     "options": [
+      "2010",
+      "1947",
+      "1950",
+      "2000"
+     ],
+     "answer": 0,
+     "explanation": "The rupee symbol was adopted in 2010."
+    },
+    {
+     "id": "ss7-ch11-s2-04",
+     "q": "A cheque is an order to a bank to:",
+     "options": [
+      "Pay money from an account",
+      "Print notes",
+      "Build roads",
+      "Close schools"
+     ],
+     "answer": 0,
+     "explanation": "It transfers money from the payer's account."
+    },
+    {
+     "id": "ss7-ch11-s2-05",
+     "q": "Money measures the value of goods as a:",
+     "options": [
+      "Unit of account",
+      "Type of shop",
+      "Machine",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Prices are stated in money."
+    },
+    {
+     "id": "ss7-ch11-s2-06",
+     "q": "Which is a disadvantage of barter for large animals like a cow?",
+     "options": [
+      "It cannot be divided easily",
+      "It is too light",
+      "It is digital",
+      "It never grows"
+     ],
+     "answer": 0,
+     "explanation": "You cannot split a cow to buy small things."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch11-p1",
+   "title": "Chapter 11: From Barter to Money — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is barter? Give an example.",
+       "answer": "Exchanging goods directly for goods, e.g. rice for cloth.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Explain 'double coincidence of wants'.",
+       "answer": "In barter, both people must want what the other offers at the same time, which is hard to find.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three functions of money.",
+       "answer": "Medium of exchange, measure of value (unit of account), store of value, standard of deferred payment.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three advantages and one risk of digital payments.",
+       "answer": "Advantages: fast, no need to carry cash, record of payment, works anywhere. Risk: fraud/scams, needs internet and phone.",
+       "scheme": [
+        "2 marks for advantages",
+        "1 mark for risk"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

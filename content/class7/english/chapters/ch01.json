@@ -1,0 +1,217 @@
+{
+ "id": "e7-ch01",
+ "number": 1,
+ "name": "Grammar: Tenses",
+ "sets": [
+  {
+   "id": "e7-ch01-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch01-s1-01",
+     "q": "'She ___ in Delhi since 2019.'",
+     "options": [
+      "lives",
+      "has lived",
+      "lived",
+      "is living"
+     ],
+     "answer": 1,
+     "explanation": "'Since' with an ongoing situation takes the present perfect."
+    },
+    {
+     "id": "e7-ch01-s1-02",
+     "q": "'Look! The baby ___.'",
+     "options": [
+      "sleeps",
+      "is sleeping",
+      "slept",
+      "has slept"
+     ],
+     "answer": 1,
+     "explanation": "An action happening now takes the present continuous."
+    },
+    {
+     "id": "e7-ch01-s1-03",
+     "q": "'They ___ the match yesterday.'",
+     "options": [
+      "win",
+      "won",
+      "have won",
+      "will win"
+     ],
+     "answer": 1,
+     "explanation": "'Yesterday' needs simple past."
+    },
+    {
+     "id": "e7-ch01-s1-04",
+     "q": "'By next year, I ___ my course.'",
+     "options": [
+      "complete",
+      "will have completed",
+      "completed",
+      "am completing"
+     ],
+     "answer": 1,
+     "explanation": "Future perfect: will have + past participle."
+    },
+    {
+     "id": "e7-ch01-s1-05",
+     "q": "'While I ___ TV, the lights went out.'",
+     "options": [
+      "watch",
+      "was watching",
+      "am watching",
+      "watched"
+     ],
+     "answer": 1,
+     "explanation": "Past continuous for an action in progress in the past."
+    },
+    {
+     "id": "e7-ch01-s1-06",
+     "q": "'He ___ his homework before dinner.' (completed earlier in the past)",
+     "options": [
+      "had finished",
+      "has finished",
+      "finishes",
+      "will finish"
+     ],
+     "answer": 0,
+     "explanation": "Past perfect for the earlier of two past actions."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch01-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch01-s2-01",
+     "q": "'The train ___ at 6 p.m. every day.'",
+     "options": [
+      "leave",
+      "leaves",
+      "is leaving",
+      "left"
+     ],
+     "answer": 1,
+     "explanation": "Timetables use simple present."
+    },
+    {
+     "id": "e7-ch01-s2-02",
+     "q": "'I ___ never seen a tiger.'",
+     "options": [
+      "has",
+      "have",
+      "had been",
+      "am"
+     ],
+     "answer": 1,
+     "explanation": "'I have never seen' (present perfect)."
+    },
+    {
+     "id": "e7-ch01-s2-03",
+     "q": "'We ___ for the bus for 20 minutes now.'",
+     "options": [
+      "wait",
+      "have been waiting",
+      "waited",
+      "are wait"
+     ],
+     "answer": 1,
+     "explanation": "Present perfect continuous for action continuing up to now."
+    },
+    {
+     "id": "e7-ch01-s2-04",
+     "q": "'If it rains, we ___ at home.'",
+     "options": [
+      "stay",
+      "will stay",
+      "stayed",
+      "would stayed"
+     ],
+     "answer": 1,
+     "explanation": "First conditional: if + present, will + verb."
+    },
+    {
+     "id": "e7-ch01-s2-05",
+     "q": "Past participle of 'take' is:",
+     "options": [
+      "took",
+      "taken",
+      "taked",
+      "taking"
+     ],
+     "answer": 1,
+     "explanation": "Take – took – taken."
+    },
+    {
+     "id": "e7-ch01-s2-06",
+     "q": "'She ___ to school tomorrow.'",
+     "options": [
+      "went",
+      "will go",
+      "has gone",
+      "goes yesterday"
+     ],
+     "answer": 1,
+     "explanation": "'Tomorrow' needs future tense."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch01-p1",
+   "title": "Chapter 1: Grammar: Tenses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in the correct form: (a) I ___ (read) this book twice. (b) When I arrived, the film ___ (start) already.",
+       "answer": "(a) have read (b) had started",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Change to past continuous: (a) They play chess. (b) She cooks dinner.",
+       "answer": "(a) They were playing chess. (b) She was cooking dinner.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three sentences about your last holiday using simple past, past continuous and past perfect.",
+       "answer": "Any three correct sentences, e.g. We visited Goa. We were swimming when it rained. We had packed before dawn.",
+       "scheme": [
+        "1 mark each correct tense"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Correct the errors: (a) He have gone home. (b) I am knowing the answer. (c) She did not went to school.",
+       "answer": "(a) He has gone home. (b) I know the answer. (c) She did not go to school.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

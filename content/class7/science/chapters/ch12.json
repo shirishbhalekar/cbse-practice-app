@@ -2,102 +2,266 @@
  "id": "s7-ch12",
  "number": 12,
  "name": "Earth, Moon and the Sun",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-12-01",
-   "q": "Day and night occur because the Earth:",
-   "options": [
-    "Revolves around the Sun",
-    "Rotates on its axis",
-    "Is round only",
-    "Is tilted only"
-   ],
-   "answer": 1,
-   "explanation": "Rotation turns each place towards and away from the Sun."
+   "id": "s7-ch12-s1",
+   "mcqs": [
+    {
+     "id": "s7-12-01",
+     "q": "Day and night occur because the Earth:",
+     "options": [
+      "Revolves around the Sun",
+      "Rotates on its axis",
+      "Is round only",
+      "Is tilted only"
+     ],
+     "answer": 1,
+     "explanation": "Rotation turns each place towards and away from the Sun."
+    },
+    {
+     "id": "s7-12-02",
+     "q": "The Earth takes about how long to complete one rotation?",
+     "options": [
+      "24 hours",
+      "7 days",
+      "30 days",
+      "365 days"
+     ],
+     "answer": 0,
+     "explanation": "One rotation is one day."
+    },
+    {
+     "id": "s7-12-03",
+     "q": "The Earth takes about how long to go around the Sun once?",
+     "options": [
+      "24 hours",
+      "29.5 days",
+      "About 365 days",
+      "12 hours"
+     ],
+     "answer": 2,
+     "explanation": "One revolution is one year."
+    },
+    {
+     "id": "s7-12-04",
+     "q": "Seasons occur mainly because:",
+     "options": [
+      "The Earth's axis is tilted as it revolves",
+      "The Moon blocks the Sun",
+      "The Earth stops rotating",
+      "Clouds cover the Sun"
+     ],
+     "answer": 0,
+     "explanation": "The tilt changes how directly sunlight falls."
+    },
+    {
+     "id": "s7-12-05",
+     "q": "A solar eclipse happens when the:",
+     "options": [
+      "Earth is between Sun and Moon",
+      "Moon is between Sun and Earth",
+      "Sun is between Earth and Moon",
+      "Moon is behind the Earth"
+     ],
+     "answer": 1,
+     "explanation": "The Moon blocks sunlight from reaching part of Earth."
+    },
+    {
+     "id": "s7-12-06",
+     "q": "A lunar eclipse happens when the:",
+     "options": [
+      "Earth's shadow falls on the Moon",
+      "Moon's shadow falls on Earth",
+      "Sun hides behind clouds",
+      "Moon is new"
+     ],
+     "answer": 0,
+     "explanation": "The Earth is between the Sun and the Moon."
+    },
+    {
+     "id": "s7-12-07",
+     "q": "The different shapes of the Moon we see are called:",
+     "options": [
+      "Eclipses",
+      "Phases",
+      "Orbits",
+      "Seasons"
+     ],
+     "answer": 1,
+     "explanation": "Phases change over about 29.5 days."
+    },
+    {
+     "id": "s7-12-08",
+     "q": "The Sun appears to rise in the:",
+     "options": [
+      "West",
+      "East",
+      "North",
+      "South"
+     ],
+     "answer": 1,
+     "explanation": "The Earth rotates from west to east."
+    }
+   ]
   },
   {
-   "id": "s7-12-02",
-   "q": "The Earth takes about how long to complete one rotation?",
-   "options": [
-    "24 hours",
-    "7 days",
-    "30 days",
-    "365 days"
-   ],
-   "answer": 0,
-   "explanation": "One rotation is one day."
-  },
+   "id": "s7-ch12-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch12-s2-01",
+     "q": "The Earth's axis is tilted at about:",
+     "options": [
+      "0°",
+      "23.5°",
+      "45°",
+      "90°"
+     ],
+     "answer": 1,
+     "explanation": "About 23.5° from the vertical."
+    },
+    {
+     "id": "s7-ch12-s2-02",
+     "q": "The Moon takes about how long to go around the Earth?",
+     "options": [
+      "24 hours",
+      "About 27 days",
+      "365 days",
+      "7 days"
+     ],
+     "answer": 1,
+     "explanation": "About 27.3 days (phases repeat in 29.5 days)."
+    },
+    {
+     "id": "s7-ch12-s2-03",
+     "q": "Full moon happens when the Moon is:",
+     "options": [
+      "Between Sun and Earth",
+      "On the opposite side of the Earth from the Sun",
+      "Behind the Sun",
+      "Above the North Pole"
+     ],
+     "answer": 1,
+     "explanation": "We see its whole lit side."
+    },
+    {
+     "id": "s7-ch12-s2-04",
+     "q": "New moon happens when the Moon is:",
+     "options": [
+      "Between the Sun and the Earth",
+      "Opposite the Sun",
+      "Behind the Earth",
+      "In Earth's shadow"
+     ],
+     "answer": 0,
+     "explanation": "Its lit side faces away from us."
+    },
+    {
+     "id": "s7-ch12-s2-05",
+     "q": "We always see the same side of the Moon because:",
+     "options": [
+      "It does not rotate",
+      "It rotates once in the same time it revolves around Earth",
+      "Earth blocks it",
+      "It is flat"
+     ],
+     "answer": 1,
+     "explanation": "Rotation and revolution periods are equal."
+    },
+    {
+     "id": "s7-ch12-s2-06",
+     "q": "A total solar eclipse can be seen:",
+     "options": [
+      "Everywhere on Earth",
+      "Only in a narrow region",
+      "Only at night",
+      "Only on the Moon"
+     ],
+     "answer": 1,
+     "explanation": "The Moon's full shadow is small."
+    },
+    {
+     "id": "s7-ch12-s2-07",
+     "q": "Looking directly at the Sun during an eclipse is:",
+     "options": [
+      "Safe",
+      "Harmful to the eyes",
+      "Good for the eyes",
+      "Required"
+     ],
+     "answer": 1,
+     "explanation": "Use proper solar filters."
+    },
+    {
+     "id": "s7-ch12-s2-08",
+     "q": "In June, the Northern Hemisphere has:",
+     "options": [
+      "Winter",
+      "Summer",
+      "Autumn only",
+      "No season"
+     ],
+     "answer": 1,
+     "explanation": "It is tilted towards the Sun."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-12-03",
-   "q": "The Earth takes about how long to go around the Sun once?",
-   "options": [
-    "24 hours",
-    "29.5 days",
-    "About 365 days",
-    "12 hours"
+   "id": "s7-ch12-p1",
+   "title": "Chapter 12: Earth, Moon and the Sun — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "One revolution is one year."
-  },
-  {
-   "id": "s7-12-04",
-   "q": "Seasons occur mainly because:",
-   "options": [
-    "The Earth's axis is tilted as it revolves",
-    "The Moon blocks the Sun",
-    "The Earth stops rotating",
-    "Clouds cover the Sun"
-   ],
-   "answer": 0,
-   "explanation": "The tilt changes how directly sunlight falls."
-  },
-  {
-   "id": "s7-12-05",
-   "q": "A solar eclipse happens when the:",
-   "options": [
-    "Earth is between Sun and Moon",
-    "Moon is between Sun and Earth",
-    "Sun is between Earth and Moon",
-    "Moon is behind the Earth"
-   ],
-   "answer": 1,
-   "explanation": "The Moon blocks sunlight from reaching part of Earth."
-  },
-  {
-   "id": "s7-12-06",
-   "q": "A lunar eclipse happens when the:",
-   "options": [
-    "Earth's shadow falls on the Moon",
-    "Moon's shadow falls on Earth",
-    "Sun hides behind clouds",
-    "Moon is new"
-   ],
-   "answer": 0,
-   "explanation": "The Earth is between the Sun and the Moon."
-  },
-  {
-   "id": "s7-12-07",
-   "q": "The different shapes of the Moon we see are called:",
-   "options": [
-    "Eclipses",
-    "Phases",
-    "Orbits",
-    "Seasons"
-   ],
-   "answer": 1,
-   "explanation": "Phases change over about 29.5 days."
-  },
-  {
-   "id": "s7-12-08",
-   "q": "The Sun appears to rise in the:",
-   "options": [
-    "West",
-    "East",
-    "North",
-    "South"
-   ],
-   "answer": 1,
-   "explanation": "The Earth rotates from west to east."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between rotation and revolution of the Earth.",
+       "answer": "Rotation: spinning on its axis, takes 24 h, causes day and night. Revolution: moving around the Sun, takes about 365 days, with tilt causes seasons.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does the Moon show phases?",
+       "answer": "The Moon reflects sunlight; as it orbits Earth we see different amounts of its lit half.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Draw labelled diagrams showing the positions of the Sun, Earth and Moon during a solar eclipse and a lunar eclipse.",
+       "answer": "Solar: Sun–Moon–Earth in line. Lunar: Sun–Earth–Moon in line.",
+       "scheme": [
+        "1½ marks each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain why it is summer in India in June and winter in December.",
+       "answer": "In June the Northern Hemisphere is tilted towards the Sun: more direct rays and longer days. In December it is tilted away: slanting rays and shorter days.",
+       "scheme": [
+        "1 mark for tilt",
+        "1 mark for June",
+        "1 mark for December"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,217 @@
+{
+ "id": "e7-ch07",
+ "number": 7,
+ "name": "Vocabulary: Prefixes, Suffixes, Idioms",
+ "sets": [
+  {
+   "id": "e7-ch07-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch07-s1-01",
+     "q": "Add a prefix to make the opposite of 'happy':",
+     "options": [
+      "unhappy",
+      "dishappy",
+      "inhappy",
+      "nonhappy"
+     ],
+     "answer": 0,
+     "explanation": "Un + happy."
+    },
+    {
+     "id": "e7-ch07-s1-02",
+     "q": "The opposite of 'possible' is:",
+     "options": [
+      "unpossible",
+      "impossible",
+      "dispossible",
+      "inpossible"
+     ],
+     "answer": 1,
+     "explanation": "Im + possible."
+    },
+    {
+     "id": "e7-ch07-s1-03",
+     "q": "Add a suffix to 'teach' to name a person:",
+     "options": [
+      "teacher",
+      "teachment",
+      "teachness",
+      "teachful"
+     ],
+     "answer": 0,
+     "explanation": "-er makes a doer."
+    },
+    {
+     "id": "e7-ch07-s1-04",
+     "q": "'Kindness' is formed by adding the suffix:",
+     "options": [
+      "-ness",
+      "-ful",
+      "-less",
+      "-ly"
+     ],
+     "answer": 0,
+     "explanation": "Kind + ness."
+    },
+    {
+     "id": "e7-ch07-s1-05",
+     "q": "'A piece of cake' means:",
+     "options": [
+      "Very easy",
+      "A dessert",
+      "Very hard",
+      "Expensive"
+     ],
+     "answer": 0,
+     "explanation": "Something easy."
+    },
+    {
+     "id": "e7-ch07-s1-06",
+     "q": "'To break the ice' means:",
+     "options": [
+      "To start a conversation in a friendly way",
+      "To break something",
+      "To make a drink",
+      "To feel cold"
+     ],
+     "answer": 0,
+     "explanation": "To reduce shyness."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch07-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch07-s2-01",
+     "q": "The opposite of 'agree' is:",
+     "options": [
+      "unagree",
+      "disagree",
+      "inagree",
+      "misagree"
+     ],
+     "answer": 1,
+     "explanation": "Dis + agree."
+    },
+    {
+     "id": "e7-ch07-s2-02",
+     "q": "'Careless' means:",
+     "options": [
+      "Full of care",
+      "Without care",
+      "Caring a lot",
+      "Careful"
+     ],
+     "answer": 1,
+     "explanation": "-less means without."
+    },
+    {
+     "id": "e7-ch07-s2-03",
+     "q": "'Once in a blue moon' means:",
+     "options": [
+      "Very rarely",
+      "Every night",
+      "At full moon",
+      "Often"
+     ],
+     "answer": 0,
+     "explanation": "Something that rarely happens."
+    },
+    {
+     "id": "e7-ch07-s2-04",
+     "q": "'To hit the books' means:",
+     "options": [
+      "To study hard",
+      "To throw books",
+      "To sell books",
+      "To read a novel"
+     ],
+     "answer": 0,
+     "explanation": "To study seriously."
+    },
+    {
+     "id": "e7-ch07-s2-05",
+     "q": "Which word has a prefix meaning 'again'?",
+     "options": [
+      "rewrite",
+      "writer",
+      "written",
+      "writing"
+     ],
+     "answer": 0,
+     "explanation": "Re- means again."
+    },
+    {
+     "id": "e7-ch07-s2-06",
+     "q": "'Under the weather' means:",
+     "options": [
+      "Feeling ill",
+      "Outside in rain",
+      "Very happy",
+      "In the sky"
+     ],
+     "answer": 0,
+     "explanation": "Slightly unwell."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch07-p1",
+   "title": "Chapter 7: Vocabulary: Prefixes, Suffixes, Idioms — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Make opposites with prefixes: (a) honest (b) legal (c) regular (d) like.",
+       "answer": "(a) dishonest (b) illegal (c) irregular (d) dislike",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Form nouns using suffixes: (a) happy (b) govern.",
+       "answer": "(a) happiness (b) government",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Use these idioms in sentences: (a) a piece of cake (b) once in a blue moon (c) break the ice.",
+       "answer": "Any correct, meaningful sentences.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three words each with the prefix 'mis-' and the suffix '-ful'.",
+       "answer": "mis-: mistake, misplace, misunderstand. -ful: helpful, careful, beautiful.",
+       "scheme": [
+        "1½ marks each set"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

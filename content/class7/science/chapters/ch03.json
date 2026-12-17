@@ -2,102 +2,266 @@
  "id": "s7-ch03",
  "number": 3,
  "name": "Electricity: Circuits and Their Components",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-03-01",
-   "q": "A closed path through which electric current flows is called a:",
-   "options": [
-    "Switch",
-    "Circuit",
-    "Fuse",
-    "Cell"
-   ],
-   "answer": 1,
-   "explanation": "Current flows only in a closed circuit."
+   "id": "s7-ch03-s1",
+   "mcqs": [
+    {
+     "id": "s7-03-01",
+     "q": "A closed path through which electric current flows is called a:",
+     "options": [
+      "Switch",
+      "Circuit",
+      "Fuse",
+      "Cell"
+     ],
+     "answer": 1,
+     "explanation": "Current flows only in a closed circuit."
+    },
+    {
+     "id": "s7-03-02",
+     "q": "Which material is a good conductor of electricity?",
+     "options": [
+      "Rubber",
+      "Copper",
+      "Plastic",
+      "Wood"
+     ],
+     "answer": 1,
+     "explanation": "Metals like copper conduct electricity well."
+    },
+    {
+     "id": "s7-03-03",
+     "q": "A device used to open or close a circuit is a:",
+     "options": [
+      "Bulb",
+      "Switch",
+      "Cell",
+      "Wire"
+     ],
+     "answer": 1,
+     "explanation": "A switch breaks or completes the circuit."
+    },
+    {
+     "id": "s7-03-04",
+     "q": "The positive terminal of a cell is the:",
+     "options": [
+      "Flat end",
+      "Metal cap (longer line in the symbol)",
+      "Middle",
+      "Side"
+     ],
+     "answer": 1,
+     "explanation": "In the symbol, the longer line is positive."
+    },
+    {
+     "id": "s7-03-05",
+     "q": "A bulb does not glow if:",
+     "options": [
+      "The circuit is closed",
+      "The filament is broken",
+      "The switch is on",
+      "The cell is new"
+     ],
+     "answer": 1,
+     "explanation": "A broken filament makes an open circuit."
+    },
+    {
+     "id": "s7-03-06",
+     "q": "Materials that do not allow current to pass are called:",
+     "options": [
+      "Conductors",
+      "Insulators",
+      "Magnets",
+      "Cells"
+     ],
+     "answer": 1,
+     "explanation": "Insulators like plastic and rubber block current."
+    },
+    {
+     "id": "s7-03-07",
+     "q": "Two or more cells joined together form a:",
+     "options": [
+      "Bulb",
+      "Battery",
+      "Switch",
+      "Fuse"
+     ],
+     "answer": 1,
+     "explanation": "A battery is a combination of cells."
+    },
+    {
+     "id": "s7-03-08",
+     "q": "Why are electric wires covered with plastic?",
+     "options": [
+      "For colour only",
+      "Plastic is an insulator and keeps us safe",
+      "Plastic conducts electricity",
+      "To make wires heavy"
+     ],
+     "answer": 1,
+     "explanation": "The insulating cover prevents shocks."
+    }
+   ]
   },
   {
-   "id": "s7-03-02",
-   "q": "Which material is a good conductor of electricity?",
-   "options": [
-    "Rubber",
-    "Copper",
-    "Plastic",
-    "Wood"
-   ],
-   "answer": 1,
-   "explanation": "Metals like copper conduct electricity well."
-  },
+   "id": "s7-ch03-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch03-s2-01",
+     "q": "In a circuit diagram, the symbol of a cell has:",
+     "options": [
+      "Two lines, one long and one short",
+      "A circle with a cross",
+      "A zig-zag",
+      "A single dot"
+     ],
+     "answer": 0,
+     "explanation": "Long line is positive, short line negative."
+    },
+    {
+     "id": "s7-ch03-s2-02",
+     "q": "The thin wire inside a bulb that glows is the:",
+     "options": [
+      "Switch",
+      "Filament",
+      "Terminal",
+      "Battery"
+     ],
+     "answer": 1,
+     "explanation": "The filament heats up and glows."
+    },
+    {
+     "id": "s7-ch03-s2-03",
+     "q": "Which object will let a bulb glow when placed in a gap in the circuit?",
+     "options": [
+      "Rubber band",
+      "Steel key",
+      "Plastic scale",
+      "Paper"
+     ],
+     "answer": 1,
+     "explanation": "Steel is a conductor."
+    },
+    {
+     "id": "s7-ch03-s2-04",
+     "q": "A torch usually uses:",
+     "options": [
+      "A battery of cells",
+      "Mains electricity",
+      "Solar panels only",
+      "Gas"
+     ],
+     "answer": 0,
+     "explanation": "Torches run on dry cells."
+    },
+    {
+     "id": "s7-ch03-s2-05",
+     "q": "Electric current flows from the:",
+     "options": [
+      "Positive to negative terminal through the circuit",
+      "Negative to positive inside the wire only",
+      "Bulb to switch only",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "By convention, from + to − in the outer circuit."
+    },
+    {
+     "id": "s7-ch03-s2-06",
+     "q": "Touching switches with wet hands is dangerous because:",
+     "options": [
+      "Water is a conductor and you may get a shock",
+      "Water is an insulator",
+      "Switches get dirty",
+      "It breaks the switch"
+     ],
+     "answer": 0,
+     "explanation": "Impure water conducts electricity."
+    },
+    {
+     "id": "s7-ch03-s2-07",
+     "q": "When the switch is OFF, the circuit is:",
+     "options": [
+      "Closed",
+      "Open",
+      "Short",
+      "Complete"
+     ],
+     "answer": 1,
+     "explanation": "Current cannot flow."
+    },
+    {
+     "id": "s7-ch03-s2-08",
+     "q": "Which part of a cell is the negative terminal?",
+     "options": [
+      "Metal cap",
+      "Flat metal base",
+      "Paper cover",
+      "Middle"
+     ],
+     "answer": 1,
+     "explanation": "The flat base is negative in a dry cell."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-03-03",
-   "q": "A device used to open or close a circuit is a:",
-   "options": [
-    "Bulb",
-    "Switch",
-    "Cell",
-    "Wire"
+   "id": "s7-ch03-p1",
+   "title": "Chapter 3: Electricity: Circuits and Their Components — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "A switch breaks or completes the circuit."
-  },
-  {
-   "id": "s7-03-04",
-   "q": "The positive terminal of a cell is the:",
-   "options": [
-    "Flat end",
-    "Metal cap (longer line in the symbol)",
-    "Middle",
-    "Side"
-   ],
-   "answer": 1,
-   "explanation": "In the symbol, the longer line is positive."
-  },
-  {
-   "id": "s7-03-05",
-   "q": "A bulb does not glow if:",
-   "options": [
-    "The circuit is closed",
-    "The filament is broken",
-    "The switch is on",
-    "The cell is new"
-   ],
-   "answer": 1,
-   "explanation": "A broken filament makes an open circuit."
-  },
-  {
-   "id": "s7-03-06",
-   "q": "Materials that do not allow current to pass are called:",
-   "options": [
-    "Conductors",
-    "Insulators",
-    "Magnets",
-    "Cells"
-   ],
-   "answer": 1,
-   "explanation": "Insulators like plastic and rubber block current."
-  },
-  {
-   "id": "s7-03-07",
-   "q": "Two or more cells joined together form a:",
-   "options": [
-    "Bulb",
-    "Battery",
-    "Switch",
-    "Fuse"
-   ],
-   "answer": 1,
-   "explanation": "A battery is a combination of cells."
-  },
-  {
-   "id": "s7-03-08",
-   "q": "Why are electric wires covered with plastic?",
-   "options": [
-    "For colour only",
-    "Plastic is an insulator and keeps us safe",
-    "Plastic conducts electricity",
-    "To make wires heavy"
-   ],
-   "answer": 1,
-   "explanation": "The insulating cover prevents shocks."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Draw the circuit symbols for (a) a cell (b) a switch (ON).",
+       "answer": "Correct standard symbols.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Classify as conductors or insulators: copper wire, rubber, iron nail, plastic comb.",
+       "answer": "Conductors: copper wire, iron nail. Insulators: rubber, plastic comb.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Draw a circuit diagram with a cell, a switch and a bulb in a closed circuit. Label each part.",
+       "answer": "Correct closed circuit with all three components labelled.",
+       "scheme": [
+        "1 mark for correct symbols",
+        "1 mark for closed loop",
+        "1 mark for labels"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A bulb does not glow in a circuit. Give three possible reasons.",
+       "answer": "Any three: filament broken, switch off/open, loose connection, cell used up, cells joined wrongly.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

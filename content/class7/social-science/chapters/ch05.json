@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch05",
+ "number": 5,
+ "name": "The Rise of Empires",
+ "sets": [
+  {
+   "id": "ss7-ch05-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch05-s1-01",
+     "q": "The Mauryan Empire was founded by:",
+     "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Samudragupta"
+     ],
+     "answer": 1,
+     "explanation": "Chandragupta Maurya founded it around 321 BCE."
+    },
+    {
+     "id": "ss7-ch05-s1-02",
+     "q": "Chandragupta Maurya was guided by:",
+     "options": [
+      "Kautilya (Chanakya)",
+      "Kalidasa",
+      "Aryabhata",
+      "Tulsidas"
+     ],
+     "answer": 0,
+     "explanation": "Kautilya wrote the Arthashastra."
+    },
+    {
+     "id": "ss7-ch05-s1-03",
+     "q": "The Arthashastra is a book about:",
+     "options": [
+      "Statecraft and economy",
+      "Poetry",
+      "Medicine",
+      "Music"
+     ],
+     "answer": 0,
+     "explanation": "It deals with governance."
+    },
+    {
+     "id": "ss7-ch05-s1-04",
+     "q": "Ashoka changed his policy after the war of:",
+     "options": [
+      "Panipat",
+      "Kalinga",
+      "Plassey",
+      "Haldighati"
+     ],
+     "answer": 1,
+     "explanation": "The Kalinga war led him to dhamma."
+    },
+    {
+     "id": "ss7-ch05-s1-05",
+     "q": "Ashoka's messages were carved on:",
+     "options": [
+      "Paper",
+      "Rocks and pillars",
+      "Cloth",
+      "Leaves"
+     ],
+     "answer": 1,
+     "explanation": "Edicts on rocks and pillars."
+    },
+    {
+     "id": "ss7-ch05-s1-06",
+     "q": "The capital of the Mauryan Empire was:",
+     "options": [
+      "Pataliputra",
+      "Delhi",
+      "Kanchi",
+      "Ujjain"
+     ],
+     "answer": 0,
+     "explanation": "Pataliputra, modern Patna."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch05-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch05-s2-01",
+     "q": "The Lion Capital of Ashoka at Sarnath is India's:",
+     "options": [
+      "National emblem",
+      "National flower",
+      "National bird",
+      "National song"
+     ],
+     "answer": 0,
+     "explanation": "It is the national emblem."
+    },
+    {
+     "id": "ss7-ch05-s2-02",
+     "q": "Megasthenes, who wrote about the Mauryan court, was from:",
+     "options": [
+      "Greece",
+      "China",
+      "Persia",
+      "Rome"
+     ],
+     "answer": 0,
+     "explanation": "He was a Greek ambassador."
+    },
+    {
+     "id": "ss7-ch05-s2-03",
+     "q": "Ashoka's dhamma taught:",
+     "options": [
+      "Respect, non-violence and tolerance",
+      "War",
+      "Greed",
+      "Slavery"
+     ],
+     "answer": 0,
+     "explanation": "He urged kindness to all."
+    },
+    {
+     "id": "ss7-ch05-s2-04",
+     "q": "Ashoka's edicts were mostly written in the script:",
+     "options": [
+      "Brahmi",
+      "Roman",
+      "Devanagari",
+      "Tamil only"
+     ],
+     "answer": 0,
+     "explanation": "Brahmi script, in Prakrit."
+    },
+    {
+     "id": "ss7-ch05-s2-05",
+     "q": "The Mauryan Empire covered:",
+     "options": [
+      "Most of the Indian subcontinent",
+      "Only Bihar",
+      "Only South India",
+      "Only islands"
+     ],
+     "answer": 0,
+     "explanation": "It was one of the largest Indian empires."
+    },
+    {
+     "id": "ss7-ch05-s2-06",
+     "q": "The Ashoka Chakra on our flag has how many spokes?",
+     "options": [
+      "12",
+      "24",
+      "16",
+      "32"
+     ],
+     "answer": 1,
+     "explanation": "It has 24 spokes."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch05-p1",
+   "title": "Chapter 5: The Rise of Empires — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Who was Kautilya? Name the book he wrote.",
+       "answer": "Adviser/minister of Chandragupta Maurya; wrote the Arthashastra.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why did Ashoka give up war?",
+       "answer": "He was deeply saddened by the death and suffering in the Kalinga war.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three main teachings of Ashoka's dhamma.",
+       "answer": "Respect elders and teachers, kindness to animals and servants, tolerance of all religions, non-violence.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How did the Mauryas run their large empire? Give three points.",
+       "answer": "Provinces under governors, officials collected taxes, a large army, spies, roads for communication.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

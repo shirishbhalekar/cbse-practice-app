@@ -2,102 +2,269 @@
  "id": "m7-ch10",
  "number": 10,
  "name": "Operations with Integers",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-10-01",
-   "q": "What is (−6) × 4?",
-   "options": [
-    "24",
-    "−24",
-    "−10",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "Negative × positive = negative."
+   "id": "m7-ch10-s1",
+   "mcqs": [
+    {
+     "id": "m7-10-01",
+     "q": "What is (−6) × 4?",
+     "options": [
+      "24",
+      "−24",
+      "−10",
+      "2"
+     ],
+     "answer": 1,
+     "explanation": "Negative × positive = negative."
+    },
+    {
+     "id": "m7-10-02",
+     "q": "What is (−5) × (−3)?",
+     "options": [
+      "−15",
+      "15",
+      "−8",
+      "8"
+     ],
+     "answer": 1,
+     "explanation": "Negative × negative = positive."
+    },
+    {
+     "id": "m7-10-03",
+     "q": "What is (−20) ÷ 4?",
+     "options": [
+      "5",
+      "−5",
+      "−80",
+      "16"
+     ],
+     "answer": 1,
+     "explanation": "Negative ÷ positive = negative."
+    },
+    {
+     "id": "m7-10-04",
+     "q": "What is (−36) ÷ (−9)?",
+     "options": [
+      "−4",
+      "4",
+      "27",
+      "−27"
+     ],
+     "answer": 1,
+     "explanation": "Negative ÷ negative = positive."
+    },
+    {
+     "id": "m7-10-05",
+     "q": "What is (−2) × (−2) × (−2)?",
+     "options": [
+      "8",
+      "−8",
+      "−6",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "(−2) × (−2) = 4, and 4 × (−2) = −8."
+    },
+    {
+     "id": "m7-10-06",
+     "q": "Any integer multiplied by 0 gives:",
+     "options": [
+      "The same integer",
+      "0",
+      "1",
+      "−1"
+     ],
+     "answer": 1,
+     "explanation": "Multiplying by zero always gives zero."
+    },
+    {
+     "id": "m7-10-07",
+     "q": "The temperature falls by 3 °C every hour. What is the change in 5 hours?",
+     "options": [
+      "15 °C",
+      "−15 °C",
+      "−8 °C",
+      "8 °C"
+     ],
+     "answer": 1,
+     "explanation": "5 × (−3) = −15 °C."
+    },
+    {
+     "id": "m7-10-08",
+     "q": "What is (−7) + (−8) − (−5)?",
+     "options": [
+      "−20",
+      "−10",
+      "−15",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "−7 − 8 + 5 = −10."
+    }
+   ]
   },
   {
-   "id": "m7-10-02",
-   "q": "What is (−5) × (−3)?",
-   "options": [
-    "−15",
-    "15",
-    "−8",
-    "8"
-   ],
-   "answer": 1,
-   "explanation": "Negative × negative = positive."
-  },
+   "id": "m7-ch10-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch10-s2-01",
+     "q": "What is (−8) × (−5)?",
+     "options": [
+      "−40",
+      "40",
+      "−13",
+      "13"
+     ],
+     "answer": 1,
+     "explanation": "Negative × negative = positive."
+    },
+    {
+     "id": "m7-ch10-s2-02",
+     "q": "What is 0 ÷ (−7)?",
+     "options": [
+      "−7",
+      "0",
+      "7",
+      "Not defined"
+     ],
+     "answer": 1,
+     "explanation": "Zero divided by any non-zero integer is 0."
+    },
+    {
+     "id": "m7-ch10-s2-03",
+     "q": "What is (−3) × 4 × (−2)?",
+     "options": [
+      "24",
+      "−24",
+      "−9",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "(−12) × (−2) = 24."
+    },
+    {
+     "id": "m7-ch10-s2-04",
+     "q": "What is (−45) ÷ 9?",
+     "options": [
+      "5",
+      "−5",
+      "−36",
+      "54"
+     ],
+     "answer": 1,
+     "explanation": "Negative ÷ positive = negative."
+    },
+    {
+     "id": "m7-ch10-s2-05",
+     "q": "Product of an odd number of negative integers is:",
+     "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Always 1"
+     ],
+     "answer": 1,
+     "explanation": "Each pair of negatives gives a positive; one remains."
+    },
+    {
+     "id": "m7-ch10-s2-06",
+     "q": "What is (−1) × (−1) × (−1) × (−1)?",
+     "options": [
+      "−1",
+      "1",
+      "4",
+      "−4"
+     ],
+     "answer": 1,
+     "explanation": "Four negatives multiply to positive."
+    },
+    {
+     "id": "m7-ch10-s2-07",
+     "q": "A diver goes down 5 m every minute. Position after 6 minutes (taking down as negative):",
+     "options": [
+      "30 m",
+      "−30 m",
+      "−11 m",
+      "11 m"
+     ],
+     "answer": 1,
+     "explanation": "6 × (−5) = −30."
+    },
+    {
+     "id": "m7-ch10-s2-08",
+     "q": "Which is the additive inverse of −12?",
+     "options": [
+      "−12",
+      "12",
+      "1/12",
+      "0"
+     ],
+     "answer": 1,
+     "explanation": "−12 + 12 = 0."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-10-03",
-   "q": "What is (−20) ÷ 4?",
-   "options": [
-    "5",
-    "−5",
-    "−80",
-    "16"
+   "id": "m7-ch10-p1",
+   "title": "Chapter 10: Operations with Integers — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Negative ÷ positive = negative."
-  },
-  {
-   "id": "m7-10-04",
-   "q": "What is (−36) ÷ (−9)?",
-   "options": [
-    "−4",
-    "4",
-    "27",
-    "−27"
-   ],
-   "answer": 1,
-   "explanation": "Negative ÷ negative = positive."
-  },
-  {
-   "id": "m7-10-05",
-   "q": "What is (−2) × (−2) × (−2)?",
-   "options": [
-    "8",
-    "−8",
-    "−6",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "(−2) × (−2) = 4, and 4 × (−2) = −8."
-  },
-  {
-   "id": "m7-10-06",
-   "q": "Any integer multiplied by 0 gives:",
-   "options": [
-    "The same integer",
-    "0",
-    "1",
-    "−1"
-   ],
-   "answer": 1,
-   "explanation": "Multiplying by zero always gives zero."
-  },
-  {
-   "id": "m7-10-07",
-   "q": "The temperature falls by 3 °C every hour. What is the change in 5 hours?",
-   "options": [
-    "15 °C",
-    "−15 °C",
-    "−8 °C",
-    "8 °C"
-   ],
-   "answer": 1,
-   "explanation": "5 × (−3) = −15 °C."
-  },
-  {
-   "id": "m7-10-08",
-   "q": "What is (−7) + (−8) − (−5)?",
-   "options": [
-    "−20",
-    "−10",
-    "−15",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "−7 − 8 + 5 = −10."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find: (a) (−15) × 3 (b) (−72) ÷ (−8).",
+       "answer": "(a) −45 (b) 9",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Verify: (−3) × [4 + (−2)] = (−3) × 4 + (−3) × (−2).",
+       "answer": "LHS = (−3) × 2 = −6. RHS = −12 + 6 = −6. Equal.",
+       "scheme": [
+        "1 mark for LHS",
+        "1 mark for RHS"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "In a test, +3 marks for each right answer and −1 for each wrong answer. Rani got 12 right and 5 wrong. Find her score.",
+       "answer": "12 × 3 + 5 × (−1) = 36 − 5 = 31",
+       "scheme": [
+        "1 mark for 36",
+        "1 mark for −5",
+        "1 mark for 31"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "The temperature at midnight was −5 °C. It falls 2 °C every hour. What is the temperature after 4 hours? When will it be −15 °C?",
+       "answer": "After 4 h: −5 + 4 × (−2) = −13 °C. −15 °C after 5 hours.",
+       "scheme": [
+        "1 mark for setting up",
+        "1 mark for −13 °C",
+        "1 mark for 5 hours"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

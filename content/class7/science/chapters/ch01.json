@@ -2,102 +2,266 @@
  "id": "s7-ch01",
  "number": 1,
  "name": "The Ever-Evolving World of Science",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-01-01",
-   "q": "Science keeps changing because:",
-   "options": [
-    "Scientists guess randomly",
-    "New observations and evidence improve our ideas",
-    "Old ideas are always wrong",
-    "Books are rewritten for fun"
-   ],
-   "answer": 1,
-   "explanation": "Science updates its ideas when new evidence is found."
+   "id": "s7-ch01-s1",
+   "mcqs": [
+    {
+     "id": "s7-01-01",
+     "q": "Science keeps changing because:",
+     "options": [
+      "Scientists guess randomly",
+      "New observations and evidence improve our ideas",
+      "Old ideas are always wrong",
+      "Books are rewritten for fun"
+     ],
+     "answer": 1,
+     "explanation": "Science updates its ideas when new evidence is found."
+    },
+    {
+     "id": "s7-01-02",
+     "q": "A good scientific question is one that:",
+     "options": [
+      "Can be tested",
+      "Has no answer",
+      "Is only an opinion",
+      "Cannot be observed"
+     ],
+     "answer": 0,
+     "explanation": "Testable questions can be answered with experiments."
+    },
+    {
+     "id": "s7-01-03",
+     "q": "In an experiment, the factor we change on purpose is the:",
+     "options": [
+      "Result",
+      "Variable we test",
+      "Conclusion",
+      "Apparatus"
+     ],
+     "answer": 1,
+     "explanation": "We change one variable at a time to see its effect."
+    },
+    {
+     "id": "s7-01-04",
+     "q": "Why should only one factor be changed at a time in an experiment?",
+     "options": [
+      "To save money",
+      "To know which factor caused the result",
+      "To finish faster",
+      "It does not matter"
+     ],
+     "answer": 1,
+     "explanation": "Otherwise we cannot tell which change caused the effect."
+    },
+    {
+     "id": "s7-01-05",
+     "q": "Which of these is an example of a scientific tool for observing tiny organisms?",
+     "options": [
+      "Telescope",
+      "Microscope",
+      "Ruler",
+      "Clock"
+     ],
+     "answer": 1,
+     "explanation": "A microscope magnifies tiny things."
+    },
+    {
+     "id": "s7-01-06",
+     "q": "Recording results in a table helps us to:",
+     "options": [
+      "Forget data",
+      "Organise and compare data",
+      "Make data wrong",
+      "Avoid conclusions"
+     ],
+     "answer": 1,
+     "explanation": "Tables make patterns easier to see."
+    },
+    {
+     "id": "s7-01-07",
+     "q": "Which quality helps scientists most when results do not match their prediction?",
+     "options": [
+      "Giving up",
+      "Being honest and rechecking",
+      "Hiding the results",
+      "Changing the data"
+     ],
+     "answer": 1,
+     "explanation": "Honest reporting and rechecking lead to better science."
+    },
+    {
+     "id": "s7-01-08",
+     "q": "A prediction is:",
+     "options": [
+      "A guess about what will happen, based on what we know",
+      "A final result",
+      "A measurement",
+      "A tool"
+     ],
+     "answer": 0,
+     "explanation": "We predict before testing, then compare with results."
+    }
+   ]
   },
   {
-   "id": "s7-01-02",
-   "q": "A good scientific question is one that:",
-   "options": [
-    "Can be tested",
-    "Has no answer",
-    "Is only an opinion",
-    "Cannot be observed"
-   ],
-   "answer": 0,
-   "explanation": "Testable questions can be answered with experiments."
-  },
+   "id": "s7-ch01-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch01-s2-01",
+     "q": "Which of these is a scientific observation?",
+     "options": [
+      "The leaf feels beautiful",
+      "The leaf is 6 cm long",
+      "The leaf is lucky",
+      "I like the leaf"
+     ],
+     "answer": 1,
+     "explanation": "Observations are measurable or checkable facts."
+    },
+    {
+     "id": "s7-ch01-s2-02",
+     "q": "A fair test changes:",
+     "options": [
+      "Many things at once",
+      "Only one thing at a time",
+      "Nothing",
+      "Only the result"
+     ],
+     "answer": 1,
+     "explanation": "Change one variable, keep others the same."
+    },
+    {
+     "id": "s7-ch01-s2-03",
+     "q": "Data collected in an experiment should be:",
+     "options": [
+      "Changed to match the guess",
+      "Recorded honestly",
+      "Hidden",
+      "Thrown away"
+     ],
+     "answer": 1,
+     "explanation": "Honest records are essential in science."
+    },
+    {
+     "id": "s7-ch01-s2-04",
+     "q": "Scientists share their findings so that:",
+     "options": [
+      "Others can check and build on them",
+      "Nobody else learns",
+      "They become secret",
+      "They stop research"
+     ],
+     "answer": 0,
+     "explanation": "Sharing lets others repeat and verify results."
+    },
+    {
+     "id": "s7-ch01-s2-05",
+     "q": "Which is an example of science helping daily life?",
+     "options": [
+      "Vaccines against diseases",
+      "Superstitions",
+      "Rumours",
+      "Guessing"
+     ],
+     "answer": 0,
+     "explanation": "Vaccines came from scientific research."
+    },
+    {
+     "id": "s7-ch01-s2-06",
+     "q": "A hypothesis that is not supported by results should be:",
+     "options": [
+      "Ignored",
+      "Revised or rejected",
+      "Kept anyway",
+      "Hidden"
+     ],
+     "answer": 1,
+     "explanation": "Science changes ideas based on evidence."
+    },
+    {
+     "id": "s7-ch01-s2-07",
+     "q": "Which instrument measures temperature?",
+     "options": [
+      "Barometer",
+      "Thermometer",
+      "Ammeter",
+      "Odometer"
+     ],
+     "answer": 1,
+     "explanation": "A thermometer measures temperature."
+    },
+    {
+     "id": "s7-ch01-s2-08",
+     "q": "Repeating an experiment several times makes the results more:",
+     "options": [
+      "Confusing",
+      "Reliable",
+      "Expensive only",
+      "Wrong"
+     ],
+     "answer": 1,
+     "explanation": "Repeated results build confidence."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-01-03",
-   "q": "In an experiment, the factor we change on purpose is the:",
-   "options": [
-    "Result",
-    "Variable we test",
-    "Conclusion",
-    "Apparatus"
+   "id": "s7-ch01-p1",
+   "title": "Chapter 1: The Ever-Evolving World of Science — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "We change one variable at a time to see its effect."
-  },
-  {
-   "id": "s7-01-04",
-   "q": "Why should only one factor be changed at a time in an experiment?",
-   "options": [
-    "To save money",
-    "To know which factor caused the result",
-    "To finish faster",
-    "It does not matter"
-   ],
-   "answer": 1,
-   "explanation": "Otherwise we cannot tell which change caused the effect."
-  },
-  {
-   "id": "s7-01-05",
-   "q": "Which of these is an example of a scientific tool for observing tiny organisms?",
-   "options": [
-    "Telescope",
-    "Microscope",
-    "Ruler",
-    "Clock"
-   ],
-   "answer": 1,
-   "explanation": "A microscope magnifies tiny things."
-  },
-  {
-   "id": "s7-01-06",
-   "q": "Recording results in a table helps us to:",
-   "options": [
-    "Forget data",
-    "Organise and compare data",
-    "Make data wrong",
-    "Avoid conclusions"
-   ],
-   "answer": 1,
-   "explanation": "Tables make patterns easier to see."
-  },
-  {
-   "id": "s7-01-07",
-   "q": "Which quality helps scientists most when results do not match their prediction?",
-   "options": [
-    "Giving up",
-    "Being honest and rechecking",
-    "Hiding the results",
-    "Changing the data"
-   ],
-   "answer": 1,
-   "explanation": "Honest reporting and rechecking lead to better science."
-  },
-  {
-   "id": "s7-01-08",
-   "q": "A prediction is:",
-   "options": [
-    "A guess about what will happen, based on what we know",
-    "A final result",
-    "A measurement",
-    "A tool"
-   ],
-   "answer": 0,
-   "explanation": "We predict before testing, then compare with results."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is the difference between an observation and a prediction? Give one example of each.",
+       "answer": "Observation: what we notice now (the plant is 10 cm tall). Prediction: what we expect will happen (the plant will grow taller with sunlight).",
+       "scheme": [
+        "1 mark for each with example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why must only one factor be changed in a fair test?",
+       "answer": "So we know that the change in result is caused by that one factor.",
+       "scheme": [
+        "2 marks for clear reason"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Design a simple experiment to test whether plants need sunlight to grow. Name the factor you change and two factors you keep the same.",
+       "answer": "Two similar potted plants; one in sunlight, one in a dark cupboard. Change: light. Keep same: water, soil, pot size, plant type.",
+       "scheme": [
+        "1 mark for setup",
+        "1 mark for factor changed",
+        "1 mark for two factors kept same"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three ways in which science has improved our lives.",
+       "answer": "Any three: medicines and vaccines, electricity, transport, communication (phones), better farming.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

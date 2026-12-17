@@ -2,102 +2,264 @@
  "id": "s7-ch04",
  "number": 4,
  "name": "The World of Metals and Non-metals",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-04-01",
-   "q": "Which is a metal?",
-   "options": [
-    "Sulphur",
-    "Iron",
-    "Carbon",
-    "Oxygen"
-   ],
-   "answer": 1,
-   "explanation": "Iron is a metal."
+   "id": "s7-ch04-s1",
+   "mcqs": [
+    {
+     "id": "s7-04-01",
+     "q": "Which is a metal?",
+     "options": [
+      "Sulphur",
+      "Iron",
+      "Carbon",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "explanation": "Iron is a metal."
+    },
+    {
+     "id": "s7-04-02",
+     "q": "Metals can be beaten into thin sheets. This property is:",
+     "options": [
+      "Ductility",
+      "Malleability",
+      "Brittleness",
+      "Lustre"
+     ],
+     "answer": 1,
+     "explanation": "Malleable means it can be hammered into sheets."
+    },
+    {
+     "id": "s7-04-03",
+     "q": "Metals can be drawn into wires. This property is:",
+     "options": [
+      "Malleability",
+      "Ductility",
+      "Sonority",
+      "Hardness"
+     ],
+     "answer": 1,
+     "explanation": "Ductile means it can be drawn into wires."
+    },
+    {
+     "id": "s7-04-04",
+     "q": "Metals make a ringing sound when struck. This is called:",
+     "options": [
+      "Sonority",
+      "Lustre",
+      "Ductility",
+      "Brittleness"
+     ],
+     "answer": 0,
+     "explanation": "Sonorous materials ring, like a school bell."
+    },
+    {
+     "id": "s7-04-05",
+     "q": "Which metal is liquid at room temperature?",
+     "options": [
+      "Iron",
+      "Mercury",
+      "Copper",
+      "Aluminium"
+     ],
+     "answer": 1,
+     "explanation": "Mercury is the only liquid metal at room temperature."
+    },
+    {
+     "id": "s7-04-06",
+     "q": "Rusting of iron needs:",
+     "options": [
+      "Only water",
+      "Only air",
+      "Both air (oxygen) and water",
+      "Neither"
+     ],
+     "answer": 2,
+     "explanation": "Iron rusts when exposed to moist air."
+    },
+    {
+     "id": "s7-04-07",
+     "q": "Oxides of non-metals are generally:",
+     "options": [
+      "Basic",
+      "Acidic",
+      "Neutral always",
+      "Metallic"
+     ],
+     "answer": 1,
+     "explanation": "For example, sulphur dioxide forms an acidic solution."
+    },
+    {
+     "id": "s7-04-08",
+     "q": "Which non-metal is essential for breathing?",
+     "options": [
+      "Carbon",
+      "Sulphur",
+      "Oxygen",
+      "Phosphorus"
+     ],
+     "answer": 2,
+     "explanation": "We need oxygen to live."
+    }
+   ]
   },
   {
-   "id": "s7-04-02",
-   "q": "Metals can be beaten into thin sheets. This property is:",
-   "options": [
-    "Ductility",
-    "Malleability",
-    "Brittleness",
-    "Lustre"
-   ],
-   "answer": 1,
-   "explanation": "Malleable means it can be hammered into sheets."
-  },
+   "id": "s7-ch04-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch04-s2-01",
+     "q": "Which non-metal is used to make pencil 'lead'?",
+     "options": [
+      "Sulphur",
+      "Graphite (carbon)",
+      "Iodine",
+      "Phosphorus"
+     ],
+     "answer": 1,
+     "explanation": "Pencil 'lead' is graphite."
+    },
+    {
+     "id": "s7-ch04-s2-02",
+     "q": "Which non-metal is a good conductor of electricity?",
+     "options": [
+      "Sulphur",
+      "Graphite",
+      "Oxygen",
+      "Iodine"
+     ],
+     "answer": 1,
+     "explanation": "Graphite is an exception."
+    },
+    {
+     "id": "s7-ch04-s2-03",
+     "q": "Metals generally react with oxygen to form:",
+     "options": [
+      "Acidic oxides",
+      "Basic oxides",
+      "Neutral salts",
+      "Sugar"
+     ],
+     "answer": 1,
+     "explanation": "For example, magnesium oxide is basic."
+    },
+    {
+     "id": "s7-ch04-s2-04",
+     "q": "Aluminium foil is used to wrap food because aluminium is:",
+     "options": [
+      "Brittle",
+      "Malleable",
+      "A non-metal",
+      "Liquid"
+     ],
+     "answer": 1,
+     "explanation": "It can be beaten into thin foils."
+    },
+    {
+     "id": "s7-ch04-s2-05",
+     "q": "Copper is used for electric wires because it is:",
+     "options": [
+      "A poor conductor",
+      "A good conductor and ductile",
+      "Brittle",
+      "Non-metal"
+     ],
+     "answer": 1,
+     "explanation": "It conducts well and can be drawn into wires."
+    },
+    {
+     "id": "s7-ch04-s2-06",
+     "q": "Non-metals are generally:",
+     "options": [
+      "Shiny and sonorous",
+      "Dull and brittle",
+      "Malleable",
+      "Good conductors"
+     ],
+     "answer": 1,
+     "explanation": "For example, sulphur is dull and breaks easily."
+    },
+    {
+     "id": "s7-ch04-s2-07",
+     "q": "Green coating on copper vessels is due to:",
+     "options": [
+      "Rust",
+      "Reaction with moist air",
+      "Paint",
+      "Dust"
+     ],
+     "answer": 1,
+     "explanation": "Copper forms a green layer of basic copper carbonate."
+    },
+    {
+     "id": "s7-ch04-s2-08",
+     "q": "Which metal is used to make jewellery because it does not corrode easily?",
+     "options": [
+      "Iron",
+      "Gold",
+      "Sodium",
+      "Zinc"
+     ],
+     "answer": 1,
+     "explanation": "Gold is very unreactive."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-04-03",
-   "q": "Metals can be drawn into wires. This property is:",
-   "options": [
-    "Malleability",
-    "Ductility",
-    "Sonority",
-    "Hardness"
+   "id": "s7-ch04-p1",
+   "title": "Chapter 4: The World of Metals and Non-metals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Ductile means it can be drawn into wires."
-  },
-  {
-   "id": "s7-04-04",
-   "q": "Metals make a ringing sound when struck. This is called:",
-   "options": [
-    "Sonority",
-    "Lustre",
-    "Ductility",
-    "Brittleness"
-   ],
-   "answer": 0,
-   "explanation": "Sonorous materials ring, like a school bell."
-  },
-  {
-   "id": "s7-04-05",
-   "q": "Which metal is liquid at room temperature?",
-   "options": [
-    "Iron",
-    "Mercury",
-    "Copper",
-    "Aluminium"
-   ],
-   "answer": 1,
-   "explanation": "Mercury is the only liquid metal at room temperature."
-  },
-  {
-   "id": "s7-04-06",
-   "q": "Rusting of iron needs:",
-   "options": [
-    "Only water",
-    "Only air",
-    "Both air (oxygen) and water",
-    "Neither"
-   ],
-   "answer": 2,
-   "explanation": "Iron rusts when exposed to moist air."
-  },
-  {
-   "id": "s7-04-07",
-   "q": "Oxides of non-metals are generally:",
-   "options": [
-    "Basic",
-    "Acidic",
-    "Neutral always",
-    "Metallic"
-   ],
-   "answer": 1,
-   "explanation": "For example, sulphur dioxide forms an acidic solution."
-  },
-  {
-   "id": "s7-04-08",
-   "q": "Which non-metal is essential for breathing?",
-   "options": [
-    "Carbon",
-    "Sulphur",
-    "Oxygen",
-    "Phosphorus"
-   ],
-   "answer": 2,
-   "explanation": "We need oxygen to live."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two physical properties each of metals and non-metals.",
+       "answer": "Metals: shiny, malleable, ductile, sonorous, good conductors. Non-metals: dull, brittle, poor conductors.",
+       "scheme": [
+        "1 mark each set"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is iron coated with paint or zinc?",
+       "answer": "To stop air and moisture reaching it, preventing rusting.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe an experiment to show that rusting needs both air and water.",
+       "answer": "Three test tubes with iron nails: (a) dry air with calcium chloride, (b) boiled water with oil layer, (c) water and air. Only (c) rusts.",
+       "scheme": [
+        "1 mark for each tube correctly described"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name one use each of: copper, aluminium, and graphite, with the property that makes it suitable.",
+       "answer": "Copper: wires (conductor, ductile). Aluminium: foil/utensils (malleable, light, conducts heat). Graphite: pencil/electrodes (soft, conducts).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

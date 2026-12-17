@@ -1,0 +1,219 @@
+{
+ "id": "ss7-ch20",
+ "number": 20,
+ "name": "Banks and the Magic of Finance",
+ "sets": [
+  {
+   "id": "ss7-ch20-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch20-s1-01",
+     "q": "A bank keeps people's money safe and also:",
+     "options": [
+      "Gives loans",
+      "Grows crops",
+      "Builds mountains",
+      "Teaches school"
+     ],
+     "answer": 0,
+     "explanation": "Banks lend deposits to borrowers."
+    },
+    {
+     "id": "ss7-ch20-s1-02",
+     "q": "Extra money paid by a borrower to the bank is called:",
+     "options": [
+      "Interest",
+      "Tax",
+      "Rent",
+      "Fine"
+     ],
+     "answer": 0,
+     "explanation": "Interest is the cost of borrowing."
+    },
+    {
+     "id": "ss7-ch20-s1-03",
+     "q": "Money kept in a savings account earns:",
+     "options": [
+      "Interest",
+      "Nothing ever",
+      "Penalty",
+      "Rent"
+     ],
+     "answer": 0,
+     "explanation": "Banks pay interest on deposits."
+    },
+    {
+     "id": "ss7-ch20-s1-04",
+     "q": "A fixed deposit means money is kept:",
+     "options": [
+      "For a fixed period",
+      "For one minute",
+      "In a piggy bank",
+      "Under a mattress"
+     ],
+     "answer": 0,
+     "explanation": "Usually at a higher interest rate."
+    },
+    {
+     "id": "ss7-ch20-s1-05",
+     "q": "The Reserve Bank of India is:",
+     "options": [
+      "India's central bank",
+      "A private shop",
+      "A school",
+      "A post office"
+     ],
+     "answer": 0,
+     "explanation": "It regulates other banks."
+    },
+    {
+     "id": "ss7-ch20-s1-06",
+     "q": "A loan taken to buy a house is a:",
+     "options": [
+      "Home loan",
+      "Pension",
+      "Salary",
+      "Scholarship"
+     ],
+     "answer": 0,
+     "explanation": "It is repaid with interest over years."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch20-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch20-s2-01",
+     "q": "Jan Dhan Yojana helped people to:",
+     "options": [
+      "Open bank accounts",
+      "Buy cars",
+      "Stop saving",
+      "Close accounts"
+     ],
+     "answer": 0,
+     "explanation": "It brought banking to many families."
+    },
+    {
+     "id": "ss7-ch20-s2-02",
+     "q": "An ATM is used to:",
+     "options": [
+      "Withdraw cash",
+      "Grow plants",
+      "Measure rain",
+      "Send letters only"
+     ],
+     "answer": 0,
+     "explanation": "Automated Teller Machine."
+    },
+    {
+     "id": "ss7-ch20-s2-03",
+     "q": "Self-help groups (SHGs) help members to:",
+     "options": [
+      "Save together and get small loans",
+      "Play games only",
+      "Avoid banks always",
+      "Pay no interest ever"
+     ],
+     "answer": 0,
+     "explanation": "SHGs support women and rural families."
+    },
+    {
+     "id": "ss7-ch20-s2-04",
+     "q": "Borrowing from moneylenders can be risky because of:",
+     "options": [
+      "Very high interest",
+      "No interest",
+      "Government protection",
+      "Low cost"
+     ],
+     "answer": 0,
+     "explanation": "Debt can trap families."
+    },
+    {
+     "id": "ss7-ch20-s2-05",
+     "q": "You should never share your bank PIN or OTP with:",
+     "options": [
+      "Anyone",
+      "Yourself",
+      "Your memory",
+      "No one"
+     ],
+     "answer": 0,
+     "explanation": "Banks never ask for them; sharing leads to fraud."
+    },
+    {
+     "id": "ss7-ch20-s2-06",
+     "q": "Simple interest on ₹1000 at 10% per year for 2 years is:",
+     "options": [
+      "₹100",
+      "₹200",
+      "₹1200",
+      "₹20"
+     ],
+     "answer": 1,
+     "explanation": "1000 × 10 × 2 ÷ 100 = 200."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch20-p1",
+   "title": "Chapter 20: Banks and the Magic of Finance — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two functions of a bank.",
+       "answer": "Accept deposits, give loans, provide payment services, keep money safe.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is interest? Who pays it and who receives it?",
+       "answer": "Extra money paid for using money. Borrowers pay banks on loans; banks pay depositors on savings.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Calculate the simple interest on ₹5,000 at 8% per year for 3 years. What is the total amount?",
+       "answer": "SI = 5000 × 8 × 3 ÷ 100 = ₹1,200; amount = ₹6,200",
+       "scheme": [
+        "1 mark for formula",
+        "1 mark for ₹1,200",
+        "1 mark for ₹6,200"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three tips for safe digital banking.",
+       "answer": "Never share PIN/OTP, use strong passwords, use official apps only, check messages for fraud, log out after use.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

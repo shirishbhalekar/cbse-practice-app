@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch16",
+ "number": 16,
+ "name": "Turning Tides: 11th and 12th Centuries",
+ "sets": [
+  {
+   "id": "ss7-ch16-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch16-s1-01",
+     "q": "The Chola king who built the Brihadeshwara temple at Thanjavur was:",
+     "options": [
+      "Rajaraja I",
+      "Ashoka",
+      "Harsha",
+      "Akbar"
+     ],
+     "answer": 0,
+     "explanation": "Rajaraja I built it around 1010 CE."
+    },
+    {
+     "id": "ss7-ch16-s1-02",
+     "q": "The Cholas had a strong:",
+     "options": [
+      "Navy",
+      "Air force",
+      "Railway",
+      "Space programme"
+     ],
+     "answer": 0,
+     "explanation": "Their navy reached South-East Asia."
+    },
+    {
+     "id": "ss7-ch16-s1-03",
+     "q": "Rajendra Chola led a naval expedition to:",
+     "options": [
+      "South-East Asia (Srivijaya)",
+      "America",
+      "Europe",
+      "Africa"
+     ],
+     "answer": 0,
+     "explanation": "He attacked the Srivijaya kingdom."
+    },
+    {
+     "id": "ss7-ch16-s1-04",
+     "q": "Mahmud of Ghazni is known for:",
+     "options": [
+      "Raids on Indian temples like Somnath",
+      "Building Nalanda",
+      "Writing the Vedas",
+      "Founding the Cholas"
+     ],
+     "answer": 0,
+     "explanation": "He raided northern India many times."
+    },
+    {
+     "id": "ss7-ch16-s1-05",
+     "q": "The battles of Tarain (1191, 1192) were fought between Prithviraj Chauhan and:",
+     "options": [
+      "Muhammad Ghori",
+      "Babur",
+      "Akbar",
+      "Alexander"
+     ],
+     "answer": 0,
+     "explanation": "Ghori won the second battle."
+    },
+    {
+     "id": "ss7-ch16-s1-06",
+     "q": "Chola village assemblies were called:",
+     "options": [
+      "Sabha / Ur",
+      "Parliament",
+      "Lok Sabha",
+      "Gram Sabha only"
+     ],
+     "answer": 0,
+     "explanation": "Uttaramerur inscriptions describe them."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch16-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch16-s2-01",
+     "q": "Bronze sculptures of Nataraja are famous from the:",
+     "options": [
+      "Chola period",
+      "Mughal period",
+      "Harappan period",
+      "British period"
+     ],
+     "answer": 0,
+     "explanation": "Chola bronzes are world famous."
+    },
+    {
+     "id": "ss7-ch16-s2-02",
+     "q": "Al-Biruni, who wrote about India, came with:",
+     "options": [
+      "Mahmud of Ghazni",
+      "Babur",
+      "Alexander",
+      "Vasco da Gama"
+     ],
+     "answer": 0,
+     "explanation": "He wrote Kitab-ul-Hind."
+    },
+    {
+     "id": "ss7-ch16-s2-03",
+     "q": "Prithviraj Chauhan ruled from:",
+     "options": [
+      "Ajmer and Delhi",
+      "Madurai",
+      "Kanchi",
+      "Patna"
+     ],
+     "answer": 0,
+     "explanation": "He was a Chauhan king."
+    },
+    {
+     "id": "ss7-ch16-s2-04",
+     "q": "The Uttaramerur inscription describes:",
+     "options": [
+      "Elections in Chola village assemblies",
+      "Mughal taxes",
+      "British laws",
+      "Harappan seals"
+     ],
+     "answer": 0,
+     "explanation": "Members were chosen by lots."
+    },
+    {
+     "id": "ss7-ch16-s2-05",
+     "q": "The Chola capital was:",
+     "options": [
+      "Thanjavur (later Gangaikonda Cholapuram)",
+      "Delhi",
+      "Ujjain",
+      "Agra"
+     ],
+     "answer": 0,
+     "explanation": "Rajendra built a new capital."
+    },
+    {
+     "id": "ss7-ch16-s2-06",
+     "q": "Somnath temple is in:",
+     "options": [
+      "Gujarat",
+      "Kerala",
+      "Bihar",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "It is on the Saurashtra coast."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch16-p1",
+   "title": "Chapter 16: Turning Tides: 11th and 12th Centuries — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two achievements of the Chola rulers.",
+       "answer": "Brihadeshwara temple, strong navy and overseas expeditions, bronze sculpture, local self-government, irrigation.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Who was Al-Biruni? What did he write?",
+       "answer": "A scholar from Central Asia who came with Mahmud of Ghazni; he wrote Kitab-ul-Hind about India's science, society and religion.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe Chola village assemblies.",
+       "answer": "Villages had assemblies (ur, sabha); committees looked after irrigation, gardens, temples; members chosen by lots (Uttaramerur).",
+       "scheme": [
+        "1 mark each point"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What happened in the two battles of Tarain? What was their result?",
+       "answer": "1191: Prithviraj Chauhan defeated Muhammad Ghori. 1192: Ghori defeated Prithviraj, opening the way for Turkish rule in Delhi.",
+       "scheme": [
+        "1 mark each battle",
+        "1 mark for result"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

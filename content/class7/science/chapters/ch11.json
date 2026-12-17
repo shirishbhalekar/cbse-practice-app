@@ -2,102 +2,267 @@
  "id": "s7-ch11",
  "number": 11,
  "name": "Light: Shadows and Reflections",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-11-01",
-   "q": "Light travels in:",
-   "options": [
-    "Curved lines",
-    "Straight lines",
-    "Zig-zag lines",
-    "Circles"
-   ],
-   "answer": 1,
-   "explanation": "This is why shadows form."
+   "id": "s7-ch11-s1",
+   "mcqs": [
+    {
+     "id": "s7-11-01",
+     "q": "Light travels in:",
+     "options": [
+      "Curved lines",
+      "Straight lines",
+      "Zig-zag lines",
+      "Circles"
+     ],
+     "answer": 1,
+     "explanation": "This is why shadows form."
+    },
+    {
+     "id": "s7-11-02",
+     "q": "A shadow forms when light is blocked by an:",
+     "options": [
+      "Transparent object",
+      "Opaque object",
+      "Mirror only",
+      "Light source"
+     ],
+     "answer": 1,
+     "explanation": "Opaque objects block light."
+    },
+    {
+     "id": "s7-11-03",
+     "q": "When light falls on a plane mirror, the angle of incidence equals the:",
+     "options": [
+      "Angle of reflection",
+      "90°",
+      "Angle of shadow",
+      "180°"
+     ],
+     "answer": 0,
+     "explanation": "This is a law of reflection."
+    },
+    {
+     "id": "s7-11-04",
+     "q": "An image formed by a plane mirror is:",
+     "options": [
+      "Upside down",
+      "Upright and the same size",
+      "Always smaller",
+      "Always bigger"
+     ],
+     "answer": 1,
+     "explanation": "It is upright, same size and laterally inverted."
+    },
+    {
+     "id": "s7-11-05",
+     "q": "In a mirror, your right hand appears as the left hand. This is called:",
+     "options": [
+      "Refraction",
+      "Lateral inversion",
+      "Dispersion",
+      "Absorption"
+     ],
+     "answer": 1,
+     "explanation": "Left and right are swapped in mirror images."
+    },
+    {
+     "id": "s7-11-06",
+     "q": "A pinhole camera forms an image that is:",
+     "options": [
+      "Upright",
+      "Inverted",
+      "Coloured always",
+      "Invisible"
+     ],
+     "answer": 1,
+     "explanation": "Light rays cross at the pinhole, so the image is upside down."
+    },
+    {
+     "id": "s7-11-07",
+     "q": "The word 'AMBULANCE' is written in reverse on ambulances so that:",
+     "options": [
+      "It looks stylish",
+      "Drivers ahead read it correctly in their mirrors",
+      "It is easier to paint",
+      "Nobody can read it"
+     ],
+     "answer": 1,
+     "explanation": "Mirror images reverse it back."
+    },
+    {
+     "id": "s7-11-08",
+     "q": "Which is a natural source of light?",
+     "options": [
+      "Moon",
+      "Sun",
+      "Mirror",
+      "Bulb"
+     ],
+     "answer": 1,
+     "explanation": "The Sun gives its own light. The Moon only reflects it."
+    }
+   ]
   },
   {
-   "id": "s7-11-02",
-   "q": "A shadow forms when light is blocked by an:",
-   "options": [
-    "Transparent object",
-    "Opaque object",
-    "Mirror only",
-    "Light source"
-   ],
-   "answer": 1,
-   "explanation": "Opaque objects block light."
-  },
+   "id": "s7-ch11-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch11-s2-01",
+     "q": "The image in a plane mirror is at:",
+     "options": [
+      "The mirror surface",
+      "The same distance behind the mirror as the object is in front",
+      "Twice the distance",
+      "Infinity"
+     ],
+     "answer": 1,
+     "explanation": "Object and image distances are equal."
+    },
+    {
+     "id": "s7-ch11-s2-02",
+     "q": "Shadows are formed because light:",
+     "options": [
+      "Bends around objects",
+      "Travels in straight lines",
+      "Is very fast",
+      "Is coloured"
+     ],
+     "answer": 1,
+     "explanation": "Rectilinear propagation."
+    },
+    {
+     "id": "s7-ch11-s2-03",
+     "q": "A periscope uses:",
+     "options": [
+      "Two plane mirrors",
+      "One lens",
+      "A prism only",
+      "No mirrors"
+     ],
+     "answer": 0,
+     "explanation": "Two mirrors at 45° let us see over obstacles."
+    },
+    {
+     "id": "s7-ch11-s2-04",
+     "q": "A kaleidoscope works because of:",
+     "options": [
+      "Multiple reflections",
+      "Refraction only",
+      "Absorption",
+      "Shadows"
+     ],
+     "answer": 0,
+     "explanation": "Mirrors reflect the pattern many times."
+    },
+    {
+     "id": "s7-ch11-s2-05",
+     "q": "Which object is luminous?",
+     "options": [
+      "Moon",
+      "Candle flame",
+      "Mirror",
+      "Table"
+     ],
+     "answer": 1,
+     "explanation": "A flame makes its own light."
+    },
+    {
+     "id": "s7-ch11-s2-06",
+     "q": "The bouncing back of light from a surface is:",
+     "options": [
+      "Refraction",
+      "Reflection",
+      "Absorption",
+      "Dispersion"
+     ],
+     "answer": 1,
+     "explanation": "Smooth surfaces reflect light well."
+    },
+    {
+     "id": "s7-ch11-s2-07",
+     "q": "The angle of incidence is 40°. The angle of reflection is:",
+     "options": [
+      "50°",
+      "40°",
+      "80°",
+      "90°"
+     ],
+     "answer": 1,
+     "explanation": "They are equal."
+    },
+    {
+     "id": "s7-ch11-s2-08",
+     "q": "A shadow is always:",
+     "options": [
+      "Coloured like the object",
+      "Dark",
+      "Bright",
+      "Shiny"
+     ],
+     "answer": 1,
+     "explanation": "It is a dark region where light is blocked."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-11-03",
-   "q": "When light falls on a plane mirror, the angle of incidence equals the:",
-   "options": [
-    "Angle of reflection",
-    "90°",
-    "Angle of shadow",
-    "180°"
+   "id": "s7-ch11-p1",
+   "title": "Chapter 11: Light: Shadows and Reflections — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "This is a law of reflection."
-  },
-  {
-   "id": "s7-11-04",
-   "q": "An image formed by a plane mirror is:",
-   "options": [
-    "Upside down",
-    "Upright and the same size",
-    "Always smaller",
-    "Always bigger"
-   ],
-   "answer": 1,
-   "explanation": "It is upright, same size and laterally inverted."
-  },
-  {
-   "id": "s7-11-05",
-   "q": "In a mirror, your right hand appears as the left hand. This is called:",
-   "options": [
-    "Refraction",
-    "Lateral inversion",
-    "Dispersion",
-    "Absorption"
-   ],
-   "answer": 1,
-   "explanation": "Left and right are swapped in mirror images."
-  },
-  {
-   "id": "s7-11-06",
-   "q": "A pinhole camera forms an image that is:",
-   "options": [
-    "Upright",
-    "Inverted",
-    "Coloured always",
-    "Invisible"
-   ],
-   "answer": 1,
-   "explanation": "Light rays cross at the pinhole, so the image is upside down."
-  },
-  {
-   "id": "s7-11-07",
-   "q": "The word 'AMBULANCE' is written in reverse on ambulances so that:",
-   "options": [
-    "It looks stylish",
-    "Drivers ahead read it correctly in their mirrors",
-    "It is easier to paint",
-    "Nobody can read it"
-   ],
-   "answer": 1,
-   "explanation": "Mirror images reverse it back."
-  },
-  {
-   "id": "s7-11-08",
-   "q": "Which is a natural source of light?",
-   "options": [
-    "Moon",
-    "Sun",
-    "Mirror",
-    "Bulb"
-   ],
-   "answer": 1,
-   "explanation": "The Sun gives its own light. The Moon only reflects it."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State the two laws of reflection.",
+       "answer": "Angle of incidence equals angle of reflection; incident ray, reflected ray and normal lie in the same plane.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two differences between a shadow and an image in a plane mirror.",
+       "answer": "Shadow is dark, image shows colours; shadow forms on a screen without mirror, image needs reflection; image is laterally inverted.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How does a pinhole camera work? Why is the image inverted?",
+       "answer": "Light from object passes through a small hole and forms image on screen. Rays from top go to bottom and bottom to top because light travels in straight lines, so image is inverted.",
+       "scheme": [
+        "1 mark for working",
+        "2 marks for reason"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Draw a ray diagram showing reflection from a plane mirror. Label incident ray, reflected ray, normal and angles.",
+       "answer": "Correct diagram with all labels and equal angles.",
+       "scheme": [
+        "1 mark for rays",
+        "1 mark for normal",
+        "1 mark for angles"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

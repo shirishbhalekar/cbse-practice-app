@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch17",
+ "number": 17,
+ "name": "India, a Home to Many",
+ "sets": [
+  {
+   "id": "ss7-ch17-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch17-s1-01",
+     "q": "India is home to people of many:",
+     "options": [
+      "Religions, languages and cultures",
+      "Planets",
+      "Oceans",
+      "Deserts only"
+     ],
+     "answer": 0,
+     "explanation": "India is very diverse."
+    },
+    {
+     "id": "ss7-ch17-s1-02",
+     "q": "Parsis came to India from:",
+     "options": [
+      "Persia (Iran)",
+      "China",
+      "Africa",
+      "America"
+     ],
+     "answer": 0,
+     "explanation": "They settled in Gujarat."
+    },
+    {
+     "id": "ss7-ch17-s1-03",
+     "q": "Jewish communities have lived in India for centuries, for example in:",
+     "options": [
+      "Kochi",
+      "Ladakh",
+      "Shimla",
+      "Patna"
+     ],
+     "answer": 0,
+     "explanation": "Kochi has an old synagogue."
+    },
+    {
+     "id": "ss7-ch17-s1-04",
+     "q": "Christianity reached India's west coast:",
+     "options": [
+      "Very early, in Kerala",
+      "Only in 1947",
+      "Never",
+      "Only in Delhi"
+     ],
+     "answer": 0,
+     "explanation": "Tradition links it to St Thomas in the 1st century."
+    },
+    {
+     "id": "ss7-ch17-s1-05",
+     "q": "Sufi saints taught:",
+     "options": [
+      "Love and devotion to God",
+      "War",
+      "Hatred",
+      "Greed"
+     ],
+     "answer": 0,
+     "explanation": "They preached love and service."
+    },
+    {
+     "id": "ss7-ch17-s1-06",
+     "q": "India's tradition of welcoming others is summed up as:",
+     "options": [
+      "Atithi Devo Bhava",
+      "Divide and rule",
+      "Might is right",
+      "Every man for himself"
+     ],
+     "answer": 0,
+     "explanation": "The guest is like God."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch17-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch17-s2-01",
+     "q": "The Siddi community in India has roots in:",
+     "options": [
+      "Africa",
+      "Japan",
+      "Brazil",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Their ancestors came from East Africa."
+    },
+    {
+     "id": "ss7-ch17-s2-02",
+     "q": "Tibetan refugees have settled in places like:",
+     "options": [
+      "Dharamshala",
+      "Jaipur only",
+      "Chennai only",
+      "Kochi only"
+     ],
+     "answer": 0,
+     "explanation": "Dharamshala hosts the Tibetan government in exile."
+    },
+    {
+     "id": "ss7-ch17-s2-03",
+     "q": "Living together with respect for different faiths is called:",
+     "options": [
+      "Harmony / tolerance",
+      "Conflict",
+      "Isolation",
+      "Exclusion"
+     ],
+     "answer": 0,
+     "explanation": "It keeps society peaceful."
+    },
+    {
+     "id": "ss7-ch17-s2-04",
+     "q": "Which festival is celebrated by Parsis?",
+     "options": [
+      "Navroz",
+      "Onam",
+      "Pongal",
+      "Bihu"
+     ],
+     "answer": 0,
+     "explanation": "Navroz is the Parsi New Year."
+    },
+    {
+     "id": "ss7-ch17-s2-05",
+     "q": "The Bhakti movement emphasised:",
+     "options": [
+      "Personal devotion to God",
+      "Only rituals",
+      "War",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Saints like Kabir and Mirabai."
+    },
+    {
+     "id": "ss7-ch17-s2-06",
+     "q": "Foods like tea and potatoes came to India through:",
+     "options": [
+      "Contact with other lands",
+      "Only Indian farms forever",
+      "Space",
+      "Nobody knows ever"
+     ],
+     "answer": 0,
+     "explanation": "Cultural exchange enriched Indian food."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch17-p1",
+   "title": "Chapter 17: India, a Home to Many — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two communities that came to India from outside and where they settled.",
+       "answer": "Parsis – Gujarat/Mumbai; Jews – Kochi/Mumbai; Siddis – Gujarat/Karnataka; Tibetans – Dharamshala.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What did the Sufi saints teach?",
+       "answer": "Love and devotion to God, equality, service to humanity, simple living.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give three examples of how different cultures have enriched Indian life.",
+       "answer": "Food (tea, potatoes, biryani), music and art, languages (Urdu), architecture, festivals.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is respecting diversity important for India? Give three reasons.",
+       "answer": "Peace and harmony, national unity, learning from each other, protecting everyone's rights.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -42,11 +42,28 @@ export type GradeResult = {
 /** Loads a paper from content/ by grade, subject and id. Never trust paper text sent by the app. */
 export function loadPaper(grade: string, subject: string, paperId: string): Paper {
   if (!/^\d+$/.test(grade) || !/^[a-z-]+$/.test(subject) || !/^[a-z0-9-]+$/.test(paperId)) throw new Error('Invalid paper reference');
-  const n = paperId.match(/paper(\d+)$/)?.[1];
-  if (!n) throw new Error('Invalid paper id');
-  const paper = JSON.parse(readFileSync(path.join(contentDir, `class${grade}`, subject, 'papers', `paper${n}.json`), 'utf8')) as Paper;
-  if (paper.id !== paperId) throw new Error('Paper not found');
+  const dir = path.join(contentDir, `class${grade}`, subject);
+  let paper: Paper | undefined;
+  const chapterPaper = paperId.match(/-ch(\d+)-p\d+$/);
+  if (chapterPaper) {
+    // A chapter paper lives inside its chapter file.
+    const ch = readJson(path.join(dir, 'chapters', `ch${chapterPaper[1].padStart(2, '0')}.json`));
+    paper = (ch.papers ?? []).find((p: Paper) => p.id === paperId);
+  } else {
+    const n = paperId.match(/paper(\d+)$/)?.[1];
+    if (!n) throw new Error('Invalid paper id');
+    paper = readJson(path.join(dir, 'papers', `paper${n}.json`)) as Paper;
+  }
+  if (!paper || paper.id !== paperId) throw new Error('Paper not found');
   return paper;
+}
+
+function readJson(file: string) {
+  try {
+    return JSON.parse(readFileSync(file, 'utf8'));
+  } catch {
+    throw new Error('Paper not found');
+  }
 }
 
 function markingGuide(paper: Paper) {

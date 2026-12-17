@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch02",
+ "number": 2,
+ "name": "Understanding the Weather",
+ "sets": [
+  {
+   "id": "ss7-ch02-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch02-s1-01",
+     "q": "Weather means the condition of the atmosphere:",
+     "options": [
+      "Over many years",
+      "At a place for a short time",
+      "Only in summer",
+      "Under the sea"
+     ],
+     "answer": 1,
+     "explanation": "Weather is day-to-day; climate is long-term."
+    },
+    {
+     "id": "ss7-ch02-s1-02",
+     "q": "The instrument that measures air pressure is the:",
+     "options": [
+      "Thermometer",
+      "Barometer",
+      "Rain gauge",
+      "Wind vane"
+     ],
+     "answer": 1,
+     "explanation": "A barometer measures air pressure."
+    },
+    {
+     "id": "ss7-ch02-s1-03",
+     "q": "Rainfall is measured with a:",
+     "options": [
+      "Rain gauge",
+      "Hygrometer",
+      "Anemometer",
+      "Thermometer"
+     ],
+     "answer": 0,
+     "explanation": "A rain gauge collects rain to measure it."
+    },
+    {
+     "id": "ss7-ch02-s1-04",
+     "q": "A wind vane shows:",
+     "options": [
+      "Wind speed",
+      "Wind direction",
+      "Temperature",
+      "Humidity"
+     ],
+     "answer": 1,
+     "explanation": "It points to where the wind comes from."
+    },
+    {
+     "id": "ss7-ch02-s1-05",
+     "q": "An anemometer measures:",
+     "options": [
+      "Wind speed",
+      "Rainfall",
+      "Pressure",
+      "Temperature"
+     ],
+     "answer": 0,
+     "explanation": "Spinning cups measure wind speed."
+    },
+    {
+     "id": "ss7-ch02-s1-06",
+     "q": "The amount of water vapour in air is:",
+     "options": [
+      "Pressure",
+      "Humidity",
+      "Rainfall",
+      "Wind"
+     ],
+     "answer": 1,
+     "explanation": "Humidity is measured with a hygrometer."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch02-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch02-s2-01",
+     "q": "The India Meteorological Department (IMD) gives:",
+     "options": [
+      "Weather forecasts",
+      "Train tickets",
+      "Bank loans",
+      "School results"
+     ],
+     "answer": 0,
+     "explanation": "IMD forecasts weather."
+    },
+    {
+     "id": "ss7-ch02-s2-02",
+     "q": "Which is an element of weather?",
+     "options": [
+      "Temperature",
+      "Population",
+      "Language",
+      "Currency"
+     ],
+     "answer": 0,
+     "explanation": "Temperature, rainfall, wind, humidity and pressure are elements."
+    },
+    {
+     "id": "ss7-ch02-s2-03",
+     "q": "Air pressure is generally lower:",
+     "options": [
+      "At higher altitudes",
+      "At sea level",
+      "Underground",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "There is less air above at high places."
+    },
+    {
+     "id": "ss7-ch02-s2-04",
+     "q": "A weather forecast helps farmers to:",
+     "options": [
+      "Plan sowing and harvesting",
+      "Print money",
+      "Build schools",
+      "Vote"
+     ],
+     "answer": 0,
+     "explanation": "Knowing rain or storms helps planning."
+    },
+    {
+     "id": "ss7-ch02-s2-05",
+     "q": "A Stevenson screen is used to keep:",
+     "options": [
+      "Weather instruments shaded and ventilated",
+      "Books",
+      "Food",
+      "Money"
+     ],
+     "answer": 0,
+     "explanation": "It protects thermometers from direct sun."
+    },
+    {
+     "id": "ss7-ch02-s2-06",
+     "q": "Clouds form when water vapour:",
+     "options": [
+      "Evaporates",
+      "Condenses",
+      "Melts",
+      "Burns"
+     ],
+     "answer": 1,
+     "explanation": "Cooling vapour condenses into droplets."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch02-p1",
+   "title": "Chapter 2: Understanding the Weather — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between weather and climate.",
+       "answer": "Weather: atmospheric condition at a place for a short time (a day). Climate: average weather over a long period (about 30 years).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Match: thermometer, barometer, rain gauge, wind vane with what they measure.",
+       "answer": "Temperature, air pressure, rainfall, wind direction.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give three uses of weather forecasts in daily life.",
+       "answer": "Farmers plan crops, fishermen avoid storms, flights and travel planning, disaster warnings, daily clothing choices.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain how air pressure changes with height and why.",
+       "answer": "Pressure decreases with height because there is less air above pressing down; air is also thinner.",
+       "scheme": [
+        "1 mark for change",
+        "2 marks for reason"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

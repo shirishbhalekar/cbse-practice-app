@@ -2,102 +2,269 @@
  "id": "s7-ch02",
  "number": 2,
  "name": "Exploring Substances: Acidic, Basic and Neutral",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-02-01",
-   "q": "Lemon juice tastes sour because it is:",
-   "options": [
-    "Basic",
-    "Acidic",
-    "Neutral",
-    "Salty"
-   ],
-   "answer": 1,
-   "explanation": "Citric acid makes lemons sour."
+   "id": "s7-ch02-s1",
+   "mcqs": [
+    {
+     "id": "s7-02-01",
+     "q": "Lemon juice tastes sour because it is:",
+     "options": [
+      "Basic",
+      "Acidic",
+      "Neutral",
+      "Salty"
+     ],
+     "answer": 1,
+     "explanation": "Citric acid makes lemons sour."
+    },
+    {
+     "id": "s7-02-02",
+     "q": "Blue litmus paper turns red in:",
+     "options": [
+      "A base",
+      "An acid",
+      "Water",
+      "Sugar solution"
+     ],
+     "answer": 1,
+     "explanation": "Acids turn blue litmus red."
+    },
+    {
+     "id": "s7-02-03",
+     "q": "Red litmus paper turns blue in:",
+     "options": [
+      "An acid",
+      "A base",
+      "Pure water",
+      "Vinegar"
+     ],
+     "answer": 1,
+     "explanation": "Bases turn red litmus blue."
+    },
+    {
+     "id": "s7-02-04",
+     "q": "Which substance is basic?",
+     "options": [
+      "Vinegar",
+      "Lemon juice",
+      "Soap solution",
+      "Curd"
+     ],
+     "answer": 2,
+     "explanation": "Soap solution is basic."
+    },
+    {
+     "id": "s7-02-05",
+     "q": "Turmeric turns red in:",
+     "options": [
+      "An acid",
+      "A base",
+      "Salt water",
+      "Sugar water"
+     ],
+     "answer": 1,
+     "explanation": "Turmeric is an indicator that turns red in bases."
+    },
+    {
+     "id": "s7-02-06",
+     "q": "When an acid and a base react, the reaction is called:",
+     "options": [
+      "Rusting",
+      "Neutralisation",
+      "Evaporation",
+      "Melting"
+     ],
+     "answer": 1,
+     "explanation": "Acid + base → salt + water."
+    },
+    {
+     "id": "s7-02-07",
+     "q": "An antacid is used for acidity in the stomach because it is:",
+     "options": [
+      "Acidic",
+      "A mild base",
+      "Neutral",
+      "Salty"
+     ],
+     "answer": 1,
+     "explanation": "The base neutralises extra stomach acid."
+    },
+    {
+     "id": "s7-02-08",
+     "q": "Pure water is:",
+     "options": [
+      "Acidic",
+      "Basic",
+      "Neutral",
+      "Sour"
+     ],
+     "answer": 2,
+     "explanation": "Pure water does not change either litmus paper."
+    }
+   ]
   },
   {
-   "id": "s7-02-02",
-   "q": "Blue litmus paper turns red in:",
-   "options": [
-    "A base",
-    "An acid",
-    "Water",
-    "Sugar solution"
-   ],
-   "answer": 1,
-   "explanation": "Acids turn blue litmus red."
-  },
+   "id": "s7-ch02-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch02-s2-01",
+     "q": "Vinegar contains which acid?",
+     "options": [
+      "Citric acid",
+      "Acetic acid",
+      "Lactic acid",
+      "Tartaric acid"
+     ],
+     "answer": 1,
+     "explanation": "Vinegar is dilute acetic acid."
+    },
+    {
+     "id": "s7-ch02-s2-02",
+     "q": "Curd is sour because of:",
+     "options": [
+      "Acetic acid",
+      "Lactic acid",
+      "Citric acid",
+      "Hydrochloric acid"
+     ],
+     "answer": 1,
+     "explanation": "Lactic acid forms when milk sets."
+    },
+    {
+     "id": "s7-ch02-s2-03",
+     "q": "Ant sting contains:",
+     "options": [
+      "Formic acid",
+      "Citric acid",
+      "Oxalic acid",
+      "Lactic acid"
+     ],
+     "answer": 0,
+     "explanation": "Formic acid causes the pain of an ant sting."
+    },
+    {
+     "id": "s7-ch02-s2-04",
+     "q": "To treat an ant sting, we apply:",
+     "options": [
+      "Vinegar",
+      "Baking soda paste",
+      "Lemon juice",
+      "Curd"
+     ],
+     "answer": 1,
+     "explanation": "Baking soda is basic and neutralises the acid."
+    },
+    {
+     "id": "s7-ch02-s2-05",
+     "q": "China rose indicator turns acids:",
+     "options": [
+      "Green",
+      "Dark pink (magenta)",
+      "Yellow",
+      "Colourless"
+     ],
+     "answer": 1,
+     "explanation": "China rose gives dark pink in acids and green in bases."
+    },
+    {
+     "id": "s7-ch02-s2-06",
+     "q": "Which is a base used in whitewashing?",
+     "options": [
+      "Slaked lime (calcium hydroxide)",
+      "Vinegar",
+      "Salt",
+      "Sugar"
+     ],
+     "answer": 0,
+     "explanation": "Calcium hydroxide is a base."
+    },
+    {
+     "id": "s7-ch02-s2-07",
+     "q": "Factory wastes that are acidic are neutralised before disposal by adding:",
+     "options": [
+      "More acid",
+      "Basic substances",
+      "Sugar",
+      "Water only"
+     ],
+     "answer": 1,
+     "explanation": "Neutralisation protects aquatic life."
+    },
+    {
+     "id": "s7-ch02-s2-08",
+     "q": "Too acidic soil is treated with:",
+     "options": [
+      "Quicklime or slaked lime",
+      "Vinegar",
+      "Lemon",
+      "Curd"
+     ],
+     "answer": 0,
+     "explanation": "Bases neutralise acidic soil."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-02-03",
-   "q": "Red litmus paper turns blue in:",
-   "options": [
-    "An acid",
-    "A base",
-    "Pure water",
-    "Vinegar"
+   "id": "s7-ch02-p1",
+   "title": "Chapter 2: Exploring Substances: Acidic, Basic and Neutral — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Bases turn red litmus blue."
-  },
-  {
-   "id": "s7-02-04",
-   "q": "Which substance is basic?",
-   "options": [
-    "Vinegar",
-    "Lemon juice",
-    "Soap solution",
-    "Curd"
-   ],
-   "answer": 2,
-   "explanation": "Soap solution is basic."
-  },
-  {
-   "id": "s7-02-05",
-   "q": "Turmeric turns red in:",
-   "options": [
-    "An acid",
-    "A base",
-    "Salt water",
-    "Sugar water"
-   ],
-   "answer": 1,
-   "explanation": "Turmeric is an indicator that turns red in bases."
-  },
-  {
-   "id": "s7-02-06",
-   "q": "When an acid and a base react, the reaction is called:",
-   "options": [
-    "Rusting",
-    "Neutralisation",
-    "Evaporation",
-    "Melting"
-   ],
-   "answer": 1,
-   "explanation": "Acid + base → salt + water."
-  },
-  {
-   "id": "s7-02-07",
-   "q": "An antacid is used for acidity in the stomach because it is:",
-   "options": [
-    "Acidic",
-    "A mild base",
-    "Neutral",
-    "Salty"
-   ],
-   "answer": 1,
-   "explanation": "The base neutralises extra stomach acid."
-  },
-  {
-   "id": "s7-02-08",
-   "q": "Pure water is:",
-   "options": [
-    "Acidic",
-    "Basic",
-    "Neutral",
-    "Sour"
-   ],
-   "answer": 2,
-   "explanation": "Pure water does not change either litmus paper."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the acid found in (a) lemon (b) tamarind.",
+       "answer": "(a) Citric acid (b) Tartaric acid",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is an indicator? Name two natural indicators.",
+       "answer": "A substance that changes colour in acids or bases. Examples: litmus, turmeric, china rose.",
+       "scheme": [
+        "1 mark for definition",
+        "1 mark for two examples"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "You are given three bottles: acid, base and water, without labels, and only red litmus paper. How will you identify each?",
+       "answer": "Dip red litmus in each: the one that turns it blue is base. Put a drop of base on the turned-blue paper and test others: the one that turns blue litmus red is acid; the remaining one is water.",
+       "scheme": [
+        "1 mark for finding base",
+        "1 mark for finding acid",
+        "1 mark for water"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain neutralisation with one example from daily life.",
+       "answer": "Acid + base → salt + water, and heat is released. Example: antacid for acidity; baking soda on ant sting; lime in acidic soil.",
+       "scheme": [
+        "1 mark for definition",
+        "1 mark for products",
+        "1 mark for example"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

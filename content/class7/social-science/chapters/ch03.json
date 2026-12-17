@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch03",
+ "number": 3,
+ "name": "Climates of India",
+ "sets": [
+  {
+   "id": "ss7-ch03-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch03-s1-01",
+     "q": "India's climate is mainly of the type:",
+     "options": [
+      "Tropical monsoon",
+      "Polar",
+      "Mediterranean",
+      "Desert only"
+     ],
+     "answer": 0,
+     "explanation": "Seasonal monsoon winds dominate."
+    },
+    {
+     "id": "ss7-ch03-s1-02",
+     "q": "The south-west monsoon brings rain to India mainly in:",
+     "options": [
+      "December–February",
+      "June–September",
+      "March–May",
+      "October only"
+     ],
+     "answer": 1,
+     "explanation": "This is the main rainy season."
+    },
+    {
+     "id": "ss7-ch03-s1-03",
+     "q": "Mawsynram, one of the wettest places on Earth, is in:",
+     "options": [
+      "Rajasthan",
+      "Meghalaya",
+      "Gujarat",
+      "Punjab"
+     ],
+     "answer": 1,
+     "explanation": "It is in the Khasi Hills of Meghalaya."
+    },
+    {
+     "id": "ss7-ch03-s1-04",
+     "q": "Which place has a dry, hot climate?",
+     "options": [
+      "Jaisalmer",
+      "Shillong",
+      "Mumbai",
+      "Kochi"
+     ],
+     "answer": 0,
+     "explanation": "Jaisalmer is in the Thar desert."
+    },
+    {
+     "id": "ss7-ch03-s1-05",
+     "q": "Places near the sea usually have:",
+     "options": [
+      "Extreme climate",
+      "Moderate (equable) climate",
+      "No climate",
+      "Snow all year"
+     ],
+     "answer": 1,
+     "explanation": "The sea keeps temperatures moderate."
+    },
+    {
+     "id": "ss7-ch03-s1-06",
+     "q": "Tamil Nadu gets much of its rain in winter from the:",
+     "options": [
+      "North-east (retreating) monsoon",
+      "Western disturbances",
+      "South-west monsoon only",
+      "Snow"
+     ],
+     "answer": 0,
+     "explanation": "Retreating monsoon brings rain in Oct–Dec."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch03-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch03-s2-01",
+     "q": "Leh in Ladakh has a:",
+     "options": [
+      "Cold desert climate",
+      "Tropical wet climate",
+      "Hot humid climate",
+      "Monsoon forest climate"
+     ],
+     "answer": 0,
+     "explanation": "It is high and dry."
+    },
+    {
+     "id": "ss7-ch03-s2-02",
+     "q": "Hot dry winds in north India in summer are called:",
+     "options": [
+      "Loo",
+      "Monsoon",
+      "Mango showers",
+      "Kalbaisakhi"
+     ],
+     "answer": 0,
+     "explanation": "The loo blows in May–June."
+    },
+    {
+     "id": "ss7-ch03-s2-03",
+     "q": "Pre-monsoon showers in Kerala that help mangoes ripen are called:",
+     "options": [
+      "Loo",
+      "Mango showers",
+      "Western disturbance",
+      "Blizzard"
+     ],
+     "answer": 1,
+     "explanation": "Mango showers come before the monsoon."
+    },
+    {
+     "id": "ss7-ch03-s2-04",
+     "q": "Climate change is mainly linked to increase in:",
+     "options": [
+      "Greenhouse gases",
+      "Oxygen",
+      "Forests",
+      "Rain gauges"
+     ],
+     "answer": 0,
+     "explanation": "More carbon dioxide traps heat."
+    },
+    {
+     "id": "ss7-ch03-s2-05",
+     "q": "The four seasons recognised by IMD do NOT include:",
+     "options": [
+      "Winter",
+      "Summer",
+      "Monsoon",
+      "Spring tide"
+     ],
+     "answer": 3,
+     "explanation": "Spring tide is about the sea, not a season."
+    },
+    {
+     "id": "ss7-ch03-s2-06",
+     "q": "Distance from the sea affects climate because land:",
+     "options": [
+      "Heats and cools faster than water",
+      "Never changes temperature",
+      "Is always cold",
+      "Is always wet"
+     ],
+     "answer": 0,
+     "explanation": "So inland places have extreme climate."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch03-p1",
+   "title": "Chapter 3: Climates of India — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two factors that affect the climate of a place.",
+       "answer": "Any two: latitude, altitude, distance from sea, winds, relief (mountains).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does Mumbai have a moderate climate while Delhi has an extreme climate?",
+       "answer": "Mumbai is near the sea, which moderates temperature; Delhi is far inland.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the four seasons of India with months.",
+       "answer": "Winter (Dec–Feb), Summer (Mar–May), South-west monsoon (Jun–Sep), Retreating monsoon/post-monsoon (Oct–Nov).",
+       "scheme": [
+        "3 marks for all four; 2 marks for three"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three ways in which the monsoon is important for India.",
+       "answer": "Water for farming, fills rivers and reservoirs, recharges groundwater, affects economy and food supply.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

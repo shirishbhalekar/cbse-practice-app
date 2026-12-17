@@ -2,102 +2,269 @@
  "id": "m7-ch08",
  "number": 8,
  "name": "Working with Fractions",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-08-01",
-   "q": "What is 2/3 × 3/4?",
-   "options": [
-    "6/7",
-    "1/2",
-    "5/7",
-    "8/9"
-   ],
-   "answer": 1,
-   "explanation": "(2 × 3)/(3 × 4) = 6/12 = 1/2."
+   "id": "m7-ch08-s1",
+   "mcqs": [
+    {
+     "id": "m7-08-01",
+     "q": "What is 2/3 × 3/4?",
+     "options": [
+      "6/7",
+      "1/2",
+      "5/7",
+      "8/9"
+     ],
+     "answer": 1,
+     "explanation": "(2 × 3)/(3 × 4) = 6/12 = 1/2."
+    },
+    {
+     "id": "m7-08-02",
+     "q": "What is 1/2 of 3/5?",
+     "options": [
+      "3/10",
+      "4/7",
+      "6/5",
+      "1/5"
+     ],
+     "answer": 0,
+     "explanation": "1/2 × 3/5 = 3/10."
+    },
+    {
+     "id": "m7-08-03",
+     "q": "What is 3/4 ÷ 1/2?",
+     "options": [
+      "3/8",
+      "3/2",
+      "2/3",
+      "4/6"
+     ],
+     "answer": 1,
+     "explanation": "Dividing by 1/2 means multiplying by 2: 3/4 × 2 = 3/2."
+    },
+    {
+     "id": "m7-08-04",
+     "q": "The reciprocal of 5/7 is:",
+     "options": [
+      "7/5",
+      "5/7",
+      "−5/7",
+      "1/35"
+     ],
+     "answer": 0,
+     "explanation": "Flip the fraction."
+    },
+    {
+     "id": "m7-08-05",
+     "q": "What is 4 × 2/9?",
+     "options": [
+      "8/36",
+      "8/9",
+      "6/9",
+      "2/36"
+     ],
+     "answer": 1,
+     "explanation": "4 × 2 = 8, so 8/9."
+    },
+    {
+     "id": "m7-08-06",
+     "q": "Rina has 3/4 of a litre of milk. She drinks 2/3 of it. How much does she drink?",
+     "options": [
+      "1/2 litre",
+      "1/4 litre",
+      "5/7 litre",
+      "2/3 litre"
+     ],
+     "answer": 0,
+     "explanation": "2/3 × 3/4 = 6/12 = 1/2 litre."
+    },
+    {
+     "id": "m7-08-07",
+     "q": "Multiplying a number by a proper fraction makes it:",
+     "options": [
+      "Larger",
+      "Smaller",
+      "Zero",
+      "Negative"
+     ],
+     "answer": 1,
+     "explanation": "Taking a part of something gives less than the whole."
+    },
+    {
+     "id": "m7-08-08",
+     "q": "What is 2 1/2 × 2?",
+     "options": [
+      "4",
+      "5",
+      "4 1/2",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "2 1/2 = 5/2, and 5/2 × 2 = 5."
+    }
+   ]
   },
   {
-   "id": "m7-08-02",
-   "q": "What is 1/2 of 3/5?",
-   "options": [
-    "3/10",
-    "4/7",
-    "6/5",
-    "1/5"
-   ],
-   "answer": 0,
-   "explanation": "1/2 × 3/5 = 3/10."
-  },
+   "id": "m7-ch08-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch08-s2-01",
+     "q": "What is 3/5 × 10?",
+     "options": [
+      "6",
+      "30/5",
+      "3",
+      "13/5"
+     ],
+     "answer": 0,
+     "explanation": "3 × 10 = 30, 30 ÷ 5 = 6."
+    },
+    {
+     "id": "m7-ch08-s2-02",
+     "q": "What is 5/6 ÷ 5?",
+     "options": [
+      "1/6",
+      "25/6",
+      "5/30",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "5/6 × 1/5 = 1/6."
+    },
+    {
+     "id": "m7-ch08-s2-03",
+     "q": "What is 2/5 × 5/8?",
+     "options": [
+      "1/4",
+      "10/13",
+      "7/13",
+      "2/8"
+     ],
+     "answer": 0,
+     "explanation": "10/40 = 1/4."
+    },
+    {
+     "id": "m7-ch08-s2-04",
+     "q": "The reciprocal of 4 is:",
+     "options": [
+      "4",
+      "1/4",
+      "−4",
+      "0"
+     ],
+     "answer": 1,
+     "explanation": "4 × 1/4 = 1."
+    },
+    {
+     "id": "m7-ch08-s2-05",
+     "q": "What is 1 1/2 ÷ 3/4?",
+     "options": [
+      "2",
+      "9/8",
+      "1/2",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "3/2 × 4/3 = 2."
+    },
+    {
+     "id": "m7-ch08-s2-06",
+     "q": "How many 1/4 kg packets can be made from 3 kg of sugar?",
+     "options": [
+      "7",
+      "12",
+      "3/4",
+      "16"
+     ],
+     "answer": 1,
+     "explanation": "3 ÷ 1/4 = 12."
+    },
+    {
+     "id": "m7-ch08-s2-07",
+     "q": "What is 2/3 of 45?",
+     "options": [
+      "30",
+      "15",
+      "60",
+      "90"
+     ],
+     "answer": 0,
+     "explanation": "45 ÷ 3 × 2 = 30."
+    },
+    {
+     "id": "m7-ch08-s2-08",
+     "q": "Dividing a number by a proper fraction makes the result:",
+     "options": [
+      "Smaller",
+      "Larger",
+      "Zero",
+      "The same"
+     ],
+     "answer": 1,
+     "explanation": "For example, 2 ÷ 1/2 = 4."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-08-03",
-   "q": "What is 3/4 ÷ 1/2?",
-   "options": [
-    "3/8",
-    "3/2",
-    "2/3",
-    "4/6"
+   "id": "m7-ch08-p1",
+   "title": "Chapter 8: Working with Fractions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Dividing by 1/2 means multiplying by 2: 3/4 × 2 = 3/2."
-  },
-  {
-   "id": "m7-08-04",
-   "q": "The reciprocal of 5/7 is:",
-   "options": [
-    "7/5",
-    "5/7",
-    "−5/7",
-    "1/35"
-   ],
-   "answer": 0,
-   "explanation": "Flip the fraction."
-  },
-  {
-   "id": "m7-08-05",
-   "q": "What is 4 × 2/9?",
-   "options": [
-    "8/36",
-    "8/9",
-    "6/9",
-    "2/36"
-   ],
-   "answer": 1,
-   "explanation": "4 × 2 = 8, so 8/9."
-  },
-  {
-   "id": "m7-08-06",
-   "q": "Rina has 3/4 of a litre of milk. She drinks 2/3 of it. How much does she drink?",
-   "options": [
-    "1/2 litre",
-    "1/4 litre",
-    "5/7 litre",
-    "2/3 litre"
-   ],
-   "answer": 0,
-   "explanation": "2/3 × 3/4 = 6/12 = 1/2 litre."
-  },
-  {
-   "id": "m7-08-07",
-   "q": "Multiplying a number by a proper fraction makes it:",
-   "options": [
-    "Larger",
-    "Smaller",
-    "Zero",
-    "Negative"
-   ],
-   "answer": 1,
-   "explanation": "Taking a part of something gives less than the whole."
-  },
-  {
-   "id": "m7-08-08",
-   "q": "What is 2 1/2 × 2?",
-   "options": [
-    "4",
-    "5",
-    "4 1/2",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "2 1/2 = 5/2, and 5/2 × 2 = 5."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find: (a) 3/4 × 2/9 (b) 7/8 ÷ 7/16.",
+       "answer": "(a) 6/36 = 1/6 (b) 7/8 × 16/7 = 2",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A car runs 16 km on 1 litre of petrol. How far will it go on 2 3/4 litres?",
+       "answer": "16 × 11/4 = 44 km",
+       "scheme": [
+        "1 mark for setting up the product",
+        "1 mark for 44 km"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A tank holds 90 litres. It is 2/3 full. How much water is needed to fill it completely?",
+       "answer": "Water now = 60 L. Needed = 30 L.",
+       "scheme": [
+        "1 mark for 2/3 of 90 = 60",
+        "1 mark for the subtraction",
+        "1 mark for 30 litres"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Rope of length 7 1/2 m is cut into pieces each 3/4 m long. How many pieces? Show working.",
+       "answer": "15/2 ÷ 3/4 = 15/2 × 4/3 = 10 pieces",
+       "scheme": [
+        "1 mark for converting to improper fraction",
+        "1 mark for multiplying by the reciprocal",
+        "1 mark for 10"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

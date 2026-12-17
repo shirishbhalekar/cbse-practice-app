@@ -1,0 +1,217 @@
+{
+ "id": "e7-ch04",
+ "number": 4,
+ "name": "Grammar: Modals",
+ "sets": [
+  {
+   "id": "e7-ch04-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch04-s1-01",
+     "q": "'You ___ wear a helmet while riding.' (necessity)",
+     "options": [
+      "may",
+      "must",
+      "might",
+      "could"
+     ],
+     "answer": 1,
+     "explanation": "Must shows necessity or rule."
+    },
+    {
+     "id": "e7-ch04-s1-02",
+     "q": "'___ I come in, sir?' (permission, polite)",
+     "options": [
+      "May",
+      "Must",
+      "Should",
+      "Would have"
+     ],
+     "answer": 0,
+     "explanation": "May asks permission."
+    },
+    {
+     "id": "e7-ch04-s1-03",
+     "q": "'She ___ speak three languages.' (ability)",
+     "options": [
+      "can",
+      "must",
+      "should",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Can shows ability."
+    },
+    {
+     "id": "e7-ch04-s1-04",
+     "q": "'You ___ see a doctor.' (advice)",
+     "options": [
+      "should",
+      "can",
+      "might",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Should gives advice."
+    },
+    {
+     "id": "e7-ch04-s1-05",
+     "q": "'It ___ rain today; the sky is cloudy.' (possibility)",
+     "options": [
+      "might",
+      "must not",
+      "should not",
+      "can't"
+     ],
+     "answer": 0,
+     "explanation": "Might shows possibility."
+    },
+    {
+     "id": "e7-ch04-s1-06",
+     "q": "'When I was young, I ___ run fast.' (past ability)",
+     "options": [
+      "can",
+      "could",
+      "may",
+      "must"
+     ],
+     "answer": 1,
+     "explanation": "Could is the past of can."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch04-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch04-s2-01",
+     "q": "'___ you please pass the salt?' (polite request)",
+     "options": [
+      "Could",
+      "Must",
+      "Should",
+      "Ought"
+     ],
+     "answer": 0,
+     "explanation": "Could makes a polite request."
+    },
+    {
+     "id": "e7-ch04-s2-02",
+     "q": "'You ___ not cross the road when the light is red.' (prohibition)",
+     "options": [
+      "must",
+      "can",
+      "might",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Must not shows prohibition."
+    },
+    {
+     "id": "e7-ch04-s2-03",
+     "q": "'We ___ respect our elders.' (moral duty)",
+     "options": [
+      "ought to",
+      "might",
+      "can",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Ought to shows duty."
+    },
+    {
+     "id": "e7-ch04-s2-04",
+     "q": "'He ___ be at home; his car is outside.' (strong guess)",
+     "options": [
+      "must",
+      "can't",
+      "should not",
+      "may not ever"
+     ],
+     "answer": 0,
+     "explanation": "Must for logical certainty."
+    },
+    {
+     "id": "e7-ch04-s2-05",
+     "q": "'You ___ not come tomorrow; it is a holiday.' (no need)",
+     "options": [
+      "need",
+      "must",
+      "should",
+      "will"
+     ],
+     "answer": 0,
+     "explanation": "Need not shows no necessity."
+    },
+    {
+     "id": "e7-ch04-s2-06",
+     "q": "Which is NOT a modal verb?",
+     "options": [
+      "can",
+      "should",
+      "might",
+      "walk"
+     ],
+     "answer": 3,
+     "explanation": "Walk is a main verb."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch04-p1",
+   "title": "Chapter 4: Grammar: Modals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in with suitable modals: (a) ___ I borrow your pen? (b) We ___ save water.",
+       "answer": "(a) May/Can/Could (b) should/must",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write two sentences using 'can' (ability) and 'should' (advice).",
+       "answer": "e.g. I can ride a bicycle. You should sleep early.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three rules for your classroom using must, must not and should.",
+       "answer": "e.g. We must be on time. We must not run in the corridor. We should keep the room clean.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Correct the errors: (a) She can sings well. (b) You must to finish it. (c) May you help me?",
+       "answer": "(a) She can sing well. (b) You must finish it. (c) Can/Could you help me?",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

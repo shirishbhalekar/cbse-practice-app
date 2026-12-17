@@ -1,0 +1,217 @@
+{
+ "id": "e7-ch02",
+ "number": 2,
+ "name": "Grammar: Active and Passive Voice",
+ "sets": [
+  {
+   "id": "e7-ch02-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch02-s1-01",
+     "q": "Passive of 'Riya wrote a letter':",
+     "options": [
+      "A letter was written by Riya.",
+      "A letter is written by Riya.",
+      "Riya was written a letter.",
+      "A letter written Riya."
+     ],
+     "answer": 0,
+     "explanation": "Past tense: was + past participle."
+    },
+    {
+     "id": "e7-ch02-s1-02",
+     "q": "Passive of 'They are building a bridge':",
+     "options": [
+      "A bridge is built by them.",
+      "A bridge is being built by them.",
+      "A bridge was built.",
+      "A bridge has built."
+     ],
+     "answer": 1,
+     "explanation": "Present continuous passive: is being + past participle."
+    },
+    {
+     "id": "e7-ch02-s1-03",
+     "q": "Active of 'The cake was eaten by the children':",
+     "options": [
+      "The children eat the cake.",
+      "The children ate the cake.",
+      "The children have eaten cake.",
+      "The cake ate the children."
+     ],
+     "answer": 1,
+     "explanation": "Past passive → simple past active."
+    },
+    {
+     "id": "e7-ch02-s1-04",
+     "q": "In passive voice, the object of the active sentence becomes the:",
+     "options": [
+      "Verb",
+      "Subject",
+      "Adverb",
+      "Article"
+     ],
+     "answer": 1,
+     "explanation": "The receiver of the action comes first."
+    },
+    {
+     "id": "e7-ch02-s1-05",
+     "q": "Passive of 'Someone has stolen my bag':",
+     "options": [
+      "My bag has been stolen.",
+      "My bag was stealing.",
+      "My bag has stolen.",
+      "My bag is steal."
+     ],
+     "answer": 0,
+     "explanation": "Present perfect passive: has been + past participle."
+    },
+    {
+     "id": "e7-ch02-s1-06",
+     "q": "Which sentence is in passive voice?",
+     "options": [
+      "The dog chased the cat.",
+      "The cat was chased by the dog.",
+      "The dog is chasing.",
+      "The cat runs."
+     ],
+     "answer": 1,
+     "explanation": "Was + past participle shows passive."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch02-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch02-s2-01",
+     "q": "Passive of 'Mother cooks food':",
+     "options": [
+      "Food is cooked by mother.",
+      "Food was cooked by mother.",
+      "Food cooks mother.",
+      "Food is cooking by mother."
+     ],
+     "answer": 0,
+     "explanation": "Simple present passive: is + past participle."
+    },
+    {
+     "id": "e7-ch02-s2-02",
+     "q": "Passive of 'Close the door':",
+     "options": [
+      "Let the door be closed.",
+      "The door closed.",
+      "The door is close.",
+      "Door was closing."
+     ],
+     "answer": 0,
+     "explanation": "Imperative passive uses 'let ... be'."
+    },
+    {
+     "id": "e7-ch02-s2-03",
+     "q": "Active of 'The match will be won by India':",
+     "options": [
+      "India will win the match.",
+      "India won the match.",
+      "India wins the match.",
+      "India has won."
+     ],
+     "answer": 0,
+     "explanation": "Future passive → simple future active."
+    },
+    {
+     "id": "e7-ch02-s2-04",
+     "q": "Passive of 'Who broke the glass?'",
+     "options": [
+      "By whom was the glass broken?",
+      "Who was broken the glass?",
+      "The glass broke who?",
+      "Whom broke glass?"
+     ],
+     "answer": 0,
+     "explanation": "Who → by whom."
+    },
+    {
+     "id": "e7-ch02-s2-05",
+     "q": "Passive of 'The teacher is checking the copies':",
+     "options": [
+      "The copies are being checked by the teacher.",
+      "The copies are checked by the teacher.",
+      "The copies were checked.",
+      "The copies checking."
+     ],
+     "answer": 0,
+     "explanation": "Are being + past participle."
+    },
+    {
+     "id": "e7-ch02-s2-06",
+     "q": "Which verb form is always used in passive voice?",
+     "options": [
+      "Present participle",
+      "Past participle",
+      "Base form",
+      "Infinitive only"
+     ],
+     "answer": 1,
+     "explanation": "Be + past participle."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch02-p1",
+   "title": "Chapter 2: Grammar: Active and Passive Voice — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Change into passive: (a) Ravi plays football. (b) The police caught the thief.",
+       "answer": "(a) Football is played by Ravi. (b) The thief was caught by the police.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Change into active: (a) The song was sung by Asha. (b) The work has been finished by us.",
+       "answer": "(a) Asha sang the song. (b) We have finished the work.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Change into passive: (a) They will open a new school. (b) Somebody is calling you. (c) Do not waste water.",
+       "answer": "(a) A new school will be opened (by them). (b) You are being called. (c) Let water not be wasted.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three sentences in passive voice about how tea is made.",
+       "answer": "e.g. Water is boiled. Tea leaves are added. Milk and sugar are mixed in.",
+       "scheme": [
+        "1 mark each correct passive sentence"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

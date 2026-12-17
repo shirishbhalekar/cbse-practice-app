@@ -2,102 +2,267 @@
  "id": "m7-ch12",
  "number": 12,
  "name": "Another Peek Beyond the Point",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-12-01",
-   "q": "What is 0.4 × 3?",
-   "options": [
-    "1.2",
-    "0.12",
-    "12",
-    "0.7"
-   ],
-   "answer": 0,
-   "explanation": "4 × 3 = 12, with one decimal place: 1.2."
+   "id": "m7-ch12-s1",
+   "mcqs": [
+    {
+     "id": "m7-12-01",
+     "q": "What is 0.4 × 3?",
+     "options": [
+      "1.2",
+      "0.12",
+      "12",
+      "0.7"
+     ],
+     "answer": 0,
+     "explanation": "4 × 3 = 12, with one decimal place: 1.2."
+    },
+    {
+     "id": "m7-12-02",
+     "q": "What is 1.5 × 0.2?",
+     "options": [
+      "3",
+      "0.3",
+      "0.03",
+      "1.7"
+     ],
+     "answer": 1,
+     "explanation": "15 × 2 = 30, two decimal places: 0.30."
+    },
+    {
+     "id": "m7-12-03",
+     "q": "What is 4.8 ÷ 4?",
+     "options": [
+      "1.2",
+      "12",
+      "0.12",
+      "1.02"
+     ],
+     "answer": 0,
+     "explanation": "48 ÷ 4 = 12, one decimal place: 1.2."
+    },
+    {
+     "id": "m7-12-04",
+     "q": "What is 3.6 × 10?",
+     "options": [
+      "0.36",
+      "36",
+      "360",
+      "3.60"
+     ],
+     "answer": 1,
+     "explanation": "Multiplying by 10 moves the point one place right."
+    },
+    {
+     "id": "m7-12-05",
+     "q": "What is 52.7 ÷ 100?",
+     "options": [
+      "5.27",
+      "0.527",
+      "527",
+      "0.0527"
+     ],
+     "answer": 1,
+     "explanation": "Dividing by 100 moves the point two places left."
+    },
+    {
+     "id": "m7-12-06",
+     "q": "What is 2 ÷ 0.5?",
+     "options": [
+      "1",
+      "4",
+      "0.4",
+      "2.5"
+     ],
+     "answer": 1,
+     "explanation": "There are 4 halves in 2."
+    },
+    {
+     "id": "m7-12-07",
+     "q": "A pencil costs ₹4.50. What do 6 pencils cost?",
+     "options": [
+      "₹24.50",
+      "₹27",
+      "₹25",
+      "₹30"
+     ],
+     "answer": 1,
+     "explanation": "4.50 × 6 = 27."
+    },
+    {
+     "id": "m7-12-08",
+     "q": "What is 0.3 × 0.3?",
+     "options": [
+      "0.9",
+      "0.09",
+      "0.6",
+      "9"
+     ],
+     "answer": 1,
+     "explanation": "3 × 3 = 9, two decimal places: 0.09."
+    }
+   ]
   },
   {
-   "id": "m7-12-02",
-   "q": "What is 1.5 × 0.2?",
-   "options": [
-    "3",
-    "0.3",
-    "0.03",
-    "1.7"
-   ],
-   "answer": 1,
-   "explanation": "15 × 2 = 30, two decimal places: 0.30."
-  },
+   "id": "m7-ch12-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch12-s2-01",
+     "q": "What is 2.5 × 4?",
+     "options": [
+      "10",
+      "1",
+      "8.5",
+      "6.5"
+     ],
+     "answer": 0,
+     "explanation": "25 × 4 = 100, one decimal place: 10.0."
+    },
+    {
+     "id": "m7-ch12-s2-02",
+     "q": "What is 0.06 × 100?",
+     "options": [
+      "0.6",
+      "6",
+      "60",
+      "0.006"
+     ],
+     "answer": 1,
+     "explanation": "Move the point two places right."
+    },
+    {
+     "id": "m7-ch12-s2-03",
+     "q": "What is 7.2 ÷ 0.9?",
+     "options": [
+      "0.8",
+      "8",
+      "80",
+      "6.3"
+     ],
+     "answer": 1,
+     "explanation": "72 ÷ 9 = 8."
+    },
+    {
+     "id": "m7-ch12-s2-04",
+     "q": "What is 1.25 × 0.4?",
+     "options": [
+      "0.5",
+      "5",
+      "0.05",
+      "1.65"
+     ],
+     "answer": 0,
+     "explanation": "125 × 4 = 500, three decimal places: 0.500."
+    },
+    {
+     "id": "m7-ch12-s2-05",
+     "q": "What is 0.8 ÷ 4?",
+     "options": [
+      "2",
+      "0.2",
+      "0.02",
+      "3.2"
+     ],
+     "answer": 1,
+     "explanation": "8 ÷ 4 = 2, so 0.2."
+    },
+    {
+     "id": "m7-ch12-s2-06",
+     "q": "1 litre of milk costs ₹56.50. Cost of 4 litres:",
+     "options": [
+      "₹222",
+      "₹226",
+      "₹220",
+      "₹230"
+     ],
+     "answer": 1,
+     "explanation": "56.50 × 4 = 226."
+    },
+    {
+     "id": "m7-ch12-s2-07",
+     "q": "What is 3.75 ÷ 1000?",
+     "options": [
+      "0.375",
+      "0.00375",
+      "0.0375",
+      "3750"
+     ],
+     "answer": 1,
+     "explanation": "Move the point three places left."
+    },
+    {
+     "id": "m7-ch12-s2-08",
+     "q": "Area of a rectangle 2.5 m by 1.2 m:",
+     "options": [
+      "3 sq m",
+      "3.7 sq m",
+      "30 sq m",
+      "2.7 sq m"
+     ],
+     "answer": 0,
+     "explanation": "2.5 × 1.2 = 3.00."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-12-03",
-   "q": "What is 4.8 ÷ 4?",
-   "options": [
-    "1.2",
-    "12",
-    "0.12",
-    "1.02"
+   "id": "m7-ch12-p1",
+   "title": "Chapter 12: Another Peek Beyond the Point — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "48 ÷ 4 = 12, one decimal place: 1.2."
-  },
-  {
-   "id": "m7-12-04",
-   "q": "What is 3.6 × 10?",
-   "options": [
-    "0.36",
-    "36",
-    "360",
-    "3.60"
-   ],
-   "answer": 1,
-   "explanation": "Multiplying by 10 moves the point one place right."
-  },
-  {
-   "id": "m7-12-05",
-   "q": "What is 52.7 ÷ 100?",
-   "options": [
-    "5.27",
-    "0.527",
-    "527",
-    "0.0527"
-   ],
-   "answer": 1,
-   "explanation": "Dividing by 100 moves the point two places left."
-  },
-  {
-   "id": "m7-12-06",
-   "q": "What is 2 ÷ 0.5?",
-   "options": [
-    "1",
-    "4",
-    "0.4",
-    "2.5"
-   ],
-   "answer": 1,
-   "explanation": "There are 4 halves in 2."
-  },
-  {
-   "id": "m7-12-07",
-   "q": "A pencil costs ₹4.50. What do 6 pencils cost?",
-   "options": [
-    "₹24.50",
-    "₹27",
-    "₹25",
-    "₹30"
-   ],
-   "answer": 1,
-   "explanation": "4.50 × 6 = 27."
-  },
-  {
-   "id": "m7-12-08",
-   "q": "What is 0.3 × 0.3?",
-   "options": [
-    "0.9",
-    "0.09",
-    "0.6",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "3 × 3 = 9, two decimal places: 0.09."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find: (a) 4.5 × 2.2 (b) 9.6 ÷ 1.2.",
+       "answer": "(a) 9.9 (b) 8",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "One pen costs ₹12.75. Find the cost of 8 pens.",
+       "answer": "12.75 × 8 = ₹102",
+       "scheme": [
+        "1 mark for method",
+        "1 mark for ₹102"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A car covers 64.8 km using 3.6 litres of petrol. How far does it go on 1 litre? How far on 10 litres?",
+       "answer": "64.8 ÷ 3.6 = 18 km per litre; 180 km on 10 litres",
+       "scheme": [
+        "1 mark for setting up division",
+        "1 mark for 18 km",
+        "1 mark for 180 km"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A rectangular field is 24.5 m long and 12.4 m wide. Find its area and perimeter.",
+       "answer": "Area = 303.8 sq m. Perimeter = 2 × 36.9 = 73.8 m",
+       "scheme": [
+        "1½ marks each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

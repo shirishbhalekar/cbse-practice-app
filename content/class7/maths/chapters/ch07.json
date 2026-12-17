@@ -2,102 +2,267 @@
  "id": "m7-ch07",
  "number": 7,
  "name": "A Tale of Three Intersecting Lines",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-07-01",
-   "q": "The sum of the angles of a triangle is:",
-   "options": [
-    "90°",
-    "180°",
-    "270°",
-    "360°"
-   ],
-   "answer": 1,
-   "explanation": "The three angles of any triangle add up to 180°."
+   "id": "m7-ch07-s1",
+   "mcqs": [
+    {
+     "id": "m7-07-01",
+     "q": "The sum of the angles of a triangle is:",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "answer": 1,
+     "explanation": "The three angles of any triangle add up to 180°."
+    },
+    {
+     "id": "m7-07-02",
+     "q": "A triangle has angles 50° and 60°. The third angle is:",
+     "options": [
+      "60°",
+      "70°",
+      "80°",
+      "110°"
+     ],
+     "answer": 1,
+     "explanation": "180 − 50 − 60 = 70°."
+    },
+    {
+     "id": "m7-07-03",
+     "q": "A triangle with all sides equal is:",
+     "options": [
+      "Scalene",
+      "Isosceles",
+      "Equilateral",
+      "Right-angled"
+     ],
+     "answer": 2,
+     "explanation": "Equilateral triangles have three equal sides."
+    },
+    {
+     "id": "m7-07-04",
+     "q": "Each angle of an equilateral triangle is:",
+     "options": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "answer": 1,
+     "explanation": "180 ÷ 3 = 60°."
+    },
+    {
+     "id": "m7-07-05",
+     "q": "Can a triangle have sides 3 cm, 4 cm and 8 cm?",
+     "options": [
+      "Yes",
+      "No, because 3 + 4 is less than 8",
+      "Yes, it is right-angled",
+      "Only if it is isosceles"
+     ],
+     "answer": 1,
+     "explanation": "The sum of any two sides must be greater than the third side."
+    },
+    {
+     "id": "m7-07-06",
+     "q": "A triangle with one angle of 90° is called:",
+     "options": [
+      "Acute-angled",
+      "Obtuse-angled",
+      "Right-angled",
+      "Equilateral"
+     ],
+     "answer": 2,
+     "explanation": "It has a right angle."
+    },
+    {
+     "id": "m7-07-07",
+     "q": "In an isosceles triangle, the angles opposite the equal sides are:",
+     "options": [
+      "Equal",
+      "Always 90°",
+      "Unequal",
+      "Always 60°"
+     ],
+     "answer": 0,
+     "explanation": "Base angles of an isosceles triangle are equal."
+    },
+    {
+     "id": "m7-07-08",
+     "q": "An exterior angle of a triangle equals:",
+     "options": [
+      "The sum of the two opposite interior angles",
+      "180°",
+      "The adjacent interior angle",
+      "90°"
+     ],
+     "answer": 0,
+     "explanation": "Exterior angle = sum of the two remote interior angles."
+    }
+   ]
   },
   {
-   "id": "m7-07-02",
-   "q": "A triangle has angles 50° and 60°. The third angle is:",
-   "options": [
-    "60°",
-    "70°",
-    "80°",
-    "110°"
-   ],
-   "answer": 1,
-   "explanation": "180 − 50 − 60 = 70°."
-  },
+   "id": "m7-ch07-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch07-s2-01",
+     "q": "Two angles of a triangle are 90° and 30°. The third is:",
+     "options": [
+      "60°",
+      "90°",
+      "30°",
+      "120°"
+     ],
+     "answer": 0,
+     "explanation": "180 − 90 − 30 = 60°."
+    },
+    {
+     "id": "m7-ch07-s2-02",
+     "q": "A triangle with no equal sides is:",
+     "options": [
+      "Equilateral",
+      "Isosceles",
+      "Scalene",
+      "Right"
+     ],
+     "answer": 2,
+     "explanation": "All sides different: scalene."
+    },
+    {
+     "id": "m7-ch07-s2-03",
+     "q": "Which set of lengths can form a triangle?",
+     "options": [
+      "2, 3, 6",
+      "4, 5, 8",
+      "1, 2, 3",
+      "3, 3, 7"
+     ],
+     "answer": 1,
+     "explanation": "4 + 5 > 8, 4 + 8 > 5, 5 + 8 > 4."
+    },
+    {
+     "id": "m7-ch07-s2-04",
+     "q": "A triangle can have at most how many right angles?",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "Two right angles would already make 180°."
+    },
+    {
+     "id": "m7-ch07-s2-05",
+     "q": "An obtuse-angled triangle has one angle:",
+     "options": [
+      "Equal to 90°",
+      "Less than 90°",
+      "More than 90°",
+      "Equal to 60°"
+     ],
+     "answer": 2,
+     "explanation": "Obtuse means more than 90°."
+    },
+    {
+     "id": "m7-ch07-s2-06",
+     "q": "In an isosceles triangle the vertex angle is 40°. Each base angle is:",
+     "options": [
+      "70°",
+      "40°",
+      "140°",
+      "50°"
+     ],
+     "answer": 0,
+     "explanation": "(180 − 40) ÷ 2 = 70°."
+    },
+    {
+     "id": "m7-ch07-s2-07",
+     "q": "An exterior angle of a triangle is 120° and one opposite interior angle is 50°. The other opposite interior angle is:",
+     "options": [
+      "70°",
+      "60°",
+      "50°",
+      "170°"
+     ],
+     "answer": 0,
+     "explanation": "120 − 50 = 70°."
+    },
+    {
+     "id": "m7-ch07-s2-08",
+     "q": "The longest side of a right triangle is called the:",
+     "options": [
+      "Base",
+      "Height",
+      "Hypotenuse",
+      "Median"
+     ],
+     "answer": 2,
+     "explanation": "It is opposite the right angle."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-07-03",
-   "q": "A triangle with all sides equal is:",
-   "options": [
-    "Scalene",
-    "Isosceles",
-    "Equilateral",
-    "Right-angled"
+   "id": "m7-ch07-p1",
+   "title": "Chapter 7: A Tale of Three Intersecting Lines — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "Equilateral triangles have three equal sides."
-  },
-  {
-   "id": "m7-07-04",
-   "q": "Each angle of an equilateral triangle is:",
-   "options": [
-    "45°",
-    "60°",
-    "90°",
-    "120°"
-   ],
-   "answer": 1,
-   "explanation": "180 ÷ 3 = 60°."
-  },
-  {
-   "id": "m7-07-05",
-   "q": "Can a triangle have sides 3 cm, 4 cm and 8 cm?",
-   "options": [
-    "Yes",
-    "No, because 3 + 4 is less than 8",
-    "Yes, it is right-angled",
-    "Only if it is isosceles"
-   ],
-   "answer": 1,
-   "explanation": "The sum of any two sides must be greater than the third side."
-  },
-  {
-   "id": "m7-07-06",
-   "q": "A triangle with one angle of 90° is called:",
-   "options": [
-    "Acute-angled",
-    "Obtuse-angled",
-    "Right-angled",
-    "Equilateral"
-   ],
-   "answer": 2,
-   "explanation": "It has a right angle."
-  },
-  {
-   "id": "m7-07-07",
-   "q": "In an isosceles triangle, the angles opposite the equal sides are:",
-   "options": [
-    "Equal",
-    "Always 90°",
-    "Unequal",
-    "Always 60°"
-   ],
-   "answer": 0,
-   "explanation": "Base angles of an isosceles triangle are equal."
-  },
-  {
-   "id": "m7-07-08",
-   "q": "An exterior angle of a triangle equals:",
-   "options": [
-    "The sum of the two opposite interior angles",
-    "180°",
-    "The adjacent interior angle",
-    "90°"
-   ],
-   "answer": 0,
-   "explanation": "Exterior angle = sum of the two remote interior angles."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "The angles of a triangle are x, 2x and 3x. Find each angle.",
+       "answer": "6x = 180, x = 30: angles 30°, 60°, 90°",
+       "scheme": [
+        "1 mark for 6x = 180",
+        "1 mark for the three angles"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Can 5 cm, 7 cm and 13 cm form a triangle? Explain.",
+       "answer": "No, because 5 + 7 = 12 is less than 13.",
+       "scheme": [
+        "1 mark for no",
+        "1 mark for the reason"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "In triangle ABC, angle A = 55° and angle B = 65°. Find angle C and the exterior angle at C.",
+       "answer": "C = 60°; exterior angle at C = 120° (= 55° + 65°)",
+       "scheme": [
+        "1 mark for C",
+        "2 marks for the exterior angle with reason"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Classify each triangle by sides and by angles: (a) sides 5, 5, 5 cm (b) angles 90°, 45°, 45°.",
+       "answer": "(a) Equilateral, acute-angled (b) Right-angled and isosceles",
+       "scheme": [
+        "1½ marks each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

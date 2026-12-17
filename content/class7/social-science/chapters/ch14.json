@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch14",
+ "number": 14,
+ "name": "India and Her Neighbours",
+ "sets": [
+  {
+   "id": "ss7-ch14-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch14-s1-01",
+     "q": "Which country is India's neighbour to the north?",
+     "options": [
+      "China",
+      "Sri Lanka",
+      "Maldives",
+      "Japan"
+     ],
+     "answer": 0,
+     "explanation": "China (Tibet) lies to the north."
+    },
+    {
+     "id": "ss7-ch14-s1-02",
+     "q": "Which neighbour is an island country south of India?",
+     "options": [
+      "Sri Lanka",
+      "Nepal",
+      "Bhutan",
+      "Afghanistan"
+     ],
+     "answer": 0,
+     "explanation": "Sri Lanka is across the Palk Strait."
+    },
+    {
+     "id": "ss7-ch14-s1-03",
+     "q": "Which landlocked country lies between India and China?",
+     "options": [
+      "Nepal",
+      "Sri Lanka",
+      "Maldives",
+      "Myanmar"
+     ],
+     "answer": 0,
+     "explanation": "Nepal and Bhutan are landlocked."
+    },
+    {
+     "id": "ss7-ch14-s1-04",
+     "q": "Bangladesh is surrounded on three sides by:",
+     "options": [
+      "India",
+      "China",
+      "Pakistan",
+      "Nepal"
+     ],
+     "answer": 0,
+     "explanation": "India surrounds it on the west, north and east."
+    },
+    {
+     "id": "ss7-ch14-s1-05",
+     "q": "The Palk Strait separates India from:",
+     "options": [
+      "Sri Lanka",
+      "Myanmar",
+      "Pakistan",
+      "Bhutan"
+     ],
+     "answer": 0,
+     "explanation": "It lies between Tamil Nadu and Sri Lanka."
+    },
+    {
+     "id": "ss7-ch14-s1-06",
+     "q": "Which neighbour lies to the east of India?",
+     "options": [
+      "Myanmar",
+      "Pakistan",
+      "Afghanistan",
+      "Maldives"
+     ],
+     "answer": 0,
+     "explanation": "Myanmar borders India's north-east."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch14-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch14-s2-01",
+     "q": "SAARC is an organisation of countries of:",
+     "options": [
+      "South Asia",
+      "Europe",
+      "Africa",
+      "America"
+     ],
+     "answer": 0,
+     "explanation": "South Asian Association for Regional Cooperation."
+    },
+    {
+     "id": "ss7-ch14-s2-02",
+     "q": "The Maldives lies in the:",
+     "options": [
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Arctic Ocean"
+     ],
+     "answer": 0,
+     "explanation": "It is south-west of India."
+    },
+    {
+     "id": "ss7-ch14-s2-03",
+     "q": "Which neighbour is known as the 'Land of the Thunder Dragon'?",
+     "options": [
+      "Bhutan",
+      "Nepal",
+      "Sri Lanka",
+      "Myanmar"
+     ],
+     "answer": 0,
+     "explanation": "Bhutan."
+    },
+    {
+     "id": "ss7-ch14-s2-04",
+     "q": "India shares its longest land border with:",
+     "options": [
+      "Bangladesh",
+      "Nepal",
+      "Bhutan",
+      "Myanmar"
+     ],
+     "answer": 0,
+     "explanation": "The India–Bangladesh border is the longest."
+    },
+    {
+     "id": "ss7-ch14-s2-05",
+     "q": "The capital of Nepal is:",
+     "options": [
+      "Kathmandu",
+      "Thimphu",
+      "Dhaka",
+      "Colombo"
+     ],
+     "answer": 0,
+     "explanation": "Kathmandu."
+    },
+    {
+     "id": "ss7-ch14-s2-06",
+     "q": "Rivers like the Ganga and Brahmaputra flow into:",
+     "options": [
+      "Bangladesh",
+      "Sri Lanka",
+      "Maldives",
+      "Afghanistan"
+     ],
+     "answer": 0,
+     "explanation": "They form a large delta in Bangladesh."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch14-p1",
+   "title": "Chapter 14: India and Her Neighbours — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name India's neighbours that share a land border with it (any four).",
+       "answer": "Any four: Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh, Myanmar.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two island neighbours of India and their capitals.",
+       "answer": "Sri Lanka – Colombo (Sri Jayawardenepura Kotte is the legislative capital); Maldives – Malé.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why is it important for India to have good relations with its neighbours? Give three reasons.",
+       "answer": "Peace and security, trade, sharing rivers, tourism and cultural ties, cooperation in disasters.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name the capitals of Bhutan, Bangladesh and Myanmar.",
+       "answer": "Thimphu, Dhaka, Naypyidaw.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

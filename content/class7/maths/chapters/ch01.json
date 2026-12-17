@@ -2,102 +2,268 @@
  "id": "m7-ch01",
  "number": 1,
  "name": "Large Numbers Around Us",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-01-01",
-   "q": "How many lakhs make 1 crore?",
-   "options": [
-    "10",
-    "100",
-    "1000",
-    "10000"
-   ],
-   "answer": 1,
-   "explanation": "1 crore = 100 lakh = 1,00,00,000."
+   "id": "m7-ch01-s1",
+   "mcqs": [
+    {
+     "id": "m7-01-01",
+     "q": "How many lakhs make 1 crore?",
+     "options": [
+      "10",
+      "100",
+      "1000",
+      "10000"
+     ],
+     "answer": 1,
+     "explanation": "1 crore = 100 lakh = 1,00,00,000."
+    },
+    {
+     "id": "m7-01-02",
+     "q": "How is 1 million written in the Indian system?",
+     "options": [
+      "1 lakh",
+      "10 lakh",
+      "1 crore",
+      "10 crore"
+     ],
+     "answer": 1,
+     "explanation": "1 million = 10,00,000 = 10 lakh."
+    },
+    {
+     "id": "m7-01-03",
+     "q": "How many zeros are in 1 crore?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "1,00,00,000 has 7 zeros."
+    },
+    {
+     "id": "m7-01-04",
+     "q": "Write 4,05,00,320 in words (Indian system).",
+     "options": [
+      "Four crore five lakh three hundred twenty",
+      "Four crore fifty lakh three hundred twenty",
+      "Forty crore five lakh three hundred twenty",
+      "Four crore five thousand three hundred twenty"
+     ],
+     "answer": 0,
+     "explanation": "4 crore + 05 lakh + 00 thousand + 320."
+    },
+    {
+     "id": "m7-01-05",
+     "q": "1 billion equals:",
+     "options": [
+      "100 crore",
+      "10 crore",
+      "1000 crore",
+      "1 crore"
+     ],
+     "answer": 0,
+     "explanation": "1 billion = 1,000,000,000 = 100 crore."
+    },
+    {
+     "id": "m7-01-06",
+     "q": "Round 7,48,62,519 to the nearest crore.",
+     "options": [
+      "7 crore",
+      "7.5 crore",
+      "8 crore",
+      "74 crore"
+     ],
+     "answer": 0,
+     "explanation": "The lakh part 48 lakh is less than 50 lakh, so it rounds down to 7 crore."
+    },
+    {
+     "id": "m7-01-07",
+     "q": "Which is the largest?",
+     "options": [
+      "9,99,999",
+      "10,00,000",
+      "99,999",
+      "1,00,000"
+     ],
+     "answer": 1,
+     "explanation": "10,00,000 (10 lakh) has the most digits."
+    },
+    {
+     "id": "m7-01-08",
+     "q": "If 1 lakh people each donate ₹100, the total is:",
+     "options": [
+      "₹10 lakh",
+      "₹1 crore",
+      "₹1 lakh",
+      "₹10 crore"
+     ],
+     "answer": 1,
+     "explanation": "1,00,000 × 100 = 1,00,00,000 = ₹1 crore."
+    }
+   ]
   },
   {
-   "id": "m7-01-02",
-   "q": "How is 1 million written in the Indian system?",
-   "options": [
-    "1 lakh",
-    "10 lakh",
-    "1 crore",
-    "10 crore"
-   ],
-   "answer": 1,
-   "explanation": "1 million = 10,00,000 = 10 lakh."
-  },
+   "id": "m7-ch01-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch01-s2-01",
+     "q": "How many thousands make 1 lakh?",
+     "options": [
+      "10",
+      "100",
+      "1000",
+      "50"
+     ],
+     "answer": 1,
+     "explanation": "1,00,000 ÷ 1,000 = 100."
+    },
+    {
+     "id": "m7-ch01-s2-02",
+     "q": "1 crore = ___ million.",
+     "options": [
+      "1",
+      "10",
+      "100",
+      "1000"
+     ],
+     "answer": 1,
+     "explanation": "1 crore = 10,000,000 = 10 million."
+    },
+    {
+     "id": "m7-ch01-s2-03",
+     "q": "Which is the correct Indian placement of commas for 52345678?",
+     "options": [
+      "5,23,45,678",
+      "52,345,678",
+      "523,45,678",
+      "5,234,5678"
+     ],
+     "answer": 0,
+     "explanation": "Indian system: 5,23,45,678 (5 crore 23 lakh ...)."
+    },
+    {
+     "id": "m7-ch01-s2-04",
+     "q": "The predecessor of 1,00,00,000 is:",
+     "options": [
+      "99,99,999",
+      "9,99,99,999",
+      "99,999,999",
+      "1,00,00,001"
+     ],
+     "answer": 0,
+     "explanation": "1 crore − 1 = 99,99,999."
+    },
+    {
+     "id": "m7-ch01-s2-05",
+     "q": "Estimate 5,98,000 + 3,05,000 to the nearest lakh.",
+     "options": [
+      "8 lakh",
+      "9 lakh",
+      "10 lakh",
+      "7 lakh"
+     ],
+     "answer": 1,
+     "explanation": "6 lakh + 3 lakh = 9 lakh."
+    },
+    {
+     "id": "m7-ch01-s2-06",
+     "q": "A city has 25 lakh people. Written in numerals:",
+     "options": [
+      "2,50,000",
+      "25,00,000",
+      "2,50,00,000",
+      "25,000"
+     ],
+     "answer": 1,
+     "explanation": "25 lakh = 25,00,000."
+    },
+    {
+     "id": "m7-ch01-s2-07",
+     "q": "How many 7-digit numbers are there?",
+     "options": [
+      "90,00,000",
+      "99,99,999",
+      "9,00,000",
+      "10,00,000"
+     ],
+     "answer": 0,
+     "explanation": "From 10,00,000 to 99,99,999: 90 lakh numbers."
+    },
+    {
+     "id": "m7-ch01-s2-08",
+     "q": "1 million seconds is closest to:",
+     "options": [
+      "About 11.5 days",
+      "About 1 year",
+      "About 1 hour",
+      "About 100 days"
+     ],
+     "answer": 0,
+     "explanation": "10,00,000 ÷ 86,400 ≈ 11.6 days."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-01-03",
-   "q": "How many zeros are in 1 crore?",
-   "options": [
-    "5",
-    "6",
-    "7",
-    "8"
+   "id": "m7-ch01-p1",
+   "title": "Chapter 1: Large Numbers Around Us — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "1,00,00,000 has 7 zeros."
-  },
-  {
-   "id": "m7-01-04",
-   "q": "Write 4,05,00,320 in words (Indian system).",
-   "options": [
-    "Four crore five lakh three hundred twenty",
-    "Four crore fifty lakh three hundred twenty",
-    "Forty crore five lakh three hundred twenty",
-    "Four crore five thousand three hundred twenty"
-   ],
-   "answer": 0,
-   "explanation": "4 crore + 05 lakh + 00 thousand + 320."
-  },
-  {
-   "id": "m7-01-05",
-   "q": "1 billion equals:",
-   "options": [
-    "100 crore",
-    "10 crore",
-    "1000 crore",
-    "1 crore"
-   ],
-   "answer": 0,
-   "explanation": "1 billion = 1,000,000,000 = 100 crore."
-  },
-  {
-   "id": "m7-01-06",
-   "q": "Round 7,48,62,519 to the nearest crore.",
-   "options": [
-    "7 crore",
-    "7.5 crore",
-    "8 crore",
-    "74 crore"
-   ],
-   "answer": 0,
-   "explanation": "The lakh part 48 lakh is less than 50 lakh, so it rounds down to 7 crore."
-  },
-  {
-   "id": "m7-01-07",
-   "q": "Which is the largest?",
-   "options": [
-    "9,99,999",
-    "10,00,000",
-    "99,999",
-    "1,00,000"
-   ],
-   "answer": 1,
-   "explanation": "10,00,000 (10 lakh) has the most digits."
-  },
-  {
-   "id": "m7-01-08",
-   "q": "If 1 lakh people each donate ₹100, the total is:",
-   "options": [
-    "₹10 lakh",
-    "₹1 crore",
-    "₹1 lakh",
-    "₹10 crore"
-   ],
-   "answer": 1,
-   "explanation": "1,00,000 × 100 = 1,00,00,000 = ₹1 crore."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write 3,07,40,005 in words in the Indian system.",
+       "answer": "Three crore seven lakh forty thousand five.",
+       "scheme": [
+        "1 mark for crore and lakh parts",
+        "1 mark for thousand and units parts"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write 45 million in the Indian system, using numerals and words.",
+       "answer": "4,50,00,000; four crore fifty lakh.",
+       "scheme": [
+        "1 mark for numerals",
+        "1 mark for words"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Arrange in ascending order: 9,08,765; 98,765; 90,87,650; 9,87,650.",
+       "answer": "98,765 < 9,08,765 < 9,87,650 < 90,87,650",
+       "scheme": [
+        "1 mark for placing the smallest correctly",
+        "2 marks for full correct order (1 mark if one pair swapped)"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A school collected ₹2,45,600 in one year and ₹3,08,950 the next year. Find the total, and round it to the nearest thousand.",
+       "answer": "Total = ₹5,54,550. Rounded to nearest thousand = ₹5,55,000.",
+       "scheme": [
+        "2 marks for the correct sum",
+        "1 mark for correct rounding"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

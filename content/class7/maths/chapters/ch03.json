@@ -2,102 +2,266 @@
  "id": "m7-ch03",
  "number": 3,
  "name": "A Peek Beyond the Point",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-03-01",
-   "q": "What is 3/10 as a decimal?",
-   "options": [
-    "3.10",
-    "0.3",
-    "0.03",
-    "30"
-   ],
-   "answer": 1,
-   "explanation": "Tenths are written in the first place after the decimal point."
+   "id": "m7-ch03-s1",
+   "mcqs": [
+    {
+     "id": "m7-03-01",
+     "q": "What is 3/10 as a decimal?",
+     "options": [
+      "3.10",
+      "0.3",
+      "0.03",
+      "30"
+     ],
+     "answer": 1,
+     "explanation": "Tenths are written in the first place after the decimal point."
+    },
+    {
+     "id": "m7-03-02",
+     "q": "What is 0.25 as a fraction in simplest form?",
+     "options": [
+      "25/10",
+      "1/4",
+      "2/5",
+      "1/25"
+     ],
+     "answer": 1,
+     "explanation": "0.25 = 25/100 = 1/4."
+    },
+    {
+     "id": "m7-03-03",
+     "q": "Which is the greatest?",
+     "options": [
+      "0.5",
+      "0.45",
+      "0.405",
+      "0.054"
+     ],
+     "answer": 0,
+     "explanation": "Compare tenths: 0.5 has 5 tenths, the most."
+    },
+    {
+     "id": "m7-03-04",
+     "q": "What is 2.7 + 1.45?",
+     "options": [
+      "3.52",
+      "4.15",
+      "4.12",
+      "3.15"
+     ],
+     "answer": 1,
+     "explanation": "Line up the points: 2.70 + 1.45 = 4.15."
+    },
+    {
+     "id": "m7-03-05",
+     "q": "What is 5 − 2.35?",
+     "options": [
+      "3.35",
+      "2.65",
+      "2.75",
+      "3.65"
+     ],
+     "answer": 1,
+     "explanation": "5.00 − 2.35 = 2.65."
+    },
+    {
+     "id": "m7-03-06",
+     "q": "1 cm is what part of a metre, as a decimal?",
+     "options": [
+      "0.1 m",
+      "0.01 m",
+      "0.001 m",
+      "10 m"
+     ],
+     "answer": 1,
+     "explanation": "1 m = 100 cm, so 1 cm = 0.01 m."
+    },
+    {
+     "id": "m7-03-07",
+     "q": "Write 7 rupees 5 paise as a decimal.",
+     "options": [
+      "₹7.5",
+      "₹7.05",
+      "₹7.50",
+      "₹75"
+     ],
+     "answer": 1,
+     "explanation": "5 paise = 5/100 rupee = 0.05."
+    },
+    {
+     "id": "m7-03-08",
+     "q": "What is the place value of 4 in 12.348?",
+     "options": [
+      "4 tenths",
+      "4 hundredths",
+      "4 thousandths",
+      "4 ones"
+     ],
+     "answer": 1,
+     "explanation": "After the point: 3 tenths, 4 hundredths, 8 thousandths."
+    }
+   ]
   },
   {
-   "id": "m7-03-02",
-   "q": "What is 0.25 as a fraction in simplest form?",
-   "options": [
-    "25/10",
-    "1/4",
-    "2/5",
-    "1/25"
-   ],
-   "answer": 1,
-   "explanation": "0.25 = 25/100 = 1/4."
-  },
+   "id": "m7-ch03-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch03-s2-01",
+     "q": "What is 0.07 as a fraction?",
+     "options": [
+      "7/10",
+      "7/100",
+      "7/1000",
+      "70/100"
+     ],
+     "answer": 1,
+     "explanation": "Seven hundredths."
+    },
+    {
+     "id": "m7-ch03-s2-02",
+     "q": "Write 3 7/10 as a decimal.",
+     "options": [
+      "3.07",
+      "3.7",
+      "37.0",
+      "0.37"
+     ],
+     "answer": 1,
+     "explanation": "7/10 = 0.7."
+    },
+    {
+     "id": "m7-ch03-s2-03",
+     "q": "Which is smaller: 0.09 or 0.1?",
+     "options": [
+      "0.09",
+      "0.1",
+      "Equal",
+      "Cannot say"
+     ],
+     "answer": 0,
+     "explanation": "0.1 = 0.10, which is more than 0.09."
+    },
+    {
+     "id": "m7-ch03-s2-04",
+     "q": "What is 250 g in kg?",
+     "options": [
+      "2.5 kg",
+      "0.25 kg",
+      "0.025 kg",
+      "25 kg"
+     ],
+     "answer": 1,
+     "explanation": "250 ÷ 1000 = 0.25."
+    },
+    {
+     "id": "m7-ch03-s2-05",
+     "q": "What is 3.5 + 2.75?",
+     "options": [
+      "5.80",
+      "6.25",
+      "6.5",
+      "5.125"
+     ],
+     "answer": 1,
+     "explanation": "3.50 + 2.75 = 6.25."
+    },
+    {
+     "id": "m7-ch03-s2-06",
+     "q": "Which decimal lies between 0.4 and 0.5?",
+     "options": [
+      "0.35",
+      "0.45",
+      "0.55",
+      "0.04"
+     ],
+     "answer": 1,
+     "explanation": "0.45 is between 0.40 and 0.50."
+    },
+    {
+     "id": "m7-ch03-s2-07",
+     "q": "What is 10 − 6.08?",
+     "options": [
+      "4.08",
+      "3.92",
+      "4.92",
+      "3.02"
+     ],
+     "answer": 1,
+     "explanation": "10.00 − 6.08 = 3.92."
+    },
+    {
+     "id": "m7-ch03-s2-08",
+     "q": "A ribbon is 1.2 m long. In cm, this is:",
+     "options": [
+      "12 cm",
+      "120 cm",
+      "1.2 cm",
+      "1200 cm"
+     ],
+     "answer": 1,
+     "explanation": "1.2 × 100 = 120 cm."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-03-03",
-   "q": "Which is the greatest?",
-   "options": [
-    "0.5",
-    "0.45",
-    "0.405",
-    "0.054"
+   "id": "m7-ch03-p1",
+   "title": "Chapter 3: A Peek Beyond the Point — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "Compare tenths: 0.5 has 5 tenths, the most."
-  },
-  {
-   "id": "m7-03-04",
-   "q": "What is 2.7 + 1.45?",
-   "options": [
-    "3.52",
-    "4.15",
-    "4.12",
-    "3.15"
-   ],
-   "answer": 1,
-   "explanation": "Line up the points: 2.70 + 1.45 = 4.15."
-  },
-  {
-   "id": "m7-03-05",
-   "q": "What is 5 − 2.35?",
-   "options": [
-    "3.35",
-    "2.65",
-    "2.75",
-    "3.65"
-   ],
-   "answer": 1,
-   "explanation": "5.00 − 2.35 = 2.65."
-  },
-  {
-   "id": "m7-03-06",
-   "q": "1 cm is what part of a metre, as a decimal?",
-   "options": [
-    "0.1 m",
-    "0.01 m",
-    "0.001 m",
-    "10 m"
-   ],
-   "answer": 1,
-   "explanation": "1 m = 100 cm, so 1 cm = 0.01 m."
-  },
-  {
-   "id": "m7-03-07",
-   "q": "Write 7 rupees 5 paise as a decimal.",
-   "options": [
-    "₹7.5",
-    "₹7.05",
-    "₹7.50",
-    "₹75"
-   ],
-   "answer": 1,
-   "explanation": "5 paise = 5/100 rupee = 0.05."
-  },
-  {
-   "id": "m7-03-08",
-   "q": "What is the place value of 4 in 12.348?",
-   "options": [
-    "4 tenths",
-    "4 hundredths",
-    "4 thousandths",
-    "4 ones"
-   ],
-   "answer": 1,
-   "explanation": "After the point: 3 tenths, 4 hundredths, 8 thousandths."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write as decimals: (a) 5 tenths and 3 hundredths (b) 12 and 6 thousandths.",
+       "answer": "(a) 0.53 (b) 12.006",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Arrange in ascending order: 2.5, 2.05, 2.55, 2.505.",
+       "answer": "2.05 < 2.5 < 2.505 < 2.55",
+       "scheme": [
+        "2 marks for the correct order; 1 mark if one pair swapped"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Asha bought vegetables for ₹45.75 and fruits for ₹62.50. She gave ₹200. How much change did she get?",
+       "answer": "Total = ₹108.25. Change = 200 − 108.25 = ₹91.75",
+       "scheme": [
+        "1 mark for total",
+        "1 mark for subtraction set up",
+        "1 mark for ₹91.75"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Convert: (a) 2 km 45 m to km (b) 3 kg 5 g to kg (c) 75 paise to rupees.",
+       "answer": "(a) 2.045 km (b) 3.005 kg (c) ₹0.75",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

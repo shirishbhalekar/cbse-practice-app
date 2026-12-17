@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch07",
+ "number": 7,
+ "name": "The Gupta Era: An Age of Tireless Creativity",
+ "sets": [
+  {
+   "id": "ss7-ch07-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch07-s1-01",
+     "q": "The Gupta Empire was founded by:",
+     "options": [
+      "Chandragupta I",
+      "Ashoka",
+      "Akbar",
+      "Harsha"
+     ],
+     "answer": 0,
+     "explanation": "Chandragupta I founded it around 320 CE."
+    },
+    {
+     "id": "ss7-ch07-s1-02",
+     "q": "Which Gupta king is known for his conquests described on the Allahabad pillar?",
+     "options": [
+      "Samudragupta",
+      "Skandagupta",
+      "Kumaragupta",
+      "Ramagupta"
+     ],
+     "answer": 0,
+     "explanation": "Harishena's inscription praises Samudragupta."
+    },
+    {
+     "id": "ss7-ch07-s1-03",
+     "q": "Aryabhata was a famous:",
+     "options": [
+      "Mathematician and astronomer",
+      "Painter",
+      "Warrior",
+      "Musician"
+     ],
+     "answer": 0,
+     "explanation": "He wrote the Aryabhatiya."
+    },
+    {
+     "id": "ss7-ch07-s1-04",
+     "q": "Kalidasa wrote:",
+     "options": [
+      "Abhijnanashakuntalam",
+      "Arthashastra",
+      "Ramcharitmanas",
+      "Gitanjali"
+     ],
+     "answer": 0,
+     "explanation": "Kalidasa was a great Sanskrit poet and playwright."
+    },
+    {
+     "id": "ss7-ch07-s1-05",
+     "q": "The iron pillar at Mehrauli (Delhi) is famous because it:",
+     "options": [
+      "Has not rusted for centuries",
+      "Is made of gold",
+      "Is very small",
+      "Moves"
+     ],
+     "answer": 0,
+     "explanation": "It shows advanced metal skill."
+    },
+    {
+     "id": "ss7-ch07-s1-06",
+     "q": "Ajanta caves are famous for:",
+     "options": [
+      "Paintings",
+      "Coal",
+      "Forts",
+      "Ports"
+     ],
+     "answer": 0,
+     "explanation": "Beautiful wall paintings."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch07-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch07-s2-01",
+     "q": "The concept of zero and place value developed further in this period. This helped:",
+     "options": [
+      "Mathematics",
+      "Farming only",
+      "Weaving only",
+      "Sports"
+     ],
+     "answer": 0,
+     "explanation": "Our number system is based on it."
+    },
+    {
+     "id": "ss7-ch07-s2-02",
+     "q": "Nalanda was a famous:",
+     "options": [
+      "University",
+      "Port",
+      "Fort",
+      "Mine"
+     ],
+     "answer": 0,
+     "explanation": "A great centre of learning."
+    },
+    {
+     "id": "ss7-ch07-s2-03",
+     "q": "The Chinese traveller Faxian visited India during the reign of:",
+     "options": [
+      "Chandragupta II",
+      "Ashoka",
+      "Akbar",
+      "Kanishka"
+     ],
+     "answer": 0,
+     "explanation": "He came in the early 5th century."
+    },
+    {
+     "id": "ss7-ch07-s2-04",
+     "q": "Chandragupta II was also called:",
+     "options": [
+      "Vikramaditya",
+      "Devanampiya",
+      "Akbar",
+      "Rajaraja"
+     ],
+     "answer": 0,
+     "explanation": "He took the title Vikramaditya."
+    },
+    {
+     "id": "ss7-ch07-s2-05",
+     "q": "Sushruta Samhita is a text on:",
+     "options": [
+      "Surgery and medicine",
+      "Astronomy",
+      "Music",
+      "Grammar"
+     ],
+     "answer": 0,
+     "explanation": "Sushruta described surgical methods."
+    },
+    {
+     "id": "ss7-ch07-s2-06",
+     "q": "Gupta gold coins were called:",
+     "options": [
+      "Dinara",
+      "Rupee",
+      "Paisa",
+      "Dollar"
+     ],
+     "answer": 0,
+     "explanation": "Gupta gold coins are known as dinaras."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch07-p1",
+   "title": "Chapter 7: The Gupta Era: An Age of Tireless Creativity — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two scholars of the Gupta age and their works.",
+       "answer": "Aryabhata – Aryabhatiya; Kalidasa – Abhijnanashakuntalam/Meghaduta; Varahamihira – Brihat Samhita.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is the Mehrauli iron pillar important?",
+       "answer": "It has stood for about 1600 years without rusting, showing advanced metallurgy.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why is the Gupta period called an age of creativity? Give three examples.",
+       "answer": "Advances in mathematics (zero, decimal), astronomy, literature (Kalidasa), art (Ajanta), temples, metallurgy.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What do we learn from Samudragupta's Allahabad (Prayagraj) pillar inscription?",
+       "answer": "It lists his conquests, his qualities as a warrior, poet and musician, and kings he defeated or who accepted his rule.",
+       "scheme": [
+        "1 mark each point"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

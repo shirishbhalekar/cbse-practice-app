@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch01",
+ "number": 1,
+ "name": "Geographical Diversity of India",
+ "sets": [
+  {
+   "id": "ss7-ch01-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch01-s1-01",
+     "q": "The Himalayas lie in which part of India?",
+     "options": [
+      "South",
+      "North",
+      "West coast",
+      "Islands"
+     ],
+     "answer": 1,
+     "explanation": "They form India's northern mountain wall."
+    },
+    {
+     "id": "ss7-ch01-s1-02",
+     "q": "The Thar Desert is in the:",
+     "options": [
+      "North-west",
+      "North-east",
+      "South",
+      "East"
+     ],
+     "answer": 0,
+     "explanation": "Mostly in Rajasthan."
+    },
+    {
+     "id": "ss7-ch01-s1-03",
+     "q": "The Western Ghats run along the:",
+     "options": [
+      "East coast",
+      "West coast",
+      "Northern border",
+      "Centre"
+     ],
+     "answer": 1,
+     "explanation": "They run parallel to the Arabian Sea coast."
+    },
+    {
+     "id": "ss7-ch01-s1-04",
+     "q": "The Indo-Gangetic plains are formed by deposits of:",
+     "options": [
+      "Volcanoes",
+      "Rivers",
+      "Glaciers only",
+      "Wind only"
+     ],
+     "answer": 1,
+     "explanation": "Rivers brought fertile alluvial soil."
+    },
+    {
+     "id": "ss7-ch01-s1-05",
+     "q": "Which island group lies in the Arabian Sea?",
+     "options": [
+      "Andaman and Nicobar",
+      "Lakshadweep",
+      "Sri Lanka",
+      "Maldives"
+     ],
+     "answer": 1,
+     "explanation": "Lakshadweep is off the Kerala coast."
+    },
+    {
+     "id": "ss7-ch01-s1-06",
+     "q": "The Deccan Plateau is bounded on the west by the:",
+     "options": [
+      "Eastern Ghats",
+      "Western Ghats",
+      "Himalayas",
+      "Aravallis"
+     ],
+     "answer": 1,
+     "explanation": "Western Ghats form its western edge."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch01-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch01-s2-01",
+     "q": "Which is the oldest mountain range in India?",
+     "options": [
+      "Himalayas",
+      "Aravallis",
+      "Western Ghats",
+      "Nilgiris"
+     ],
+     "answer": 1,
+     "explanation": "The Aravallis are among the oldest fold mountains in the world."
+    },
+    {
+     "id": "ss7-ch01-s2-02",
+     "q": "The Andaman and Nicobar Islands lie in the:",
+     "options": [
+      "Arabian Sea",
+      "Bay of Bengal",
+      "Indian Ocean west",
+      "Red Sea"
+     ],
+     "answer": 1,
+     "explanation": "They are in the Bay of Bengal."
+    },
+    {
+     "id": "ss7-ch01-s2-03",
+     "q": "The Ganga rises from the:",
+     "options": [
+      "Gangotri glacier",
+      "Western Ghats",
+      "Aravallis",
+      "Thar Desert"
+     ],
+     "answer": 0,
+     "explanation": "It starts at Gangotri in Uttarakhand."
+    },
+    {
+     "id": "ss7-ch01-s2-04",
+     "q": "Most of India's population lives in the:",
+     "options": [
+      "Himalayas",
+      "Northern plains and coasts",
+      "Thar Desert",
+      "Islands"
+     ],
+     "answer": 1,
+     "explanation": "Fertile plains support farming and cities."
+    },
+    {
+     "id": "ss7-ch01-s2-05",
+     "q": "A long, narrow strip of land between the Western Ghats and the sea is the:",
+     "options": [
+      "Western coastal plain",
+      "Deccan",
+      "Thar",
+      "Terai"
+     ],
+     "answer": 0,
+     "explanation": "The western coastal plains."
+    },
+    {
+     "id": "ss7-ch01-s2-06",
+     "q": "The highest peak in India (Kanchenjunga) is in:",
+     "options": [
+      "Sikkim",
+      "Kerala",
+      "Gujarat",
+      "Bihar"
+     ],
+     "answer": 0,
+     "explanation": "Kanchenjunga is on the Sikkim–Nepal border."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch01-p1",
+   "title": "Chapter 1: Geographical Diversity of India — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the major physical divisions of India.",
+       "answer": "Himalayan mountains, Northern plains, Thar desert, Peninsular plateau, Coastal plains, Islands.",
+       "scheme": [
+        "2 marks for any five; 1 mark for three or four"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are the Northern plains densely populated?",
+       "answer": "Fertile alluvial soil, plenty of water from rivers, flat land good for farming, transport and cities.",
+       "scheme": [
+        "1 mark each for two reasons"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Compare the Andaman and Nicobar Islands with Lakshadweep (location, how formed, one feature).",
+       "answer": "Andaman & Nicobar: Bay of Bengal, mostly hilly islands, larger. Lakshadweep: Arabian Sea, coral islands, small.",
+       "scheme": [
+        "1 mark each point"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three ways in which the Himalayas are important to India.",
+       "answer": "Protect from cold winds, source of rivers (glaciers), bring rain by blocking monsoon winds, forests, tourism.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

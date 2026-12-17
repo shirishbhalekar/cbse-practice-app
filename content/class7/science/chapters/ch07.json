@@ -2,102 +2,266 @@
  "id": "s7-ch07",
  "number": 7,
  "name": "Heat Transfer in Nature",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-07-01",
-   "q": "Heat moves through a metal spoon in a hot cup by:",
-   "options": [
-    "Convection",
-    "Conduction",
-    "Radiation",
-    "Evaporation"
-   ],
-   "answer": 1,
-   "explanation": "In solids, heat passes from particle to particle."
+   "id": "s7-ch07-s1",
+   "mcqs": [
+    {
+     "id": "s7-07-01",
+     "q": "Heat moves through a metal spoon in a hot cup by:",
+     "options": [
+      "Convection",
+      "Conduction",
+      "Radiation",
+      "Evaporation"
+     ],
+     "answer": 1,
+     "explanation": "In solids, heat passes from particle to particle."
+    },
+    {
+     "id": "s7-07-02",
+     "q": "Heat transfer in liquids and gases mainly happens by:",
+     "options": [
+      "Conduction",
+      "Convection",
+      "Reflection",
+      "Insulation"
+     ],
+     "answer": 1,
+     "explanation": "Warm fluid rises and cool fluid sinks."
+    },
+    {
+     "id": "s7-07-03",
+     "q": "Heat from the Sun reaches the Earth by:",
+     "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Boiling"
+     ],
+     "answer": 2,
+     "explanation": "Radiation needs no medium."
+    },
+    {
+     "id": "s7-07-04",
+     "q": "A sea breeze blows during the day from:",
+     "options": [
+      "Land to sea",
+      "Sea to land",
+      "Mountain to valley",
+      "Nowhere"
+     ],
+     "answer": 1,
+     "explanation": "Land heats faster, warm air rises, and cool sea air moves in."
+    },
+    {
+     "id": "s7-07-05",
+     "q": "Dark-coloured clothes are preferred in winter because they:",
+     "options": [
+      "Reflect more heat",
+      "Absorb more heat",
+      "Are lighter",
+      "Are cheaper"
+     ],
+     "answer": 1,
+     "explanation": "Dark surfaces absorb more heat."
+    },
+    {
+     "id": "s7-07-06",
+     "q": "Woollen clothes keep us warm because wool:",
+     "options": [
+      "Produces heat",
+      "Traps air, which is a poor conductor",
+      "Conducts heat well",
+      "Reflects sunlight"
+     ],
+     "answer": 1,
+     "explanation": "Trapped air reduces heat loss."
+    },
+    {
+     "id": "s7-07-07",
+     "q": "Cooking pans have plastic handles because plastic is a:",
+     "options": [
+      "Good conductor of heat",
+      "Poor conductor of heat",
+      "Metal",
+      "Magnet"
+     ],
+     "answer": 1,
+     "explanation": "It prevents burning our hands."
+    },
+    {
+     "id": "s7-07-08",
+     "q": "A land breeze blows at night from:",
+     "options": [
+      "Sea to land",
+      "Land to sea",
+      "Sky to land",
+      "East to west always"
+     ],
+     "answer": 1,
+     "explanation": "At night land cools faster than the sea."
+    }
+   ]
   },
   {
-   "id": "s7-07-02",
-   "q": "Heat transfer in liquids and gases mainly happens by:",
-   "options": [
-    "Conduction",
-    "Convection",
-    "Reflection",
-    "Insulation"
-   ],
-   "answer": 1,
-   "explanation": "Warm fluid rises and cool fluid sinks."
-  },
+   "id": "s7-ch07-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch07-s2-01",
+     "q": "Heat flows from a:",
+     "options": [
+      "Colder to a hotter body",
+      "Hotter to a colder body",
+      "Body to itself",
+      "Never flows"
+     ],
+     "answer": 1,
+     "explanation": "Heat always flows from hot to cold."
+    },
+    {
+     "id": "s7-ch07-s2-02",
+     "q": "Which is a good conductor of heat?",
+     "options": [
+      "Wood",
+      "Silver",
+      "Plastic",
+      "Air"
+     ],
+     "answer": 1,
+     "explanation": "Metals like silver conduct heat well."
+    },
+    {
+     "id": "s7-ch07-s2-03",
+     "q": "Why do we feel warm sitting near a fire?",
+     "options": [
+      "Conduction through air",
+      "Radiation",
+      "Evaporation",
+      "Freezing"
+     ],
+     "answer": 1,
+     "explanation": "Heat reaches us as radiation."
+    },
+    {
+     "id": "s7-ch07-s2-04",
+     "q": "Ventilators near the ceiling help because warm air:",
+     "options": [
+      "Sinks",
+      "Rises and goes out",
+      "Stays still",
+      "Turns cold instantly"
+     ],
+     "answer": 1,
+     "explanation": "Convection carries warm air up."
+    },
+    {
+     "id": "s7-ch07-s2-05",
+     "q": "White clothes are preferred in summer because they:",
+     "options": [
+      "Absorb more heat",
+      "Reflect more heat",
+      "Are heavier",
+      "Conduct electricity"
+     ],
+     "answer": 1,
+     "explanation": "Light colours reflect sunlight."
+    },
+    {
+     "id": "s7-ch07-s2-06",
+     "q": "Sea breeze is an example of:",
+     "options": [
+      "Conduction",
+      "Convection",
+      "Radiation only",
+      "Reflection"
+     ],
+     "answer": 1,
+     "explanation": "Moving air carries heat."
+    },
+    {
+     "id": "s7-ch07-s2-07",
+     "q": "Water cycle is driven mainly by:",
+     "options": [
+      "Heat from the Sun",
+      "Wind only",
+      "Moon",
+      "Soil"
+     ],
+     "answer": 0,
+     "explanation": "Sunlight evaporates water."
+    },
+    {
+     "id": "s7-ch07-s2-08",
+     "q": "A thermos flask keeps tea hot by reducing:",
+     "options": [
+      "Only conduction",
+      "Conduction, convection and radiation",
+      "Only radiation",
+      "Nothing"
+     ],
+     "answer": 1,
+     "explanation": "Vacuum walls and shiny surfaces cut all three."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-07-03",
-   "q": "Heat from the Sun reaches the Earth by:",
-   "options": [
-    "Conduction",
-    "Convection",
-    "Radiation",
-    "Boiling"
+   "id": "s7-ch07-p1",
+   "title": "Chapter 7: Heat Transfer in Nature — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "Radiation needs no medium."
-  },
-  {
-   "id": "s7-07-04",
-   "q": "A sea breeze blows during the day from:",
-   "options": [
-    "Land to sea",
-    "Sea to land",
-    "Mountain to valley",
-    "Nowhere"
-   ],
-   "answer": 1,
-   "explanation": "Land heats faster, warm air rises, and cool sea air moves in."
-  },
-  {
-   "id": "s7-07-05",
-   "q": "Dark-coloured clothes are preferred in winter because they:",
-   "options": [
-    "Reflect more heat",
-    "Absorb more heat",
-    "Are lighter",
-    "Are cheaper"
-   ],
-   "answer": 1,
-   "explanation": "Dark surfaces absorb more heat."
-  },
-  {
-   "id": "s7-07-06",
-   "q": "Woollen clothes keep us warm because wool:",
-   "options": [
-    "Produces heat",
-    "Traps air, which is a poor conductor",
-    "Conducts heat well",
-    "Reflects sunlight"
-   ],
-   "answer": 1,
-   "explanation": "Trapped air reduces heat loss."
-  },
-  {
-   "id": "s7-07-07",
-   "q": "Cooking pans have plastic handles because plastic is a:",
-   "options": [
-    "Good conductor of heat",
-    "Poor conductor of heat",
-    "Metal",
-    "Magnet"
-   ],
-   "answer": 1,
-   "explanation": "It prevents burning our hands."
-  },
-  {
-   "id": "s7-07-08",
-   "q": "A land breeze blows at night from:",
-   "options": [
-    "Sea to land",
-    "Land to sea",
-    "Sky to land",
-    "East to west always"
-   ],
-   "answer": 1,
-   "explanation": "At night land cools faster than the sea."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the mode of heat transfer: (a) a pan handle gets hot (b) we feel sunlight.",
+       "answer": "(a) Conduction (b) Radiation",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are two thin blankets warmer than one thick blanket?",
+       "answer": "Air trapped between them is a poor conductor of heat and reduces heat loss.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain land breeze and sea breeze with reasons.",
+       "answer": "Day: land heats faster, warm air rises, cool air from sea moves in (sea breeze). Night: land cools faster, air over sea is warmer and rises, air from land moves to sea (land breeze).",
+       "scheme": [
+        "1½ marks each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe an activity to show convection in water.",
+       "answer": "Heat water in a beaker with a few potassium permanganate crystals at one side; coloured streams rise above the heated part and come down at the other side.",
+       "scheme": [
+        "1 mark for setup",
+        "1 mark for observation",
+        "1 mark for explanation"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

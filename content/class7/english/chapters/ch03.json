@@ -1,0 +1,217 @@
+{
+ "id": "e7-ch03",
+ "number": 3,
+ "name": "Grammar: Direct and Indirect Speech",
+ "sets": [
+  {
+   "id": "e7-ch03-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch03-s1-01",
+     "q": "Indirect of: He said, 'I am tired.'",
+     "options": [
+      "He said that he was tired.",
+      "He said that I am tired.",
+      "He said he is tired me.",
+      "He told I was tired."
+     ],
+     "answer": 0,
+     "explanation": "Pronoun and tense change: I → he, am → was."
+    },
+    {
+     "id": "e7-ch03-s1-02",
+     "q": "Indirect of: She said to me, 'Please help me.'",
+     "options": [
+      "She requested me to help her.",
+      "She said please help me.",
+      "She told help.",
+      "She ordered help her."
+     ],
+     "answer": 0,
+     "explanation": "Requests use 'requested ... to'."
+    },
+    {
+     "id": "e7-ch03-s1-03",
+     "q": "Indirect of: The teacher said, 'The Earth is round.'",
+     "options": [
+      "The teacher said that the Earth is round.",
+      "The teacher said that the Earth was round.",
+      "The teacher said Earth round.",
+      "The teacher asked if the Earth was round."
+     ],
+     "answer": 0,
+     "explanation": "Universal truths keep the present tense."
+    },
+    {
+     "id": "e7-ch03-s1-04",
+     "q": "Indirect of: He asked, 'Where do you live?'",
+     "options": [
+      "He asked where I lived.",
+      "He asked where do I live.",
+      "He asked where did I live?",
+      "He said where I live."
+     ],
+     "answer": 0,
+     "explanation": "Questions become statements; tense shifts back."
+    },
+    {
+     "id": "e7-ch03-s1-05",
+     "q": "Indirect of: Mother said, 'Don't play in the sun.'",
+     "options": [
+      "Mother told me not to play in the sun.",
+      "Mother said don't play.",
+      "Mother told me to not played.",
+      "Mother said I don't play."
+     ],
+     "answer": 0,
+     "explanation": "Negative commands use 'not to'."
+    },
+    {
+     "id": "e7-ch03-s1-06",
+     "q": "In indirect speech, 'today' usually changes to:",
+     "options": [
+      "yesterday",
+      "that day",
+      "tomorrow",
+      "now"
+     ],
+     "answer": 1,
+     "explanation": "Time words shift: today → that day."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch03-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch03-s2-01",
+     "q": "Indirect of: She asked, 'Are you coming?'",
+     "options": [
+      "She asked if I was coming.",
+      "She asked are you coming.",
+      "She asked that I am coming.",
+      "She told me coming."
+     ],
+     "answer": 0,
+     "explanation": "Yes/no questions use 'if' or 'whether'."
+    },
+    {
+     "id": "e7-ch03-s2-02",
+     "q": "'Here' in indirect speech usually becomes:",
+     "options": [
+      "there",
+      "now",
+      "this",
+      "these"
+     ],
+     "answer": 0,
+     "explanation": "Here → there."
+    },
+    {
+     "id": "e7-ch03-s2-03",
+     "q": "Indirect of: He said, 'I will come tomorrow.'",
+     "options": [
+      "He said that he would come the next day.",
+      "He said he will come tomorrow.",
+      "He said that I would come tomorrow.",
+      "He says he comes."
+     ],
+     "answer": 0,
+     "explanation": "Will → would; tomorrow → the next day."
+    },
+    {
+     "id": "e7-ch03-s2-04",
+     "q": "Indirect of: Ram said, 'I have finished my work.'",
+     "options": [
+      "Ram said that he had finished his work.",
+      "Ram said he has finished my work.",
+      "Ram said that I had finished.",
+      "Ram said he finish."
+     ],
+     "answer": 0,
+     "explanation": "Present perfect → past perfect."
+    },
+    {
+     "id": "e7-ch03-s2-05",
+     "q": "The reporting verb for an order is usually:",
+     "options": [
+      "ordered / told",
+      "asked if",
+      "exclaimed",
+      "wondered"
+     ],
+     "answer": 0,
+     "explanation": "Commands: ordered or told."
+    },
+    {
+     "id": "e7-ch03-s2-06",
+     "q": "Indirect of: They said, 'We are playing.'",
+     "options": [
+      "They said that they were playing.",
+      "They said we are playing.",
+      "They said that we were playing.",
+      "They said play."
+     ],
+     "answer": 0,
+     "explanation": "We → they, are → were."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch03-p1",
+   "title": "Chapter 3: Grammar: Direct and Indirect Speech — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Change into indirect speech: (a) Ria said, 'I like music.' (b) He said to me, 'Open the window.'",
+       "answer": "(a) Ria said that she liked music. (b) He told me to open the window.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Change into indirect speech: (a) She asked me, 'What is your name?' (b) The boy said, 'I can swim.'",
+       "answer": "(a) She asked me what my name was. (b) The boy said that he could swim.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Report this dialogue in indirect speech: Teacher: 'Have you done your homework?' Aman: 'Yes, I did it last night.'",
+       "answer": "The teacher asked Aman if he had done his homework. Aman replied that he had done it the previous night.",
+       "scheme": [
+        "1½ marks each line"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Change into direct speech: (a) He told me that he was busy. (b) She asked whether I would come. (c) Father ordered us to sit quietly.",
+       "answer": "(a) He said to me, 'I am busy.' (b) She asked, 'Will you come?' (c) Father said, 'Sit quietly.'",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

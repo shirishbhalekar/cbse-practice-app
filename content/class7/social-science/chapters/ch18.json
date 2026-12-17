@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch18",
+ "number": 18,
+ "name": "The State, the Government, and You",
+ "sets": [
+  {
+   "id": "ss7-ch18-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch18-s1-01",
+     "q": "The President of India is the:",
+     "options": [
+      "Head of the State",
+      "Head of a village",
+      "Chief Justice",
+      "Prime Minister"
+     ],
+     "answer": 0,
+     "explanation": "The President is the constitutional head."
+    },
+    {
+     "id": "ss7-ch18-s1-02",
+     "q": "The Prime Minister is the head of the:",
+     "options": [
+      "Union government (Council of Ministers)",
+      "Supreme Court",
+      "Army only",
+      "State government"
+     ],
+     "answer": 0,
+     "explanation": "The PM leads the Union executive."
+    },
+    {
+     "id": "ss7-ch18-s1-03",
+     "q": "Members of the Lok Sabha are elected:",
+     "options": [
+      "Directly by the people",
+      "By the President",
+      "By judges",
+      "By kings"
+     ],
+     "answer": 0,
+     "explanation": "Citizens vote for MPs."
+    },
+    {
+     "id": "ss7-ch18-s1-04",
+     "q": "The head of a state government is the:",
+     "options": [
+      "Chief Minister",
+      "Prime Minister",
+      "Mayor",
+      "Sarpanch"
+     ],
+     "answer": 0,
+     "explanation": "The CM leads the state government."
+    },
+    {
+     "id": "ss7-ch18-s1-05",
+     "q": "The Governor is the head of a:",
+     "options": [
+      "State",
+      "Village",
+      "City ward",
+      "District court"
+     ],
+     "answer": 0,
+     "explanation": "The Governor is the state's constitutional head."
+    },
+    {
+     "id": "ss7-ch18-s1-06",
+     "q": "Members of a state legislative assembly are called:",
+     "options": [
+      "MLAs",
+      "MPs",
+      "Councillors",
+      "Sarpanches"
+     ],
+     "answer": 0,
+     "explanation": "Members of the Legislative Assembly."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch18-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch18-s2-01",
+     "q": "Parliament has two houses: Lok Sabha and:",
+     "options": [
+      "Rajya Sabha",
+      "Vidhan Sabha",
+      "Gram Sabha",
+      "Zila Parishad"
+     ],
+     "answer": 0,
+     "explanation": "Rajya Sabha is the Council of States."
+    },
+    {
+     "id": "ss7-ch18-s2-02",
+     "q": "Taxes paid by citizens are used for:",
+     "options": [
+      "Public services like roads and schools",
+      "Nothing",
+      "Only salaries of kings",
+      "Private parties"
+     ],
+     "answer": 0,
+     "explanation": "Government provides public services."
+    },
+    {
+     "id": "ss7-ch18-s2-03",
+     "q": "A bill becomes a law after it is passed by Parliament and:",
+     "options": [
+      "Signed by the President",
+      "Signed by a teacher",
+      "Printed in a newspaper",
+      "Approved by a shop"
+     ],
+     "answer": 0,
+     "explanation": "Presidential assent is needed."
+    },
+    {
+     "id": "ss7-ch18-s2-04",
+     "q": "Citizens can take part in government by:",
+     "options": [
+      "Voting and expressing views",
+      "Breaking laws",
+      "Not paying taxes",
+      "Damaging property"
+     ],
+     "answer": 0,
+     "explanation": "Participation strengthens democracy."
+    },
+    {
+     "id": "ss7-ch18-s2-05",
+     "q": "Which body conducts elections in India?",
+     "options": [
+      "Election Commission of India",
+      "Supreme Court",
+      "RBI",
+      "NITI Aayog"
+     ],
+     "answer": 0,
+     "explanation": "The Election Commission is independent."
+    },
+    {
+     "id": "ss7-ch18-s2-06",
+     "q": "The term of the Lok Sabha is normally:",
+     "options": [
+      "5 years",
+      "2 years",
+      "10 years",
+      "For life"
+     ],
+     "answer": 0,
+     "explanation": "Elections are held every five years."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch18-p1",
+   "title": "Chapter 18: The State, the Government, and You — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between the State and the Government.",
+       "answer": "State: the country with its people, territory, government and sovereignty; permanent. Government: the people who run the state for a time; changes with elections.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name the two houses of Parliament and how their members are chosen.",
+       "answer": "Lok Sabha – directly elected by people. Rajya Sabha – elected by state MLAs (and some nominated).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "List three duties of the government towards citizens.",
+       "answer": "Maintain law and order, provide education and health care, build infrastructure, protect rights, defend the country.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How can a student contribute to democracy? Give three ways.",
+       "answer": "Respect rules, take part in school elections, learn about rights and duties, express views politely, encourage elders to vote.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

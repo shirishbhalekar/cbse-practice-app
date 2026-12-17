@@ -1,0 +1,219 @@
+{
+ "id": "ss7-ch04",
+ "number": 4,
+ "name": "New Beginnings: Cities and States",
+ "sets": [
+  {
+   "id": "ss7-ch04-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch04-s1-01",
+     "q": "After the Harappan period, the second phase of urbanisation in India began around:",
+     "options": [
+      "6th century BCE",
+      "20th century CE",
+      "1st century CE",
+      "10th century CE"
+     ],
+     "answer": 0,
+     "explanation": "Cities grew again in the Ganga valley around 600 BCE."
+    },
+    {
+     "id": "ss7-ch04-s1-02",
+     "q": "The Mahajanapadas were:",
+     "options": [
+      "Large kingdoms and republics",
+      "Rivers",
+      "Temples",
+      "Mountains"
+     ],
+     "answer": 0,
+     "explanation": "There were sixteen great states."
+    },
+    {
+     "id": "ss7-ch04-s1-03",
+     "q": "How many Mahajanapadas are mentioned in early texts?",
+     "options": [
+      "8",
+      "12",
+      "16",
+      "20"
+     ],
+     "answer": 2,
+     "explanation": "Sixteen Mahajanapadas."
+    },
+    {
+     "id": "ss7-ch04-s1-04",
+     "q": "Which Mahajanapada became the most powerful?",
+     "options": [
+      "Magadha",
+      "Kuru",
+      "Panchala",
+      "Gandhara"
+     ],
+     "answer": 0,
+     "explanation": "Magadha grew into an empire."
+    },
+    {
+     "id": "ss7-ch04-s1-05",
+     "q": "The capital of Magadha was:",
+     "options": [
+      "Delhi",
+      "Rajagriha (later Pataliputra)",
+      "Ujjain",
+      "Taxila"
+     ],
+     "answer": 1,
+     "explanation": "Rajagriha, then Pataliputra."
+    },
+    {
+     "id": "ss7-ch04-s1-06",
+     "q": "Some Mahajanapadas like Vajji were ruled by:",
+     "options": [
+      "A single king",
+      "Assemblies (ganas/sanghas)",
+      "Foreign rulers",
+      "Priests only"
+     ],
+     "answer": 1,
+     "explanation": "They were republics with assemblies."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch04-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch04-s2-01",
+     "q": "Punch-marked coins were made mostly of:",
+     "options": [
+      "Gold",
+      "Silver",
+      "Plastic",
+      "Paper"
+     ],
+     "answer": 1,
+     "explanation": "Early coins were silver with punched symbols."
+    },
+    {
+     "id": "ss7-ch04-s2-02",
+     "q": "Cities grew in this period because of:",
+     "options": [
+      "More trade and farming surplus",
+      "Ice age",
+      "No population",
+      "Lack of rivers"
+     ],
+     "answer": 0,
+     "explanation": "Surplus food and trade supported cities."
+    },
+    {
+     "id": "ss7-ch04-s2-03",
+     "q": "Iron tools helped people to:",
+     "options": [
+      "Clear forests and farm more",
+      "Fly",
+      "Print books",
+      "Make plastic"
+     ],
+     "answer": 0,
+     "explanation": "Iron ploughs and axes increased farming."
+    },
+    {
+     "id": "ss7-ch04-s2-04",
+     "q": "A fortified city had:",
+     "options": [
+      "Walls for protection",
+      "No buildings",
+      "Only farms",
+      "Only temples"
+     ],
+     "answer": 0,
+     "explanation": "Walls protected against attacks."
+    },
+    {
+     "id": "ss7-ch04-s2-05",
+     "q": "Taxes collected by kings were often a share of:",
+     "options": [
+      "Crops",
+      "Mobile phones",
+      "Electricity",
+      "Railway tickets"
+     ],
+     "answer": 0,
+     "explanation": "Farmers paid part of their produce."
+    },
+    {
+     "id": "ss7-ch04-s2-06",
+     "q": "Which river valley saw the rise of Magadha?",
+     "options": [
+      "Ganga",
+      "Narmada",
+      "Kaveri",
+      "Indus"
+     ],
+     "answer": 0,
+     "explanation": "Magadha was in present-day Bihar on the Ganga."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch04-p1",
+   "title": "Chapter 4: New Beginnings: Cities and States — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What were the Mahajanapadas? Name any two.",
+       "answer": "Large states of the 6th century BCE. Examples: Magadha, Kosala, Vatsa, Avanti, Vajji, Kuru.",
+       "scheme": [
+        "1 mark for meaning",
+        "1 mark for two names"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two reasons why Magadha became powerful.",
+       "answer": "Fertile land, iron mines nearby, rivers for transport, able rulers, forests with elephants for the army.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Compare a kingdom with a gana or sangha (republic).",
+       "answer": "Kingdom: ruled by a king, often hereditary. Gana: ruled by an assembly of many people, decisions by discussion. Example: Vajji.",
+       "scheme": [
+        "1 mark each type",
+        "1 mark for example"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why did cities grow again during this period? Give three reasons.",
+       "answer": "Iron tools and farming surplus, trade and coins, rise of strong states, crafts and markets.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -2,102 +2,269 @@
  "id": "s7-ch05",
  "number": 5,
  "name": "Changes Around Us: Physical and Chemical",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-05-01",
-   "q": "Melting of ice is a:",
-   "options": [
-    "Chemical change",
-    "Physical change",
-    "Irreversible change",
-    "New substance forming"
-   ],
-   "answer": 1,
-   "explanation": "Only the state changes; no new substance forms."
+   "id": "s7-ch05-s1",
+   "mcqs": [
+    {
+     "id": "s7-05-01",
+     "q": "Melting of ice is a:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Irreversible change",
+      "New substance forming"
+     ],
+     "answer": 1,
+     "explanation": "Only the state changes; no new substance forms."
+    },
+    {
+     "id": "s7-05-02",
+     "q": "Burning of paper is a:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Reversible change",
+      "Change of state only"
+     ],
+     "answer": 1,
+     "explanation": "New substances like ash and gases form."
+    },
+    {
+     "id": "s7-05-03",
+     "q": "Rusting of iron is a:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Change of size only",
+      "Reversible change"
+     ],
+     "answer": 1,
+     "explanation": "A new substance, rust (iron oxide), forms."
+    },
+    {
+     "id": "s7-05-04",
+     "q": "Which is a reversible change?",
+     "options": [
+      "Cooking an egg",
+      "Dissolving salt in water",
+      "Burning wood",
+      "Rusting"
+     ],
+     "answer": 1,
+     "explanation": "Salt can be recovered by evaporating the water."
+    },
+    {
+     "id": "s7-05-05",
+     "q": "Crystallisation is used to obtain:",
+     "options": [
+      "Pure crystals of a substance from its solution",
+      "Gas from liquid",
+      "Ash from paper",
+      "Rust from iron"
+     ],
+     "answer": 0,
+     "explanation": "For example, pure salt or copper sulphate crystals."
+    },
+    {
+     "id": "s7-05-06",
+     "q": "Galvanisation protects iron by coating it with:",
+     "options": [
+      "Paint",
+      "Zinc",
+      "Oil",
+      "Plastic"
+     ],
+     "answer": 1,
+     "explanation": "A zinc coating prevents rusting."
+    },
+    {
+     "id": "s7-05-07",
+     "q": "When baking soda is added to vinegar, the bubbles are of:",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen"
+     ],
+     "answer": 1,
+     "explanation": "The reaction releases carbon dioxide gas."
+    },
+    {
+     "id": "s7-05-08",
+     "q": "Ripening of fruit is a:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Reversible change",
+      "Change of shape only"
+     ],
+     "answer": 1,
+     "explanation": "New substances form as the fruit ripens."
+    }
+   ]
   },
   {
-   "id": "s7-05-02",
-   "q": "Burning of paper is a:",
-   "options": [
-    "Physical change",
-    "Chemical change",
-    "Reversible change",
-    "Change of state only"
-   ],
-   "answer": 1,
-   "explanation": "New substances like ash and gases form."
-  },
+   "id": "s7-ch05-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch05-s2-01",
+     "q": "Which is a physical change?",
+     "options": [
+      "Burning a candle wick",
+      "Melting candle wax",
+      "Rusting",
+      "Cooking rice"
+     ],
+     "answer": 1,
+     "explanation": "Melting changes only state."
+    },
+    {
+     "id": "s7-ch05-s2-02",
+     "q": "Which is a chemical change?",
+     "options": [
+      "Tearing paper",
+      "Folding a cloth",
+      "Curdling of milk",
+      "Breaking glass"
+     ],
+     "answer": 2,
+     "explanation": "Curd is a new substance."
+    },
+    {
+     "id": "s7-ch05-s2-03",
+     "q": "Signs of a chemical change include:",
+     "options": [
+      "Change in colour, gas, heat or new substance",
+      "Change in shape only",
+      "Change in size only",
+      "Change in position"
+     ],
+     "answer": 0,
+     "explanation": "These show a new substance formed."
+    },
+    {
+     "id": "s7-ch05-s2-04",
+     "q": "Burning magnesium ribbon gives:",
+     "options": [
+      "Magnesium oxide (white ash)",
+      "Rust",
+      "Salt water",
+      "Sugar"
+     ],
+     "answer": 0,
+     "explanation": "Magnesium reacts with oxygen."
+    },
+    {
+     "id": "s7-ch05-s2-05",
+     "q": "Cutting vegetables is a:",
+     "options": [
+      "Chemical change",
+      "Physical change",
+      "Reversible chemical change",
+      "No change"
+     ],
+     "answer": 1,
+     "explanation": "Only the size and shape change."
+    },
+    {
+     "id": "s7-ch05-s2-06",
+     "q": "Copper sulphate solution turns green when an iron nail is put in it. This is a:",
+     "options": [
+      "Physical change",
+      "Chemical change",
+      "Change of state",
+      "Reversible change"
+     ],
+     "answer": 1,
+     "explanation": "Iron sulphate (green) and copper form."
+    },
+    {
+     "id": "s7-ch05-s2-07",
+     "q": "Which change cannot be easily reversed?",
+     "options": [
+      "Freezing water",
+      "Melting ice",
+      "Baking a cake",
+      "Dissolving sugar"
+     ],
+     "answer": 2,
+     "explanation": "Baking makes new substances."
+    },
+    {
+     "id": "s7-ch05-s2-08",
+     "q": "Getting salt by evaporating seawater is an example of:",
+     "options": [
+      "Crystallisation / evaporation",
+      "Burning",
+      "Rusting",
+      "Galvanisation"
+     ],
+     "answer": 0,
+     "explanation": "Water leaves, salt remains."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-05-03",
-   "q": "Rusting of iron is a:",
-   "options": [
-    "Physical change",
-    "Chemical change",
-    "Change of size only",
-    "Reversible change"
+   "id": "s7-ch05-p1",
+   "title": "Chapter 5: Changes Around Us: Physical and Chemical — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "A new substance, rust (iron oxide), forms."
-  },
-  {
-   "id": "s7-05-04",
-   "q": "Which is a reversible change?",
-   "options": [
-    "Cooking an egg",
-    "Dissolving salt in water",
-    "Burning wood",
-    "Rusting"
-   ],
-   "answer": 1,
-   "explanation": "Salt can be recovered by evaporating the water."
-  },
-  {
-   "id": "s7-05-05",
-   "q": "Crystallisation is used to obtain:",
-   "options": [
-    "Pure crystals of a substance from its solution",
-    "Gas from liquid",
-    "Ash from paper",
-    "Rust from iron"
-   ],
-   "answer": 0,
-   "explanation": "For example, pure salt or copper sulphate crystals."
-  },
-  {
-   "id": "s7-05-06",
-   "q": "Galvanisation protects iron by coating it with:",
-   "options": [
-    "Paint",
-    "Zinc",
-    "Oil",
-    "Plastic"
-   ],
-   "answer": 1,
-   "explanation": "A zinc coating prevents rusting."
-  },
-  {
-   "id": "s7-05-07",
-   "q": "When baking soda is added to vinegar, the bubbles are of:",
-   "options": [
-    "Oxygen",
-    "Carbon dioxide",
-    "Hydrogen",
-    "Nitrogen"
-   ],
-   "answer": 1,
-   "explanation": "The reaction releases carbon dioxide gas."
-  },
-  {
-   "id": "s7-05-08",
-   "q": "Ripening of fruit is a:",
-   "options": [
-    "Physical change",
-    "Chemical change",
-    "Reversible change",
-    "Change of shape only"
-   ],
-   "answer": 1,
-   "explanation": "New substances form as the fruit ripens."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Classify as physical or chemical: (a) rusting (b) melting butter (c) burning wood (d) dissolving sugar.",
+       "answer": "Chemical: a, c. Physical: b, d.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is rusting harmful? Give two ways to prevent it.",
+       "answer": "It weakens iron objects. Prevent by painting, oiling/greasing, galvanising.",
+       "scheme": [
+        "1 mark for harm",
+        "1 mark for two methods"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe what happens when vinegar is added to baking soda. Is it a physical or chemical change? Give two reasons.",
+       "answer": "Bubbles of carbon dioxide form with fizzing. Chemical change: gas is produced, new substances form.",
+       "scheme": [
+        "1 mark for observation",
+        "1 mark for chemical",
+        "1 mark for reasons"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How can you get large crystals of copper sulphate? Write the steps.",
+       "answer": "Dissolve copper sulphate in hot water with a few drops of dilute sulphuric acid, filter, let it cool slowly undisturbed; crystals form.",
+       "scheme": [
+        "1 mark for saturated hot solution",
+        "1 mark for filtering",
+        "1 mark for slow cooling"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

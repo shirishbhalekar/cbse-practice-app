@@ -2,102 +2,268 @@
  "id": "s7-ch08",
  "number": 8,
  "name": "Measurement of Time and Motion",
- "mcqs": [
+ "sets": [
   {
-   "id": "s7-08-01",
-   "q": "The SI unit of time is the:",
-   "options": [
-    "Minute",
-    "Hour",
-    "Second",
-    "Day"
-   ],
-   "answer": 2,
-   "explanation": "The second (s) is the SI unit."
+   "id": "s7-ch08-s1",
+   "mcqs": [
+    {
+     "id": "s7-08-01",
+     "q": "The SI unit of time is the:",
+     "options": [
+      "Minute",
+      "Hour",
+      "Second",
+      "Day"
+     ],
+     "answer": 2,
+     "explanation": "The second (s) is the SI unit."
+    },
+    {
+     "id": "s7-08-02",
+     "q": "Speed is:",
+     "options": [
+      "Distance × time",
+      "Distance ÷ time",
+      "Time ÷ distance",
+      "Distance + time"
+     ],
+     "answer": 1,
+     "explanation": "Speed = distance covered per unit time."
+    },
+    {
+     "id": "s7-08-03",
+     "q": "A car travels 120 km in 2 hours. Its speed is:",
+     "options": [
+      "240 km/h",
+      "60 km/h",
+      "122 km/h",
+      "118 km/h"
+     ],
+     "answer": 1,
+     "explanation": "120 ÷ 2 = 60 km/h."
+    },
+    {
+     "id": "s7-08-04",
+     "q": "A simple pendulum is used to measure:",
+     "options": [
+      "Distance",
+      "Time",
+      "Mass",
+      "Temperature"
+     ],
+     "answer": 1,
+     "explanation": "Its regular swings can keep time."
+    },
+    {
+     "id": "s7-08-05",
+     "q": "The time taken for one complete swing of a pendulum is its:",
+     "options": [
+      "Speed",
+      "Time period",
+      "Distance",
+      "Mass"
+     ],
+     "answer": 1,
+     "explanation": "One to-and-fro oscillation is one time period."
+    },
+    {
+     "id": "s7-08-06",
+     "q": "If an object covers equal distances in equal intervals of time, its motion is:",
+     "options": [
+      "Non-uniform",
+      "Uniform",
+      "Random",
+      "Circular only"
+     ],
+     "answer": 1,
+     "explanation": "Uniform motion has constant speed."
+    },
+    {
+     "id": "s7-08-07",
+     "q": "A bus moving in city traffic usually shows:",
+     "options": [
+      "Uniform motion",
+      "Non-uniform motion",
+      "No motion",
+      "Oscillatory motion only"
+     ],
+     "answer": 1,
+     "explanation": "Its speed keeps changing."
+    },
+    {
+     "id": "s7-08-08",
+     "q": "How far does a cyclist travel in 3 hours at 15 km/h?",
+     "options": [
+      "5 km",
+      "18 km",
+      "45 km",
+      "12 km"
+     ],
+     "answer": 2,
+     "explanation": "Distance = speed × time = 15 × 3 = 45 km."
+    }
+   ]
   },
   {
-   "id": "s7-08-02",
-   "q": "Speed is:",
-   "options": [
-    "Distance × time",
-    "Distance ÷ time",
-    "Time ÷ distance",
-    "Distance + time"
-   ],
-   "answer": 1,
-   "explanation": "Speed = distance covered per unit time."
-  },
+   "id": "s7-ch08-s2",
+   "mcqs": [
+    {
+     "id": "s7-ch08-s2-01",
+     "q": "1 hour has how many seconds?",
+     "options": [
+      "60",
+      "360",
+      "3600",
+      "6000"
+     ],
+     "answer": 2,
+     "explanation": "60 × 60 = 3600."
+    },
+    {
+     "id": "s7-ch08-s2-02",
+     "q": "A train covers 300 km in 5 hours. Its average speed is:",
+     "options": [
+      "60 km/h",
+      "1500 km/h",
+      "50 km/h",
+      "305 km/h"
+     ],
+     "answer": 0,
+     "explanation": "300 ÷ 5 = 60."
+    },
+    {
+     "id": "s7-ch08-s2-03",
+     "q": "The speedometer of a vehicle shows:",
+     "options": [
+      "Distance",
+      "Speed",
+      "Time",
+      "Fuel"
+     ],
+     "answer": 1,
+     "explanation": "It shows the speed at each moment."
+    },
+    {
+     "id": "s7-ch08-s2-04",
+     "q": "The odometer of a vehicle shows:",
+     "options": [
+      "Speed",
+      "Distance travelled",
+      "Time",
+      "Temperature"
+     ],
+     "answer": 1,
+     "explanation": "It records total distance."
+    },
+    {
+     "id": "s7-ch08-s2-05",
+     "q": "A sundial measures time using:",
+     "options": [
+      "Water flow",
+      "The shadow of the Sun",
+      "Sand",
+      "Batteries"
+     ],
+     "answer": 1,
+     "explanation": "The shadow's position shows the time."
+    },
+    {
+     "id": "s7-ch08-s2-06",
+     "q": "A speed of 36 km/h equals:",
+     "options": [
+      "10 m/s",
+      "36 m/s",
+      "3.6 m/s",
+      "100 m/s"
+     ],
+     "answer": 0,
+     "explanation": "36 × 1000 ÷ 3600 = 10."
+    },
+    {
+     "id": "s7-ch08-s2-07",
+     "q": "If a pendulum takes 20 s for 10 oscillations, its time period is:",
+     "options": [
+      "2 s",
+      "10 s",
+      "20 s",
+      "200 s"
+     ],
+     "answer": 0,
+     "explanation": "20 ÷ 10 = 2 s."
+    },
+    {
+     "id": "s7-ch08-s2-08",
+     "q": "On a distance–time graph, a straight sloping line shows:",
+     "options": [
+      "Uniform motion",
+      "Rest",
+      "Non-uniform motion",
+      "Circular motion"
+     ],
+     "answer": 0,
+     "explanation": "Equal distances in equal times."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s7-08-03",
-   "q": "A car travels 120 km in 2 hours. Its speed is:",
-   "options": [
-    "240 km/h",
-    "60 km/h",
-    "122 km/h",
-    "118 km/h"
+   "id": "s7-ch08-p1",
+   "title": "Chapter 8: Measurement of Time and Motion — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "120 ÷ 2 = 60 km/h."
-  },
-  {
-   "id": "s7-08-04",
-   "q": "A simple pendulum is used to measure:",
-   "options": [
-    "Distance",
-    "Time",
-    "Mass",
-    "Temperature"
-   ],
-   "answer": 1,
-   "explanation": "Its regular swings can keep time."
-  },
-  {
-   "id": "s7-08-05",
-   "q": "The time taken for one complete swing of a pendulum is its:",
-   "options": [
-    "Speed",
-    "Time period",
-    "Distance",
-    "Mass"
-   ],
-   "answer": 1,
-   "explanation": "One to-and-fro oscillation is one time period."
-  },
-  {
-   "id": "s7-08-06",
-   "q": "If an object covers equal distances in equal intervals of time, its motion is:",
-   "options": [
-    "Non-uniform",
-    "Uniform",
-    "Random",
-    "Circular only"
-   ],
-   "answer": 1,
-   "explanation": "Uniform motion has constant speed."
-  },
-  {
-   "id": "s7-08-07",
-   "q": "A bus moving in city traffic usually shows:",
-   "options": [
-    "Uniform motion",
-    "Non-uniform motion",
-    "No motion",
-    "Oscillatory motion only"
-   ],
-   "answer": 1,
-   "explanation": "Its speed keeps changing."
-  },
-  {
-   "id": "s7-08-08",
-   "q": "How far does a cyclist travel in 3 hours at 15 km/h?",
-   "options": [
-    "5 km",
-    "18 km",
-    "45 km",
-    "12 km"
-   ],
-   "answer": 2,
-   "explanation": "Distance = speed × time = 15 × 3 = 45 km."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "A cyclist covers 18 km in 1 hour 30 minutes. Find the speed in km/h.",
+       "answer": "18 ÷ 1.5 = 12 km/h",
+       "scheme": [
+        "1 mark for converting time",
+        "1 mark for answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is a simple pendulum? Define its time period.",
+       "answer": "A small heavy bob hung by a thread from a fixed point. Time period: time for one complete oscillation.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A car travels 120 km at 60 km/h and then 120 km at 40 km/h. Find the total time and average speed.",
+       "answer": "Times: 2 h + 3 h = 5 h; total distance 240 km; average speed 48 km/h",
+       "scheme": [
+        "1 mark for times",
+        "1 mark for total",
+        "1 mark for 48 km/h"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give one difference between uniform and non-uniform motion, with an example of each.",
+       "answer": "Uniform: equal distance in equal time (car at steady speed on highway). Non-uniform: unequal distances (bus in traffic).",
+       "scheme": [
+        "1 mark difference",
+        "1 mark each example"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

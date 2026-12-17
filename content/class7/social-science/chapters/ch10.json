@@ -1,0 +1,217 @@
+{
+ "id": "ss7-ch10",
+ "number": 10,
+ "name": "The Constitution of India – An Introduction",
+ "sets": [
+  {
+   "id": "ss7-ch10-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch10-s1-01",
+     "q": "The Constitution of India came into force on:",
+     "options": [
+      "15 August 1947",
+      "26 January 1950",
+      "26 November 1949",
+      "2 October 1950"
+     ],
+     "answer": 1,
+     "explanation": "We celebrate Republic Day on 26 January."
+    },
+    {
+     "id": "ss7-ch10-s1-02",
+     "q": "The Constitution was adopted on:",
+     "options": [
+      "26 November 1949",
+      "15 August 1947",
+      "26 January 1950",
+      "1 January 1950"
+     ],
+     "answer": 0,
+     "explanation": "Constitution Day is 26 November."
+    },
+    {
+     "id": "ss7-ch10-s1-03",
+     "q": "Who was the Chairman of the Drafting Committee?",
+     "options": [
+      "Jawaharlal Nehru",
+      "Dr B. R. Ambedkar",
+      "Mahatma Gandhi",
+      "Sardar Patel"
+     ],
+     "answer": 1,
+     "explanation": "Dr Ambedkar chaired the Drafting Committee."
+    },
+    {
+     "id": "ss7-ch10-s1-04",
+     "q": "Who was the President of the Constituent Assembly?",
+     "options": [
+      "Dr Rajendra Prasad",
+      "Dr B. R. Ambedkar",
+      "Nehru",
+      "Patel"
+     ],
+     "answer": 0,
+     "explanation": "Dr Rajendra Prasad presided."
+    },
+    {
+     "id": "ss7-ch10-s1-05",
+     "q": "The introduction to the Constitution is called the:",
+     "options": [
+      "Preamble",
+      "Schedule",
+      "Article",
+      "Amendment"
+     ],
+     "answer": 0,
+     "explanation": "The Preamble states its aims."
+    },
+    {
+     "id": "ss7-ch10-s1-06",
+     "q": "Fundamental Rights include the right to:",
+     "options": [
+      "Equality",
+      "Own a car",
+      "Free cinema",
+      "Not pay taxes"
+     ],
+     "answer": 0,
+     "explanation": "Right to Equality is a fundamental right."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch10-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch10-s2-01",
+     "q": "The Preamble begins with the words:",
+     "options": [
+      "We, the people of India",
+      "India is great",
+      "In the name of God",
+      "Bharat Mata"
+     ],
+     "answer": 0,
+     "explanation": "It shows power comes from the people."
+    },
+    {
+     "id": "ss7-ch10-s2-02",
+     "q": "Which word in the Preamble means the people elect the head of state?",
+     "options": [
+      "Republic",
+      "Socialist",
+      "Secular",
+      "Fraternity"
+     ],
+     "answer": 0,
+     "explanation": "Republic: the President is elected, not hereditary."
+    },
+    {
+     "id": "ss7-ch10-s2-03",
+     "q": "Secular means the state:",
+     "options": [
+      "Treats all religions equally",
+      "Has one official religion",
+      "Bans religion",
+      "Favours one religion"
+     ],
+     "answer": 0,
+     "explanation": "India has no state religion."
+    },
+    {
+     "id": "ss7-ch10-s2-04",
+     "q": "Fundamental Duties include:",
+     "options": [
+      "Respecting the national flag and anthem",
+      "Not voting",
+      "Damaging public property",
+      "Ignoring laws"
+     ],
+     "answer": 0,
+     "explanation": "Citizens have duties too."
+    },
+    {
+     "id": "ss7-ch10-s2-05",
+     "q": "The Constitution of India is:",
+     "options": [
+      "One of the longest written constitutions",
+      "Unwritten",
+      "Very short",
+      "Copied entirely from one country"
+     ],
+     "answer": 0,
+     "explanation": "It is the longest written constitution."
+    },
+    {
+     "id": "ss7-ch10-s2-06",
+     "q": "Changes to the Constitution are called:",
+     "options": [
+      "Amendments",
+      "Preambles",
+      "Schedules",
+      "Bills only"
+     ],
+     "answer": 0,
+     "explanation": "Parliament can amend it by special procedure."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch10-p1",
+   "title": "Chapter 10: The Constitution of India – An Introduction — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is 26 January celebrated as Republic Day?",
+       "answer": "The Constitution came into force on 26 January 1950, making India a republic.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name any two Fundamental Rights.",
+       "answer": "Any two: equality, freedom, against exploitation, freedom of religion, cultural and educational rights, constitutional remedies.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain the meaning of these words in the Preamble: Sovereign, Secular, Democratic.",
+       "answer": "Sovereign: India decides its own affairs. Secular: equal respect for all religions. Democratic: government elected by the people.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three Fundamental Duties of a citizen.",
+       "answer": "Respect Constitution, flag and anthem; protect environment; safeguard public property; promote harmony; develop scientific temper.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

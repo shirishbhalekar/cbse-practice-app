@@ -2,102 +2,269 @@
  "id": "m7-ch09",
  "number": 9,
  "name": "Geometric Twins",
- "mcqs": [
+ "sets": [
   {
-   "id": "m7-09-01",
-   "q": "Two figures with exactly the same shape and size are:",
-   "options": [
-    "Similar",
-    "Congruent",
-    "Parallel",
-    "Opposite"
-   ],
-   "answer": 1,
-   "explanation": "Congruent figures match exactly when placed on each other."
+   "id": "m7-ch09-s1",
+   "mcqs": [
+    {
+     "id": "m7-09-01",
+     "q": "Two figures with exactly the same shape and size are:",
+     "options": [
+      "Similar",
+      "Congruent",
+      "Parallel",
+      "Opposite"
+     ],
+     "answer": 1,
+     "explanation": "Congruent figures match exactly when placed on each other."
+    },
+    {
+     "id": "m7-09-02",
+     "q": "The SSS congruence rule needs:",
+     "options": [
+      "All three angles equal",
+      "All three sides equal",
+      "Two sides only",
+      "One side and two angles"
+     ],
+     "answer": 1,
+     "explanation": "Side-Side-Side: all three pairs of sides equal."
+    },
+    {
+     "id": "m7-09-03",
+     "q": "Which is NOT a congruence rule for triangles?",
+     "options": [
+      "SSS",
+      "SAS",
+      "ASA",
+      "AAA"
+     ],
+     "answer": 3,
+     "explanation": "Equal angles alone give the same shape but maybe a different size."
+    },
+    {
+     "id": "m7-09-04",
+     "q": "In SAS congruence, the angle must be:",
+     "options": [
+      "Any angle",
+      "The angle between the two sides",
+      "A right angle",
+      "The largest angle"
+     ],
+     "answer": 1,
+     "explanation": "It must be the included angle."
+    },
+    {
+     "id": "m7-09-05",
+     "q": "If ΔABC ≅ ΔPQR, then side AB equals:",
+     "options": [
+      "QR",
+      "PQ",
+      "PR",
+      "AC"
+     ],
+     "answer": 1,
+     "explanation": "Matching order: A↔P, B↔Q, so AB = PQ."
+    },
+    {
+     "id": "m7-09-06",
+     "q": "Two line segments are congruent if they have the same:",
+     "options": [
+      "Colour",
+      "Length",
+      "Direction",
+      "Position"
+     ],
+     "answer": 1,
+     "explanation": "Equal length means congruent segments."
+    },
+    {
+     "id": "m7-09-07",
+     "q": "RHS congruence applies to:",
+     "options": [
+      "All triangles",
+      "Right-angled triangles",
+      "Equilateral triangles only",
+      "Circles"
+     ],
+     "answer": 1,
+     "explanation": "Right angle, Hypotenuse, Side."
+    },
+    {
+     "id": "m7-09-08",
+     "q": "Two circles are congruent if they have equal:",
+     "options": [
+      "Centres",
+      "Radii",
+      "Colours",
+      "Arcs only"
+     ],
+     "answer": 1,
+     "explanation": "Same radius means same size circle."
+    }
+   ]
   },
   {
-   "id": "m7-09-02",
-   "q": "The SSS congruence rule needs:",
-   "options": [
-    "All three angles equal",
-    "All three sides equal",
-    "Two sides only",
-    "One side and two angles"
-   ],
-   "answer": 1,
-   "explanation": "Side-Side-Side: all three pairs of sides equal."
-  },
+   "id": "m7-ch09-s2",
+   "mcqs": [
+    {
+     "id": "m7-ch09-s2-01",
+     "q": "Two triangles are congruent by SAS. Which parts must be equal?",
+     "options": [
+      "Two sides and the angle between them",
+      "Three angles",
+      "Two angles and any side",
+      "One side"
+     ],
+     "answer": 0,
+     "explanation": "Side-Angle-Side, with the angle included."
+    },
+    {
+     "id": "m7-ch09-s2-02",
+     "q": "If ΔDEF ≅ ΔXYZ, then angle E equals angle:",
+     "options": [
+      "X",
+      "Y",
+      "Z",
+      "D"
+     ],
+     "answer": 1,
+     "explanation": "E matches Y."
+    },
+    {
+     "id": "m7-ch09-s2-03",
+     "q": "Congruent figures always have the same:",
+     "options": [
+      "Shape and size",
+      "Colour",
+      "Position",
+      "Name"
+     ],
+     "answer": 0,
+     "explanation": "Congruent means identical shape and size."
+    },
+    {
+     "id": "m7-ch09-s2-04",
+     "q": "Two squares are congruent if their:",
+     "options": [
+      "Sides are equal",
+      "Diagonals are parallel",
+      "Colours match",
+      "Positions match"
+     ],
+     "answer": 0,
+     "explanation": "Equal side lengths give congruent squares."
+    },
+    {
+     "id": "m7-ch09-s2-05",
+     "q": "ASA congruence needs:",
+     "options": [
+      "Two angles and the included side",
+      "Three sides",
+      "Two sides",
+      "Three angles"
+     ],
+     "answer": 0,
+     "explanation": "Angle-Side-Angle."
+    },
+    {
+     "id": "m7-ch09-s2-06",
+     "q": "Two triangles have all angles 60°, but sides 3 cm and 5 cm. They are:",
+     "options": [
+      "Congruent",
+      "Not congruent",
+      "The same triangle",
+      "Right triangles"
+     ],
+     "answer": 1,
+     "explanation": "Same shape, different size."
+    },
+    {
+     "id": "m7-ch09-s2-07",
+     "q": "Which is enough to show two right triangles are congruent by RHS?",
+     "options": [
+      "Equal hypotenuse and one equal side",
+      "Equal right angles only",
+      "One equal side only",
+      "Equal areas only"
+     ],
+     "answer": 0,
+     "explanation": "Right angle, hypotenuse, one side."
+    },
+    {
+     "id": "m7-ch09-s2-08",
+     "q": "A photocopy of a drawing at the same size gives a figure that is:",
+     "options": [
+      "Congruent",
+      "Bigger",
+      "Smaller",
+      "Different shape"
+     ],
+     "answer": 0,
+     "explanation": "Same shape and size."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "m7-09-03",
-   "q": "Which is NOT a congruence rule for triangles?",
-   "options": [
-    "SSS",
-    "SAS",
-    "ASA",
-    "AAA"
+   "id": "m7-ch09-p1",
+   "title": "Chapter 9: Geometric Twins — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 3,
-   "explanation": "Equal angles alone give the same shape but maybe a different size."
-  },
-  {
-   "id": "m7-09-04",
-   "q": "In SAS congruence, the angle must be:",
-   "options": [
-    "Any angle",
-    "The angle between the two sides",
-    "A right angle",
-    "The largest angle"
-   ],
-   "answer": 1,
-   "explanation": "It must be the included angle."
-  },
-  {
-   "id": "m7-09-05",
-   "q": "If ΔABC ≅ ΔPQR, then side AB equals:",
-   "options": [
-    "QR",
-    "PQ",
-    "PR",
-    "AC"
-   ],
-   "answer": 1,
-   "explanation": "Matching order: A↔P, B↔Q, so AB = PQ."
-  },
-  {
-   "id": "m7-09-06",
-   "q": "Two line segments are congruent if they have the same:",
-   "options": [
-    "Colour",
-    "Length",
-    "Direction",
-    "Position"
-   ],
-   "answer": 1,
-   "explanation": "Equal length means congruent segments."
-  },
-  {
-   "id": "m7-09-07",
-   "q": "RHS congruence applies to:",
-   "options": [
-    "All triangles",
-    "Right-angled triangles",
-    "Equilateral triangles only",
-    "Circles"
-   ],
-   "answer": 1,
-   "explanation": "Right angle, Hypotenuse, Side."
-  },
-  {
-   "id": "m7-09-08",
-   "q": "Two circles are congruent if they have equal:",
-   "options": [
-    "Centres",
-    "Radii",
-    "Colours",
-    "Arcs only"
-   ],
-   "answer": 1,
-   "explanation": "Same radius means same size circle."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "In ΔABC and ΔPQR, AB = PQ, BC = QR and CA = RP. Which rule shows they are congruent? Write the correspondence.",
+       "answer": "SSS; ΔABC ≅ ΔPQR (A↔P, B↔Q, C↔R)",
+       "scheme": [
+        "1 mark for SSS",
+        "1 mark for correspondence"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is AAA not a rule for congruence? Give an example.",
+       "answer": "Triangles with the same angles can be of different sizes, e.g. two equilateral triangles of sides 2 cm and 4 cm.",
+       "scheme": [
+        "1 mark for reason",
+        "1 mark for example"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "In ΔABC and ΔDEF, AB = DE = 5 cm, angle B = angle E = 50°, BC = EF = 7 cm. Are they congruent? State the rule and list the remaining equal parts.",
+       "answer": "Yes, by SAS. Then AC = DF, angle A = angle D, angle C = angle F.",
+       "scheme": [
+        "1 mark for yes with SAS",
+        "2 marks for remaining parts"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "ABCD is a rectangle with diagonal AC. Show that ΔABC ≅ ΔCDA.",
+       "answer": "AB = CD, BC = DA (opposite sides), AC common: SSS. So the triangles are congruent.",
+       "scheme": [
+        "1 mark for two equal sides",
+        "1 mark for common side",
+        "1 mark for naming SSS"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

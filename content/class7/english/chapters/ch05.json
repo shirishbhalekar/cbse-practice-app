@@ -1,0 +1,217 @@
+{
+ "id": "e7-ch05",
+ "number": 5,
+ "name": "Grammar: Clauses and Conjunctions",
+ "sets": [
+  {
+   "id": "e7-ch05-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch05-s1-01",
+     "q": "'I stayed home ___ it was raining.'",
+     "options": [
+      "because",
+      "but",
+      "or",
+      "although"
+     ],
+     "answer": 0,
+     "explanation": "Gives a reason."
+    },
+    {
+     "id": "e7-ch05-s1-02",
+     "q": "'___ he was tired, he kept working.'",
+     "options": [
+      "Because",
+      "Although",
+      "So",
+      "And"
+     ],
+     "answer": 1,
+     "explanation": "Shows contrast."
+    },
+    {
+     "id": "e7-ch05-s1-03",
+     "q": "'Hurry up, ___ you will miss the bus.'",
+     "options": [
+      "and",
+      "or",
+      "but",
+      "because"
+     ],
+     "answer": 1,
+     "explanation": "'Or' shows the alternative result."
+    },
+    {
+     "id": "e7-ch05-s1-04",
+     "q": "'She is clever ___ hardworking.'",
+     "options": [
+      "and",
+      "but",
+      "or",
+      "unless"
+     ],
+     "answer": 0,
+     "explanation": "Joins two similar ideas."
+    },
+    {
+     "id": "e7-ch05-s1-05",
+     "q": "'You will not pass ___ you study.'",
+     "options": [
+      "if",
+      "unless",
+      "because",
+      "so"
+     ],
+     "answer": 1,
+     "explanation": "Unless = if not."
+    },
+    {
+     "id": "e7-ch05-s1-06",
+     "q": "In 'The boy who won the prize is my cousin', the clause 'who won the prize' is a:",
+     "options": [
+      "Noun clause",
+      "Relative (adjective) clause",
+      "Main clause",
+      "Phrase"
+     ],
+     "answer": 1,
+     "explanation": "It describes the boy."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch05-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch05-s2-01",
+     "q": "'He ran fast ___ he could catch the train.'",
+     "options": [
+      "so that",
+      "but",
+      "or",
+      "although"
+     ],
+     "answer": 0,
+     "explanation": "Shows purpose."
+    },
+    {
+     "id": "e7-ch05-s2-02",
+     "q": "'Wait here ___ I return.'",
+     "options": [
+      "until",
+      "because",
+      "or",
+      "but"
+     ],
+     "answer": 0,
+     "explanation": "Until shows time limit."
+    },
+    {
+     "id": "e7-ch05-s2-03",
+     "q": "'Neither Ravi ___ Mohan came.'",
+     "options": [
+      "or",
+      "nor",
+      "and",
+      "but"
+     ],
+     "answer": 1,
+     "explanation": "Neither ... nor."
+    },
+    {
+     "id": "e7-ch05-s2-04",
+     "q": "'This is the house ___ I was born.'",
+     "options": [
+      "where",
+      "who",
+      "which is",
+      "when it"
+     ],
+     "answer": 0,
+     "explanation": "Where refers to place."
+    },
+    {
+     "id": "e7-ch05-s2-05",
+     "q": "'Both Sita ___ Gita sing well.'",
+     "options": [
+      "and",
+      "or",
+      "nor",
+      "but"
+     ],
+     "answer": 0,
+     "explanation": "Both ... and."
+    },
+    {
+     "id": "e7-ch05-s2-06",
+     "q": "A sentence with one main clause and one dependent clause is:",
+     "options": [
+      "Simple",
+      "Complex",
+      "Compound only",
+      "Phrase"
+     ],
+     "answer": 1,
+     "explanation": "Complex sentences have a subordinate clause."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch05-p1",
+   "title": "Chapter 5: Grammar: Clauses and Conjunctions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Join using suitable conjunctions: (a) He is poor. He is honest. (b) Study hard. You will fail.",
+       "answer": "(a) He is poor but honest. (b) Study hard or you will fail.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Join using 'who' or 'which': (a) I met a girl. She plays the sitar. (b) This is the pen. I lost it yesterday.",
+       "answer": "(a) I met a girl who plays the sitar. (b) This is the pen which I lost yesterday.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three sentences using 'although', 'unless' and 'so that'.",
+       "answer": "Any three correct sentences.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Identify the type (simple, compound, complex): (a) I came and saw. (b) She sings well. (c) When he came, I left.",
+       "answer": "(a) Compound (b) Simple (c) Complex",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

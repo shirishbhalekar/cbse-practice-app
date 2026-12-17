@@ -1,0 +1,223 @@
+{
+ "id": "e7-ch06",
+ "number": 6,
+ "name": "Writing: Paragraph, Notice and Letter",
+ "sets": [
+  {
+   "id": "e7-ch06-s1",
+   "mcqs": [
+    {
+     "id": "e7-ch06-s1-01",
+     "q": "A notice should be written within about:",
+     "options": [
+      "50 words",
+      "500 words",
+      "5 words",
+      "1000 words"
+     ],
+     "answer": 0,
+     "explanation": "Notices are short and clear."
+    },
+    {
+     "id": "e7-ch06-s1-02",
+     "q": "Which is NOT needed in a notice?",
+     "options": [
+      "Heading 'NOTICE'",
+      "Date",
+      "Name and designation of writer",
+      "A long story"
+     ],
+     "answer": 3,
+     "explanation": "Notices give only essential details."
+    },
+    {
+     "id": "e7-ch06-s1-03",
+     "q": "A formal letter to the principal begins with:",
+     "options": [
+      "Dear friend",
+      "Respected Sir/Madam",
+      "Hi!",
+      "My dear"
+     ],
+     "answer": 1,
+     "explanation": "Formal salutation."
+    },
+    {
+     "id": "e7-ch06-s1-04",
+     "q": "An informal letter is written to:",
+     "options": [
+      "Friends and family",
+      "Principal",
+      "Editor",
+      "Government officers"
+     ],
+     "answer": 0,
+     "explanation": "It is personal."
+    },
+    {
+     "id": "e7-ch06-s1-05",
+     "q": "A good paragraph has:",
+     "options": [
+      "One main idea",
+      "Many unrelated ideas",
+      "No sentences",
+      "Only one word"
+     ],
+     "answer": 0,
+     "explanation": "It focuses on one topic."
+    },
+    {
+     "id": "e7-ch06-s1-06",
+     "q": "The closing of a formal letter is usually:",
+     "options": [
+      "Yours sincerely / Yours obediently",
+      "Love",
+      "Bye",
+      "Cheers"
+     ],
+     "answer": 0,
+     "explanation": "Formal closing."
+    }
+   ]
+  },
+  {
+   "id": "e7-ch06-s2",
+   "mcqs": [
+    {
+     "id": "e7-ch06-s2-01",
+     "q": "The first sentence of a paragraph that tells its main idea is the:",
+     "options": [
+      "Topic sentence",
+      "Conclusion",
+      "Footnote",
+      "Title"
+     ],
+     "answer": 0,
+     "explanation": "It introduces the paragraph."
+    },
+    {
+     "id": "e7-ch06-s2-02",
+     "q": "In a formal letter, the subject line comes:",
+     "options": [
+      "After the salutation's address block, before the salutation",
+      "At the very end",
+      "Nowhere",
+      "Before the sender's address"
+     ],
+     "answer": 0,
+     "explanation": "It states the purpose."
+    },
+    {
+     "id": "e7-ch06-s2-03",
+     "q": "A diary entry is usually written in:",
+     "options": [
+      "First person",
+      "Third person only",
+      "Passive voice only",
+      "Poetry"
+     ],
+     "answer": 0,
+     "explanation": "It records personal thoughts."
+    },
+    {
+     "id": "e7-ch06-s2-04",
+     "q": "Which is the best title for a notice about a lost watch?",
+     "options": [
+      "Lost Watch",
+      "My Day",
+      "Holidays",
+      "Sports Day Results"
+     ],
+     "answer": 0,
+     "explanation": "Clear and specific."
+    },
+    {
+     "id": "e7-ch06-s2-05",
+     "q": "Informal letters can use:",
+     "options": [
+      "Friendly language",
+      "Very formal phrases only",
+      "Legal terms",
+      "Code words"
+     ],
+     "answer": 0,
+     "explanation": "Friendly tone."
+    },
+    {
+     "id": "e7-ch06-s2-06",
+     "q": "A message is usually written to:",
+     "options": [
+      "Pass on information to someone briefly",
+      "Tell a long story",
+      "Write poetry",
+      "Apply for a job"
+     ],
+     "answer": 0,
+     "explanation": "Short and to the point."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e7-ch06-p1",
+   "title": "Chapter 6: Writing: Paragraph, Notice and Letter — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write a notice (within 40 words) about a lost water bottle.",
+       "answer": "Format: NOTICE, school name, date, title 'Lost Water Bottle', details (colour, place, time), contact, name and class.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write a topic sentence and two supporting sentences on 'Importance of Trees'.",
+       "answer": "e.g. Trees are very important for life. They give us oxygen. They provide fruits, shade and homes for birds.",
+       "scheme": [
+        "1 mark topic sentence",
+        "1 mark supporting sentences"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write a letter (about 80 words) to your principal asking for two days' leave.",
+       "answer": "Formal format: address, date, salutation, subject, body with reason and dates, closing, name/class.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content",
+        "1 mark language"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write a diary entry (about 60 words) about your first day in a new class.",
+       "answer": "Date/day, first-person account of feelings and events, signature.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content",
+        "1 mark expression"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

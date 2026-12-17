@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch12",
+ "number": 12,
+ "name": "Understanding Markets",
+ "sets": [
+  {
+   "id": "ss7-ch12-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch12-s1-01",
+     "q": "A place where buyers and sellers exchange goods is a:",
+     "options": [
+      "Market",
+      "Factory",
+      "Farm",
+      "Bank only"
+     ],
+     "answer": 0,
+     "explanation": "Markets bring buyers and sellers together."
+    },
+    {
+     "id": "ss7-ch12-s1-02",
+     "q": "A weekly market is called a:",
+     "options": [
+      "Haat",
+      "Mall",
+      "Port",
+      "Godown"
+     ],
+     "answer": 0,
+     "explanation": "Haats are held on fixed days."
+    },
+    {
+     "id": "ss7-ch12-s1-03",
+     "q": "When demand rises and supply stays the same, price usually:",
+     "options": [
+      "Rises",
+      "Falls",
+      "Becomes zero",
+      "Stays fixed always"
+     ],
+     "answer": 0,
+     "explanation": "More buyers compete for the same goods."
+    },
+    {
+     "id": "ss7-ch12-s1-04",
+     "q": "A wholesaler usually sells to:",
+     "options": [
+      "Retailers in large quantities",
+      "Only one customer",
+      "Nobody",
+      "Banks"
+     ],
+     "answer": 0,
+     "explanation": "Wholesalers sell in bulk."
+    },
+    {
+     "id": "ss7-ch12-s1-05",
+     "q": "Online shopping is an example of:",
+     "options": [
+      "A market without a physical meeting place",
+      "Barter",
+      "Farming",
+      "Taxation"
+     ],
+     "answer": 0,
+     "explanation": "Buyers and sellers meet online."
+    },
+    {
+     "id": "ss7-ch12-s1-06",
+     "q": "A shopkeeper who sells directly to consumers is a:",
+     "options": [
+      "Retailer",
+      "Wholesaler",
+      "Producer",
+      "Importer"
+     ],
+     "answer": 0,
+     "explanation": "Retailers sell to final buyers."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch12-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch12-s2-01",
+     "q": "The chain from farmer to consumer through traders is called a:",
+     "options": [
+      "Chain of markets",
+      "River chain",
+      "Food web",
+      "Water cycle"
+     ],
+     "answer": 0,
+     "explanation": "Goods pass through many hands."
+    },
+    {
+     "id": "ss7-ch12-s2-02",
+     "q": "Supply means:",
+     "options": [
+      "The amount of goods sellers offer",
+      "The amount buyers want",
+      "Money in a bank",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Supply is what is available for sale."
+    },
+    {
+     "id": "ss7-ch12-s2-03",
+     "q": "Profit is:",
+     "options": [
+      "Selling price minus cost",
+      "Cost minus selling price",
+      "Total cost",
+      "Tax only"
+     ],
+     "answer": 0,
+     "explanation": "Profit = SP − CP when SP is higher."
+    },
+    {
+     "id": "ss7-ch12-s2-04",
+     "q": "Shopping malls are usually found in:",
+     "options": [
+      "Cities",
+      "Deep forests",
+      "Deserts",
+      "Seas"
+     ],
+     "answer": 0,
+     "explanation": "Malls are urban markets."
+    },
+    {
+     "id": "ss7-ch12-s2-05",
+     "q": "Consumers have the right to:",
+     "options": [
+      "Information about products",
+      "No receipts",
+      "Fake goods",
+      "Higher prices"
+     ],
+     "answer": 0,
+     "explanation": "Consumer rights protect buyers."
+    },
+    {
+     "id": "ss7-ch12-s2-06",
+     "q": "A mark like ISI or Agmark tells about:",
+     "options": [
+      "Quality standards",
+      "Price only",
+      "Seller's name",
+      "Colour"
+     ],
+     "answer": 0,
+     "explanation": "They certify quality."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch12-p1",
+   "title": "Chapter 12: Understanding Markets — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between a wholesaler and a retailer.",
+       "answer": "Wholesaler buys in bulk from producers and sells in large quantities to retailers. Retailer sells small quantities to consumers.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are goods often cheaper in a weekly market than in a big shop?",
+       "answer": "Sellers have low costs (no rent, electricity), sell directly, more competition.",
+       "scheme": [
+        "1 mark each for two reasons"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Trace the chain of markets for tomatoes from a farmer to your home.",
+       "answer": "Farmer → wholesale mandi/trader → wholesaler → retailer/vendor → consumer.",
+       "scheme": [
+        "3 marks for complete chain; 2 marks if one step missing"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain how demand and supply affect price, with an example.",
+       "answer": "High demand with low supply raises prices (mangoes before season); high supply with low demand lowers prices (tomatoes in glut).",
+       "scheme": [
+        "1 mark for rule",
+        "2 marks for examples"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

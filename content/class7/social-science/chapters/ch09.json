@@ -1,0 +1,218 @@
+{
+ "id": "ss7-ch09",
+ "number": 9,
+ "name": "From the Rulers to the Ruled: Types of Governments",
+ "sets": [
+  {
+   "id": "ss7-ch09-s1",
+   "mcqs": [
+    {
+     "id": "ss7-ch09-s1-01",
+     "q": "A government in which one person rules by birth is a:",
+     "options": [
+      "Democracy",
+      "Monarchy",
+      "Republic",
+      "Theocracy"
+     ],
+     "answer": 1,
+     "explanation": "Monarchs inherit power."
+    },
+    {
+     "id": "ss7-ch09-s1-02",
+     "q": "A government chosen by the people through elections is a:",
+     "options": [
+      "Monarchy",
+      "Democracy",
+      "Dictatorship",
+      "Oligarchy"
+     ],
+     "answer": 1,
+     "explanation": "Citizens vote for representatives."
+    },
+    {
+     "id": "ss7-ch09-s1-03",
+     "q": "Rule by one person who takes total power, often by force, is a:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Republic",
+      "Federation"
+     ],
+     "answer": 1,
+     "explanation": "Dictators do not allow free elections."
+    },
+    {
+     "id": "ss7-ch09-s1-04",
+     "q": "Rule by a small group of powerful people is an:",
+     "options": [
+      "Oligarchy",
+      "Democracy",
+      "Monarchy",
+      "Anarchy"
+     ],
+     "answer": 0,
+     "explanation": "Oligarchy means rule by a few."
+    },
+    {
+     "id": "ss7-ch09-s1-05",
+     "q": "India is a:",
+     "options": [
+      "Monarchy",
+      "Democratic republic",
+      "Dictatorship",
+      "Theocracy"
+     ],
+     "answer": 1,
+     "explanation": "India's head of state is elected, not hereditary."
+    },
+    {
+     "id": "ss7-ch09-s1-06",
+     "q": "In a direct democracy, people:",
+     "options": [
+      "Vote on laws themselves",
+      "Elect a king",
+      "Have no say",
+      "Only pay taxes"
+     ],
+     "answer": 0,
+     "explanation": "Citizens decide directly."
+    }
+   ]
+  },
+  {
+   "id": "ss7-ch09-s2",
+   "mcqs": [
+    {
+     "id": "ss7-ch09-s2-01",
+     "q": "In a representative democracy, people:",
+     "options": [
+      "Elect leaders to make decisions",
+      "Decide every law directly",
+      "Have a king",
+      "Cannot vote"
+     ],
+     "answer": 0,
+     "explanation": "India is a representative democracy."
+    },
+    {
+     "id": "ss7-ch09-s2-02",
+     "q": "A constitutional monarchy has a monarch whose powers are limited by:",
+     "options": [
+      "A constitution",
+      "The army",
+      "Nobody",
+      "Religion only"
+     ],
+     "answer": 0,
+     "explanation": "The UK is an example."
+    },
+    {
+     "id": "ss7-ch09-s2-03",
+     "q": "Universal adult franchise means:",
+     "options": [
+      "All adults can vote",
+      "Only rich people vote",
+      "Only men vote",
+      "Only educated people vote"
+     ],
+     "answer": 0,
+     "explanation": "Every adult citizen has the right to vote."
+    },
+    {
+     "id": "ss7-ch09-s2-04",
+     "q": "Which country is an example of a constitutional monarchy?",
+     "options": [
+      "United Kingdom",
+      "India",
+      "USA",
+      "France"
+     ],
+     "answer": 0,
+     "explanation": "The UK has a king with limited powers."
+    },
+    {
+     "id": "ss7-ch09-s2-05",
+     "q": "Regular elections in a democracy help to:",
+     "options": [
+      "Change leaders peacefully",
+      "Stop all change",
+      "Make kings",
+      "Remove rights"
+     ],
+     "answer": 0,
+     "explanation": "People can choose new leaders."
+    },
+    {
+     "id": "ss7-ch09-s2-06",
+     "q": "A theocracy is a government based on:",
+     "options": [
+      "Religious authority",
+      "Elections only",
+      "Business",
+      "Military"
+     ],
+     "answer": 0,
+     "explanation": "Religious leaders hold power."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss7-ch09-p1",
+   "title": "Chapter 9: From the Rulers to the Ruled: Types of Governments — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between monarchy and democracy.",
+       "answer": "Monarchy: ruler by birth, people may not choose. Democracy: leaders elected by people for a fixed term.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is universal adult franchise?",
+       "answer": "Right of every adult citizen (18+ in India) to vote, regardless of caste, religion, gender or wealth.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give three features of a democracy.",
+       "answer": "Elected representatives, free and fair elections, rule of law, rights of citizens, freedom of speech.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Distinguish between direct and representative democracy with an example of each.",
+       "answer": "Direct: people vote on decisions themselves (ancient Athens, Gram Sabha meetings, referendums). Representative: people elect representatives (India's Parliament).",
+       "scheme": [
+        "1 mark each",
+        "1 mark for examples"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
