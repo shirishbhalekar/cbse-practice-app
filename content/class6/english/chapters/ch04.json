@@ -1,0 +1,127 @@
+{
+ "id": "e6-ch04",
+ "number": 4,
+ "name": "Grammar: Verbs and Tenses",
+ "mcqs": [
+  {
+   "id": "e6-04-01",
+   "q": "Find the verb: 'The children play in the park.'",
+   "options": [
+    "children",
+    "play",
+    "park",
+    "the"
+   ],
+   "answer": 1,
+   "explanation": "'Play' is the action word."
+  },
+  {
+   "id": "e6-04-02",
+   "q": "Past tense of 'go' is:",
+   "options": [
+    "goed",
+    "gone",
+    "went",
+    "going"
+   ],
+   "answer": 2,
+   "explanation": "Go → went → gone."
+  },
+  {
+   "id": "e6-04-03",
+   "q": "Past tense of 'write' is:",
+   "options": [
+    "writed",
+    "wrote",
+    "written",
+    "writes"
+   ],
+   "answer": 1,
+   "explanation": "Write → wrote → written."
+  },
+  {
+   "id": "e6-04-04",
+   "q": "'She ___ to school every day.' (simple present)",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "gone"
+   ],
+   "answer": 1,
+   "explanation": "With he/she/it in simple present, add -es/-s."
+  },
+  {
+   "id": "e6-04-05",
+   "q": "'They ___ football now.' (present continuous)",
+   "options": [
+    "play",
+    "are playing",
+    "is playing",
+    "played"
+   ],
+   "answer": 1,
+   "explanation": "Present continuous = am/is/are + verb-ing. 'They' takes 'are'."
+  },
+  {
+   "id": "e6-04-06",
+   "q": "'I ___ my homework yesterday.'",
+   "options": [
+    "finish",
+    "finished",
+    "will finish",
+    "am finishing"
+   ],
+   "answer": 1,
+   "explanation": "'Yesterday' shows past tense."
+  },
+  {
+   "id": "e6-04-07",
+   "q": "'We ___ visit our grandparents tomorrow.'",
+   "options": [
+    "will",
+    "did",
+    "were",
+    "have"
+   ],
+   "answer": 0,
+   "explanation": "'Tomorrow' shows future, so we use 'will'."
+  },
+  {
+   "id": "e6-04-08",
+   "q": "'The sun ___ in the east.'",
+   "options": [
+    "rise",
+    "rises",
+    "rose",
+    "rising"
+   ],
+   "answer": 1,
+   "explanation": "Universal truths use simple present."
+  },
+  {
+   "id": "e6-04-09",
+   "q": "Choose the correct helping verb: 'They ___ watching TV.'",
+   "options": [
+    "is",
+    "am",
+    "are",
+    "was"
+   ],
+   "answer": 2,
+   "explanation": "'They' takes 'are'."
+  },
+  {
+   "id": "e6-04-10",
+   "q": "'She has ___ her lunch.'",
+   "options": [
+    "ate",
+    "eat",
+    "eaten",
+    "eating"
+   ],
+   "answer": 2,
+   "explanation": "Present perfect: has + past participle (eaten)."
+  }
+ ]
+}

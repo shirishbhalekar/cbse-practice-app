@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch09",
+ "number": 9,
+ "name": "Family and Community",
+ "mcqs": [
+  {
+   "id": "ss6-09-01",
+   "q": "A family with parents and their children only is called a:",
+   "options": [
+    "Joint family",
+    "Nuclear family",
+    "Community",
+    "Village"
+   ],
+   "answer": 1,
+   "explanation": "A nuclear family is small: parents and children."
+  },
+  {
+   "id": "ss6-09-02",
+   "q": "A family where grandparents, uncles, aunts and cousins live together is a:",
+   "options": [
+    "Nuclear family",
+    "Joint (extended) family",
+    "Single family",
+    "Small family"
+   ],
+   "answer": 1,
+   "explanation": "Many generations live together in a joint family."
+  },
+  {
+   "id": "ss6-09-03",
+   "q": "A group of families living in the same area and sharing facilities is a:",
+   "options": [
+    "Community",
+    "Company",
+    "Country",
+    "Club only"
+   ],
+   "answer": 0,
+   "explanation": "Families together form a community."
+  },
+  {
+   "id": "ss6-09-04",
+   "q": "Which value is important in a family?",
+   "options": [
+    "Selfishness",
+    "Sharing and caring",
+    "Fighting",
+    "Ignoring elders"
+   ],
+   "answer": 1,
+   "explanation": "Families work best when members share and care."
+  },
+  {
+   "id": "ss6-09-05",
+   "q": "Helping neighbours during a flood is an example of:",
+   "options": [
+    "Community support",
+    "Competition",
+    "Pollution",
+    "Taxation"
+   ],
+   "answer": 0,
+   "explanation": "Community members help each other in difficult times."
+  },
+  {
+   "id": "ss6-09-06",
+   "q": "Grandparents often pass on to children:",
+   "options": [
+    "Stories, values and traditions",
+    "Only money",
+    "Nothing",
+    "Pollution"
+   ],
+   "answer": 0,
+   "explanation": "They share knowledge and family traditions."
+  },
+  {
+   "id": "ss6-09-07",
+   "q": "Children can help at home by:",
+   "options": [
+    "Sharing household chores",
+    "Wasting water",
+    "Leaving things messy",
+    "Ignoring elders"
+   ],
+   "answer": 0,
+   "explanation": "Sharing chores is a way of caring for the family."
+  },
+  {
+   "id": "ss6-09-08",
+   "q": "Community festivals like a village fair help to:",
+   "options": [
+    "Divide people",
+    "Bring people together",
+    "Stop trade",
+    "Close schools forever"
+   ],
+   "answer": 1,
+   "explanation": "Festivals and fairs strengthen community bonds."
+  },
+  {
+   "id": "ss6-09-09",
+   "q": "Respecting the elderly and caring for them is a form of:",
+   "options": [
+    "Duty and gratitude",
+    "Punishment",
+    "Competition",
+    "Business"
+   ],
+   "answer": 0,
+   "explanation": "Caring for elders is a family duty."
+  },
+  {
+   "id": "ss6-09-10",
+   "q": "'Vasudhaiva Kutumbakam' means:",
+   "options": [
+    "The world is one family",
+    "Every man for himself",
+    "Work is worship",
+    "Truth alone wins"
+   ],
+   "answer": 0,
+   "explanation": "It is an ancient Indian idea that the whole world is one family."
+  }
+ ]
+}

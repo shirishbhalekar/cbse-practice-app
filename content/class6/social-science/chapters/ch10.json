@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch10",
+ "number": 10,
+ "name": "Grassroots Democracy: Part 1 – Governance",
+ "mcqs": [
+  {
+   "id": "ss6-10-01",
+   "q": "Democracy means a government:",
+   "options": [
+    "Of the king",
+    "Of the people, by the people, for the people",
+    "Of the army",
+    "Of one family"
+   ],
+   "answer": 1,
+   "explanation": "In a democracy, people choose their government."
+  },
+  {
+   "id": "ss6-10-02",
+   "q": "The three organs of government are:",
+   "options": [
+    "Legislature, Executive, Judiciary",
+    "Police, Army, Navy",
+    "Villages, Towns, Cities",
+    "Schools, Hospitals, Banks"
+   ],
+   "answer": 0,
+   "explanation": "These three share the work of governing."
+  },
+  {
+   "id": "ss6-10-03",
+   "q": "The organ that makes laws is the:",
+   "options": [
+    "Judiciary",
+    "Executive",
+    "Legislature",
+    "Police"
+   ],
+   "answer": 2,
+   "explanation": "The legislature (like Parliament) makes laws."
+  },
+  {
+   "id": "ss6-10-04",
+   "q": "The organ that carries out (implements) laws is the:",
+   "options": [
+    "Executive",
+    "Judiciary",
+    "Legislature",
+    "Media"
+   ],
+   "answer": 0,
+   "explanation": "The executive runs the government and implements laws."
+  },
+  {
+   "id": "ss6-10-05",
+   "q": "The organ that settles disputes and interprets laws is the:",
+   "options": [
+    "Legislature",
+    "Executive",
+    "Judiciary (courts)",
+    "Panchayat only"
+   ],
+   "answer": 2,
+   "explanation": "The courts form the judiciary."
+  },
+  {
+   "id": "ss6-10-06",
+   "q": "Splitting power among the three organs is called:",
+   "options": [
+    "Separation of powers",
+    "Monarchy",
+    "Dictatorship",
+    "Taxation"
+   ],
+   "answer": 0,
+   "explanation": "It stops any one organ from having too much power."
+  },
+  {
+   "id": "ss6-10-07",
+   "q": "India's national-level legislature is called:",
+   "options": [
+    "Panchayat",
+    "Parliament",
+    "Municipality",
+    "Gram Sabha"
+   ],
+   "answer": 1,
+   "explanation": "Parliament makes laws for the whole country."
+  },
+  {
+   "id": "ss6-10-08",
+   "q": "India's levels of government are:",
+   "options": [
+    "Only national",
+    "National (Union), State and Local",
+    "Only local",
+    "Only state"
+   ],
+   "answer": 1,
+   "explanation": "Power is shared across three levels."
+  },
+  {
+   "id": "ss6-10-09",
+   "q": "The minimum age to vote in India is:",
+   "options": [
+    "16 years",
+    "18 years",
+    "21 years",
+    "25 years"
+   ],
+   "answer": 1,
+   "explanation": "Citizens aged 18 and above can vote."
+  },
+  {
+   "id": "ss6-10-10",
+   "q": "The highest court in India is the:",
+   "options": [
+    "High Court",
+    "Supreme Court",
+    "District Court",
+    "Panchayat"
+   ],
+   "answer": 1,
+   "explanation": "The Supreme Court is in New Delhi."
+  }
+ ]
+}

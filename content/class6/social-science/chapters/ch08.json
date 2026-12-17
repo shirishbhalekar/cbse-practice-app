@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch08",
+ "number": 8,
+ "name": "Unity in Diversity, or 'Many in the One'",
+ "mcqs": [
+  {
+   "id": "ss6-08-01",
+   "q": "'Unity in diversity' means:",
+   "options": [
+    "Everyone is exactly the same",
+    "People with many differences living together as one",
+    "Only one language",
+    "No festivals"
+   ],
+   "answer": 1,
+   "explanation": "India has many cultures, yet its people share a common bond."
+  },
+  {
+   "id": "ss6-08-02",
+   "q": "How many languages are listed in the Eighth Schedule of the Constitution?",
+   "options": [
+    "14",
+    "18",
+    "22",
+    "28"
+   ],
+   "answer": 2,
+   "explanation": "There are 22 scheduled languages."
+  },
+  {
+   "id": "ss6-08-03",
+   "q": "Pongal is a harvest festival mainly celebrated in:",
+   "options": [
+    "Punjab",
+    "Tamil Nadu",
+    "Gujarat",
+    "Assam"
+   ],
+   "answer": 1,
+   "explanation": "Pongal is celebrated in Tamil Nadu."
+  },
+  {
+   "id": "ss6-08-04",
+   "q": "Bihu is a festival of:",
+   "options": [
+    "Assam",
+    "Kerala",
+    "Rajasthan",
+    "Goa"
+   ],
+   "answer": 0,
+   "explanation": "Bihu is celebrated in Assam."
+  },
+  {
+   "id": "ss6-08-05",
+   "q": "Onam is celebrated mainly in:",
+   "options": [
+    "Kerala",
+    "Punjab",
+    "Bihar",
+    "Odisha"
+   ],
+   "answer": 0,
+   "explanation": "Onam is Kerala's harvest festival."
+  },
+  {
+   "id": "ss6-08-06",
+   "q": "Baisakhi (Vaisakhi) is a harvest festival mainly of:",
+   "options": [
+    "Punjab",
+    "Tamil Nadu",
+    "Karnataka",
+    "Manipur"
+   ],
+   "answer": 0,
+   "explanation": "Baisakhi is celebrated in Punjab."
+  },
+  {
+   "id": "ss6-08-07",
+   "q": "A saree is draped in different styles in different states. This shows:",
+   "options": [
+    "Diversity within unity",
+    "No unity",
+    "Only one culture",
+    "Foreign influence only"
+   ],
+   "answer": 0,
+   "explanation": "The same garment is worn in many local styles."
+  },
+  {
+   "id": "ss6-08-08",
+   "q": "Which is a classical dance of India?",
+   "options": [
+    "Bharatanatyam",
+    "Ballet",
+    "Salsa",
+    "Tango"
+   ],
+   "answer": 0,
+   "explanation": "Bharatanatyam is from Tamil Nadu."
+  },
+  {
+   "id": "ss6-08-09",
+   "q": "Stories like the Ramayana and Mahabharata are told:",
+   "options": [
+    "Only in one state",
+    "In many versions across India and beyond",
+    "Only in English",
+    "Only in films"
+   ],
+   "answer": 1,
+   "explanation": "They are told in many regional versions."
+  },
+  {
+   "id": "ss6-08-10",
+   "q": "Kathakali is a classical dance from:",
+   "options": [
+    "Kerala",
+    "Manipur",
+    "Odisha",
+    "Uttar Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Kathakali is from Kerala."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch06",
+ "number": 6,
+ "name": "Materials Around Us",
+ "mcqs": [
+  {
+   "id": "s6-06-01",
+   "q": "Which material is transparent?",
+   "options": [
+    "Wood",
+    "Clear glass",
+    "Cardboard",
+    "Iron sheet"
+   ],
+   "answer": 1,
+   "explanation": "We can see clearly through clear glass."
+  },
+  {
+   "id": "s6-06-02",
+   "q": "Butter paper or frosted glass is:",
+   "options": [
+    "Transparent",
+    "Translucent",
+    "Opaque",
+    "Shiny metal"
+   ],
+   "answer": 1,
+   "explanation": "Translucent materials let some light through, but not clearly."
+  },
+  {
+   "id": "s6-06-03",
+   "q": "A material we cannot see through at all is:",
+   "options": [
+    "Transparent",
+    "Translucent",
+    "Opaque",
+    "Clear"
+   ],
+   "answer": 2,
+   "explanation": "Opaque materials like wood block all light."
+  },
+  {
+   "id": "s6-06-04",
+   "q": "Which substance is soluble in water?",
+   "options": [
+    "Sand",
+    "Sugar",
+    "Chalk powder",
+    "Sawdust"
+   ],
+   "answer": 1,
+   "explanation": "Sugar dissolves completely in water."
+  },
+  {
+   "id": "s6-06-05",
+   "q": "Which of these floats on water?",
+   "options": [
+    "Stone",
+    "Iron nail",
+    "Cork",
+    "Coin"
+   ],
+   "answer": 2,
+   "explanation": "Cork is lighter than the water it pushes aside, so it floats."
+  },
+  {
+   "id": "s6-06-06",
+   "q": "Metals usually have which property?",
+   "options": [
+    "Dull look",
+    "Lustre (shine)",
+    "Break easily like chalk",
+    "Do not conduct heat"
+   ],
+   "answer": 1,
+   "explanation": "Metals are shiny, which is called lustre."
+  },
+  {
+   "id": "s6-06-07",
+   "q": "Which material is hard?",
+   "options": [
+    "Cotton",
+    "Sponge",
+    "Iron",
+    "Rubber"
+   ],
+   "answer": 2,
+   "explanation": "Iron is hard and cannot be pressed easily."
+  },
+  {
+   "id": "s6-06-08",
+   "q": "Grouping objects based on their properties is called:",
+   "options": [
+    "Mixing",
+    "Sorting or classification",
+    "Melting",
+    "Evaporation"
+   ],
+   "answer": 1,
+   "explanation": "We group things with similar properties together."
+  },
+  {
+   "id": "s6-06-09",
+   "q": "Which of these does NOT mix with water?",
+   "options": [
+    "Salt",
+    "Lemon juice",
+    "Oil",
+    "Sugar"
+   ],
+   "answer": 2,
+   "explanation": "Oil forms a separate layer on water."
+  },
+  {
+   "id": "s6-06-10",
+   "q": "Cooking pans are made of metal because metals are:",
+   "options": [
+    "Good conductors of heat",
+    "Transparent",
+    "Soft",
+    "Light as paper"
+   ],
+   "answer": 0,
+   "explanation": "Metals let heat pass through quickly."
+  },
+  {
+   "id": "s6-06-11",
+   "q": "The handles of cooking pans are made of plastic or wood because these are:",
+   "options": [
+    "Good conductors of heat",
+    "Poor conductors of heat",
+    "Shiny",
+    "Magnetic"
+   ],
+   "answer": 1,
+   "explanation": "They stop heat reaching our hands."
+  },
+  {
+   "id": "s6-06-12",
+   "q": "Which of these is a natural material?",
+   "options": [
+    "Plastic",
+    "Cotton",
+    "Nylon",
+    "Polyester"
+   ],
+   "answer": 1,
+   "explanation": "Cotton comes from the cotton plant."
+  }
+ ]
+}

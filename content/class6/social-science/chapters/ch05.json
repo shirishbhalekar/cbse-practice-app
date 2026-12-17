@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch05",
+ "number": 5,
+ "name": "India, That Is Bharat",
+ "mcqs": [
+  {
+   "id": "ss6-05-01",
+   "q": "The Constitution of India says: 'India, that is ___, shall be a Union of States.'",
+   "options": [
+    "Hindustan",
+    "Bharat",
+    "Aryavarta",
+    "Jambudvipa"
+   ],
+   "answer": 1,
+   "explanation": "Article 1 says 'India, that is Bharat'."
+  },
+  {
+   "id": "ss6-05-02",
+   "q": "The name 'India' comes from the river:",
+   "options": [
+    "Ganga",
+    "Sindhu (Indus)",
+    "Yamuna",
+    "Godavari"
+   ],
+   "answer": 1,
+   "explanation": "The Greeks called the Sindhu 'Indos', which gave the name India."
+  },
+  {
+   "id": "ss6-05-03",
+   "q": "The ancient Indian name 'Jambudvipa' means:",
+   "options": [
+    "Land of rivers",
+    "Island of the jamun tree",
+    "Land of mountains",
+    "Golden land"
+   ],
+   "answer": 1,
+   "explanation": "Jambu is the jamun tree and dvipa means island or land."
+  },
+  {
+   "id": "ss6-05-04",
+   "q": "The name 'Hindu' came from the Persian way of saying:",
+   "options": [
+    "Himalaya",
+    "Sindhu",
+    "Hind Ocean",
+    "Ganga"
+   ],
+   "answer": 1,
+   "explanation": "Persians pronounced 'S' as 'H', so Sindhu became Hindu."
+  },
+  {
+   "id": "ss6-05-05",
+   "q": "India has how many states and union territories (as of 2024)?",
+   "options": [
+    "25 states, 5 UTs",
+    "28 states, 8 UTs",
+    "29 states, 7 UTs",
+    "30 states, 6 UTs"
+   ],
+   "answer": 1,
+   "explanation": "India has 28 states and 8 union territories."
+  },
+  {
+   "id": "ss6-05-06",
+   "q": "The Rig Veda mentions the land of the 'Sapta Sindhu', meaning:",
+   "options": [
+    "Seven seas",
+    "Land of seven rivers",
+    "Seven mountains",
+    "Seven cities"
+   ],
+   "answer": 1,
+   "explanation": "Sapta Sindhu refers to the land of seven rivers in the north-west."
+  },
+  {
+   "id": "ss6-05-07",
+   "q": "The northern boundary of India is formed mainly by the:",
+   "options": [
+    "Indian Ocean",
+    "Himalayas",
+    "Thar Desert",
+    "Western Ghats"
+   ],
+   "answer": 1,
+   "explanation": "The Himalayas lie along India's north."
+  },
+  {
+   "id": "ss6-05-08",
+   "q": "Which sea lies to the west of India?",
+   "options": [
+    "Bay of Bengal",
+    "Arabian Sea",
+    "Red Sea",
+    "Caspian Sea"
+   ],
+   "answer": 1,
+   "explanation": "The Arabian Sea lies to the west."
+  },
+  {
+   "id": "ss6-05-09",
+   "q": "Which sea/bay lies to the east of India?",
+   "options": [
+    "Arabian Sea",
+    "Bay of Bengal",
+    "Persian Gulf",
+    "Gulf of Mannar only"
+   ],
+   "answer": 1,
+   "explanation": "The Bay of Bengal lies to the east."
+  },
+  {
+   "id": "ss6-05-10",
+   "q": "The capital of India is:",
+   "options": [
+    "Mumbai",
+    "Kolkata",
+    "New Delhi",
+    "Chennai"
+   ],
+   "answer": 2,
+   "explanation": "New Delhi is the capital of India."
+  }
+ ]
+}

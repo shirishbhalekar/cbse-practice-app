@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch06",
+ "number": 6,
+ "name": "The Beginnings of Indian Civilisation",
+ "mcqs": [
+  {
+   "id": "ss6-06-01",
+   "q": "The Harappan civilisation is also called the:",
+   "options": [
+    "Vedic civilisation",
+    "Indus Valley (Sindhu-Sarasvati) civilisation",
+    "Maurya civilisation",
+    "Gupta civilisation"
+   ],
+   "answer": 1,
+   "explanation": "It grew along the Indus and Sarasvati river systems."
+  },
+  {
+   "id": "ss6-06-02",
+   "q": "Which of these is a Harappan city?",
+   "options": [
+    "Pataliputra",
+    "Mohenjo-daro",
+    "Hampi",
+    "Madurai"
+   ],
+   "answer": 1,
+   "explanation": "Mohenjo-daro is one of the best-known Harappan cities."
+  },
+  {
+   "id": "ss6-06-03",
+   "q": "The Great Bath was found at:",
+   "options": [
+    "Lothal",
+    "Mohenjo-daro",
+    "Kalibangan",
+    "Delhi"
+   ],
+   "answer": 1,
+   "explanation": "The Great Bath is a famous structure at Mohenjo-daro."
+  },
+  {
+   "id": "ss6-06-04",
+   "q": "Lothal, a Harappan site with a dockyard, is in present-day:",
+   "options": [
+    "Punjab",
+    "Gujarat",
+    "Bihar",
+    "Kerala"
+   ],
+   "answer": 1,
+   "explanation": "Lothal is in Gujarat."
+  },
+  {
+   "id": "ss6-06-05",
+   "q": "Dholavira, a Harappan city known for water reservoirs, is in:",
+   "options": [
+    "Gujarat",
+    "Haryana",
+    "Rajasthan",
+    "Uttar Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Dholavira is in the Rann of Kutch, Gujarat."
+  },
+  {
+   "id": "ss6-06-06",
+   "q": "Harappan cities were known for:",
+   "options": [
+    "No planning",
+    "Planned streets and covered drains",
+    "Skyscrapers",
+    "Iron weapons"
+   ],
+   "answer": 1,
+   "explanation": "They had grid-like streets and good drainage."
+  },
+  {
+   "id": "ss6-06-07",
+   "q": "Harappans used seals made mostly of:",
+   "options": [
+    "Gold",
+    "Steatite (soapstone)",
+    "Plastic",
+    "Iron"
+   ],
+   "answer": 1,
+   "explanation": "Many seals are made of steatite with animal carvings."
+  },
+  {
+   "id": "ss6-06-08",
+   "q": "Rakhigarhi, one of the largest Harappan sites, is in:",
+   "options": [
+    "Haryana",
+    "Tamil Nadu",
+    "Odisha",
+    "Assam"
+   ],
+   "answer": 0,
+   "explanation": "Rakhigarhi is in Haryana."
+  },
+  {
+   "id": "ss6-06-09",
+   "q": "Harappans traded with distant lands such as:",
+   "options": [
+    "Mesopotamia",
+    "America",
+    "Australia",
+    "Antarctica"
+   ],
+   "answer": 0,
+   "explanation": "Harappan objects have been found in Mesopotamia."
+  },
+  {
+   "id": "ss6-06-10",
+   "q": "The Harappan script:",
+   "options": [
+    "Is fully read today",
+    "Has not yet been deciphered",
+    "Is the same as English",
+    "Was never written"
+   ],
+   "answer": 1,
+   "explanation": "Scholars still cannot read the Harappan script."
+  }
+ ]
+}

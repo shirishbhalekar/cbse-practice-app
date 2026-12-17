@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch10",
+ "number": 10,
+ "name": "Living Creatures: Exploring their Characteristics",
+ "mcqs": [
+  {
+   "id": "s6-10-01",
+   "q": "Which is a characteristic of all living things?",
+   "options": [
+    "They do not grow",
+    "They need food",
+    "They never move",
+    "They do not breathe"
+   ],
+   "answer": 1,
+   "explanation": "All living things need food for energy."
+  },
+  {
+   "id": "s6-10-02",
+   "q": "Plants make their own food by:",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Digestion",
+    "Excretion"
+   ],
+   "answer": 1,
+   "explanation": "Plants use sunlight, water and carbon dioxide to make food."
+  },
+  {
+   "id": "s6-10-03",
+   "q": "Removal of waste from the body is called:",
+   "options": [
+    "Respiration",
+    "Excretion",
+    "Reproduction",
+    "Growth"
+   ],
+   "answer": 1,
+   "explanation": "Excretion removes waste."
+  },
+  {
+   "id": "s6-10-04",
+   "q": "Producing young ones of the same kind is called:",
+   "options": [
+    "Growth",
+    "Reproduction",
+    "Excretion",
+    "Respiration"
+   ],
+   "answer": 1,
+   "explanation": "Reproduction keeps the species going."
+  },
+  {
+   "id": "s6-10-05",
+   "q": "A seed starting to grow into a new plant is called:",
+   "options": [
+    "Germination",
+    "Pollination",
+    "Excretion",
+    "Evaporation"
+   ],
+   "answer": 0,
+   "explanation": "Germination is the sprouting of a seed."
+  },
+  {
+   "id": "s6-10-06",
+   "q": "Which of these is a non-living thing?",
+   "options": [
+    "Mushroom",
+    "Stone",
+    "Ant",
+    "Grass"
+   ],
+   "answer": 1,
+   "explanation": "A stone does not grow, breathe or reproduce."
+  },
+  {
+   "id": "s6-10-07",
+   "q": "A seed needs which of these to germinate?",
+   "options": [
+    "Water, air and the right temperature",
+    "Only soil",
+    "Only light",
+    "Only sugar"
+   ],
+   "answer": 0,
+   "explanation": "Seeds need water, air and warmth to germinate."
+  },
+  {
+   "id": "s6-10-08",
+   "q": "Plants lose water through tiny pores in leaves called:",
+   "options": [
+    "Roots",
+    "Stomata",
+    "Veins",
+    "Petals"
+   ],
+   "answer": 1,
+   "explanation": "Stomata let gases and water vapour in and out."
+  },
+  {
+   "id": "s6-10-09",
+   "q": "The life cycle of a mosquito has which stages?",
+   "options": [
+    "Egg, larva, pupa, adult",
+    "Egg, adult only",
+    "Seed, plant",
+    "Egg, tadpole, frog"
+   ],
+   "answer": 0,
+   "explanation": "Mosquitoes go through egg, larva, pupa and adult stages."
+  },
+  {
+   "id": "s6-10-10",
+   "q": "Living things respond to changes around them called:",
+   "options": [
+    "Stimuli",
+    "Habitats",
+    "Nutrients",
+    "Wastes"
+   ],
+   "answer": 0,
+   "explanation": "A stimulus is a change that living things react to."
+  },
+  {
+   "id": "s6-10-11",
+   "q": "Touch-me-not (mimosa) leaves fold when touched. This shows:",
+   "options": [
+    "Growth",
+    "Response to stimulus",
+    "Reproduction",
+    "Excretion"
+   ],
+   "answer": 1,
+   "explanation": "The plant is responding to touch."
+  },
+  {
+   "id": "s6-10-12",
+   "q": "Living things take in oxygen and release energy from food. This is called:",
+   "options": [
+    "Photosynthesis",
+    "Respiration",
+    "Germination",
+    "Evaporation"
+   ],
+   "answer": 1,
+   "explanation": "Respiration releases energy from food."
+  }
+ ]
+}

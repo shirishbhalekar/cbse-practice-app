@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch07",
+ "number": 7,
+ "name": "India's Cultural Roots",
+ "mcqs": [
+  {
+   "id": "ss6-07-01",
+   "q": "The oldest of the Vedas is the:",
+   "options": [
+    "Sama Veda",
+    "Rig Veda",
+    "Atharva Veda",
+    "Yajur Veda"
+   ],
+   "answer": 1,
+   "explanation": "The Rig Veda is the oldest."
+  },
+  {
+   "id": "ss6-07-02",
+   "q": "How many Vedas are there?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Rig, Sama, Yajur and Atharva."
+  },
+  {
+   "id": "ss6-07-03",
+   "q": "Buddhism was founded by:",
+   "options": [
+    "Mahavira",
+    "Gautama Buddha",
+    "Ashoka",
+    "Chanakya"
+   ],
+   "answer": 1,
+   "explanation": "Siddhartha Gautama became the Buddha."
+  },
+  {
+   "id": "ss6-07-04",
+   "q": "Jainism's 24th tirthankara was:",
+   "options": [
+    "Buddha",
+    "Mahavira",
+    "Rishabhanatha",
+    "Kabir"
+   ],
+   "answer": 1,
+   "explanation": "Vardhamana Mahavira was the 24th tirthankara."
+  },
+  {
+   "id": "ss6-07-05",
+   "q": "The Buddha gave his first sermon at:",
+   "options": [
+    "Bodh Gaya",
+    "Sarnath",
+    "Lumbini",
+    "Kushinagar"
+   ],
+   "answer": 1,
+   "explanation": "His first sermon was at Sarnath near Varanasi."
+  },
+  {
+   "id": "ss6-07-06",
+   "q": "The Buddha attained enlightenment at:",
+   "options": [
+    "Bodh Gaya",
+    "Sarnath",
+    "Delhi",
+    "Ujjain"
+   ],
+   "answer": 0,
+   "explanation": "He gained enlightenment under the Bodhi tree at Bodh Gaya."
+  },
+  {
+   "id": "ss6-07-07",
+   "q": "Ahimsa, an important idea in Jainism and Buddhism, means:",
+   "options": [
+    "Truth",
+    "Non-violence",
+    "Wealth",
+    "Prayer"
+   ],
+   "answer": 1,
+   "explanation": "Ahimsa means not harming any living being."
+  },
+  {
+   "id": "ss6-07-08",
+   "q": "The Upanishads mainly discuss:",
+   "options": [
+    "Farming methods",
+    "Deep questions about the self and the universe",
+    "Wars",
+    "Trade routes"
+   ],
+   "answer": 1,
+   "explanation": "They explore ideas like brahman and atman."
+  },
+  {
+   "id": "ss6-07-09",
+   "q": "Folk and tribal traditions are part of India's:",
+   "options": [
+    "Foreign culture",
+    "Cultural roots",
+    "Modern technology",
+    "Space science"
+   ],
+   "answer": 1,
+   "explanation": "They are important roots of Indian culture."
+  },
+  {
+   "id": "ss6-07-10",
+   "q": "The Vedas were passed down for centuries mainly by:",
+   "options": [
+    "Printing",
+    "Oral tradition (memorising and reciting)",
+    "Television",
+    "Email"
+   ],
+   "answer": 1,
+   "explanation": "They were memorised and recited across generations."
+  }
+ ]
+}

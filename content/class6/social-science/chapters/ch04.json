@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch04",
+ "number": 4,
+ "name": "Timeline and Sources of History",
+ "mcqs": [
+  {
+   "id": "ss6-04-01",
+   "q": "A line showing events in the order they happened is a:",
+   "options": [
+    "Timeline",
+    "Map",
+    "Graph",
+    "Scale"
+   ],
+   "answer": 0,
+   "explanation": "A timeline shows events in time order."
+  },
+  {
+   "id": "ss6-04-02",
+   "q": "BCE means:",
+   "options": [
+    "Before Common Era",
+    "Before Christ Ended",
+    "British Calendar Era",
+    "Before Current Event"
+   ],
+   "answer": 0,
+   "explanation": "BCE stands for Before Common Era."
+  },
+  {
+   "id": "ss6-04-03",
+   "q": "Which year is earlier: 500 BCE or 200 BCE?",
+   "options": [
+    "200 BCE",
+    "500 BCE",
+    "Both are the same",
+    "Cannot say"
+   ],
+   "answer": 1,
+   "explanation": "In BCE, a bigger number is further back in time."
+  },
+  {
+   "id": "ss6-04-04",
+   "q": "A period of 100 years is called a:",
+   "options": [
+    "Decade",
+    "Century",
+    "Millennium",
+    "Era"
+   ],
+   "answer": 1,
+   "explanation": "100 years make a century."
+  },
+  {
+   "id": "ss6-04-05",
+   "q": "A period of 1000 years is called a:",
+   "options": [
+    "Century",
+    "Decade",
+    "Millennium",
+    "Year"
+   ],
+   "answer": 2,
+   "explanation": "1000 years make a millennium."
+  },
+  {
+   "id": "ss6-04-06",
+   "q": "Scientists who study bones and remains of early humans and animals are:",
+   "options": [
+    "Astronomers",
+    "Archaeologists and palaeontologists",
+    "Chemists",
+    "Geographers"
+   ],
+   "answer": 1,
+   "explanation": "They dig and study ancient remains."
+  },
+  {
+   "id": "ss6-04-07",
+   "q": "Inscriptions are writings found on:",
+   "options": [
+    "Paper only",
+    "Hard surfaces like stone or metal",
+    "Clouds",
+    "Computers"
+   ],
+   "answer": 1,
+   "explanation": "Inscriptions are carved on stone, metal or pottery."
+  },
+  {
+   "id": "ss6-04-08",
+   "q": "Which of these is an archaeological source?",
+   "options": [
+    "A modern novel",
+    "Old coins and pottery",
+    "A TV show",
+    "A newspaper"
+   ],
+   "answer": 1,
+   "explanation": "Coins, pottery, tools and buildings are archaeological sources."
+  },
+  {
+   "id": "ss6-04-09",
+   "q": "A decade has how many years?",
+   "options": [
+    "5",
+    "10",
+    "100",
+    "1000"
+   ],
+   "answer": 1,
+   "explanation": "A decade is 10 years."
+  },
+  {
+   "id": "ss6-04-10",
+   "q": "The 21st century includes the years:",
+   "options": [
+    "2001–2100",
+    "1900–1999",
+    "2100–2199",
+    "1800–1899"
+   ],
+   "answer": 0,
+   "explanation": "We live in the 21st century, which began in 2001."
+  }
+ ]
+}

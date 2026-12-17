@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch14",
+ "number": 14,
+ "name": "Economic Activities Around Us",
+ "mcqs": [
+  {
+   "id": "ss6-14-01",
+   "q": "Farming, fishing and mining belong to the:",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary sector",
+    "No sector"
+   ],
+   "answer": 0,
+   "explanation": "They use natural resources directly."
+  },
+  {
+   "id": "ss6-14-02",
+   "q": "Turning cotton into cloth in a factory is part of the:",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary sector",
+    "Service sector only"
+   ],
+   "answer": 1,
+   "explanation": "Making goods from raw materials is secondary (manufacturing)."
+  },
+  {
+   "id": "ss6-14-03",
+   "q": "Banking, transport and teaching are part of the:",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary (service) sector",
+    "Mining sector"
+   ],
+   "answer": 2,
+   "explanation": "These provide services."
+  },
+  {
+   "id": "ss6-14-04",
+   "q": "Which is a primary activity?",
+   "options": [
+    "Making bread in a factory",
+    "Growing wheat",
+    "Selling bread in a shop",
+    "Transporting bread"
+   ],
+   "answer": 1,
+   "explanation": "Growing crops uses nature directly."
+  },
+  {
+   "id": "ss6-14-05",
+   "q": "Which is a secondary activity?",
+   "options": [
+    "Catching fish",
+    "Making furniture from wood",
+    "Teaching",
+    "Banking"
+   ],
+   "answer": 1,
+   "explanation": "Making furniture turns wood into a new product."
+  },
+  {
+   "id": "ss6-14-06",
+   "q": "A truck carrying vegetables from a farm to a market is an example of:",
+   "options": [
+    "Primary activity",
+    "Secondary activity",
+    "Tertiary activity",
+    "Non-economic activity"
+   ],
+   "answer": 2,
+   "explanation": "Transport is a service."
+  },
+  {
+   "id": "ss6-14-07",
+   "q": "The three sectors are:",
+   "options": [
+    "Independent and unrelated",
+    "Linked and depend on each other",
+    "Only in cities",
+    "Only in villages"
+   ],
+   "answer": 1,
+   "explanation": "For example, farmers grow cotton, factories make cloth, shops sell it."
+  },
+  {
+   "id": "ss6-14-08",
+   "q": "Mining coal is an activity of which sector?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Mining takes resources directly from nature."
+  },
+  {
+   "id": "ss6-14-09",
+   "q": "A tailor stitching clothes in a small workshop is in the:",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary sector",
+    "Mining sector"
+   ],
+   "answer": 1,
+   "explanation": "Stitching makes a new product from cloth."
+  },
+  {
+   "id": "ss6-14-10",
+   "q": "A doctor's work belongs to the:",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary sector",
+    "No sector"
+   ],
+   "answer": 2,
+   "explanation": "Health care is a service."
+  }
+ ]
+}

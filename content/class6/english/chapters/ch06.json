@@ -1,0 +1,127 @@
+{
+ "id": "e6-ch06",
+ "number": 6,
+ "name": "Grammar: Sentences and Punctuation",
+ "mcqs": [
+  {
+   "id": "e6-06-01",
+   "q": "Which is an interrogative sentence?",
+   "options": [
+    "Close the door.",
+    "What is your name?",
+    "What a lovely day!",
+    "I like mangoes."
+   ],
+   "answer": 1,
+   "explanation": "An interrogative sentence asks a question."
+  },
+  {
+   "id": "e6-06-02",
+   "q": "Which is an exclamatory sentence?",
+   "options": [
+    "How beautiful the garden is!",
+    "Sit down.",
+    "Where are you going?",
+    "He is my brother."
+   ],
+   "answer": 0,
+   "explanation": "It shows strong feeling and ends with '!'."
+  },
+  {
+   "id": "e6-06-03",
+   "q": "'Please pass the salt.' is a/an:",
+   "options": [
+    "Assertive sentence",
+    "Imperative sentence",
+    "Interrogative sentence",
+    "Exclamatory sentence"
+   ],
+   "answer": 1,
+   "explanation": "Imperative sentences give orders or requests."
+  },
+  {
+   "id": "e6-06-04",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "where do you live",
+    "Where do you live?",
+    "where do you live?",
+    "Where do you live."
+   ],
+   "answer": 1,
+   "explanation": "Start with a capital letter and end a question with '?'."
+  },
+  {
+   "id": "e6-06-05",
+   "q": "In 'The little bird sang sweetly', the subject is:",
+   "options": [
+    "sang sweetly",
+    "The little bird",
+    "sweetly",
+    "sang"
+   ],
+   "answer": 1,
+   "explanation": "The subject is who or what the sentence is about."
+  },
+  {
+   "id": "e6-06-06",
+   "q": "In 'Ravi plays cricket', the predicate is:",
+   "options": [
+    "Ravi",
+    "plays cricket",
+    "cricket",
+    "Ravi plays"
+   ],
+   "answer": 1,
+   "explanation": "The predicate tells what the subject does."
+  },
+  {
+   "id": "e6-06-07",
+   "q": "Choose the correct use of commas:",
+   "options": [
+    "I bought apples, bananas, and grapes.",
+    "I bought, apples bananas and grapes.",
+    "I, bought apples bananas, and grapes.",
+    "I bought apples bananas grapes,"
+   ],
+   "answer": 0,
+   "explanation": "Commas separate items in a list."
+  },
+  {
+   "id": "e6-06-08",
+   "q": "Which word should begin with a capital letter?",
+   "options": [
+    "monday",
+    "school",
+    "river",
+    "tree"
+   ],
+   "answer": 0,
+   "explanation": "Days of the week are proper nouns: Monday."
+  },
+  {
+   "id": "e6-06-09",
+   "q": "Which is the negative form of 'She likes milk'?",
+   "options": [
+    "She not likes milk.",
+    "She does not like milk.",
+    "She do not like milk.",
+    "She not like milk."
+   ],
+   "answer": 1,
+   "explanation": "Use 'does not' + base verb."
+  },
+  {
+   "id": "e6-06-10",
+   "q": "Choose the correct question form of 'He can swim'.",
+   "options": [
+    "Can he swim?",
+    "He can swim?",
+    "Does he can swim?",
+    "Can swim he?"
+   ],
+   "answer": 0,
+   "explanation": "Move the helping verb 'can' to the front."
+  }
+ ]
+}

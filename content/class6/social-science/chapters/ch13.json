@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch13",
+ "number": 13,
+ "name": "The Value of Work",
+ "mcqs": [
+  {
+   "id": "ss6-13-01",
+   "q": "Work done for money is called:",
+   "options": [
+    "Economic activity",
+    "Non-economic activity",
+    "Hobby only",
+    "Rest"
+   ],
+   "answer": 0,
+   "explanation": "Economic activities earn income."
+  },
+  {
+   "id": "ss6-13-02",
+   "q": "A mother cooking food for her family without pay is an example of:",
+   "options": [
+    "Economic activity",
+    "Non-economic activity",
+    "Business",
+    "Trade"
+   ],
+   "answer": 1,
+   "explanation": "It is valuable work but not done for money."
+  },
+  {
+   "id": "ss6-13-03",
+   "q": "A doctor treating patients in a hospital for a salary is doing:",
+   "options": [
+    "Non-economic activity",
+    "Economic activity",
+    "No work",
+    "Charity only"
+   ],
+   "answer": 1,
+   "explanation": "It is done for payment."
+  },
+  {
+   "id": "ss6-13-04",
+   "q": "Volunteering to clean a park for free is:",
+   "options": [
+    "Economic activity",
+    "Non-economic (community) activity",
+    "A crime",
+    "Trade"
+   ],
+   "answer": 1,
+   "explanation": "It is done without pay, for the community."
+  },
+  {
+   "id": "ss6-13-05",
+   "q": "Money earned from work is called:",
+   "options": [
+    "Income",
+    "Expense",
+    "Loan",
+    "Tax"
+   ],
+   "answer": 0,
+   "explanation": "Income is the money we earn."
+  },
+  {
+   "id": "ss6-13-06",
+   "q": "Which of these is a non-economic activity?",
+   "options": [
+    "A shopkeeper selling goods",
+    "A farmer selling crops",
+    "A grandparent telling stories to children",
+    "A driver driving a taxi"
+   ],
+   "answer": 2,
+   "explanation": "It is done out of love, not for money."
+  },
+  {
+   "id": "ss6-13-07",
+   "q": "All kinds of work deserve:",
+   "options": [
+    "Respect",
+    "Laughter",
+    "Ignoring",
+    "No pay ever"
+   ],
+   "answer": 0,
+   "explanation": "Every type of work is valuable to society."
+  },
+  {
+   "id": "ss6-13-08",
+   "q": "A teacher teaching in a school and getting a salary is:",
+   "options": [
+    "Economic activity",
+    "Non-economic activity",
+    "A hobby",
+    "Leisure"
+   ],
+   "answer": 0,
+   "explanation": "Paid work is an economic activity."
+  },
+  {
+   "id": "ss6-13-09",
+   "q": "Payment in kind means getting paid in:",
+   "options": [
+    "Cash",
+    "Goods like grain instead of money",
+    "Cheques",
+    "Online transfer"
+   ],
+   "answer": 1,
+   "explanation": "Some workers are paid in goods, like a share of the harvest."
+  },
+  {
+   "id": "ss6-13-10",
+   "q": "Seva means:",
+   "options": [
+    "Service done without expecting anything in return",
+    "Business for profit",
+    "Paid job",
+    "Selling goods"
+   ],
+   "answer": 0,
+   "explanation": "Seva is selfless service."
+  }
+ ]
+}

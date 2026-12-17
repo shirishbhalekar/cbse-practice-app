@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch03",
+ "number": 3,
+ "name": "Landforms and Life",
+ "mcqs": [
+  {
+   "id": "ss6-03-01",
+   "q": "A landform that rises steeply high above the surrounding land is a:",
+   "options": [
+    "Plain",
+    "Mountain",
+    "Valley",
+    "Plateau"
+   ],
+   "answer": 1,
+   "explanation": "Mountains are much higher than the land around them."
+  },
+  {
+   "id": "ss6-03-02",
+   "q": "A raised area of land with a flat top is called a:",
+   "options": [
+    "Plain",
+    "Plateau",
+    "Valley",
+    "Delta"
+   ],
+   "answer": 1,
+   "explanation": "A plateau is often called a table-land."
+  },
+  {
+   "id": "ss6-03-03",
+   "q": "Large stretches of flat land, good for farming, are called:",
+   "options": [
+    "Plains",
+    "Mountains",
+    "Plateaus",
+    "Hills"
+   ],
+   "answer": 0,
+   "explanation": "Plains have fertile soil and are good for farming."
+  },
+  {
+   "id": "ss6-03-04",
+   "q": "The Himalayas are a range of:",
+   "options": [
+    "Plains",
+    "Plateaus",
+    "Mountains",
+    "Deserts"
+   ],
+   "answer": 2,
+   "explanation": "The Himalayas are the highest mountain range in the world."
+  },
+  {
+   "id": "ss6-03-05",
+   "q": "The Deccan Plateau is in which part of India?",
+   "options": [
+    "North",
+    "Southern and central India",
+    "Far east only",
+    "Islands"
+   ],
+   "answer": 1,
+   "explanation": "The Deccan Plateau covers much of southern India."
+  },
+  {
+   "id": "ss6-03-06",
+   "q": "Most people in the world live in:",
+   "options": [
+    "Mountains",
+    "Plains",
+    "Deserts",
+    "Polar regions"
+   ],
+   "answer": 1,
+   "explanation": "Plains are easy to farm and build on."
+  },
+  {
+   "id": "ss6-03-07",
+   "q": "A low area between hills or mountains, often with a river, is a:",
+   "options": [
+    "Plateau",
+    "Valley",
+    "Peak",
+    "Desert"
+   ],
+   "answer": 1,
+   "explanation": "Valleys lie between higher land."
+  },
+  {
+   "id": "ss6-03-08",
+   "q": "Terrace farming is done on:",
+   "options": [
+    "Plains",
+    "Hill and mountain slopes",
+    "Deserts",
+    "Seas"
+   ],
+   "answer": 1,
+   "explanation": "Steps are cut into slopes to grow crops."
+  },
+  {
+   "id": "ss6-03-09",
+   "q": "The Thar Desert is mainly in which Indian state?",
+   "options": [
+    "Kerala",
+    "Rajasthan",
+    "Assam",
+    "Punjab"
+   ],
+   "answer": 1,
+   "explanation": "Most of the Thar Desert lies in Rajasthan."
+  },
+  {
+   "id": "ss6-03-10",
+   "q": "Mount Everest is located in the:",
+   "options": [
+    "Andes",
+    "Alps",
+    "Himalayas",
+    "Western Ghats"
+   ],
+   "answer": 2,
+   "explanation": "Mount Everest is the highest peak, in the Himalayas."
+  }
+ ]
+}

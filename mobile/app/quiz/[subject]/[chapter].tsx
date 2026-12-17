@@ -17,6 +17,14 @@ export default function QuizScreen() {
   const [picked, setPicked] = useState<number | null>(null);
   const [correct, setCorrect] = useState(0);
   const [done, setDone] = useState(false);
+  const [round, setRound] = useState(0);
+
+  // Shuffle the options of every question each round, so the right answer isn't always in the same place.
+  const orders = useMemo(
+    () => (ch ? ch.mcqs.map((q) => shuffle(q.options.map((_, i) => i))) : []),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [ch, round],
+  );
 
   if (!ch) return <Text style={[styles.body, { padding: 16 }]}>Chapter not found.</Text>;
   const total = ch.mcqs.length;
@@ -43,6 +51,7 @@ export default function QuizScreen() {
     setPicked(null);
     setCorrect(0);
     setDone(false);
+    setRound((r) => r + 1);
   }
 
   return (
@@ -68,7 +77,8 @@ export default function QuizScreen() {
           <ProgressBar value={index / total} color={info.color} />
           <Card style={{ gap: 12 }}>
             <Text style={[styles.body, { fontSize: 18, fontWeight: '500' }]}>{m.q}</Text>
-            {m.options.map((o, i) => {
+            {orders[index].map((i, pos) => {
+              const o = m.options[i];
               const isAnswer = i === m.answer;
               const isPicked = i === picked;
               const bg = picked === null ? colors.card : isAnswer ? '#DCFCE7' : isPicked ? '#FEE2E2' : colors.card;
@@ -80,7 +90,7 @@ export default function QuizScreen() {
                   style={{ padding: 14, borderRadius: 10, borderWidth: 2, borderColor: border, backgroundColor: bg }}
                 >
                   <Text style={styles.body}>
-                    {'ABCD'[i]}. {o}
+                    {'ABCD'[pos]}. {o}
                   </Text>
                 </Pressable>
               );
@@ -88,7 +98,7 @@ export default function QuizScreen() {
             {picked !== null && (
               <View style={{ gap: 8 }}>
                 <Text style={[styles.body, { fontWeight: '600', color: picked === m.answer ? colors.good : colors.bad }]}>
-                  {picked === m.answer ? 'Correct!' : `Not quite. The answer is ${'ABCD'[m.answer]}.`}
+                  {picked === m.answer ? 'Correct!' : `Not quite. The answer is ${'ABCD'[orders[index].indexOf(m.answer)]}: ${m.options[m.answer]}.`}
                 </Text>
                 <Text style={styles.muted}>{m.explanation}</Text>
                 <Button title={index + 1 < total ? 'Next question' : 'See result'} onPress={next} color={info.color} />
@@ -99,4 +109,13 @@ export default function QuizScreen() {
       )}
     </ScrollView>
   );
+}
+
+function shuffle<T>(a: T[]): T[] {
+  const r = a.slice();
+  for (let i = r.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [r[i], r[j]] = [r[j], r[i]];
+  }
+  return r;
 }

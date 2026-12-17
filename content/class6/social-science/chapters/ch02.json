@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch02",
+ "number": 2,
+ "name": "Oceans and Continents",
+ "mcqs": [
+  {
+   "id": "ss6-02-01",
+   "q": "How many continents are there?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+  },
+  {
+   "id": "ss6-02-02",
+   "q": "The largest continent is:",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "Australia"
+   ],
+   "answer": 1,
+   "explanation": "Asia is the largest continent by area and population."
+  },
+  {
+   "id": "ss6-02-03",
+   "q": "The largest ocean is the:",
+   "options": [
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Pacific Ocean",
+    "Arctic Ocean"
+   ],
+   "answer": 2,
+   "explanation": "The Pacific Ocean is the biggest and deepest."
+  },
+  {
+   "id": "ss6-02-04",
+   "q": "Which is the only ocean named after a country?",
+   "options": [
+    "Pacific",
+    "Atlantic",
+    "Indian",
+    "Arctic"
+   ],
+   "answer": 2,
+   "explanation": "The Indian Ocean is named after India."
+  },
+  {
+   "id": "ss6-02-05",
+   "q": "Which continent is almost entirely covered with ice?",
+   "options": [
+    "Australia",
+    "Antarctica",
+    "Europe",
+    "Asia"
+   ],
+   "answer": 1,
+   "explanation": "Antarctica is the icy southern continent."
+  },
+  {
+   "id": "ss6-02-06",
+   "q": "About how much of the earth's surface is covered by water?",
+   "options": [
+    "About 30%",
+    "About 50%",
+    "About 71%",
+    "About 90%"
+   ],
+   "answer": 2,
+   "explanation": "About 71% of the earth is covered by water."
+  },
+  {
+   "id": "ss6-02-07",
+   "q": "The smallest continent is:",
+   "options": [
+    "Europe",
+    "Australia",
+    "Antarctica",
+    "South America"
+   ],
+   "answer": 1,
+   "explanation": "Australia is the smallest continent."
+  },
+  {
+   "id": "ss6-02-08",
+   "q": "The Sahara desert is located in:",
+   "options": [
+    "Asia",
+    "Africa",
+    "Australia",
+    "South America"
+   ],
+   "answer": 1,
+   "explanation": "The Sahara is in northern Africa."
+  },
+  {
+   "id": "ss6-02-09",
+   "q": "Which ocean lies between the Americas and Europe–Africa?",
+   "options": [
+    "Pacific",
+    "Indian",
+    "Atlantic",
+    "Southern"
+   ],
+   "answer": 2,
+   "explanation": "The Atlantic Ocean separates them."
+  },
+  {
+   "id": "ss6-02-10",
+   "q": "Tides in the ocean are mainly caused by the pull of the:",
+   "options": [
+    "Wind",
+    "Moon (and Sun)",
+    "Volcanoes",
+    "Fish"
+   ],
+   "answer": 1,
+   "explanation": "The gravitational pull of the Moon causes tides."
+  }
+ ]
+}

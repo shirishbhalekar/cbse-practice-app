@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch05",
+ "number": 5,
+ "name": "Measurement of Length and Motion",
+ "mcqs": [
+  {
+   "id": "s6-05-01",
+   "q": "The SI unit of length is:",
+   "options": [
+    "Centimetre",
+    "Metre",
+    "Kilometre",
+    "Inch"
+   ],
+   "answer": 1,
+   "explanation": "The metre (m) is the standard unit of length."
+  },
+  {
+   "id": "s6-05-02",
+   "q": "1 metre equals:",
+   "options": [
+    "10 cm",
+    "100 cm",
+    "1000 cm",
+    "10 mm"
+   ],
+   "answer": 1,
+   "explanation": "1 m = 100 cm."
+  },
+  {
+   "id": "s6-05-03",
+   "q": "1 kilometre equals:",
+   "options": [
+    "100 m",
+    "1000 m",
+    "10 m",
+    "10000 m"
+   ],
+   "answer": 1,
+   "explanation": "1 km = 1000 m."
+  },
+  {
+   "id": "s6-05-04",
+   "q": "Why are body parts like a handspan not good standard units?",
+   "options": [
+    "They are too big",
+    "They differ from person to person",
+    "They are too small",
+    "They are always equal"
+   ],
+   "answer": 1,
+   "explanation": "Different people have different handspans, so results vary."
+  },
+  {
+   "id": "s6-05-05",
+   "q": "While measuring with a scale, the eye should be:",
+   "options": [
+    "To the left",
+    "Exactly above the point",
+    "To the right",
+    "Closed"
+   ],
+   "answer": 1,
+   "explanation": "Looking straight from above avoids parallax error."
+  },
+  {
+   "id": "s6-05-06",
+   "q": "To measure the length of a curved line, we can use a:",
+   "options": [
+    "Straight scale only",
+    "Thread, then measure the thread",
+    "Thermometer",
+    "Weighing balance"
+   ],
+   "answer": 1,
+   "explanation": "Lay a thread along the curve, then measure the thread."
+  },
+  {
+   "id": "s6-05-07",
+   "q": "Motion of a car on a straight road is:",
+   "options": [
+    "Circular motion",
+    "Linear (rectilinear) motion",
+    "Periodic motion",
+    "No motion"
+   ],
+   "answer": 1,
+   "explanation": "Movement in a straight line is linear motion."
+  },
+  {
+   "id": "s6-05-08",
+   "q": "Motion of the blades of a ceiling fan is:",
+   "options": [
+    "Linear",
+    "Circular",
+    "Straight",
+    "Random"
+   ],
+   "answer": 1,
+   "explanation": "The blades move in a circle."
+  },
+  {
+   "id": "s6-05-09",
+   "q": "A swing moving to and fro shows:",
+   "options": [
+    "Circular motion",
+    "Oscillatory (periodic) motion",
+    "Linear motion",
+    "No motion"
+   ],
+   "answer": 1,
+   "explanation": "It repeats its to-and-fro motion at regular intervals."
+  },
+  {
+   "id": "s6-05-10",
+   "q": "How many millimetres are there in 1 centimetre?",
+   "options": [
+    "10",
+    "100",
+    "1000",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "1 cm = 10 mm."
+  },
+  {
+   "id": "s6-05-11",
+   "q": "An object is said to be in motion if its position:",
+   "options": [
+    "Does not change",
+    "Changes with time",
+    "Is fixed",
+    "Is on the ground"
+   ],
+   "answer": 1,
+   "explanation": "Motion means a change in position with time."
+  },
+  {
+   "id": "s6-05-12",
+   "q": "Convert 2.5 km into metres.",
+   "options": [
+    "25 m",
+    "250 m",
+    "2500 m",
+    "25000 m"
+   ],
+   "answer": 2,
+   "explanation": "2.5 × 1000 = 2500 m."
+  }
+ ]
+}

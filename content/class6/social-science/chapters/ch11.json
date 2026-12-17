@@ -1,0 +1,127 @@
+{
+ "id": "ss6-ch11",
+ "number": 11,
+ "name": "Grassroots Democracy: Part 2 – Local Government in Rural Areas",
+ "mcqs": [
+  {
+   "id": "ss6-11-01",
+   "q": "The local government in villages is called the:",
+   "options": [
+    "Municipality",
+    "Panchayati Raj",
+    "Parliament",
+    "Cabinet"
+   ],
+   "answer": 1,
+   "explanation": "Panchayati Raj is rural local self-government."
+  },
+  {
+   "id": "ss6-11-02",
+   "q": "The Gram Sabha includes:",
+   "options": [
+    "Only the sarpanch",
+    "All adult voters of the village",
+    "Only government officers",
+    "Only children"
+   ],
+   "answer": 1,
+   "explanation": "Every adult on the village voters' list is a Gram Sabha member."
+  },
+  {
+   "id": "ss6-11-03",
+   "q": "The head of the Gram Panchayat is the:",
+   "options": [
+    "Mayor",
+    "Sarpanch (Pradhan)",
+    "Collector",
+    "Governor"
+   ],
+   "answer": 1,
+   "explanation": "The sarpanch leads the Gram Panchayat."
+  },
+  {
+   "id": "ss6-11-04",
+   "q": "The three tiers of Panchayati Raj are:",
+   "options": [
+    "Gram Panchayat, Panchayat Samiti, Zila Parishad",
+    "Village, Town, City",
+    "Lok Sabha, Rajya Sabha, Vidhan Sabha",
+    "Ward, Zone, Corporation"
+   ],
+   "answer": 0,
+   "explanation": "These are the village, block and district levels."
+  },
+  {
+   "id": "ss6-11-05",
+   "q": "The Zila Parishad works at the:",
+   "options": [
+    "Village level",
+    "Block level",
+    "District level",
+    "National level"
+   ],
+   "answer": 2,
+   "explanation": "Zila Parishad is the district-level body."
+  },
+  {
+   "id": "ss6-11-06",
+   "q": "Which is a typical work of the Gram Panchayat?",
+   "options": [
+    "Making national laws",
+    "Building village roads and wells",
+    "Running the army",
+    "Printing money"
+   ],
+   "answer": 1,
+   "explanation": "It handles local needs like water, roads and sanitation."
+  },
+  {
+   "id": "ss6-11-07",
+   "q": "Panchayat members are elected for a term of:",
+   "options": [
+    "2 years",
+    "5 years",
+    "10 years",
+    "For life"
+   ],
+   "answer": 1,
+   "explanation": "Panchayat elections are held every five years."
+  },
+  {
+   "id": "ss6-11-08",
+   "q": "Seats are reserved for women in Panchayats so that:",
+   "options": [
+    "Men cannot vote",
+    "Women take part in decision-making",
+    "Fewer people vote",
+    "Elections stop"
+   ],
+   "answer": 1,
+   "explanation": "Reservation ensures women's participation."
+  },
+  {
+   "id": "ss6-11-09",
+   "q": "The Panchayat Samiti works at the:",
+   "options": [
+    "Block level",
+    "Village level",
+    "District level",
+    "State level"
+   ],
+   "answer": 0,
+   "explanation": "It connects villages with the district."
+  },
+  {
+   "id": "ss6-11-10",
+   "q": "The Gram Sabha meeting helps to:",
+   "options": [
+    "Keep the Panchayat accountable to villagers",
+    "Hide information",
+    "Collect taxes for the army",
+    "Elect the Prime Minister"
+   ],
+   "answer": 0,
+   "explanation": "Villagers can question and guide the Panchayat."
+  }
+ ]
+}

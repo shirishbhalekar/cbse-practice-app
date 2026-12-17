@@ -1,0 +1,127 @@
+{
+ "id": "e6-ch02",
+ "number": 2,
+ "name": "Grammar: Pronouns",
+ "mcqs": [
+  {
+   "id": "e6-02-01",
+   "q": "Choose the correct pronoun: 'Meera is my friend. ___ lives near my house.'",
+   "options": [
+    "He",
+    "She",
+    "It",
+    "They"
+   ],
+   "answer": 1,
+   "explanation": "Meera is a girl, so we use 'she'."
+  },
+  {
+   "id": "e6-02-02",
+   "q": "Choose the correct pronoun: 'Rahul and I are going. ___ will be back soon.'",
+   "options": [
+    "They",
+    "We",
+    "Us",
+    "Them"
+   ],
+   "answer": 1,
+   "explanation": "Rahul and I = we."
+  },
+  {
+   "id": "e6-02-03",
+   "q": "'This book is ___.' (belongs to me)",
+   "options": [
+    "my",
+    "me",
+    "mine",
+    "I"
+   ],
+   "answer": 2,
+   "explanation": "'Mine' is a possessive pronoun used without a noun after it."
+  },
+  {
+   "id": "e6-02-04",
+   "q": "Which is a reflexive pronoun?",
+   "options": [
+    "him",
+    "himself",
+    "his",
+    "he"
+   ],
+   "answer": 1,
+   "explanation": "Reflexive pronouns end in -self or -selves."
+  },
+  {
+   "id": "e6-02-05",
+   "q": "'Give the pen to ___.'",
+   "options": [
+    "I",
+    "me",
+    "my",
+    "mine"
+   ],
+   "answer": 1,
+   "explanation": "After a preposition like 'to', we use the object form 'me'."
+  },
+  {
+   "id": "e6-02-06",
+   "q": "'The dog wagged ___ tail.'",
+   "options": [
+    "it's",
+    "its",
+    "it",
+    "itself"
+   ],
+   "answer": 1,
+   "explanation": "'Its' shows possession. 'It's' means 'it is'."
+  },
+  {
+   "id": "e6-02-07",
+   "q": "'Who' is used for:",
+   "options": [
+    "Things",
+    "Animals only",
+    "People",
+    "Places"
+   ],
+   "answer": 2,
+   "explanation": "We use 'who' for people and 'which' for things."
+  },
+  {
+   "id": "e6-02-08",
+   "q": "'The boy ___ won the race is my brother.'",
+   "options": [
+    "which",
+    "who",
+    "whom",
+    "whose"
+   ],
+   "answer": 1,
+   "explanation": "'Who' refers to the boy, a person, and is the subject."
+  },
+  {
+   "id": "e6-02-09",
+   "q": "'They' is a pronoun in the:",
+   "options": [
+    "First person",
+    "Second person",
+    "Third person",
+    "No person"
+   ],
+   "answer": 2,
+   "explanation": "I/we = first, you = second, he/she/it/they = third person."
+  },
+  {
+   "id": "e6-02-10",
+   "q": "'Everyone must bring ___ own lunch.'",
+   "options": [
+    "their",
+    "there",
+    "they're",
+    "them"
+   ],
+   "answer": 0,
+   "explanation": "'Their' shows possession. 'There' is a place, and 'they're' means 'they are'."
+  }
+ ]
+}

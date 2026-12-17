@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch03",
+ "number": 3,
+ "name": "Mindful Eating: A Path to a Healthy Body",
+ "mcqs": [
+  {
+   "id": "s6-03-01",
+   "q": "Which nutrient mainly gives us energy?",
+   "options": [
+    "Carbohydrates",
+    "Vitamins",
+    "Water",
+    "Minerals"
+   ],
+   "answer": 0,
+   "explanation": "Carbohydrates in rice, wheat and potatoes are our main energy source."
+  },
+  {
+   "id": "s6-03-02",
+   "q": "Proteins are needed mainly for:",
+   "options": [
+    "Growth and repair of the body",
+    "Only energy",
+    "Making bones hard",
+    "Seeing in the dark"
+   ],
+   "answer": 0,
+   "explanation": "Proteins are body-building foods."
+  },
+  {
+   "id": "s6-03-03",
+   "q": "Which food is rich in protein?",
+   "options": [
+    "Rice",
+    "Dal (pulses)",
+    "Sugar",
+    "Oil"
+   ],
+   "answer": 1,
+   "explanation": "Pulses, milk, eggs and paneer are rich in protein."
+  },
+  {
+   "id": "s6-03-04",
+   "q": "The iodine solution test turns blue-black in the presence of:",
+   "options": [
+    "Protein",
+    "Fat",
+    "Starch",
+    "Vitamin C"
+   ],
+   "answer": 2,
+   "explanation": "Iodine turns blue-black when starch is present."
+  },
+  {
+   "id": "s6-03-05",
+   "q": "Fat in food leaves which mark on paper?",
+   "options": [
+    "A blue mark",
+    "An oily patch that lets light through",
+    "A burnt hole",
+    "No mark"
+   ],
+   "answer": 1,
+   "explanation": "Fat leaves a translucent oily patch."
+  },
+  {
+   "id": "s6-03-06",
+   "q": "Lack of vitamin C can cause:",
+   "options": [
+    "Rickets",
+    "Scurvy",
+    "Night blindness",
+    "Goitre"
+   ],
+   "answer": 1,
+   "explanation": "Scurvy, with bleeding gums, is caused by lack of vitamin C."
+  },
+  {
+   "id": "s6-03-07",
+   "q": "Lack of iodine in the diet can cause:",
+   "options": [
+    "Goitre",
+    "Scurvy",
+    "Anaemia",
+    "Rickets"
+   ],
+   "answer": 0,
+   "explanation": "Iodine deficiency causes goitre, a swelling of the neck."
+  },
+  {
+   "id": "s6-03-08",
+   "q": "Roughage (dietary fibre) helps us to:",
+   "options": [
+    "Grow taller",
+    "Get rid of undigested food",
+    "See better",
+    "Fight all diseases"
+   ],
+   "answer": 1,
+   "explanation": "Fibre helps the bowels move food along and removes waste."
+  },
+  {
+   "id": "s6-03-09",
+   "q": "A diet with all nutrients in the right amounts is called a:",
+   "options": [
+    "Junk diet",
+    "Balanced diet",
+    "Fat diet",
+    "Liquid diet"
+   ],
+   "answer": 1,
+   "explanation": "A balanced diet keeps the body healthy."
+  },
+  {
+   "id": "s6-03-10",
+   "q": "Which of these is junk food?",
+   "options": [
+    "Fruit",
+    "Chips and cold drinks",
+    "Sprouts",
+    "Roti and dal"
+   ],
+   "answer": 1,
+   "explanation": "Chips and cold drinks have little nutrition and too much salt, sugar or fat."
+  },
+  {
+   "id": "s6-03-11",
+   "q": "Lack of iron in the diet can cause:",
+   "options": [
+    "Anaemia",
+    "Goitre",
+    "Scurvy",
+    "Night blindness"
+   ],
+   "answer": 0,
+   "explanation": "Iron is needed for blood. Too little causes anaemia."
+  },
+  {
+   "id": "s6-03-12",
+   "q": "Millets like ragi and jowar are good for health because they are rich in:",
+   "options": [
+    "Only sugar",
+    "Fibre and minerals",
+    "Only fat",
+    "Salt"
+   ],
+   "answer": 1,
+   "explanation": "Millets are nutritious, rich in fibre, iron and calcium."
+  }
+ ]
+}

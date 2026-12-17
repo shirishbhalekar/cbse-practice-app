@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch09",
+ "number": 9,
+ "name": "Methods of Separation in Everyday Life",
+ "mcqs": [
+  {
+   "id": "s6-09-01",
+   "q": "Separating husk from grain using wind is called:",
+   "options": [
+    "Threshing",
+    "Winnowing",
+    "Sieving",
+    "Handpicking"
+   ],
+   "answer": 1,
+   "explanation": "Wind blows away the lighter husk."
+  },
+  {
+   "id": "s6-09-02",
+   "q": "Separating grain from stalks by beating is called:",
+   "options": [
+    "Winnowing",
+    "Threshing",
+    "Filtration",
+    "Evaporation"
+   ],
+   "answer": 1,
+   "explanation": "Threshing separates grains from stalks."
+  },
+  {
+   "id": "s6-09-03",
+   "q": "Small stones are removed from rice by:",
+   "options": [
+    "Handpicking",
+    "Evaporation",
+    "Condensation",
+    "Filtration"
+   ],
+   "answer": 0,
+   "explanation": "Big, visible impurities are picked out by hand."
+  },
+  {
+   "id": "s6-09-04",
+   "q": "Bran is separated from flour by:",
+   "options": [
+    "Winnowing",
+    "Sieving",
+    "Magnet",
+    "Decantation"
+   ],
+   "answer": 1,
+   "explanation": "A sieve lets fine flour pass and holds back bran."
+  },
+  {
+   "id": "s6-09-05",
+   "q": "Salt can be obtained from seawater by:",
+   "options": [
+    "Filtration",
+    "Evaporation",
+    "Sieving",
+    "Handpicking"
+   ],
+   "answer": 1,
+   "explanation": "The water evaporates and the salt is left behind."
+  },
+  {
+   "id": "s6-09-06",
+   "q": "Pouring off clear water after mud settles is called:",
+   "options": [
+    "Sedimentation",
+    "Decantation",
+    "Sieving",
+    "Threshing"
+   ],
+   "answer": 1,
+   "explanation": "Decantation pours off the liquid above the settled solid."
+  },
+  {
+   "id": "s6-09-07",
+   "q": "Settling of heavier particles at the bottom of a liquid is called:",
+   "options": [
+    "Sedimentation",
+    "Evaporation",
+    "Filtration",
+    "Winnowing"
+   ],
+   "answer": 0,
+   "explanation": "Heavy particles sink and settle."
+  },
+  {
+   "id": "s6-09-08",
+   "q": "Tea leaves are separated from tea using a:",
+   "options": [
+    "Magnet",
+    "Strainer (filtration)",
+    "Winnowing basket",
+    "Thermometer"
+   ],
+   "answer": 1,
+   "explanation": "A strainer filters out the leaves."
+  },
+  {
+   "id": "s6-09-09",
+   "q": "Iron pins mixed with sand can be separated using a:",
+   "options": [
+    "Sieve",
+    "Magnet",
+    "Filter paper",
+    "Funnel only"
+   ],
+   "answer": 1,
+   "explanation": "The magnet attracts the iron pins."
+  },
+  {
+   "id": "s6-09-10",
+   "q": "Butter is separated from curd by:",
+   "options": [
+    "Churning",
+    "Sieving",
+    "Winnowing",
+    "Handpicking"
+   ],
+   "answer": 0,
+   "explanation": "Churning makes the lighter butter separate."
+  },
+  {
+   "id": "s6-09-11",
+   "q": "Muddy water can be cleaned using:",
+   "options": [
+    "Only a magnet",
+    "Sedimentation, decantation and filtration",
+    "Winnowing",
+    "Threshing"
+   ],
+   "answer": 1,
+   "explanation": "Let the mud settle, pour off the water, then filter it."
+  },
+  {
+   "id": "s6-09-12",
+   "q": "Why do we separate substances?",
+   "options": [
+    "To remove unwanted or harmful parts",
+    "To make things dirty",
+    "To waste food",
+    "To mix them better"
+   ],
+   "answer": 0,
+   "explanation": "Separation removes harmful or unwanted materials and gives useful ones."
+  }
+ ]
+}

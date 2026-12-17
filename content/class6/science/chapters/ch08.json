@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch08",
+ "number": 8,
+ "name": "A Journey through States of Water",
+ "mcqs": [
+  {
+   "id": "s6-08-01",
+   "q": "Water exists in how many states?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 2,
+   "explanation": "Solid (ice), liquid (water) and gas (water vapour)."
+  },
+  {
+   "id": "s6-08-02",
+   "q": "The change of liquid water into water vapour is called:",
+   "options": [
+    "Condensation",
+    "Evaporation",
+    "Freezing",
+    "Melting"
+   ],
+   "answer": 1,
+   "explanation": "Evaporation turns liquid into vapour."
+  },
+  {
+   "id": "s6-08-03",
+   "q": "Water droplets forming on the outside of a cold glass is due to:",
+   "options": [
+    "Evaporation",
+    "Condensation",
+    "Melting",
+    "Boiling"
+   ],
+   "answer": 1,
+   "explanation": "Water vapour in air cools and turns into droplets."
+  },
+  {
+   "id": "s6-08-04",
+   "q": "The change of ice into water is called:",
+   "options": [
+    "Freezing",
+    "Melting",
+    "Condensation",
+    "Evaporation"
+   ],
+   "answer": 1,
+   "explanation": "Ice melts into liquid water."
+  },
+  {
+   "id": "s6-08-05",
+   "q": "Wet clothes dry faster on a:",
+   "options": [
+    "Cold, still, humid day",
+    "Hot, windy day",
+    "Rainy day",
+    "Foggy day"
+   ],
+   "answer": 1,
+   "explanation": "Heat and wind increase evaporation."
+  },
+  {
+   "id": "s6-08-06",
+   "q": "Clouds are made of:",
+   "options": [
+    "Smoke",
+    "Tiny water droplets",
+    "Dust only",
+    "Cotton"
+   ],
+   "answer": 1,
+   "explanation": "Water vapour condenses into tiny droplets that form clouds."
+  },
+  {
+   "id": "s6-08-07",
+   "q": "The continuous movement of water between earth and air is called the:",
+   "options": [
+    "Food chain",
+    "Water cycle",
+    "Life cycle",
+    "Rock cycle"
+   ],
+   "answer": 1,
+   "explanation": "Evaporation, condensation and rain make the water cycle."
+  },
+  {
+   "id": "s6-08-08",
+   "q": "Water kept in an earthen pot (matka) stays cool because of:",
+   "options": [
+    "Condensation",
+    "Evaporation through tiny pores",
+    "Freezing",
+    "Boiling"
+   ],
+   "answer": 1,
+   "explanation": "Evaporation takes heat away, cooling the water."
+  },
+  {
+   "id": "s6-08-09",
+   "q": "Which state of water has a fixed shape?",
+   "options": [
+    "Liquid",
+    "Gas",
+    "Solid (ice)",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Solids have a fixed shape."
+  },
+  {
+   "id": "s6-08-10",
+   "q": "Spreading wet clothes out helps them dry faster because:",
+   "options": [
+    "Less area is exposed",
+    "More area is exposed to air",
+    "It makes them heavier",
+    "It cools them"
+   ],
+   "answer": 1,
+   "explanation": "A bigger surface area increases evaporation."
+  },
+  {
+   "id": "s6-08-11",
+   "q": "The amount of water vapour in the air is called:",
+   "options": [
+    "Humidity",
+    "Pressure",
+    "Temperature",
+    "Rainfall"
+   ],
+   "answer": 0,
+   "explanation": "Humidity tells how much water vapour is in the air."
+  },
+  {
+   "id": "s6-08-12",
+   "q": "Freezing is the change of:",
+   "options": [
+    "Gas to liquid",
+    "Liquid to solid",
+    "Solid to liquid",
+    "Liquid to gas"
+   ],
+   "answer": 1,
+   "explanation": "Water freezes into ice."
+  }
+ ]
+}

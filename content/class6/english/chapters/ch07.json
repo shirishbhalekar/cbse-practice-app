@@ -1,0 +1,127 @@
+{
+ "id": "e6-ch07",
+ "number": 7,
+ "name": "Vocabulary: Synonyms, Antonyms and Spelling",
+ "mcqs": [
+  {
+   "id": "e6-07-01",
+   "q": "A synonym of 'happy' is:",
+   "options": [
+    "sad",
+    "joyful",
+    "angry",
+    "tired"
+   ],
+   "answer": 1,
+   "explanation": "Joyful means almost the same as happy."
+  },
+  {
+   "id": "e6-07-02",
+   "q": "An antonym of 'ancient' is:",
+   "options": [
+    "old",
+    "modern",
+    "historic",
+    "past"
+   ],
+   "answer": 1,
+   "explanation": "Modern is the opposite of ancient."
+  },
+  {
+   "id": "e6-07-03",
+   "q": "A synonym of 'begin' is:",
+   "options": [
+    "end",
+    "start",
+    "stop",
+    "finish"
+   ],
+   "answer": 1,
+   "explanation": "Start means the same as begin."
+  },
+  {
+   "id": "e6-07-04",
+   "q": "An antonym of 'brave' is:",
+   "options": [
+    "bold",
+    "cowardly",
+    "strong",
+    "fearless"
+   ],
+   "answer": 1,
+   "explanation": "Cowardly is the opposite of brave."
+  },
+  {
+   "id": "e6-07-05",
+   "q": "Choose the correctly spelt word:",
+   "options": [
+    "recieve",
+    "receive",
+    "receeve",
+    "riceive"
+   ],
+   "answer": 1,
+   "explanation": "Remember: 'i before e except after c'."
+  },
+  {
+   "id": "e6-07-06",
+   "q": "Choose the correctly spelt word:",
+   "options": [
+    "beautiful",
+    "beautifull",
+    "beutiful",
+    "beatiful"
+   ],
+   "answer": 0,
+   "explanation": "B-E-A-U-T-I-F-U-L."
+  },
+  {
+   "id": "e6-07-07",
+   "q": "'A person who writes poems' is a:",
+   "options": [
+    "painter",
+    "poet",
+    "potter",
+    "pilot"
+   ],
+   "answer": 1,
+   "explanation": "A poet writes poems."
+  },
+  {
+   "id": "e6-07-08",
+   "q": "Which word means 'very big'?",
+   "options": [
+    "tiny",
+    "huge",
+    "narrow",
+    "light"
+   ],
+   "answer": 1,
+   "explanation": "Huge means very big."
+  },
+  {
+   "id": "e6-07-09",
+   "q": "The opposite of 'generous' is:",
+   "options": [
+    "kind",
+    "selfish",
+    "helpful",
+    "giving"
+   ],
+   "answer": 1,
+   "explanation": "A selfish person does not share."
+  },
+  {
+   "id": "e6-07-10",
+   "q": "Choose the word that rhymes with 'light':",
+   "options": [
+    "late",
+    "bright",
+    "lift",
+    "lot"
+   ],
+   "answer": 1,
+   "explanation": "Light and bright end with the same sound."
+  }
+ ]
+}

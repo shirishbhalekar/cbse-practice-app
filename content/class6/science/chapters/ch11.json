@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch11",
+ "number": 11,
+ "name": "Nature's Treasures",
+ "mcqs": [
+  {
+   "id": "s6-11-01",
+   "q": "Which of these is a renewable resource?",
+   "options": [
+    "Coal",
+    "Petroleum",
+    "Sunlight",
+    "Natural gas"
+   ],
+   "answer": 2,
+   "explanation": "Sunlight will not run out."
+  },
+  {
+   "id": "s6-11-02",
+   "q": "Coal and petroleum are called fossil fuels because they:",
+   "options": [
+    "Are made in factories",
+    "Formed from remains of ancient living things",
+    "Come from the Sun",
+    "Are made of rocks only"
+   ],
+   "answer": 1,
+   "explanation": "They formed over millions of years from buried plants and animals."
+  },
+  {
+   "id": "s6-11-03",
+   "q": "Which resource can run out if we overuse it?",
+   "options": [
+    "Wind",
+    "Sunlight",
+    "Coal",
+    "Air"
+   ],
+   "answer": 2,
+   "explanation": "Coal is non-renewable and takes millions of years to form."
+  },
+  {
+   "id": "s6-11-04",
+   "q": "The layer of air around the earth is called the:",
+   "options": [
+    "Hydrosphere",
+    "Atmosphere",
+    "Lithosphere",
+    "Biosphere"
+   ],
+   "answer": 1,
+   "explanation": "The atmosphere is the blanket of air."
+  },
+  {
+   "id": "s6-11-05",
+   "q": "Most of the air is made up of:",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Water vapour"
+   ],
+   "answer": 1,
+   "explanation": "Nitrogen is about 78% of air."
+  },
+  {
+   "id": "s6-11-06",
+   "q": "Which gas do we need to breathe?",
+   "options": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "answer": 1,
+   "explanation": "Our body needs oxygen for respiration."
+  },
+  {
+   "id": "s6-11-07",
+   "q": "Windmills use the energy of:",
+   "options": [
+    "Water",
+    "Wind",
+    "Coal",
+    "Petrol"
+   ],
+   "answer": 1,
+   "explanation": "Moving air turns the windmill blades."
+  },
+  {
+   "id": "s6-11-08",
+   "q": "Which practice helps save water?",
+   "options": [
+    "Leaving taps open",
+    "Rainwater harvesting",
+    "Washing cars daily with a hose",
+    "Throwing waste in rivers"
+   ],
+   "answer": 1,
+   "explanation": "Collecting rainwater saves and recharges water."
+  },
+  {
+   "id": "s6-11-09",
+   "q": "Soil is formed by:",
+   "options": [
+    "Breaking down of rocks over a long time",
+    "Melting of ice",
+    "Burning of wood",
+    "Factories"
+   ],
+   "answer": 0,
+   "explanation": "Weathering slowly breaks rocks into soil."
+  },
+  {
+   "id": "s6-11-10",
+   "q": "Forests are important because they:",
+   "options": [
+    "Cause floods",
+    "Give oxygen, wood and homes to animals",
+    "Make air dirty",
+    "Remove all water"
+   ],
+   "answer": 1,
+   "explanation": "Forests support life in many ways."
+  },
+  {
+   "id": "s6-11-11",
+   "q": "Which is the cleanest source of energy among these?",
+   "options": [
+    "Coal",
+    "Diesel",
+    "Solar energy",
+    "Wood"
+   ],
+   "answer": 2,
+   "explanation": "Solar energy does not pollute the air."
+  },
+  {
+   "id": "s6-11-12",
+   "q": "Using resources carefully so they last for future generations is called:",
+   "options": [
+    "Pollution",
+    "Conservation (sustainable use)",
+    "Wastage",
+    "Deforestation"
+   ],
+   "answer": 1,
+   "explanation": "Conservation protects resources for the future."
+  }
+ ]
+}

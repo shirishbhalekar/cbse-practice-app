@@ -1,0 +1,127 @@
+{
+ "id": "e6-ch05",
+ "number": 5,
+ "name": "Grammar: Articles, Prepositions and Conjunctions",
+ "mcqs": [
+  {
+   "id": "e6-05-01",
+   "q": "'I saw ___ elephant at the zoo.'",
+   "options": [
+    "a",
+    "an",
+    "the a",
+    "no article"
+   ],
+   "answer": 1,
+   "explanation": "'Elephant' starts with a vowel sound."
+  },
+  {
+   "id": "e6-05-02",
+   "q": "'He is ___ honest man.'",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "answer": 1,
+   "explanation": "'Honest' begins with a vowel sound (the h is silent)."
+  },
+  {
+   "id": "e6-05-03",
+   "q": "'She is ___ university student.'",
+   "options": [
+    "a",
+    "an",
+    "the a",
+    "no article"
+   ],
+   "answer": 0,
+   "explanation": "'University' begins with a 'yu' consonant sound."
+  },
+  {
+   "id": "e6-05-04",
+   "q": "'___ Ganga is a holy river.'",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "No article"
+   ],
+   "answer": 2,
+   "explanation": "We use 'the' before names of rivers."
+  },
+  {
+   "id": "e6-05-05",
+   "q": "'The cat is hiding ___ the table.'",
+   "options": [
+    "under",
+    "on top",
+    "at",
+    "since"
+   ],
+   "answer": 0,
+   "explanation": "'Under' shows position below."
+  },
+  {
+   "id": "e6-05-06",
+   "q": "'I have lived here ___ 2020.'",
+   "options": [
+    "for",
+    "since",
+    "from to",
+    "during"
+   ],
+   "answer": 1,
+   "explanation": "'Since' is used with a point in time."
+  },
+  {
+   "id": "e6-05-07",
+   "q": "'We will meet ___ Monday.'",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "by on"
+   ],
+   "answer": 2,
+   "explanation": "We use 'on' with days."
+  },
+  {
+   "id": "e6-05-08",
+   "q": "'I like tea ___ coffee.'",
+   "options": [
+    "and",
+    "but not",
+    "because",
+    "so"
+   ],
+   "answer": 0,
+   "explanation": "'And' joins two similar ideas."
+  },
+  {
+   "id": "e6-05-09",
+   "q": "'He was tired, ___ he kept working.'",
+   "options": [
+    "and",
+    "but",
+    "because",
+    "or"
+   ],
+   "answer": 1,
+   "explanation": "'But' shows contrast."
+  },
+  {
+   "id": "e6-05-10",
+   "q": "'She stayed home ___ she was ill.'",
+   "options": [
+    "but",
+    "or",
+    "because",
+    "although"
+   ],
+   "answer": 2,
+   "explanation": "'Because' gives a reason."
+  }
+ ]
+}

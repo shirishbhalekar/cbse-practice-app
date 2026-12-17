@@ -1,0 +1,127 @@
+{
+ "id": "e6-ch03",
+ "number": 3,
+ "name": "Grammar: Adjectives and Adverbs",
+ "mcqs": [
+  {
+   "id": "e6-03-01",
+   "q": "Find the adjective: 'She wore a beautiful dress.'",
+   "options": [
+    "She",
+    "wore",
+    "beautiful",
+    "dress"
+   ],
+   "answer": 2,
+   "explanation": "'Beautiful' describes the noun 'dress'."
+  },
+  {
+   "id": "e6-03-02",
+   "q": "The comparative form of 'tall' is:",
+   "options": [
+    "tallest",
+    "taller",
+    "more tall",
+    "tallier"
+   ],
+   "answer": 1,
+   "explanation": "Short adjectives add -er to compare two things."
+  },
+  {
+   "id": "e6-03-03",
+   "q": "The superlative form of 'good' is:",
+   "options": [
+    "goodest",
+    "better",
+    "best",
+    "most good"
+   ],
+   "answer": 2,
+   "explanation": "Good → better → best."
+  },
+  {
+   "id": "e6-03-04",
+   "q": "'Mount Everest is the ___ mountain in the world.'",
+   "options": [
+    "high",
+    "higher",
+    "highest",
+    "most high"
+   ],
+   "answer": 2,
+   "explanation": "Comparing with all others needs the superlative."
+  },
+  {
+   "id": "e6-03-05",
+   "q": "The comparative form of 'beautiful' is:",
+   "options": [
+    "beautifuler",
+    "more beautiful",
+    "most beautiful",
+    "beautifullest"
+   ],
+   "answer": 1,
+   "explanation": "Long adjectives use 'more'."
+  },
+  {
+   "id": "e6-03-06",
+   "q": "Find the adverb: 'The tortoise walked slowly.'",
+   "options": [
+    "tortoise",
+    "walked",
+    "slowly",
+    "The"
+   ],
+   "answer": 2,
+   "explanation": "'Slowly' tells how the tortoise walked."
+  },
+  {
+   "id": "e6-03-07",
+   "q": "Which word is an adverb of time?",
+   "options": [
+    "quickly",
+    "yesterday",
+    "here",
+    "very"
+   ],
+   "answer": 1,
+   "explanation": "'Yesterday' tells when."
+  },
+  {
+   "id": "e6-03-08",
+   "q": "'This is ___ apple.'",
+   "options": [
+    "a",
+    "an",
+    "the two",
+    "some a"
+   ],
+   "answer": 1,
+   "explanation": "'An' comes before a vowel sound."
+  },
+  {
+   "id": "e6-03-09",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "He is more taller than me.",
+    "He is taller than me.",
+    "He is tallest than me.",
+    "He is most tall than me."
+   ],
+   "answer": 1,
+   "explanation": "Use only one comparative: 'taller'."
+  },
+  {
+   "id": "e6-03-10",
+   "q": "Find the adjective of number: 'Five birds sat on the wall.'",
+   "options": [
+    "birds",
+    "sat",
+    "Five",
+    "wall"
+   ],
+   "answer": 2,
+   "explanation": "'Five' tells how many."
+  }
+ ]
+}

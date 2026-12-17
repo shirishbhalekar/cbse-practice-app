@@ -1,0 +1,151 @@
+{
+ "id": "s6-ch02",
+ "number": 2,
+ "name": "Diversity in the Living World",
+ "mcqs": [
+  {
+   "id": "s6-02-01",
+   "q": "The variety of plants and animals in a place is called:",
+   "options": [
+    "Habitat",
+    "Biodiversity",
+    "Adaptation",
+    "Pollution"
+   ],
+   "answer": 1,
+   "explanation": "Biodiversity means the variety of living things."
+  },
+  {
+   "id": "s6-02-02",
+   "q": "Plants with soft, green, weak stems are called:",
+   "options": [
+    "Trees",
+    "Shrubs",
+    "Herbs",
+    "Climbers"
+   ],
+   "answer": 2,
+   "explanation": "Herbs are small plants with soft green stems, like tulsi and wheat."
+  },
+  {
+   "id": "s6-02-03",
+   "q": "Plants with hard, woody, bushy stems branching near the ground are called:",
+   "options": [
+    "Herbs",
+    "Shrubs",
+    "Trees",
+    "Creepers"
+   ],
+   "answer": 1,
+   "explanation": "Shrubs like rose and hibiscus have many woody branches near the base."
+  },
+  {
+   "id": "s6-02-04",
+   "q": "Leaves with net-like veins have:",
+   "options": [
+    "Parallel venation",
+    "Reticulate venation",
+    "No venation",
+    "Fibrous venation"
+   ],
+   "answer": 1,
+   "explanation": "Net-like veins are called reticulate venation, as in mango and peepal leaves."
+  },
+  {
+   "id": "s6-02-05",
+   "q": "Grass and wheat leaves have which type of venation?",
+   "options": [
+    "Reticulate",
+    "Parallel",
+    "Net-like",
+    "Circular"
+   ],
+   "answer": 1,
+   "explanation": "Their veins run side by side, called parallel venation."
+  },
+  {
+   "id": "s6-02-06",
+   "q": "Plants with reticulate venation usually have which type of root?",
+   "options": [
+    "Fibrous root",
+    "Taproot",
+    "No root",
+    "Aerial root only"
+   ],
+   "answer": 1,
+   "explanation": "Leaves with net-like veins usually go with a taproot, as in mustard."
+  },
+  {
+   "id": "s6-02-07",
+   "q": "A plant with parallel venation usually has:",
+   "options": [
+    "Taproot",
+    "Fibrous roots",
+    "No roots",
+    "A thick main root"
+   ],
+   "answer": 1,
+   "explanation": "Plants like grass and maize have fibrous roots."
+  },
+  {
+   "id": "s6-02-08",
+   "q": "The natural home of a plant or animal is called its:",
+   "options": [
+    "Habitat",
+    "Shelter",
+    "Food",
+    "Climate"
+   ],
+   "answer": 0,
+   "explanation": "A habitat provides food, water and shelter."
+  },
+  {
+   "id": "s6-02-09",
+   "q": "Which animal is adapted to live in deserts?",
+   "options": [
+    "Fish",
+    "Camel",
+    "Polar bear",
+    "Frog"
+   ],
+   "answer": 1,
+   "explanation": "A camel can go without water for long and has broad feet for sand."
+  },
+  {
+   "id": "s6-02-10",
+   "q": "Animals that have a backbone are called:",
+   "options": [
+    "Invertebrates",
+    "Vertebrates",
+    "Insects",
+    "Worms"
+   ],
+   "answer": 1,
+   "explanation": "Vertebrates have a backbone, like fish, birds and humans."
+  },
+  {
+   "id": "s6-02-11",
+   "q": "Which of these is an invertebrate?",
+   "options": [
+    "Dog",
+    "Earthworm",
+    "Sparrow",
+    "Frog"
+   ],
+   "answer": 1,
+   "explanation": "An earthworm has no backbone."
+  },
+  {
+   "id": "s6-02-12",
+   "q": "Special features that help an organism live in its habitat are called:",
+   "options": [
+    "Habits",
+    "Adaptations",
+    "Diseases",
+    "Shelters"
+   ],
+   "answer": 1,
+   "explanation": "Adaptations, like a fish's gills, help it survive in its habitat."
+  }
+ ]
+}
