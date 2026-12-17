@@ -156,6 +156,237 @@
      "explanation": "Specialisation makes workers faster and skilled."
     }
    ]
+  },
+  {
+   "id": "ss8-ch07-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch07-s3-01",
+     "q": "Factors of production: land, labour, capital and:",
+     "options": [
+      "Entrepreneurship",
+      "Money only",
+      "Government",
+      "Market"
+     ],
+     "answer": 0,
+     "explanation": "Four."
+    },
+    {
+     "id": "ss8-ch07-s3-02",
+     "q": "Physical capital includes:",
+     "options": [
+      "Tools and machines",
+      "Workers",
+      "Land",
+      "Ideas only"
+     ],
+     "answer": 0,
+     "explanation": "Fixed."
+    },
+    {
+     "id": "ss8-ch07-s3-03",
+     "q": "Working capital includes:",
+     "options": [
+      "Raw materials and money",
+      "Buildings",
+      "Land",
+      "Machines"
+     ],
+     "answer": 0,
+     "explanation": "Used up."
+    },
+    {
+     "id": "ss8-ch07-s3-04",
+     "q": "Human capital means:",
+     "options": [
+      "Skills and education of people",
+      "Machines",
+      "Land",
+      "Factories"
+     ],
+     "answer": 0,
+     "explanation": "People."
+    },
+    {
+     "id": "ss8-ch07-s3-05",
+     "q": "Entrepreneur:",
+     "options": [
+      "Organises production and takes risk",
+      "Only works",
+      "Only owns land",
+      "Only lends"
+     ],
+     "answer": 0,
+     "explanation": "Risk."
+    },
+    {
+     "id": "ss8-ch07-s3-06",
+     "q": "Reward for labour:",
+     "options": [
+      "Wages",
+      "Rent",
+      "Interest",
+      "Profit"
+     ],
+     "answer": 0,
+     "explanation": "Wages."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch07-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch07-s4-01",
+     "q": "Reward for land:",
+     "options": [
+      "Rent",
+      "Wages",
+      "Interest",
+      "Profit"
+     ],
+     "answer": 0,
+     "explanation": "Rent."
+    },
+    {
+     "id": "ss8-ch07-s4-02",
+     "q": "Reward for capital:",
+     "options": [
+      "Interest",
+      "Rent",
+      "Wages",
+      "Salary"
+     ],
+     "answer": 0,
+     "explanation": "Interest."
+    },
+    {
+     "id": "ss8-ch07-s4-03",
+     "q": "Reward for entrepreneurship:",
+     "options": [
+      "Profit",
+      "Wages",
+      "Rent",
+      "Interest"
+     ],
+     "answer": 0,
+     "explanation": "Profit."
+    },
+    {
+     "id": "ss8-ch07-s4-04",
+     "q": "A farmer's tractor is:",
+     "options": [
+      "Fixed capital",
+      "Working capital",
+      "Land",
+      "Labour"
+     ],
+     "answer": 0,
+     "explanation": "Lasts years."
+    },
+    {
+     "id": "ss8-ch07-s4-05",
+     "q": "Seeds and fertilisers are:",
+     "options": [
+      "Working capital",
+      "Fixed capital",
+      "Land",
+      "Labour"
+     ],
+     "answer": 0,
+     "explanation": "Used up."
+    },
+    {
+     "id": "ss8-ch07-s4-06",
+     "q": "Skill India mission develops:",
+     "options": [
+      "Human capital",
+      "Land",
+      "Machines",
+      "Mines"
+     ],
+     "answer": 0,
+     "explanation": "Skills."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch07-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch07-s5-01",
+     "q": "Production means:",
+     "options": [
+      "Making goods and services",
+      "Only selling",
+      "Only buying",
+      "Saving"
+     ],
+     "answer": 0,
+     "explanation": "Production."
+    },
+    {
+     "id": "ss8-ch07-s5-02",
+     "q": "Startups are run by:",
+     "options": [
+      "Entrepreneurs",
+      "Only workers",
+      "Landlords",
+      "Banks only"
+     ],
+     "answer": 0,
+     "explanation": "Innovation."
+    },
+    {
+     "id": "ss8-ch07-s5-03",
+     "q": "Land as a factor includes:",
+     "options": [
+      "All natural resources",
+      "Only soil",
+      "Only farms",
+      "Only water"
+     ],
+     "answer": 0,
+     "explanation": "Nature."
+    },
+    {
+     "id": "ss8-ch07-s5-04",
+     "q": "Better education raises a worker's:",
+     "options": [
+      "Productivity",
+      "Rent",
+      "Interest",
+      "Land"
+     ],
+     "answer": 0,
+     "explanation": "Productivity."
+    },
+    {
+     "id": "ss8-ch07-s5-05",
+     "q": "Capital can be raised through:",
+     "options": [
+      "Savings and bank loans",
+      "Only gifts",
+      "Only taxes",
+      "Barter"
+     ],
+     "answer": 0,
+     "explanation": "Finance."
+    },
+    {
+     "id": "ss8-ch07-s5-06",
+     "q": "Small-scale industries need:",
+     "options": [
+      "Less capital",
+      "No labour",
+      "Huge land",
+      "No raw materials"
+     ],
+     "answer": 0,
+     "explanation": "Small."
+    }
+   ]
   }
  ],
  "papers": [

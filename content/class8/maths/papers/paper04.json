@@ -1,0 +1,69 @@
+{
+ "id": "m8-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Proportional Reasoning–1) and Chapter 8 (Fractions in Disguise).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Divide ₹ 1,200 in the ratio 3 : 5.",
+     "answer": "₹ 450 and ₹ 750.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Convert 3/8 to a decimal and percentage.",
+     "answer": "0.375; 37.5%.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "If 12 notebooks cost ₹ 384, find the cost of 20 notebooks.",
+     "answer": "₹ 32 each; ₹ 640.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A shirt marked ₹ 1,200 is sold at 15% discount. Find the selling price.",
+     "answer": "₹ 1,020.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A shopkeeper buys 50 kg rice at ₹ 40/kg and sells 3/5 of it at ₹ 48/kg and the rest at ₹ 38/kg. Find his profit or loss and percentage.",
+     "answer": "CP ₹ 2000. 30 kg × 48 = 1440; 20 kg × 38 = 760; SP 2200. Profit ₹ 200 = 10%.",
+     "scheme": [
+      "2 marks CP/SP",
+      "2 marks profit",
+      "1 mark %"
+     ]
+    }
+   ]
+  }
+ ]
+}

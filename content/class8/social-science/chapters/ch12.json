@@ -156,6 +156,237 @@
      "explanation": "Enjoying rights requires doing our duties."
     }
    ]
+  },
+  {
+   "id": "ss8-ch12-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch12-s3-01",
+     "q": "Citizenship in India is given by the:",
+     "options": [
+      "Constitution and Citizenship Act",
+      "Police",
+      "Banks",
+      "Schools"
+     ],
+     "answer": 0,
+     "explanation": "Law."
+    },
+    {
+     "id": "ss8-ch12-s3-02",
+     "q": "Fundamental Duties are in Article:",
+     "options": [
+      "51A",
+      "21",
+      "14",
+      "370"
+     ],
+     "answer": 0,
+     "explanation": "Duties."
+    },
+    {
+     "id": "ss8-ch12-s3-03",
+     "q": "Right to Freedom of Speech is under Article:",
+     "options": [
+      "19",
+      "21",
+      "14",
+      "32"
+     ],
+     "answer": 0,
+     "explanation": "Article 19."
+    },
+    {
+     "id": "ss8-ch12-s3-04",
+     "q": "Right to Life is Article:",
+     "options": [
+      "21",
+      "19",
+      "14",
+      "17"
+     ],
+     "answer": 0,
+     "explanation": "Life and liberty."
+    },
+    {
+     "id": "ss8-ch12-s3-05",
+     "q": "Right to Constitutional Remedies is Article:",
+     "options": [
+      "32",
+      "21",
+      "19",
+      "51"
+     ],
+     "answer": 0,
+     "explanation": "Heart and soul."
+    },
+    {
+     "id": "ss8-ch12-s3-06",
+     "q": "India allows:",
+     "options": [
+      "Single citizenship",
+      "Dual citizenship",
+      "No citizenship",
+      "State citizenship"
+     ],
+     "answer": 0,
+     "explanation": "Single."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch12-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch12-s4-01",
+     "q": "A citizen's duty:",
+     "options": [
+      "Respect the national flag and anthem",
+      "Damage property",
+      "Avoid taxes",
+      "Break laws"
+     ],
+     "answer": 0,
+     "explanation": "Duty."
+    },
+    {
+     "id": "ss8-ch12-s4-02",
+     "q": "Rights and duties are:",
+     "options": [
+      "Two sides of the same coin",
+      "Unrelated",
+      "Opposite",
+      "Optional"
+     ],
+     "answer": 0,
+     "explanation": "Linked."
+    },
+    {
+     "id": "ss8-ch12-s4-03",
+     "q": "Right against exploitation bans:",
+     "options": [
+      "Child labour and forced labour",
+      "Education",
+      "Voting",
+      "Speech"
+     ],
+     "answer": 0,
+     "explanation": "Article 23–24."
+    },
+    {
+     "id": "ss8-ch12-s4-04",
+     "q": "Right to Equality includes:",
+     "options": [
+      "Abolition of untouchability",
+      "Free speech",
+      "Religion",
+      "Education"
+     ],
+     "answer": 0,
+     "explanation": "Article 17."
+    },
+    {
+     "id": "ss8-ch12-s4-05",
+     "q": "OCI stands for:",
+     "options": [
+      "Overseas Citizen of India",
+      "Other Citizen of India",
+      "Official Census of India",
+      "Open Citizen ID"
+     ],
+     "answer": 0,
+     "explanation": "Diaspora."
+    },
+    {
+     "id": "ss8-ch12-s4-06",
+     "q": "Protecting environment is a:",
+     "options": [
+      "Fundamental Duty",
+      "Fundamental Right only",
+      "Directive only",
+      "Not mentioned"
+     ],
+     "answer": 0,
+     "explanation": "51A(g)."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch12-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch12-s5-01",
+     "q": "Citizenship can be acquired by:",
+     "options": [
+      "Birth, descent, registration, naturalisation",
+      "Buying",
+      "Lottery",
+      "Tourism"
+     ],
+     "answer": 0,
+     "explanation": "Ways."
+    },
+    {
+     "id": "ss8-ch12-s5-02",
+     "q": "Fundamental Duties number:",
+     "options": [
+      "11",
+      "6",
+      "10",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "Eleven."
+    },
+    {
+     "id": "ss8-ch12-s5-03",
+     "q": "Right to Education is Article:",
+     "options": [
+      "21A",
+      "19",
+      "32",
+      "14"
+     ],
+     "answer": 0,
+     "explanation": "6–14 years."
+    },
+    {
+     "id": "ss8-ch12-s5-04",
+     "q": "Good citizens should:",
+     "options": [
+      "Be informed and participate",
+      "Ignore society",
+      "Avoid voting",
+      "Spread rumours"
+     ],
+     "answer": 0,
+     "explanation": "Active."
+    },
+    {
+     "id": "ss8-ch12-s5-05",
+     "q": "Freedom of religion is in Articles:",
+     "options": [
+      "25–28",
+      "14–18",
+      "19–22",
+      "29–30"
+     ],
+     "answer": 0,
+     "explanation": "Religion."
+    },
+    {
+     "id": "ss8-ch12-s5-06",
+     "q": "Cultural and educational rights protect:",
+     "options": [
+      "Minorities' culture and institutions",
+      "Only majority",
+      "Only government",
+      "Only foreigners"
+     ],
+     "answer": 0,
+     "explanation": "Articles 29–30."
+    }
+   ]
   }
  ],
  "papers": [

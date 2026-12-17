@@ -156,6 +156,237 @@
      "explanation": "Rani Lakshmibai fought bravely at Jhansi."
     }
    ]
+  },
+  {
+   "id": "ss8-ch04-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch04-s3-01",
+     "q": "British East India Company came for:",
+     "options": [
+      "Trade",
+      "Pilgrimage",
+      "Study",
+      "Tourism"
+     ],
+     "answer": 0,
+     "explanation": "Trade."
+    },
+    {
+     "id": "ss8-ch04-s3-02",
+     "q": "Battle of Plassey:",
+     "options": [
+      "1757",
+      "1857",
+      "1764",
+      "1526"
+     ],
+     "answer": 0,
+     "explanation": "Bengal."
+    },
+    {
+     "id": "ss8-ch04-s3-03",
+     "q": "Battle of Buxar:",
+     "options": [
+      "1764",
+      "1757",
+      "1857",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Diwani."
+    },
+    {
+     "id": "ss8-ch04-s3-04",
+     "q": "Doctrine of Lapse was by:",
+     "options": [
+      "Dalhousie",
+      "Cornwallis",
+      "Wellesley",
+      "Curzon"
+     ],
+     "answer": 0,
+     "explanation": "Annexation."
+    },
+    {
+     "id": "ss8-ch04-s3-05",
+     "q": "Subsidiary Alliance was by:",
+     "options": [
+      "Wellesley",
+      "Dalhousie",
+      "Clive",
+      "Hastings"
+     ],
+     "answer": 0,
+     "explanation": "Alliance."
+    },
+    {
+     "id": "ss8-ch04-s3-06",
+     "q": "Revolt of 1857 began at:",
+     "options": [
+      "Meerut",
+      "Delhi",
+      "Kanpur",
+      "Lucknow"
+     ],
+     "answer": 0,
+     "explanation": "10 May."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch04-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch04-s4-01",
+     "q": "Permanent Settlement (1793) was by:",
+     "options": [
+      "Cornwallis",
+      "Dalhousie",
+      "Ripon",
+      "Curzon"
+     ],
+     "answer": 0,
+     "explanation": "Bengal."
+    },
+    {
+     "id": "ss8-ch04-s4-02",
+     "q": "Drain of wealth theory was given by:",
+     "options": [
+      "Dadabhai Naoroji",
+      "Gandhi",
+      "Tilak",
+      "Nehru"
+     ],
+     "answer": 0,
+     "explanation": "Economic drain."
+    },
+    {
+     "id": "ss8-ch04-s4-03",
+     "q": "Indigo farmers' revolt was in:",
+     "options": [
+      "Bengal/Champaran",
+      "Punjab",
+      "Kerala",
+      "Gujarat"
+     ],
+     "answer": 0,
+     "explanation": "Indigo."
+    },
+    {
+     "id": "ss8-ch04-s4-04",
+     "q": "Railways in India began in:",
+     "options": [
+      "1853",
+      "1757",
+      "1900",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Bombay–Thane."
+    },
+    {
+     "id": "ss8-ch04-s4-05",
+     "q": "After 1857, India came under:",
+     "options": [
+      "British Crown",
+      "Company",
+      "Mughals",
+      "Marathas"
+     ],
+     "answer": 0,
+     "explanation": "1858."
+    },
+    {
+     "id": "ss8-ch04-s4-06",
+     "q": "Rani Lakshmibai led the revolt in:",
+     "options": [
+      "Jhansi",
+      "Delhi",
+      "Awadh",
+      "Bihar"
+     ],
+     "answer": 0,
+     "explanation": "Jhansi."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch04-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch04-s5-01",
+     "q": "Deindustrialisation hurt Indian:",
+     "options": [
+      "Handloom weavers",
+      "British factories",
+      "Railways",
+      "Banks"
+     ],
+     "answer": 0,
+     "explanation": "Cheap British cloth."
+    },
+    {
+     "id": "ss8-ch04-s5-02",
+     "q": "English education was promoted by:",
+     "options": [
+      "Macaulay's Minute (1835)",
+      "Plassey",
+      "Doctrine of Lapse",
+      "Partition"
+     ],
+     "answer": 0,
+     "explanation": "1835."
+    },
+    {
+     "id": "ss8-ch04-s5-03",
+     "q": "Famines in colonial India worsened due to:",
+     "options": [
+      "Exports and policies",
+      "Too much food",
+      "Good rain",
+      "Local rulers"
+     ],
+     "answer": 0,
+     "explanation": "Policies."
+    },
+    {
+     "id": "ss8-ch04-s5-04",
+     "q": "Ryotwari system collected revenue from:",
+     "options": [
+      "Peasants directly",
+      "Zamindars",
+      "Kings",
+      "Traders"
+     ],
+     "answer": 0,
+     "explanation": "Ryot."
+    },
+    {
+     "id": "ss8-ch04-s5-05",
+     "q": "Commercial crops pushed by British:",
+     "options": [
+      "Indigo, cotton, opium",
+      "Rice only",
+      "Millets",
+      "Pulses"
+     ],
+     "answer": 0,
+     "explanation": "Cash crops."
+    },
+    {
+     "id": "ss8-ch04-s5-06",
+     "q": "Bahadur Shah Zafar was exiled to:",
+     "options": [
+      "Rangoon",
+      "London",
+      "Andaman",
+      "Ceylon"
+     ],
+     "answer": 0,
+     "explanation": "Burma."
+    }
+   ]
   }
  ],
  "papers": [

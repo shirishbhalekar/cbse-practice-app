@@ -1,0 +1,69 @@
+{
+ "id": "s8-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Exploring Forces) and Chapter 6 (Pressure, Winds, Storms and Cyclones).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two contact and two non-contact forces.",
+     "answer": "Contact: friction, muscular. Non-contact: gravity, magnetic, electrostatic.",
+     "scheme": [
+      "1 mark each type"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "A force of 600 N acts on 3 m². Find the pressure.",
+     "answer": "200 Pa.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Give three ways to reduce friction.",
+     "answer": "Lubricants, ball bearings, polishing, streamlining (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why are cyclones dangerous? Give two safety measures.",
+     "answer": "Strong winds, heavy rain, storm surges cause damage. Move to shelters, follow IMD warnings, secure loose objects.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain with examples how pressure depends on area. Why do camels walk easily on sand and why are nails pointed?",
+     "answer": "P = F/A; smaller area more pressure. Camels' broad feet spread weight over large area, low pressure, don't sink. Nails have small tip area giving high pressure to pierce.",
+     "scheme": [
+      "2 marks principle",
+      "3 marks examples"
+     ]
+    }
+   ]
+  }
+ ]
+}

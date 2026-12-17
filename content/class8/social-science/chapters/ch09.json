@@ -156,6 +156,237 @@
      "explanation": "It was widely opposed."
     }
    ]
+  },
+  {
+   "id": "ss8-ch09-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch09-s3-01",
+     "q": "Indian National Congress founded in:",
+     "options": [
+      "1885",
+      "1857",
+      "1905",
+      "1920"
+     ],
+     "answer": 0,
+     "explanation": "Bombay."
+    },
+    {
+     "id": "ss8-ch09-s3-02",
+     "q": "Partition of Bengal:",
+     "options": [
+      "1905",
+      "1911",
+      "1885",
+      "1919"
+     ],
+     "answer": 0,
+     "explanation": "Curzon."
+    },
+    {
+     "id": "ss8-ch09-s3-03",
+     "q": "Jallianwala Bagh massacre:",
+     "options": [
+      "1919",
+      "1920",
+      "1930",
+      "1942"
+     ],
+     "answer": 0,
+     "explanation": "Amritsar."
+    },
+    {
+     "id": "ss8-ch09-s3-04",
+     "q": "Non-Cooperation Movement began:",
+     "options": [
+      "1920",
+      "1930",
+      "1942",
+      "1905"
+     ],
+     "answer": 0,
+     "explanation": "Gandhi."
+    },
+    {
+     "id": "ss8-ch09-s3-05",
+     "q": "Dandi March (Salt Satyagraha):",
+     "options": [
+      "1930",
+      "1920",
+      "1942",
+      "1919"
+     ],
+     "answer": 0,
+     "explanation": "Salt."
+    },
+    {
+     "id": "ss8-ch09-s3-06",
+     "q": "Quit India Movement:",
+     "options": [
+      "1942",
+      "1930",
+      "1920",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Do or die."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch09-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch09-s4-01",
+     "q": "'Swaraj is my birthright' said:",
+     "options": [
+      "Tilak",
+      "Gandhi",
+      "Nehru",
+      "Bose"
+     ],
+     "answer": 0,
+     "explanation": "Lokmanya."
+    },
+    {
+     "id": "ss8-ch09-s4-02",
+     "q": "Swadeshi movement promoted:",
+     "options": [
+      "Indian goods",
+      "British goods",
+      "Foreign travel",
+      "Imports"
+     ],
+     "answer": 0,
+     "explanation": "Boycott."
+    },
+    {
+     "id": "ss8-ch09-s4-03",
+     "q": "Subhas Chandra Bose formed the:",
+     "options": [
+      "Indian National Army (led)",
+      "Congress",
+      "Muslim League",
+      "Swaraj Party"
+     ],
+     "answer": 0,
+     "explanation": "INA."
+    },
+    {
+     "id": "ss8-ch09-s4-04",
+     "q": "Khilafat Movement leaders:",
+     "options": [
+      "Ali brothers",
+      "Tilak and Gokhale",
+      "Nehru and Patel",
+      "Bhagat Singh"
+     ],
+     "answer": 0,
+     "explanation": "Ali brothers."
+    },
+    {
+     "id": "ss8-ch09-s4-05",
+     "q": "Chauri Chaura incident led Gandhi to:",
+     "options": [
+      "Call off Non-Cooperation",
+      "Start Quit India",
+      "Go to Dandi",
+      "Leave India"
+     ],
+     "answer": 0,
+     "explanation": "1922."
+    },
+    {
+     "id": "ss8-ch09-s4-06",
+     "q": "Bhagat Singh was hanged in:",
+     "options": [
+      "1931",
+      "1919",
+      "1942",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Lahore."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch09-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch09-s5-01",
+     "q": "India got independence on:",
+     "options": [
+      "15 August 1947",
+      "26 January 1950",
+      "2 October 1947",
+      "26 November 1949"
+     ],
+     "answer": 0,
+     "explanation": "Independence."
+    },
+    {
+     "id": "ss8-ch09-s5-02",
+     "q": "Simon Commission was opposed because:",
+     "options": [
+      "It had no Indian member",
+      "It was Indian",
+      "It gave freedom",
+      "It was in Hindi"
+     ],
+     "answer": 0,
+     "explanation": "All-white."
+    },
+    {
+     "id": "ss8-ch09-s5-03",
+     "q": "Poorna Swaraj resolution:",
+     "options": [
+      "1929 (Lahore)",
+      "1920",
+      "1942",
+      "1905"
+     ],
+     "answer": 0,
+     "explanation": "Lahore."
+    },
+    {
+     "id": "ss8-ch09-s5-04",
+     "q": "Champaran Satyagraha was for:",
+     "options": [
+      "Indigo farmers",
+      "Mill workers",
+      "Salt",
+      "Tea"
+     ],
+     "answer": 0,
+     "explanation": "1917."
+    },
+    {
+     "id": "ss8-ch09-s5-05",
+     "q": "Kheda Satyagraha was led with:",
+     "options": [
+      "Sardar Patel",
+      "Nehru",
+      "Bose",
+      "Ambedkar"
+     ],
+     "answer": 0,
+     "explanation": "Gujarat."
+    },
+    {
+     "id": "ss8-ch09-s5-06",
+     "q": "Women in freedom struggle:",
+     "options": [
+      "Sarojini Naidu, Aruna Asaf Ali",
+      "None",
+      "Only queens",
+      "Only foreigners"
+     ],
+     "answer": 0,
+     "explanation": "Leaders."
+    }
+   ]
   }
  ],
  "papers": [

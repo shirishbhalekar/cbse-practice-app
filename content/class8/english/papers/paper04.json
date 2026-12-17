@@ -1,0 +1,69 @@
+{
+ "id": "e8-paper04",
+ "title": "Practice Paper 4: Chapters 6 and 7",
+ "chapters": [
+  6,
+  7
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 6 (Writing: Formal Letter, Report and Diary Entry) and Chapter 7 (Vocabulary: Phrasal Verbs and Commonly Confused Words).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Meaning of phrasal verbs: put off, look after.",
+     "answer": "Postpone; take care of.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Fill in: (a) ___ (Its/It's) a sunny day. (b) She is taller ___ (than/then) me.",
+     "answer": "(a) It's (b) than.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Use in sentences: give up, run out of, come across.",
+     "answer": "e.g. Never give up. We ran out of milk. I came across an old photo.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Correct: (a) Please accept everyone accept Raj. (b) He gave me good advise. (c) I need new stationary.",
+     "answer": "(a) except Raj (b) advice (c) stationery.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a report (100 words) on a cleanliness drive in your locality, using at least three phrasal verbs and no confused-word errors.",
+     "answer": "Heading, byline, 5 Ws; phrasal verbs (e.g., cleaned up, picked up, carried on).",
+     "scheme": [
+      "2 marks format",
+      "2 marks phrasal verbs",
+      "1 mark accuracy"
+     ]
+    }
+   ]
+  }
+ ]
+}

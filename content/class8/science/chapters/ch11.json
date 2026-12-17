@@ -156,6 +156,237 @@
      "explanation": "The Saka calendar is based on the solar year."
     }
    ]
+  },
+  {
+   "id": "s8-ch11-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch11-s3-01",
+     "q": "Our calendar's year is based on:",
+     "options": [
+      "Earth's revolution",
+      "Moon's rotation",
+      "Mars",
+      "Stars only"
+     ],
+     "answer": 0,
+     "explanation": "Solar year."
+    },
+    {
+     "id": "s8-ch11-s3-02",
+     "q": "A lunar month is about:",
+     "options": [
+      "29.5 days",
+      "365 days",
+      "7 days",
+      "24 hours"
+     ],
+     "answer": 0,
+     "explanation": "Moon phases."
+    },
+    {
+     "id": "s8-ch11-s3-03",
+     "q": "Indian calendars often are:",
+     "options": [
+      "Lunisolar",
+      "Purely solar always",
+      "Purely lunar always",
+      "Random"
+     ],
+     "answer": 0,
+     "explanation": "Both."
+    },
+    {
+     "id": "s8-ch11-s3-04",
+     "q": "Leap year has:",
+     "options": [
+      "366 days",
+      "365 days",
+      "360 days",
+      "364 days"
+     ],
+     "answer": 0,
+     "explanation": "Extra day."
+    },
+    {
+     "id": "s8-ch11-s3-05",
+     "q": "Sundial tells time using:",
+     "options": [
+      "Shadow",
+      "Water",
+      "Sand",
+      "Gears"
+     ],
+     "answer": 0,
+     "explanation": "Shadow."
+    },
+    {
+     "id": "s8-ch11-s3-06",
+     "q": "Full moon to full moon is about:",
+     "options": [
+      "A month",
+      "A week",
+      "A year",
+      "A day"
+     ],
+     "answer": 0,
+     "explanation": "Lunar month."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch11-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch11-s4-01",
+     "q": "Phases of Moon caused by:",
+     "options": [
+      "Changing view of its lit half",
+      "Earth's shadow",
+      "Clouds",
+      "Sun moving"
+     ],
+     "answer": 0,
+     "explanation": "Not eclipse."
+    },
+    {
+     "id": "s8-ch11-s4-02",
+     "q": "New moon is when:",
+     "options": [
+      "Moon is between Earth and Sun",
+      "Earth between",
+      "Sun between",
+      "Moon behind Earth"
+     ],
+     "answer": 0,
+     "explanation": "Dark side."
+    },
+    {
+     "id": "s8-ch11-s4-03",
+     "q": "Constellations help to:",
+     "options": [
+      "Track seasons and direction",
+      "Cook",
+      "Measure weight",
+      "Count money"
+     ],
+     "answer": 0,
+     "explanation": "Sky calendar."
+    },
+    {
+     "id": "s8-ch11-s4-04",
+     "q": "Nakshatras in Indian astronomy are:",
+     "options": [
+      "Star groups along Moon's path",
+      "Planets",
+      "Comets",
+      "Meteors"
+     ],
+     "answer": 0,
+     "explanation": "27."
+    },
+    {
+     "id": "s8-ch11-s4-05",
+     "q": "Day length changes through the year due to:",
+     "options": [
+      "Earth's tilt",
+      "Moon",
+      "Clouds",
+      "Ocean"
+     ],
+     "answer": 0,
+     "explanation": "Tilt."
+    },
+    {
+     "id": "s8-ch11-s4-06",
+     "q": "Equinox means:",
+     "options": [
+      "Day and night nearly equal",
+      "Longest day",
+      "Shortest day",
+      "No sunset"
+     ],
+     "answer": 0,
+     "explanation": "Equal."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch11-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch11-s5-01",
+     "q": "Waxing moon means:",
+     "options": [
+      "Lit part growing",
+      "Lit part shrinking",
+      "Full",
+      "New"
+     ],
+     "answer": 0,
+     "explanation": "Growing."
+    },
+    {
+     "id": "s8-ch11-s5-02",
+     "q": "Shukla paksha is the:",
+     "options": [
+      "Bright fortnight",
+      "Dark fortnight",
+      "Eclipse",
+      "Year"
+     ],
+     "answer": 0,
+     "explanation": "Waxing."
+    },
+    {
+     "id": "s8-ch11-s5-03",
+     "q": "Krishna paksha is the:",
+     "options": [
+      "Dark fortnight",
+      "Bright fortnight",
+      "Full moon only",
+      "Eclipse"
+     ],
+     "answer": 0,
+     "explanation": "Waning."
+    },
+    {
+     "id": "s8-ch11-s5-04",
+     "q": "Pole Star helps find:",
+     "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+     ],
+     "answer": 0,
+     "explanation": "Direction."
+    },
+    {
+     "id": "s8-ch11-s5-05",
+     "q": "Ancient Indians tracked time using:",
+     "options": [
+      "Sun, Moon and stars",
+      "Clocks only",
+      "Phones",
+      "Radio"
+     ],
+     "answer": 0,
+     "explanation": "Sky."
+    },
+    {
+     "id": "s8-ch11-s5-06",
+     "q": "Solstice in June marks:",
+     "options": [
+      "Longest day in north",
+      "Shortest day",
+      "Equal day-night",
+      "Eclipse"
+     ],
+     "answer": 0,
+     "explanation": "Summer solstice."
+    }
+   ]
   }
  ],
  "papers": [

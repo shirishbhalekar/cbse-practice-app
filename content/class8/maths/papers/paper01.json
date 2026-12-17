@@ -1,0 +1,70 @@
+{
+ "id": "m8-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (A Square and a Cube) and Chapter 2 (Power Play).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find √1764 by prime factorisation.",
+     "answer": "1764 = 2² × 3² × 7²; √ = 42.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Simplify (2³ × 2⁻⁵) ÷ 2⁻⁴.",
+     "answer": "2⁻² ÷ 2⁻⁴ = 2² = 4.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Find the smallest number by which 1323 must be multiplied to make it a perfect cube.",
+     "answer": "1323 = 3³ × 7²; multiply by 7.",
+     "scheme": [
+      "2 marks factorisation",
+      "1 mark answer"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Write in standard form: (a) 0.000056 (b) 3,40,00,000 (c) 7,500.",
+     "answer": "5.6 × 10⁻⁵; 3.4 × 10⁸; 7.5 × 10³.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A square garden has area 2,025 m². (a) Find its side. (b) A cubical tank has volume 2³ × 5³ m³. Find its edge. (c) Express the garden's area in cm² in standard form.",
+     "answer": "(a) 45 m (b) 10 m (c) 2025 × 10⁴ = 2.025 × 10⁷ cm².",
+     "scheme": [
+      "2 marks",
+      "1 mark",
+      "2 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

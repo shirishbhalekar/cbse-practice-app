@@ -156,6 +156,237 @@
      "explanation": "They describe unreal past situations."
     }
    ]
+  },
+  {
+   "id": "e8-ch05-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch05-s3-01",
+     "q": "Zero conditional: 'If you heat ice, it ___.'",
+     "options": [
+      "melts",
+      "will melt",
+      "would melt",
+      "melted"
+     ],
+     "answer": 0,
+     "explanation": "Fact."
+    },
+    {
+     "id": "e8-ch05-s3-02",
+     "q": "First conditional: 'If it rains, we ___ at home.'",
+     "options": [
+      "will stay",
+      "would stay",
+      "stayed",
+      "stay had"
+     ],
+     "answer": 0,
+     "explanation": "Real future."
+    },
+    {
+     "id": "e8-ch05-s3-03",
+     "q": "Second conditional: 'If I were a bird, I ___.'",
+     "options": [
+      "would fly",
+      "will fly",
+      "fly",
+      "flew"
+     ],
+     "answer": 0,
+     "explanation": "Unreal present."
+    },
+    {
+     "id": "e8-ch05-s3-04",
+     "q": "Third conditional: 'If he had studied, he ___.'",
+     "options": [
+      "would have passed",
+      "will pass",
+      "passed",
+      "would pass"
+     ],
+     "answer": 0,
+     "explanation": "Past unreal."
+    },
+    {
+     "id": "e8-ch05-s3-05",
+     "q": "'Unless you hurry, you ___ the bus.'",
+     "options": [
+      "will miss",
+      "would miss",
+      "missed",
+      "miss had"
+     ],
+     "answer": 0,
+     "explanation": "Unless = if not."
+    },
+    {
+     "id": "e8-ch05-s3-06",
+     "q": "'If I ___ you, I would apologise.'",
+     "options": [
+      "were",
+      "am",
+      "was being",
+      "will be"
+     ],
+     "answer": 0,
+     "explanation": "Subjunctive."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch05-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch05-s4-01",
+     "q": "'If she ___ earlier, she would have caught the train.'",
+     "options": [
+      "had left",
+      "left",
+      "leaves",
+      "will leave"
+     ],
+     "answer": 0,
+     "explanation": "Third."
+    },
+    {
+     "id": "e8-ch05-s4-02",
+     "q": "'If water ___ 100 °C, it boils.'",
+     "options": [
+      "reaches",
+      "reached",
+      "will reach",
+      "would reach"
+     ],
+     "answer": 0,
+     "explanation": "Zero."
+    },
+    {
+     "id": "e8-ch05-s4-03",
+     "q": "'What would you do if you ___ a lottery?'",
+     "options": [
+      "won",
+      "win",
+      "will win",
+      "had win"
+     ],
+     "answer": 0,
+     "explanation": "Second."
+    },
+    {
+     "id": "e8-ch05-s4-04",
+     "q": "'If you ___ the button, the door opens.'",
+     "options": [
+      "press",
+      "pressed",
+      "will press",
+      "had pressed"
+     ],
+     "answer": 0,
+     "explanation": "Zero."
+    },
+    {
+     "id": "e8-ch05-s4-05",
+     "q": "'If they invite me, I ___.'",
+     "options": [
+      "will go",
+      "would go",
+      "went",
+      "had gone"
+     ],
+     "answer": 0,
+     "explanation": "First."
+    },
+    {
+     "id": "e8-ch05-s4-06",
+     "q": "'I would have helped if you ___ me.'",
+     "options": [
+      "had asked",
+      "asked",
+      "ask",
+      "will ask"
+     ],
+     "answer": 0,
+     "explanation": "Third."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch05-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch05-s5-01",
+     "q": "'Had I known, I ___ come.' (inverted third)",
+     "options": [
+      "would have",
+      "will",
+      "would",
+      "had"
+     ],
+     "answer": 0,
+     "explanation": "Inversion."
+    },
+    {
+     "id": "e8-ch05-s5-02",
+     "q": "'Provided that you work hard, you ___ succeed.'",
+     "options": [
+      "will",
+      "would have",
+      "had",
+      "did"
+     ],
+     "answer": 0,
+     "explanation": "Condition."
+    },
+    {
+     "id": "e8-ch05-s5-03",
+     "q": "Second conditional describes:",
+     "options": [
+      "Imaginary present/future",
+      "Past regret",
+      "Facts",
+      "Commands"
+     ],
+     "answer": 0,
+     "explanation": "Unreal."
+    },
+    {
+     "id": "e8-ch05-s5-04",
+     "q": "'If I had wings, I ___ to the moon.'",
+     "options": [
+      "would fly",
+      "will fly",
+      "flew",
+      "fly"
+     ],
+     "answer": 0,
+     "explanation": "Second."
+    },
+    {
+     "id": "e8-ch05-s5-05",
+     "q": "'You will fail ___ you study.'",
+     "options": [
+      "unless",
+      "if",
+      "because",
+      "although"
+     ],
+     "answer": 0,
+     "explanation": "Unless."
+    },
+    {
+     "id": "e8-ch05-s5-06",
+     "q": "Third conditional describes:",
+     "options": [
+      "Past situations that did not happen",
+      "Habits",
+      "Future plans",
+      "Facts"
+     ],
+     "answer": 0,
+     "explanation": "Regret."
+    }
+   ]
   }
  ],
  "papers": [

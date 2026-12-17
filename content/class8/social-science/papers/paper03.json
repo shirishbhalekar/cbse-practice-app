@@ -1,0 +1,67 @@
+{
+ "id": "ss8-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Universal Franchise and India's Electoral System) and Chapter 6 (The Parliamentary System: Legislature and Executive).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What is universal adult franchise?",
+     "answer": "Every adult citizen aged 18+ has the right to vote regardless of caste, religion, gender, wealth.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the two houses of Parliament.",
+     "answer": "Lok Sabha, Rajya Sabha.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "State three functions of the Election Commission.",
+     "answer": "Prepares voter lists, conducts elections, enforces Model Code of Conduct, recognises parties.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How does Parliament control the executive?",
+     "answer": "Question Hour, debates, no-confidence motion, budget approval.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Describe how a bill becomes a law in India.",
+     "answer": "Introduced in either house (money bill only in Lok Sabha); first reading, discussion, committee, voting; passed by both houses; President's assent; becomes Act.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

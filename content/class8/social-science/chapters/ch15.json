@@ -156,6 +156,237 @@
      "explanation": "He contributed to Hindustani music and Hindavi poetry."
     }
    ]
+  },
+  {
+   "id": "ss8-ch15-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch15-s3-01",
+     "q": "Bhakti movement emphasised:",
+     "options": [
+      "Personal devotion to God",
+      "Rituals only",
+      "War",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Devotion."
+    },
+    {
+     "id": "ss8-ch15-s3-02",
+     "q": "Kabir's verses are called:",
+     "options": [
+      "Dohas",
+      "Abhangs",
+      "Vachanas",
+      "Ghazals only"
+     ],
+     "answer": 0,
+     "explanation": "Couplets."
+    },
+    {
+     "id": "ss8-ch15-s3-03",
+     "q": "Guru Nanak founded:",
+     "options": [
+      "Sikhism",
+      "Jainism",
+      "Buddhism",
+      "Sufism"
+     ],
+     "answer": 0,
+     "explanation": "Sikh faith."
+    },
+    {
+     "id": "ss8-ch15-s3-04",
+     "q": "Sufis were:",
+     "options": [
+      "Muslim mystics",
+      "Kings",
+      "Traders",
+      "Soldiers"
+     ],
+     "answer": 0,
+     "explanation": "Mystics."
+    },
+    {
+     "id": "ss8-ch15-s3-05",
+     "q": "Mirabai was devoted to:",
+     "options": [
+      "Krishna",
+      "Shiva",
+      "Rama",
+      "Buddha"
+     ],
+     "answer": 0,
+     "explanation": "Krishna."
+    },
+    {
+     "id": "ss8-ch15-s3-06",
+     "q": "Tulsidas wrote:",
+     "options": [
+      "Ramcharitmanas",
+      "Gita Govinda",
+      "Bijak",
+      "Guru Granth"
+     ],
+     "answer": 0,
+     "explanation": "Awadhi."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch15-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch15-s4-01",
+     "q": "Basavanna's followers:",
+     "options": [
+      "Virashaivas/Lingayats",
+      "Sikhs",
+      "Sufis",
+      "Jains"
+     ],
+     "answer": 0,
+     "explanation": "Karnataka."
+    },
+    {
+     "id": "ss8-ch15-s4-02",
+     "q": "Chaitanya Mahaprabhu was from:",
+     "options": [
+      "Bengal",
+      "Punjab",
+      "Maharashtra",
+      "Karnataka"
+     ],
+     "answer": 0,
+     "explanation": "Bengal."
+    },
+    {
+     "id": "ss8-ch15-s4-03",
+     "q": "Sant Tukaram composed:",
+     "options": [
+      "Abhangs",
+      "Dohas",
+      "Vachanas",
+      "Qawwalis"
+     ],
+     "answer": 0,
+     "explanation": "Marathi."
+    },
+    {
+     "id": "ss8-ch15-s4-04",
+     "q": "Nizamuddin Auliya's dargah is in:",
+     "options": [
+      "Delhi",
+      "Ajmer",
+      "Lahore",
+      "Agra"
+     ],
+     "answer": 0,
+     "explanation": "Delhi."
+    },
+    {
+     "id": "ss8-ch15-s4-05",
+     "q": "Moinuddin Chishti's dargah is at:",
+     "options": [
+      "Ajmer",
+      "Delhi",
+      "Fatehpur Sikri",
+      "Lucknow"
+     ],
+     "answer": 0,
+     "explanation": "Rajasthan."
+    },
+    {
+     "id": "ss8-ch15-s4-06",
+     "q": "Bhakti poets wrote in:",
+     "options": [
+      "Regional languages",
+      "Only Sanskrit",
+      "Only Persian",
+      "Only English"
+     ],
+     "answer": 0,
+     "explanation": "People's languages."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch15-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch15-s5-01",
+     "q": "Alvars and Nayanars were from:",
+     "options": [
+      "Tamil region",
+      "Punjab",
+      "Bengal",
+      "Kashmir"
+     ],
+     "answer": 0,
+     "explanation": "Early bhakti."
+    },
+    {
+     "id": "ss8-ch15-s5-02",
+     "q": "Sankardev spread bhakti in:",
+     "options": [
+      "Assam",
+      "Gujarat",
+      "Kerala",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "Namghar."
+    },
+    {
+     "id": "ss8-ch15-s5-03",
+     "q": "Langar promotes:",
+     "options": [
+      "Equality",
+      "Caste division",
+      "Wealth",
+      "War"
+     ],
+     "answer": 0,
+     "explanation": "Community kitchen."
+    },
+    {
+     "id": "ss8-ch15-s5-04",
+     "q": "Persian and Indian music blended in:",
+     "options": [
+      "Qawwali and Hindustani music",
+      "Jazz",
+      "Opera",
+      "Rock"
+     ],
+     "answer": 0,
+     "explanation": "Synthesis."
+    },
+    {
+     "id": "ss8-ch15-s5-05",
+     "q": "Amir Khusrau is linked to:",
+     "options": [
+      "Poetry and music",
+      "War",
+      "Architecture only",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Poet."
+    },
+    {
+     "id": "ss8-ch15-s5-06",
+     "q": "Cultural currents of this age stressed:",
+     "options": [
+      "Devotion, equality, regional languages",
+      "Only rituals",
+      "Only Sanskrit",
+      "Isolation"
+     ],
+     "answer": 0,
+     "explanation": "Themes."
+    }
+   ]
   }
  ],
  "papers": [

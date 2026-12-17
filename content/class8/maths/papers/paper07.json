@@ -1,0 +1,68 @@
+{
+ "id": "m8-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (Algebra Play) and Chapter 14 (Area).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Solve 7x − 9 = 3x + 15.",
+     "answer": "x = 6.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the area of a trapezium with parallel sides 10 cm and 16 cm and height 7 cm.",
+     "answer": "91 cm².",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "The sum of three consecutive even numbers is 84. Find them.",
+     "answer": "2n + 2n + 2 + 2n + 4 = 84 → 26, 28, 30.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A rhombus has diagonals 16 cm and 12 cm. Find its area and side.",
+     "answer": "Area 96 cm²; side √(8² + 6²) = 10 cm.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "The length of a rectangular park is 6 m more than its breadth and its perimeter is 92 m. Find its sides. A circular fountain of radius 7 m is built inside. Find the remaining area (π = 22/7).",
+     "answer": "2(b + 6 + b) = 92 → b = 20, l = 26. Area 520; fountain 154; remaining 366 m².",
+     "scheme": [
+      "2 marks sides",
+      "3 marks areas"
+     ]
+    }
+   ]
+  }
+ ]
+}

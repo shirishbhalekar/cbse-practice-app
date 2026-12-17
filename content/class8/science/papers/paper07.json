@@ -1,0 +1,70 @@
+{
+ "id": "s8-paper07",
+ "title": "Practice Paper 7: Chapters 12 and 13",
+ "chapters": [
+  12,
+  13
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 12 (How Nature Works in Harmony) and Chapter 13 (Our Home: Earth, a Unique Life-Sustaining Planet).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give two reasons Earth supports life.",
+     "answer": "Liquid water, oxygen-rich atmosphere, suitable temperature, ozone layer (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "What is mutualism? Give an example.",
+     "answer": "Both benefit: bees and flowers / lichen.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why is the ozone layer important? Name one substance that harms it.",
+     "answer": "Absorbs harmful UV, protects from skin cancer and eye damage. CFCs.",
+     "scheme": [
+      "2 marks",
+      "1 mark"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How does deforestation upset harmony in nature?",
+     "answer": "Loss of habitats, less rain, soil erosion, more CO₂.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the greenhouse effect and how excess greenhouse gases affect ecosystems. Suggest three actions students can take.",
+     "answer": "Gases trap heat keeping Earth warm; excess gases cause global warming, melting ice, extreme weather, species loss. Actions: plant trees, save electricity, use public transport/cycle, reduce waste.",
+     "scheme": [
+      "2 marks greenhouse",
+      "1 mark effects",
+      "2 marks actions"
+     ]
+    }
+   ]
+  }
+ ]
+}

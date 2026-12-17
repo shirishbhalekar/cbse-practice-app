@@ -156,6 +156,237 @@
      "explanation": "Concrete absorbs and holds heat."
     }
    ]
+  },
+  {
+   "id": "ss8-ch14-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch14-s3-01",
+     "q": "Urbanisation means:",
+     "options": [
+      "Growth of towns and cities",
+      "Growth of villages",
+      "Forests",
+      "Farming"
+     ],
+     "answer": 0,
+     "explanation": "Urban."
+    },
+    {
+     "id": "ss8-ch14-s3-02",
+     "q": "A megacity has population over:",
+     "options": [
+      "10 million",
+      "1 lakh",
+      "1 million",
+      "100 million"
+     ],
+     "answer": 0,
+     "explanation": "Mega."
+    },
+    {
+     "id": "ss8-ch14-s3-03",
+     "q": "Slums arise due to:",
+     "options": [
+      "Lack of affordable housing",
+      "Too many houses",
+      "Rich people",
+      "Parks"
+     ],
+     "answer": 0,
+     "explanation": "Housing gap."
+    },
+    {
+     "id": "ss8-ch14-s3-04",
+     "q": "Smart Cities Mission aims at:",
+     "options": [
+      "Better urban services using technology",
+      "More slums",
+      "Less water",
+      "No transport"
+     ],
+     "answer": 0,
+     "explanation": "Mission."
+    },
+    {
+     "id": "ss8-ch14-s3-05",
+     "q": "Urban problems:",
+     "options": [
+      "Traffic, pollution, waste",
+      "Too much greenery",
+      "Few people",
+      "No jobs"
+     ],
+     "answer": 0,
+     "explanation": "Issues."
+    },
+    {
+     "id": "ss8-ch14-s3-06",
+     "q": "Satellite towns are developed to:",
+     "options": [
+      "Reduce pressure on big cities",
+      "Increase pressure",
+      "Grow crops",
+      "Mine"
+     ],
+     "answer": 0,
+     "explanation": "Decongest."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch14-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch14-s4-01",
+     "q": "Largest urban agglomeration in India:",
+     "options": [
+      "Mumbai/Delhi",
+      "Shimla",
+      "Gangtok",
+      "Agartala"
+     ],
+     "answer": 0,
+     "explanation": "Big cities."
+    },
+    {
+     "id": "ss8-ch14-s4-02",
+     "q": "Swachh Bharat Mission focuses on:",
+     "options": [
+      "Cleanliness and sanitation",
+      "Roads",
+      "Railways",
+      "Ports"
+     ],
+     "answer": 0,
+     "explanation": "Clean."
+    },
+    {
+     "id": "ss8-ch14-s4-03",
+     "q": "Metro rail reduces:",
+     "options": [
+      "Traffic congestion",
+      "Population",
+      "Rain",
+      "Jobs"
+     ],
+     "answer": 0,
+     "explanation": "Transport."
+    },
+    {
+     "id": "ss8-ch14-s4-04",
+     "q": "Urban heat island means cities are:",
+     "options": [
+      "Hotter than surroundings",
+      "Colder",
+      "Wetter",
+      "Darker"
+     ],
+     "answer": 0,
+     "explanation": "Concrete."
+    },
+    {
+     "id": "ss8-ch14-s4-05",
+     "q": "Planned city example:",
+     "options": [
+      "Chandigarh",
+      "Old Delhi",
+      "Varanasi",
+      "Madurai old city"
+     ],
+     "answer": 0,
+     "explanation": "Le Corbusier."
+    },
+    {
+     "id": "ss8-ch14-s4-06",
+     "q": "Waste segregation means:",
+     "options": [
+      "Separating wet and dry waste",
+      "Mixing all waste",
+      "Burning",
+      "Dumping"
+     ],
+     "answer": 0,
+     "explanation": "At source."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch14-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch14-s5-01",
+     "q": "AMRUT scheme improves:",
+     "options": [
+      "Urban water supply and sewerage",
+      "Farms",
+      "Forests",
+      "Mines"
+     ],
+     "answer": 0,
+     "explanation": "Atal Mission."
+    },
+    {
+     "id": "ss8-ch14-s5-02",
+     "q": "Informal sector workers in cities:",
+     "options": [
+      "Street vendors, domestic workers",
+      "Only bankers",
+      "Only officers",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Unorganised."
+    },
+    {
+     "id": "ss8-ch14-s5-03",
+     "q": "Green spaces in cities help:",
+     "options": [
+      "Reduce pollution and heat",
+      "Increase traffic",
+      "Nothing",
+      "Increase noise"
+     ],
+     "answer": 0,
+     "explanation": "Parks."
+    },
+    {
+     "id": "ss8-ch14-s5-04",
+     "q": "Urban flooding is caused by:",
+     "options": [
+      "Blocked drains and concrete surfaces",
+      "Too many trees",
+      "Less rain",
+      "Deserts"
+     ],
+     "answer": 0,
+     "explanation": "Drainage."
+    },
+    {
+     "id": "ss8-ch14-s5-05",
+     "q": "Census town is a place with:",
+     "options": [
+      "Urban features but no municipal status",
+      "Village",
+      "Forest",
+      "Mega city"
+     ],
+     "answer": 0,
+     "explanation": "Census."
+    },
+    {
+     "id": "ss8-ch14-s5-06",
+     "q": "Sustainable cities need:",
+     "options": [
+      "Public transport, clean energy, waste management",
+      "More cars",
+      "More waste",
+      "No planning"
+     ],
+     "answer": 0,
+     "explanation": "Sustainable."
+    }
+   ]
   }
  ],
  "papers": [

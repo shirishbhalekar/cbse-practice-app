@@ -1,0 +1,70 @@
+{
+ "id": "e8-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Grammar: Conditionals) and Chapter 6 (Writing: Formal Letter, Report and Diary Entry).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Complete: If I had more time, I ___ (learn) painting.",
+     "answer": "would learn.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two parts of a diary entry format.",
+     "answer": "Date/day/time, salutation (Dear Diary), body, signature (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Complete with correct conditional forms: (a) If you mix red and blue, you ___ purple. (b) If it snows, we ___ snowmen. (c) If she had called, I ___.",
+     "answer": "(a) get (b) will make (c) would have answered.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Write a diary entry (60 words) about your first day in a new class.",
+     "answer": "Format and feelings; first person.",
+     "scheme": [
+      "1 mark format",
+      "2 marks content"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a letter to the Municipal Commissioner complaining about irregular garbage collection. Use at least two conditional sentences.",
+     "answer": "Formal format; subject; problem, effects, 'If garbage is not cleared, diseases will spread', request; Yours faithfully.",
+     "scheme": [
+      "1 mark format",
+      "3 marks content",
+      "1 mark conditionals"
+     ]
+    }
+   ]
+  }
+ ]
+}

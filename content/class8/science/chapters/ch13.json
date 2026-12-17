@@ -156,6 +156,237 @@
      "explanation": "The 3 Rs reduce waste and resource use."
     }
    ]
+  },
+  {
+   "id": "s8-ch13-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch13-s3-01",
+     "q": "Earth is unique because it has:",
+     "options": [
+      "Liquid water and life",
+      "Rings",
+      "No atmosphere",
+      "Two moons"
+     ],
+     "answer": 0,
+     "explanation": "Life."
+    },
+    {
+     "id": "s8-ch13-s3-02",
+     "q": "Ozone layer protects from:",
+     "options": [
+      "UV rays",
+      "Rain",
+      "Wind",
+      "Meteors only"
+     ],
+     "answer": 0,
+     "explanation": "UV."
+    },
+    {
+     "id": "s8-ch13-s3-03",
+     "q": "Atmosphere's most abundant gas:",
+     "options": [
+      "Nitrogen",
+      "Oxygen",
+      "CO₂",
+      "Argon"
+     ],
+     "answer": 0,
+     "explanation": "78%."
+    },
+    {
+     "id": "s8-ch13-s3-04",
+     "q": "Earth's layers: crust, mantle and:",
+     "options": [
+      "Core",
+      "Ozone",
+      "Ionosphere",
+      "Ocean"
+     ],
+     "answer": 0,
+     "explanation": "Core."
+    },
+    {
+     "id": "s8-ch13-s3-05",
+     "q": "Greenhouse effect keeps Earth:",
+     "options": [
+      "Warm enough for life",
+      "Frozen",
+      "Too hot always",
+      "Dark"
+     ],
+     "answer": 0,
+     "explanation": "Natural warming."
+    },
+    {
+     "id": "s8-ch13-s3-06",
+     "q": "Earth is the ___ planet from the Sun.",
+     "options": [
+      "Third",
+      "Second",
+      "Fourth",
+      "First"
+     ],
+     "answer": 0,
+     "explanation": "Third."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch13-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch13-s4-01",
+     "q": "Goldilocks zone means:",
+     "options": [
+      "Not too hot, not too cold for water",
+      "Gold mines",
+      "Hot zone",
+      "Ice zone"
+     ],
+     "answer": 0,
+     "explanation": "Habitable."
+    },
+    {
+     "id": "s8-ch13-s4-02",
+     "q": "Fresh water on Earth is about:",
+     "options": [
+      "3%",
+      "50%",
+      "97%",
+      "30%"
+     ],
+     "answer": 0,
+     "explanation": "Scarce."
+    },
+    {
+     "id": "s8-ch13-s4-03",
+     "q": "Magnetic field of Earth protects from:",
+     "options": [
+      "Solar wind",
+      "Rain",
+      "Earthquakes",
+      "Volcanoes"
+     ],
+     "answer": 0,
+     "explanation": "Shield."
+    },
+    {
+     "id": "s8-ch13-s4-04",
+     "q": "Global warming is linked to:",
+     "options": [
+      "Excess greenhouse gases",
+      "Moon",
+      "Tides",
+      "Snow"
+     ],
+     "answer": 0,
+     "explanation": "Emissions."
+    },
+    {
+     "id": "s8-ch13-s4-05",
+     "q": "Soil forms from:",
+     "options": [
+      "Weathering of rocks and organic matter",
+      "Plastic",
+      "Clouds",
+      "Ice only"
+     ],
+     "answer": 0,
+     "explanation": "Weathering."
+    },
+    {
+     "id": "s8-ch13-s4-06",
+     "q": "Biosphere is:",
+     "options": [
+      "Zone where life exists",
+      "Layer of rocks only",
+      "Ozone layer",
+      "Core"
+     ],
+     "answer": 0,
+     "explanation": "Life zone."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch13-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch13-s5-01",
+     "q": "CFCs damage the:",
+     "options": [
+      "Ozone layer",
+      "Core",
+      "Ocean floor",
+      "Moon"
+     ],
+     "answer": 0,
+     "explanation": "Ozone depletion."
+    },
+    {
+     "id": "s8-ch13-s5-02",
+     "q": "Earth's tilt causes:",
+     "options": [
+      "Seasons",
+      "Day and night only",
+      "Tides",
+      "Earthquakes"
+     ],
+     "answer": 0,
+     "explanation": "Seasons."
+    },
+    {
+     "id": "s8-ch13-s5-03",
+     "q": "Sustainable living means:",
+     "options": [
+      "Using resources wisely for the future",
+      "Using all now",
+      "Wasting",
+      "No use"
+     ],
+     "answer": 0,
+     "explanation": "Sustainable."
+    },
+    {
+     "id": "s8-ch13-s5-04",
+     "q": "Hydrosphere includes:",
+     "options": [
+      "All water on Earth",
+      "Only rivers",
+      "Only air",
+      "Rocks"
+     ],
+     "answer": 0,
+     "explanation": "Water."
+    },
+    {
+     "id": "s8-ch13-s5-05",
+     "q": "Lithosphere is:",
+     "options": [
+      "Solid outer layer",
+      "Air layer",
+      "Water layer",
+      "Life layer"
+     ],
+     "answer": 0,
+     "explanation": "Crust."
+    },
+    {
+     "id": "s8-ch13-s5-06",
+     "q": "Protecting Earth: one action:",
+     "options": [
+      "Plant trees and save energy",
+      "Burn waste",
+      "Waste water",
+      "Use more plastic"
+     ],
+     "answer": 0,
+     "explanation": "Action."
+    }
+   ]
   }
  ],
  "papers": [

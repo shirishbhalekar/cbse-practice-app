@@ -156,6 +156,237 @@
      "explanation": "The legislature makes laws; the executive carries them out."
     }
    ]
+  },
+  {
+   "id": "ss8-ch06-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch06-s3-01",
+     "q": "Parliament consists of President, Lok Sabha and:",
+     "options": [
+      "Rajya Sabha",
+      "Supreme Court",
+      "Cabinet",
+      "Governors"
+     ],
+     "answer": 0,
+     "explanation": "Three parts."
+    },
+    {
+     "id": "ss8-ch06-s3-02",
+     "q": "Lok Sabha is the:",
+     "options": [
+      "House of the People",
+      "Council of States",
+      "Supreme Court",
+      "Cabinet"
+     ],
+     "answer": 0,
+     "explanation": "Lower house."
+    },
+    {
+     "id": "ss8-ch06-s3-03",
+     "q": "Rajya Sabha is the:",
+     "options": [
+      "Council of States",
+      "House of the People",
+      "Cabinet",
+      "Court"
+     ],
+     "answer": 0,
+     "explanation": "Upper house."
+    },
+    {
+     "id": "ss8-ch06-s3-04",
+     "q": "Prime Minister is the head of:",
+     "options": [
+      "Government",
+      "State",
+      "Judiciary",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "Executive head."
+    },
+    {
+     "id": "ss8-ch06-s3-05",
+     "q": "President is the head of:",
+     "options": [
+      "State",
+      "Government",
+      "Lok Sabha",
+      "Party"
+     ],
+     "answer": 0,
+     "explanation": "Nominal."
+    },
+    {
+     "id": "ss8-ch06-s3-06",
+     "q": "Bill becomes law after:",
+     "options": [
+      "Both houses pass and President assents",
+      "Only PM signs",
+      "Court approves",
+      "Cabinet meets"
+     ],
+     "answer": 0,
+     "explanation": "Process."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch06-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch06-s4-01",
+     "q": "Lok Sabha maximum members:",
+     "options": [
+      "552",
+      "250",
+      "100",
+      "800"
+     ],
+     "answer": 0,
+     "explanation": "Constitutional limit."
+    },
+    {
+     "id": "ss8-ch06-s4-02",
+     "q": "Rajya Sabha is:",
+     "options": [
+      "Permanent; one-third retire every 2 years",
+      "Dissolved every 5 years",
+      "Temporary",
+      "Elected daily"
+     ],
+     "answer": 0,
+     "explanation": "Permanent."
+    },
+    {
+     "id": "ss8-ch06-s4-03",
+     "q": "Speaker presides over:",
+     "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Cabinet",
+      "Court"
+     ],
+     "answer": 0,
+     "explanation": "Speaker."
+    },
+    {
+     "id": "ss8-ch06-s4-04",
+     "q": "Vice-President chairs:",
+     "options": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Supreme Court",
+      "Cabinet"
+     ],
+     "answer": 0,
+     "explanation": "Chairman."
+    },
+    {
+     "id": "ss8-ch06-s4-05",
+     "q": "Question Hour helps:",
+     "options": [
+      "Hold government accountable",
+      "Pass budget only",
+      "Elect President",
+      "Appoint judges"
+     ],
+     "answer": 0,
+     "explanation": "Accountability."
+    },
+    {
+     "id": "ss8-ch06-s4-06",
+     "q": "Money bills can be introduced only in:",
+     "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Supreme Court",
+      "State assembly"
+     ],
+     "answer": 0,
+     "explanation": "Lok Sabha."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch06-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch06-s5-01",
+     "q": "Council of Ministers is responsible to:",
+     "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "President alone",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "Collective responsibility."
+    },
+    {
+     "id": "ss8-ch06-s5-02",
+     "q": "Parliamentary system was adopted from:",
+     "options": [
+      "Britain",
+      "USA",
+      "France",
+      "China"
+     ],
+     "answer": 0,
+     "explanation": "Westminster."
+    },
+    {
+     "id": "ss8-ch06-s5-03",
+     "q": "No-confidence motion is moved in:",
+     "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Supreme Court",
+      "Cabinet"
+     ],
+     "answer": 0,
+     "explanation": "Lok Sabha."
+    },
+    {
+     "id": "ss8-ch06-s5-04",
+     "q": "Opposition's role is to:",
+     "options": [
+      "Question and check government",
+      "Support all bills",
+      "Run courts",
+      "Do nothing"
+     ],
+     "answer": 0,
+     "explanation": "Check."
+    },
+    {
+     "id": "ss8-ch06-s5-05",
+     "q": "Majority party leader in Lok Sabha usually becomes:",
+     "options": [
+      "Prime Minister",
+      "President",
+      "Speaker always",
+      "Chief Justice"
+     ],
+     "answer": 0,
+     "explanation": "PM."
+    },
+    {
+     "id": "ss8-ch06-s5-06",
+     "q": "Ordinance is issued by:",
+     "options": [
+      "President when Parliament not in session",
+      "PM alone",
+      "Speaker",
+      "Court"
+     ],
+     "answer": 0,
+     "explanation": "Ordinance."
+    }
+   ]
   }
  ],
  "papers": [

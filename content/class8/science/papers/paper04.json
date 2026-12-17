@@ -1,0 +1,70 @@
+{
+ "id": "s8-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Particulate Nature of Matter) and Chapter 8 (Nature of Matter: Elements, Compounds and Mixtures).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the three states of matter and how particles move in each.",
+     "answer": "Solid vibrate; liquid slide past; gas move freely.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give one example each of an element, a compound and a mixture.",
+     "answer": "Oxygen; water; air.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain diffusion with an everyday example. Why is it faster in gases?",
+     "answer": "Particles spread from high to low concentration; perfume smell. Gas particles have more space and energy.",
+     "scheme": [
+      "2 marks",
+      "1 mark"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Differentiate between compounds and mixtures.",
+     "answer": "Compound: fixed ratio, new properties, chemical separation. Mixture: any ratio, keeps properties, physical separation.",
+     "scheme": [
+      "1 mark each point"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Iron filings and sulphur powder are mixed and then heated. Compare the substances before and after heating using a magnet test and appearance. Explain using the particle idea.",
+     "answer": "Before: mixture; magnet removes iron; yellow and grey visible. After: iron sulphide compound; black; not attracted by magnet; atoms bonded in fixed ratio.",
+     "scheme": [
+      "2 marks before",
+      "2 marks after",
+      "1 mark particle explanation"
+     ]
+    }
+   ]
+  }
+ ]
+}

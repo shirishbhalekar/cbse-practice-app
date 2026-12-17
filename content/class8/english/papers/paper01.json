@@ -1,0 +1,69 @@
+{
+ "id": "e8-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Grammar: Perfect and Perfect Continuous Tenses) and Chapter 2 (Grammar: Subject–Verb Agreement).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Fill in: (a) I ___ (know) her since childhood. (b) By evening, they ___ (finish).",
+     "answer": "(a) have known (b) will have finished / had finished.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Choose the right verb: (a) Each of the girls (has/have) a pen. (b) The news (is/are) true.",
+     "answer": "(a) has (b) is.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Correct the errors: (a) She is living here since 2015. (b) Neither he nor I are wrong. (c) The furnitures are new.",
+     "answer": "(a) has been living (b) am wrong (c) The furniture is new.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Use present perfect continuous to describe three things you have been doing this week.",
+     "answer": "e.g. I have been practising the guitar…",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a paragraph (80–100 words) on 'How My Town Has Changed', using perfect tenses and correct subject–verb agreement throughout.",
+     "answer": "Answers will vary. Check perfect tense use and agreement.",
+     "scheme": [
+      "2 marks tenses",
+      "2 marks agreement",
+      "1 mark coherence"
+     ]
+    }
+   ]
+  }
+ ]
+}

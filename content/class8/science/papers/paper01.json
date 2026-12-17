@@ -1,0 +1,69 @@
+{
+ "id": "s8-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Exploring the Investigative World of Science) and Chapter 2 (The Invisible Living World: Beyond Our Naked Eye).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Define independent and dependent variables.",
+     "answer": "Independent: changed by investigator. Dependent: measured outcome.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two useful microorganisms and their uses.",
+     "answer": "Yeast – bread; Lactobacillus – curd; Rhizobium – nitrogen fixation (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Differentiate plant and animal cells (three points).",
+     "answer": "Plant: cell wall, chloroplasts, large vacuole; animal: no cell wall, no chloroplasts, small vacuoles.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Design an experiment to show that yeast needs sugar to produce gas.",
+     "answer": "Two bottles warm water + yeast; add sugar to one; balloons on top; balloon on sugar bottle inflates. Control: other bottle.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How do microbes help and harm us? Give two examples each, and two ways to preserve food.",
+     "answer": "Help: curd, bread, antibiotics, nitrogen fixation, decomposition. Harm: diseases (malaria, TB), food spoilage. Preservation: refrigeration, salting, drying, pickling.",
+     "scheme": [
+      "2 marks help",
+      "2 marks harm",
+      "1 mark preservation"
+     ]
+    }
+   ]
+  }
+ ]
+}

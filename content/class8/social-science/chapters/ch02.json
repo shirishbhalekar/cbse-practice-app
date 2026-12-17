@@ -156,6 +156,237 @@
      "explanation": "He fixed prices in Delhi's markets."
     }
    ]
+  },
+  {
+   "id": "ss8-ch02-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch02-s3-01",
+     "q": "Delhi Sultanate was founded in:",
+     "options": [
+      "1206",
+      "1526",
+      "1757",
+      "1857"
+     ],
+     "answer": 0,
+     "explanation": "Qutb-ud-din Aibak."
+    },
+    {
+     "id": "ss8-ch02-s3-02",
+     "q": "Mughal empire was founded by:",
+     "options": [
+      "Babur",
+      "Akbar",
+      "Humayun",
+      "Aurangzeb"
+     ],
+     "answer": 0,
+     "explanation": "1526."
+    },
+    {
+     "id": "ss8-ch02-s3-03",
+     "q": "First Battle of Panipat (1526) was between Babur and:",
+     "options": [
+      "Ibrahim Lodi",
+      "Rana Sanga",
+      "Hemu",
+      "Sher Shah"
+     ],
+     "answer": 0,
+     "explanation": "Lodi."
+    },
+    {
+     "id": "ss8-ch02-s3-04",
+     "q": "Vijayanagara empire's capital:",
+     "options": [
+      "Hampi",
+      "Delhi",
+      "Agra",
+      "Bijapur"
+     ],
+     "answer": 0,
+     "explanation": "Hampi."
+    },
+    {
+     "id": "ss8-ch02-s3-05",
+     "q": "Akbar's revenue minister:",
+     "options": [
+      "Todar Mal",
+      "Birbal",
+      "Abul Fazl",
+      "Man Singh"
+     ],
+     "answer": 0,
+     "explanation": "Land revenue."
+    },
+    {
+     "id": "ss8-ch02-s3-06",
+     "q": "Sher Shah Suri introduced the coin:",
+     "options": [
+      "Rupiya",
+      "Dinar",
+      "Tanka",
+      "Pagoda"
+     ],
+     "answer": 0,
+     "explanation": "Silver rupee."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch02-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch02-s4-01",
+     "q": "Krishnadevaraya ruled:",
+     "options": [
+      "Vijayanagara",
+      "Delhi",
+      "Bengal",
+      "Gujarat"
+     ],
+     "answer": 0,
+     "explanation": "Tuluva."
+    },
+    {
+     "id": "ss8-ch02-s4-02",
+     "q": "Battle of Talikota (1565) led to fall of:",
+     "options": [
+      "Vijayanagara",
+      "Mughals",
+      "Marathas",
+      "Rajputs"
+     ],
+     "answer": 0,
+     "explanation": "Deccan sultanates."
+    },
+    {
+     "id": "ss8-ch02-s4-03",
+     "q": "Alauddin Khalji is known for:",
+     "options": [
+      "Market reforms",
+      "Taj Mahal",
+      "Mansabdari",
+      "Din-i-Ilahi"
+     ],
+     "answer": 0,
+     "explanation": "Price control."
+    },
+    {
+     "id": "ss8-ch02-s4-04",
+     "q": "Mansabdari system was introduced by:",
+     "options": [
+      "Akbar",
+      "Babur",
+      "Shah Jahan",
+      "Balban"
+     ],
+     "answer": 0,
+     "explanation": "Ranks."
+    },
+    {
+     "id": "ss8-ch02-s4-05",
+     "q": "Rana Pratap fought at:",
+     "options": [
+      "Haldighati",
+      "Panipat",
+      "Plassey",
+      "Talikota"
+     ],
+     "answer": 0,
+     "explanation": "1576."
+    },
+    {
+     "id": "ss8-ch02-s4-06",
+     "q": "Ahom kingdom was in:",
+     "options": [
+      "Assam",
+      "Punjab",
+      "Gujarat",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Brahmaputra valley."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch02-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch02-s5-01",
+     "q": "Ahoms defeated Mughals at:",
+     "options": [
+      "Saraighat",
+      "Panipat",
+      "Plassey",
+      "Buxar"
+     ],
+     "answer": 0,
+     "explanation": "Lachit Borphukan."
+    },
+    {
+     "id": "ss8-ch02-s5-02",
+     "q": "Rani Durgavati ruled:",
+     "options": [
+      "Gondwana",
+      "Mewar",
+      "Bengal",
+      "Golconda"
+     ],
+     "answer": 0,
+     "explanation": "Gond queen."
+    },
+    {
+     "id": "ss8-ch02-s5-03",
+     "q": "Aurangzeb's long campaigns were in the:",
+     "options": [
+      "Deccan",
+      "Assam only",
+      "Kashmir",
+      "Bengal only"
+     ],
+     "answer": 0,
+     "explanation": "Deccan."
+    },
+    {
+     "id": "ss8-ch02-s5-04",
+     "q": "Bahmani kingdom was in the:",
+     "options": [
+      "Deccan",
+      "Punjab",
+      "Bengal",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Deccan."
+    },
+    {
+     "id": "ss8-ch02-s5-05",
+     "q": "Political map changed due to:",
+     "options": [
+      "Rise and fall of kingdoms",
+      "Earthquakes only",
+      "Rivers drying",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Politics."
+    },
+    {
+     "id": "ss8-ch02-s5-06",
+     "q": "Tughlaq who shifted capital to Daulatabad:",
+     "options": [
+      "Muhammad bin Tughlaq",
+      "Firoz Shah",
+      "Ghiyasuddin",
+      "Balban"
+     ],
+     "answer": 0,
+     "explanation": "1327."
+    }
+   ]
   }
  ],
  "papers": [

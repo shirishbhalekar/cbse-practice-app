@@ -156,6 +156,237 @@
      "explanation": "Deforestation removes homes and food for many organisms."
     }
    ]
+  },
+  {
+   "id": "s8-ch12-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch12-s3-01",
+     "q": "Organisms making their own food:",
+     "options": [
+      "Producers",
+      "Consumers",
+      "Decomposers",
+      "Parasites"
+     ],
+     "answer": 0,
+     "explanation": "Plants."
+    },
+    {
+     "id": "s8-ch12-s3-02",
+     "q": "Food chain begins with:",
+     "options": [
+      "Producers",
+      "Herbivores",
+      "Carnivores",
+      "Decomposers"
+     ],
+     "answer": 0,
+     "explanation": "Plants."
+    },
+    {
+     "id": "s8-ch12-s3-03",
+     "q": "Energy flow in a food chain is:",
+     "options": [
+      "One-way",
+      "Circular",
+      "Backward",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Unidirectional."
+    },
+    {
+     "id": "s8-ch12-s3-04",
+     "q": "Interconnected food chains:",
+     "options": [
+      "Food web",
+      "Food pyramid only",
+      "Habitat",
+      "Biome"
+     ],
+     "answer": 0,
+     "explanation": "Web."
+    },
+    {
+     "id": "s8-ch12-s3-05",
+     "q": "Decomposers return ___ to soil.",
+     "options": [
+      "Nutrients",
+      "Plastic",
+      "Metals",
+      "Energy as light"
+     ],
+     "answer": 0,
+     "explanation": "Recycling."
+    },
+    {
+     "id": "s8-ch12-s3-06",
+     "q": "Ecosystem includes:",
+     "options": [
+      "Living and non-living parts",
+      "Only animals",
+      "Only plants",
+      "Only soil"
+     ],
+     "answer": 0,
+     "explanation": "Biotic + abiotic."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch12-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch12-s4-01",
+     "q": "Herbivores are ___ consumers.",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Top"
+     ],
+     "answer": 0,
+     "explanation": "First level."
+    },
+    {
+     "id": "s8-ch12-s4-02",
+     "q": "Removing a predator may cause:",
+     "options": [
+      "Prey population explosion",
+      "No change",
+      "More predators",
+      "Plants increase always"
+     ],
+     "answer": 0,
+     "explanation": "Balance."
+    },
+    {
+     "id": "s8-ch12-s4-03",
+     "q": "Bees help plants by:",
+     "options": [
+      "Pollination",
+      "Eating leaves",
+      "Decomposing",
+      "Fixing nitrogen"
+     ],
+     "answer": 0,
+     "explanation": "Pollinators."
+    },
+    {
+     "id": "s8-ch12-s4-04",
+     "q": "Mutualism means:",
+     "options": [
+      "Both benefit",
+      "One harmed",
+      "Both harmed",
+      "No interaction"
+     ],
+     "answer": 0,
+     "explanation": "Mutual."
+    },
+    {
+     "id": "s8-ch12-s4-05",
+     "q": "Energy available decreases at each level by about:",
+     "options": [
+      "90%",
+      "10%",
+      "50%",
+      "0%"
+     ],
+     "answer": 0,
+     "explanation": "10% rule."
+    },
+    {
+     "id": "s8-ch12-s4-06",
+     "q": "Carbon cycle involves:",
+     "options": [
+      "Photosynthesis and respiration",
+      "Only rain",
+      "Only wind",
+      "Only rocks"
+     ],
+     "answer": 0,
+     "explanation": "Exchange."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch12-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch12-s5-01",
+     "q": "Parasitism: one benefits and other is:",
+     "options": [
+      "Harmed",
+      "Benefited",
+      "Unaffected",
+      "Dead always"
+     ],
+     "answer": 0,
+     "explanation": "Parasite."
+    },
+    {
+     "id": "s8-ch12-s5-02",
+     "q": "Water cycle includes:",
+     "options": [
+      "Evaporation, condensation, precipitation",
+      "Only rain",
+      "Only rivers",
+      "Only clouds"
+     ],
+     "answer": 0,
+     "explanation": "Cycle."
+    },
+    {
+     "id": "s8-ch12-s5-03",
+     "q": "Top predator in grassland chain:",
+     "options": [
+      "Eagle",
+      "Grass",
+      "Grasshopper",
+      "Frog"
+     ],
+     "answer": 0,
+     "explanation": "Top."
+    },
+    {
+     "id": "s8-ch12-s5-04",
+     "q": "Biodiversity makes ecosystems:",
+     "options": [
+      "Stable",
+      "Weak",
+      "Empty",
+      "Polluted"
+     ],
+     "answer": 0,
+     "explanation": "Resilient."
+    },
+    {
+     "id": "s8-ch12-s5-05",
+     "q": "Abiotic factor:",
+     "options": [
+      "Sunlight",
+      "Tiger",
+      "Grass",
+      "Fungus"
+     ],
+     "answer": 0,
+     "explanation": "Non-living."
+    },
+    {
+     "id": "s8-ch12-s5-06",
+     "q": "Harmony in nature is disturbed by:",
+     "options": [
+      "Pollution and deforestation",
+      "Rain",
+      "Sunlight",
+      "Seasons"
+     ],
+     "answer": 0,
+     "explanation": "Human impact."
+    }
+   ]
   }
  ],
  "papers": [

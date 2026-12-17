@@ -156,6 +156,237 @@
      "explanation": "Threw = past tense of throw."
     }
    ]
+  },
+  {
+   "id": "e8-ch07-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch07-s3-01",
+     "q": "'Look after' means:",
+     "options": [
+      "Take care of",
+      "Search",
+      "Look behind",
+      "Visit"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    },
+    {
+     "id": "e8-ch07-s3-02",
+     "q": "'Give up' means:",
+     "options": [
+      "Quit",
+      "Give a gift",
+      "Lift",
+      "Donate"
+     ],
+     "answer": 0,
+     "explanation": "Stop."
+    },
+    {
+     "id": "e8-ch07-s3-03",
+     "q": "'Put off' means:",
+     "options": [
+      "Postpone",
+      "Wear",
+      "Switch on",
+      "Remove clothes only"
+     ],
+     "answer": 0,
+     "explanation": "Delay."
+    },
+    {
+     "id": "e8-ch07-s3-04",
+     "q": "Commonly confused: 'Their/There/They're ___ going home.'",
+     "options": [
+      "They're",
+      "Their",
+      "There",
+      "Thier"
+     ],
+     "answer": 0,
+     "explanation": "They are."
+    },
+    {
+     "id": "e8-ch07-s3-05",
+     "q": "'Its/It's ___ raining.'",
+     "options": [
+      "It's",
+      "Its",
+      "Its'",
+      "It"
+     ],
+     "answer": 0,
+     "explanation": "It is."
+    },
+    {
+     "id": "e8-ch07-s3-06",
+     "q": "'Accept/Except: Everyone came ___ Ravi.'",
+     "options": [
+      "except",
+      "accept",
+      "expect",
+      "excess"
+     ],
+     "answer": 0,
+     "explanation": "Excluding."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch07-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch07-s4-01",
+     "q": "'Run out of' means:",
+     "options": [
+      "Have none left",
+      "Run outside",
+      "Escape",
+      "Win"
+     ],
+     "answer": 0,
+     "explanation": "Exhaust."
+    },
+    {
+     "id": "e8-ch07-s4-02",
+     "q": "'Look up' a word means:",
+     "options": [
+      "Search in a dictionary",
+      "Look at the sky",
+      "Admire",
+      "Ignore"
+     ],
+     "answer": 0,
+     "explanation": "Find."
+    },
+    {
+     "id": "e8-ch07-s4-03",
+     "q": "'Affect/Effect: Smoking ___ health.'",
+     "options": [
+      "affects",
+      "effects",
+      "effect",
+      "affection"
+     ],
+     "answer": 0,
+     "explanation": "Verb."
+    },
+    {
+     "id": "e8-ch07-s4-04",
+     "q": "'Lose/Loose: Don't ___ your ticket.'",
+     "options": [
+      "lose",
+      "loose",
+      "loss",
+      "lost"
+     ],
+     "answer": 0,
+     "explanation": "Misplace."
+    },
+    {
+     "id": "e8-ch07-s4-05",
+     "q": "'Carry on' means:",
+     "options": [
+      "Continue",
+      "Stop",
+      "Lift",
+      "Carry away"
+     ],
+     "answer": 0,
+     "explanation": "Continue."
+    },
+    {
+     "id": "e8-ch07-s4-06",
+     "q": "'Principal/Principle: The ___ of our school.'",
+     "options": [
+      "principal",
+      "principle",
+      "principel",
+      "principals'"
+     ],
+     "answer": 0,
+     "explanation": "Head."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch07-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch07-s5-01",
+     "q": "'Turn down' an offer means:",
+     "options": [
+      "Reject",
+      "Accept",
+      "Lower volume only",
+      "Fold"
+     ],
+     "answer": 0,
+     "explanation": "Refuse."
+    },
+    {
+     "id": "e8-ch07-s5-02",
+     "q": "'Break down' (car) means:",
+     "options": [
+      "Stop working",
+      "Speed up",
+      "Get washed",
+      "Paint"
+     ],
+     "answer": 0,
+     "explanation": "Fail."
+    },
+    {
+     "id": "e8-ch07-s5-03",
+     "q": "'Stationary/Stationery: Pens are ___.'",
+     "options": [
+      "stationery",
+      "stationary",
+      "stationry",
+      "stationeries"
+     ],
+     "answer": 0,
+     "explanation": "Writing items."
+    },
+    {
+     "id": "e8-ch07-s5-04",
+     "q": "'Then/Than: She is taller ___ me.'",
+     "options": [
+      "than",
+      "then",
+      "that",
+      "thane"
+     ],
+     "answer": 0,
+     "explanation": "Comparison."
+    },
+    {
+     "id": "e8-ch07-s5-05",
+     "q": "'Come across' means:",
+     "options": [
+      "Find by chance",
+      "Cross a road",
+      "Arrive",
+      "Leave"
+     ],
+     "answer": 0,
+     "explanation": "Encounter."
+    },
+    {
+     "id": "e8-ch07-s5-06",
+     "q": "'Advice/Advise: Please ___ me.'",
+     "options": [
+      "advise",
+      "advice",
+      "advices",
+      "advised to"
+     ],
+     "answer": 0,
+     "explanation": "Verb."
+    }
+   ]
   }
  ],
  "papers": [

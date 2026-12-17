@@ -156,6 +156,237 @@
      "explanation": "A thin edge has small area, giving high pressure."
     }
    ]
+  },
+  {
+   "id": "s8-ch06-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch06-s3-01",
+     "q": "Pressure =",
+     "options": [
+      "Force ÷ Area",
+      "Force × Area",
+      "Area ÷ Force",
+      "Mass ÷ Volume"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "s8-ch06-s3-02",
+     "q": "SI unit of pressure:",
+     "options": [
+      "Pascal",
+      "Newton",
+      "Joule",
+      "Watt"
+     ],
+     "answer": 0,
+     "explanation": "Pa."
+    },
+    {
+     "id": "s8-ch06-s3-03",
+     "q": "Sharp knife cuts better due to:",
+     "options": [
+      "Less area, more pressure",
+      "More area",
+      "Less force",
+      "More weight"
+     ],
+     "answer": 0,
+     "explanation": "P = F/A."
+    },
+    {
+     "id": "s8-ch06-s3-04",
+     "q": "Air moves from:",
+     "options": [
+      "High to low pressure",
+      "Low to high",
+      "Same pressure",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Wind."
+    },
+    {
+     "id": "s8-ch06-s3-05",
+     "q": "Cyclones form over:",
+     "options": [
+      "Warm oceans",
+      "Deserts",
+      "Ice caps",
+      "Mountains"
+     ],
+     "answer": 0,
+     "explanation": "Warm water."
+    },
+    {
+     "id": "s8-ch06-s3-06",
+     "q": "Liquid pressure increases with:",
+     "options": [
+      "Depth",
+      "Height above",
+      "Colour",
+      "Shape of container only"
+     ],
+     "answer": 0,
+     "explanation": "Depth."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch06-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch06-s4-01",
+     "q": "Dams are thicker at the bottom because:",
+     "options": [
+      "Water pressure is more at depth",
+      "To look good",
+      "Less pressure below",
+      "No reason"
+     ],
+     "answer": 0,
+     "explanation": "Depth."
+    },
+    {
+     "id": "s8-ch06-s4-02",
+     "q": "Atmospheric pressure decreases with:",
+     "options": [
+      "Altitude",
+      "Depth",
+      "Temperature always",
+      "Rain"
+     ],
+     "answer": 0,
+     "explanation": "Height."
+    },
+    {
+     "id": "s8-ch06-s4-03",
+     "q": "Fast-moving air has:",
+     "options": [
+      "Lower pressure",
+      "Higher pressure",
+      "No pressure",
+      "Same"
+     ],
+     "answer": 0,
+     "explanation": "Bernoulli."
+    },
+    {
+     "id": "s8-ch06-s4-04",
+     "q": "Roofs blow off in storms because:",
+     "options": [
+      "Low pressure above roof",
+      "High pressure above",
+      "Rain",
+      "Heat"
+     ],
+     "answer": 0,
+     "explanation": "Pressure difference."
+    },
+    {
+     "id": "s8-ch06-s4-05",
+     "q": "Eye of a cyclone is:",
+     "options": [
+      "Calm",
+      "Most violent",
+      "Cold",
+      "Raining most"
+     ],
+     "answer": 0,
+     "explanation": "Calm centre."
+    },
+    {
+     "id": "s8-ch06-s4-06",
+     "q": "IMD issues cyclone:",
+     "options": [
+      "Warnings",
+      "Tickets",
+      "Licences",
+      "Bills"
+     ],
+     "answer": 0,
+     "explanation": "Alerts."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch06-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch06-s5-01",
+     "q": "Wide straps on school bags reduce:",
+     "options": [
+      "Pressure on shoulders",
+      "Weight",
+      "Force",
+      "Mass"
+     ],
+     "answer": 0,
+     "explanation": "Area."
+    },
+    {
+     "id": "s8-ch06-s5-02",
+     "q": "Monsoon winds are due to:",
+     "options": [
+      "Pressure difference between land and sea",
+      "Moon",
+      "Mountains only",
+      "Rivers"
+     ],
+     "answer": 0,
+     "explanation": "Heating."
+    },
+    {
+     "id": "s8-ch06-s5-03",
+     "q": "Barometer measures:",
+     "options": [
+      "Atmospheric pressure",
+      "Temperature",
+      "Humidity",
+      "Wind speed"
+     ],
+     "answer": 0,
+     "explanation": "Pressure."
+    },
+    {
+     "id": "s8-ch06-s5-04",
+     "q": "Pressure of 100 N on 2 m²:",
+     "options": [
+      "50 Pa",
+      "200 Pa",
+      "102 Pa",
+      "98 Pa"
+     ],
+     "answer": 0,
+     "explanation": "F/A."
+    },
+    {
+     "id": "s8-ch06-s5-05",
+     "q": "Drinking with a straw works due to:",
+     "options": [
+      "Atmospheric pressure",
+      "Gravity only",
+      "Magnetism",
+      "Friction"
+     ],
+     "answer": 0,
+     "explanation": "Air pushes."
+    },
+    {
+     "id": "s8-ch06-s5-06",
+     "q": "During a cyclone, people should:",
+     "options": [
+      "Stay indoors in safe shelters",
+      "Go to the beach",
+      "Fly kites",
+      "Stand under trees"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "District courts are lowest, Supreme Court highest."
     }
    ]
+  },
+  {
+   "id": "ss8-ch11-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch11-s3-01",
+     "q": "Highest court in India:",
+     "options": [
+      "Supreme Court",
+      "High Court",
+      "District Court",
+      "Lok Adalat"
+     ],
+     "answer": 0,
+     "explanation": "Apex."
+    },
+    {
+     "id": "ss8-ch11-s3-02",
+     "q": "Judiciary is independent means:",
+     "options": [
+      "Free from government control",
+      "Controlled by PM",
+      "Run by police",
+      "Elected by people"
+     ],
+     "answer": 0,
+     "explanation": "Independence."
+    },
+    {
+     "id": "ss8-ch11-s3-03",
+     "q": "PIL stands for:",
+     "options": [
+      "Public Interest Litigation",
+      "Private Interest Law",
+      "Police Information Log",
+      "Public Income Loan"
+     ],
+     "answer": 0,
+     "explanation": "PIL."
+    },
+    {
+     "id": "ss8-ch11-s3-04",
+     "q": "High Courts are at the:",
+     "options": [
+      "State level",
+      "District level",
+      "Village level",
+      "National only"
+     ],
+     "answer": 0,
+     "explanation": "State."
+    },
+    {
+     "id": "ss8-ch11-s3-05",
+     "q": "Lok Adalats help in:",
+     "options": [
+      "Quick, informal settlement",
+      "Making laws",
+      "Elections",
+      "Taxes"
+     ],
+     "answer": 0,
+     "explanation": "People's courts."
+    },
+    {
+     "id": "ss8-ch11-s3-06",
+     "q": "Judges of Supreme Court are appointed by:",
+     "options": [
+      "President",
+      "PM alone",
+      "People",
+      "Parliament vote"
+     ],
+     "answer": 0,
+     "explanation": "Appointment."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch11-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch11-s4-01",
+     "q": "Civil cases involve:",
+     "options": [
+      "Disputes over property, money, rights",
+      "Murder",
+      "Theft only",
+      "Assault"
+     ],
+     "answer": 0,
+     "explanation": "Civil."
+    },
+    {
+     "id": "ss8-ch11-s4-02",
+     "q": "Criminal cases involve:",
+     "options": [
+      "Crimes like theft, assault",
+      "Property disputes",
+      "Divorce",
+      "Rent"
+     ],
+     "answer": 0,
+     "explanation": "Criminal."
+    },
+    {
+     "id": "ss8-ch11-s4-03",
+     "q": "Judicial review means courts can:",
+     "options": [
+      "Strike down unconstitutional laws",
+      "Make laws",
+      "Collect taxes",
+      "Run elections"
+     ],
+     "answer": 0,
+     "explanation": "Review."
+    },
+    {
+     "id": "ss8-ch11-s4-04",
+     "q": "FIR is filed at:",
+     "options": [
+      "Police station",
+      "Court",
+      "Parliament",
+      "School"
+     ],
+     "answer": 0,
+     "explanation": "First Information Report."
+    },
+    {
+     "id": "ss8-ch11-s4-05",
+     "q": "Free legal aid is for:",
+     "options": [
+      "Poor and needy",
+      "Only rich",
+      "Judges",
+      "Police"
+     ],
+     "answer": 0,
+     "explanation": "Access."
+    },
+    {
+     "id": "ss8-ch11-s4-06",
+     "q": "Chief Justice of India heads:",
+     "options": [
+      "Supreme Court",
+      "Parliament",
+      "Election Commission",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "CJI."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch11-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch11-s5-01",
+     "q": "Appeals from District Courts go to:",
+     "options": [
+      "High Court",
+      "Supreme Court directly",
+      "Panchayat",
+      "Parliament"
+     ],
+     "answer": 0,
+     "explanation": "Hierarchy."
+    },
+    {
+     "id": "ss8-ch11-s5-02",
+     "q": "'Justice delayed is justice denied' highlights:",
+     "options": [
+      "Need for speedy trials",
+      "Good courts",
+      "No courts",
+      "More laws"
+     ],
+     "answer": 0,
+     "explanation": "Delay."
+    },
+    {
+     "id": "ss8-ch11-s5-03",
+     "q": "Courts protect:",
+     "options": [
+      "Fundamental Rights",
+      "Only government",
+      "Only rich",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Guardian."
+    },
+    {
+     "id": "ss8-ch11-s5-04",
+     "q": "Public prosecutor represents:",
+     "options": [
+      "The State",
+      "The accused",
+      "The judge",
+      "The police only"
+     ],
+     "answer": 0,
+     "explanation": "State."
+    },
+    {
+     "id": "ss8-ch11-s5-05",
+     "q": "Integrated judiciary means:",
+     "options": [
+      "Single hierarchy of courts",
+      "Separate state courts",
+      "No courts",
+      "Many supreme courts"
+     ],
+     "answer": 0,
+     "explanation": "Unified."
+    },
+    {
+     "id": "ss8-ch11-s5-06",
+     "q": "Judges can be removed only by:",
+     "options": [
+      "Impeachment by Parliament",
+      "PM",
+      "Police",
+      "Public vote"
+     ],
+     "answer": 0,
+     "explanation": "Process."
+    }
+   ]
   }
  ],
  "papers": [

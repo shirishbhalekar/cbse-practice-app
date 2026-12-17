@@ -156,6 +156,237 @@
      "explanation": "It shows ancient metallurgical skill."
     }
    ]
+  },
+  {
+   "id": "ss8-ch10-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch10-s3-01",
+     "q": "Taj Mahal was built by:",
+     "options": [
+      "Shah Jahan",
+      "Akbar",
+      "Babur",
+      "Humayun"
+     ],
+     "answer": 0,
+     "explanation": "Mumtaz."
+    },
+    {
+     "id": "ss8-ch10-s3-02",
+     "q": "Sun Temple at Konark is in:",
+     "options": [
+      "Odisha",
+      "Gujarat",
+      "Kerala",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "Konark."
+    },
+    {
+     "id": "ss8-ch10-s3-03",
+     "q": "Qutub Minar was started by:",
+     "options": [
+      "Qutb-ud-din Aibak",
+      "Akbar",
+      "Shah Jahan",
+      "Ashoka"
+     ],
+     "answer": 0,
+     "explanation": "Delhi."
+    },
+    {
+     "id": "ss8-ch10-s3-04",
+     "q": "Dravida style temples have:",
+     "options": [
+      "Gopurams",
+      "Shikharas only",
+      "Domes",
+      "Minarets"
+     ],
+     "answer": 0,
+     "explanation": "Gateways."
+    },
+    {
+     "id": "ss8-ch10-s3-05",
+     "q": "Nagara style temples have:",
+     "options": [
+      "Curvilinear shikhara",
+      "Gopuram",
+      "Dome",
+      "Flat roof"
+     ],
+     "answer": 0,
+     "explanation": "North."
+    },
+    {
+     "id": "ss8-ch10-s3-06",
+     "q": "Stupa is a ___ structure.",
+     "options": [
+      "Buddhist",
+      "Mughal",
+      "Colonial",
+      "Modern"
+     ],
+     "answer": 0,
+     "explanation": "Relics."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch10-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch10-s4-01",
+     "q": "Ajanta and Ellora are in:",
+     "options": [
+      "Maharashtra",
+      "Karnataka",
+      "MP",
+      "Bihar"
+     ],
+     "answer": 0,
+     "explanation": "Caves."
+    },
+    {
+     "id": "ss8-ch10-s4-02",
+     "q": "Hampi monuments belong to:",
+     "options": [
+      "Vijayanagara",
+      "Mughals",
+      "Cholas",
+      "British"
+     ],
+     "answer": 0,
+     "explanation": "Karnataka."
+    },
+    {
+     "id": "ss8-ch10-s4-03",
+     "q": "Red Fort, Delhi built by:",
+     "options": [
+      "Shah Jahan",
+      "Akbar",
+      "Aurangzeb",
+      "Babur"
+     ],
+     "answer": 0,
+     "explanation": "Shahjahanabad."
+    },
+    {
+     "id": "ss8-ch10-s4-04",
+     "q": "Fatehpur Sikri built by:",
+     "options": [
+      "Akbar",
+      "Shah Jahan",
+      "Jahangir",
+      "Humayun"
+     ],
+     "answer": 0,
+     "explanation": "Buland Darwaza."
+    },
+    {
+     "id": "ss8-ch10-s4-05",
+     "q": "Victoria Memorial is in:",
+     "options": [
+      "Kolkata",
+      "Mumbai",
+      "Delhi",
+      "Chennai"
+     ],
+     "answer": 0,
+     "explanation": "Colonial."
+    },
+    {
+     "id": "ss8-ch10-s4-06",
+     "q": "Stepwells (vav) are common in:",
+     "options": [
+      "Gujarat and Rajasthan",
+      "Kerala",
+      "Assam",
+      "Sikkim"
+     ],
+     "answer": 0,
+     "explanation": "Water."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch10-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch10-s5-01",
+     "q": "Rani ki Vav is at:",
+     "options": [
+      "Patan",
+      "Jaipur",
+      "Agra",
+      "Hampi"
+     ],
+     "answer": 0,
+     "explanation": "Gujarat."
+    },
+    {
+     "id": "ss8-ch10-s5-02",
+     "q": "Khajuraho temples were built by:",
+     "options": [
+      "Chandelas",
+      "Cholas",
+      "Mughals",
+      "Marathas"
+     ],
+     "answer": 0,
+     "explanation": "MP."
+    },
+    {
+     "id": "ss8-ch10-s5-03",
+     "q": "Gol Gumbaz is in:",
+     "options": [
+      "Bijapur",
+      "Delhi",
+      "Agra",
+      "Lucknow"
+     ],
+     "answer": 0,
+     "explanation": "Dome."
+    },
+    {
+     "id": "ss8-ch10-s5-04",
+     "q": "Indo-Saracenic style example:",
+     "options": [
+      "Gateway of India",
+      "Konark",
+      "Sanchi",
+      "Brihadeeswara"
+     ],
+     "answer": 0,
+     "explanation": "Colonial."
+    },
+    {
+     "id": "ss8-ch10-s5-05",
+     "q": "Brihadeeswara temple style:",
+     "options": [
+      "Dravida",
+      "Nagara",
+      "Vesara",
+      "Mughal"
+     ],
+     "answer": 0,
+     "explanation": "South."
+    },
+    {
+     "id": "ss8-ch10-s5-06",
+     "q": "Mughal gardens style:",
+     "options": [
+      "Charbagh",
+      "Zen",
+      "English",
+      "Terrace"
+     ],
+     "answer": 0,
+     "explanation": "Four-part."
+    }
+   ]
   }
  ],
  "papers": [

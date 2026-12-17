@@ -156,6 +156,237 @@
      "explanation": "100 = 14 × 7 + 2 → Wednesday."
     }
    ]
+  },
+  {
+   "id": "m8-ch05-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch05-s3-01",
+     "q": "Divisibility by 3: 7,431?",
+     "options": [
+      "Yes",
+      "No",
+      "Only 9",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "Sum 15."
+    },
+    {
+     "id": "m8-ch05-s3-02",
+     "q": "Remainder when 100 ÷ 7:",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "98 + 2."
+    },
+    {
+     "id": "m8-ch05-s3-03",
+     "q": "Sum of digits test works for:",
+     "options": [
+      "3 and 9",
+      "2 and 5",
+      "4 and 8",
+      "7 only"
+     ],
+     "answer": 0,
+     "explanation": "Rule."
+    },
+    {
+     "id": "m8-ch05-s3-04",
+     "q": "A number divisible by 2 and 3 is divisible by:",
+     "options": [
+      "6",
+      "5",
+      "9",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "Co-prime."
+    },
+    {
+     "id": "m8-ch05-s3-05",
+     "q": "Is 7,128 divisible by 8?",
+     "options": [
+      "Yes",
+      "No",
+      "Only 4",
+      "Only 2"
+     ],
+     "answer": 0,
+     "explanation": "128 ÷ 8 = 16."
+    },
+    {
+     "id": "m8-ch05-s3-06",
+     "q": "If a number leaves remainder 1 when divided by 2, it is:",
+     "options": [
+      "Odd",
+      "Even",
+      "Prime",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Odd."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch05-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch05-s4-01",
+     "q": "abc − cba (3-digit, a > c) is always divisible by:",
+     "options": [
+      "99",
+      "11 only",
+      "7",
+      "13"
+     ],
+     "answer": 0,
+     "explanation": "99(a − c)."
+    },
+    {
+     "id": "m8-ch05-s4-02",
+     "q": "ab + ba is always divisible by:",
+     "options": [
+      "11",
+      "9",
+      "10",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": "11(a + b)."
+    },
+    {
+     "id": "m8-ch05-s4-03",
+     "q": "Divisible by 11: 2,728?",
+     "options": [
+      "Yes",
+      "No",
+      "Cannot tell",
+      "Only by 2"
+     ],
+     "answer": 0,
+     "explanation": "2−7+2−8 = −11."
+    },
+    {
+     "id": "m8-ch05-s4-04",
+     "q": "Digital root of 9,999:",
+     "options": [
+      "9",
+      "36",
+      "0",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "36 → 9."
+    },
+    {
+     "id": "m8-ch05-s4-05",
+     "q": "Next number with remainder 3 on division by 5 after 18:",
+     "options": [
+      "23",
+      "20",
+      "21",
+      "28"
+     ],
+     "answer": 0,
+     "explanation": "18 + 5."
+    },
+    {
+     "id": "m8-ch05-s4-06",
+     "q": "Sum of 3 consecutive numbers is divisible by:",
+     "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "3n + 3."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch05-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch05-s5-01",
+     "q": "Product of 2 consecutive numbers is always:",
+     "options": [
+      "Even",
+      "Odd",
+      "Prime",
+      "Square"
+     ],
+     "answer": 0,
+     "explanation": "One even."
+    },
+    {
+     "id": "m8-ch05-s5-02",
+     "q": "Divisible by 4: 3,714?",
+     "options": [
+      "No",
+      "Yes",
+      "Only 8",
+      "Only 2 and 4"
+     ],
+     "answer": 0,
+     "explanation": "14 not divisible."
+    },
+    {
+     "id": "m8-ch05-s5-03",
+     "q": "Smallest 4-digit number divisible by 9:",
+     "options": [
+      "1,008",
+      "1,000",
+      "1,009",
+      "1,017"
+     ],
+     "answer": 0,
+     "explanation": "Digit sum 9."
+    },
+    {
+     "id": "m8-ch05-s5-04",
+     "q": "If 3x5 is divisible by 9, x =",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "3 + x + 5 = 9."
+    },
+    {
+     "id": "m8-ch05-s5-05",
+     "q": "Remainder of 2⁵ ÷ 3:",
+     "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "32 = 30 + 2."
+    },
+    {
+     "id": "m8-ch05-s5-06",
+     "q": "A number ending in 0 is divisible by:",
+     "options": [
+      "2, 5 and 10",
+      "3 only",
+      "7",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "Rule."
+    }
+   ]
   }
  ],
  "papers": [

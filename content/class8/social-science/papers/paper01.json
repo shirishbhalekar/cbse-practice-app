@@ -1,0 +1,67 @@
+{
+ "id": "ss8-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Natural Resources and Their Use) and Chapter 2 (Reshaping India's Political Map).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give one example each of renewable and non-renewable resources.",
+     "answer": "Solar energy; coal.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Who founded the Mughal empire and in which battle?",
+     "answer": "Babur; First Battle of Panipat, 1526.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Suggest three ways to conserve water.",
+     "answer": "Rainwater harvesting, drip irrigation, fixing leaks, reuse greywater (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Name three powers that shaped India's political map between 13th and 17th centuries.",
+     "answer": "Delhi Sultanate, Mughals, Vijayanagara, Bahmani/Deccan sultanates, Rajputs, Ahoms (any three).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How did control over natural resources such as fertile land, rivers and trade routes influence the rise of kingdoms like the Mughals and Vijayanagara?",
+     "answer": "Fertile land gave revenue (Todar Mal's system); rivers for transport and irrigation; trade routes and ports brought wealth; resources funded armies and buildings; wars fought over Raichur doab.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

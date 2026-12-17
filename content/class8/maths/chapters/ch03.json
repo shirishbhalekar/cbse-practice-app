@@ -156,6 +156,237 @@
      "explanation": "2³ = 8."
     }
    ]
+  },
+  {
+   "id": "m8-ch03-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch03-s3-01",
+     "q": "Roman numeral X equals:",
+     "options": [
+      "10",
+      "5",
+      "50",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "Roman."
+    },
+    {
+     "id": "m8-ch03-s3-02",
+     "q": "Our number system is:",
+     "options": [
+      "Hindu-Arabic place value",
+      "Roman",
+      "Egyptian",
+      "Mayan"
+     ],
+     "answer": 0,
+     "explanation": "Base 10."
+    },
+    {
+     "id": "m8-ch03-s3-03",
+     "q": "Mayan number system base:",
+     "options": [
+      "20",
+      "10",
+      "60",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "Vigesimal."
+    },
+    {
+     "id": "m8-ch03-s3-04",
+     "q": "Babylonian system base:",
+     "options": [
+      "60",
+      "10",
+      "20",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "Sexagesimal."
+    },
+    {
+     "id": "m8-ch03-s3-05",
+     "q": "Binary uses digits:",
+     "options": [
+      "0 and 1",
+      "0–9",
+      "1 and 2",
+      "0–7"
+     ],
+     "answer": 0,
+     "explanation": "Base 2."
+    },
+    {
+     "id": "m8-ch03-s3-06",
+     "q": "Zero as a number was developed in:",
+     "options": [
+      "India",
+      "Rome",
+      "Greece",
+      "Egypt"
+     ],
+     "answer": 0,
+     "explanation": "Brahmagupta."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch03-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch03-s4-01",
+     "q": "Binary 101 =",
+     "options": [
+      "5",
+      "3",
+      "6",
+      "101"
+     ],
+     "answer": 0,
+     "explanation": "4 + 1."
+    },
+    {
+     "id": "m8-ch03-s4-02",
+     "q": "Roman L =",
+     "options": [
+      "50",
+      "100",
+      "500",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "L."
+    },
+    {
+     "id": "m8-ch03-s4-03",
+     "q": "Place value makes writing large numbers:",
+     "options": [
+      "Easier",
+      "Harder",
+      "Impossible",
+      "Same"
+     ],
+     "answer": 0,
+     "explanation": "Efficient."
+    },
+    {
+     "id": "m8-ch03-s4-04",
+     "q": "1 hour = 60 minutes shows traces of base:",
+     "options": [
+      "60",
+      "10",
+      "20",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "Babylonian."
+    },
+    {
+     "id": "m8-ch03-s4-05",
+     "q": "Binary 1000 =",
+     "options": [
+      "8",
+      "4",
+      "16",
+      "1000"
+     ],
+     "answer": 0,
+     "explanation": "2³."
+    },
+    {
+     "id": "m8-ch03-s4-06",
+     "q": "Roman numerals have no:",
+     "options": [
+      "Zero",
+      "Five",
+      "Ten",
+      "Hundred"
+     ],
+     "answer": 0,
+     "explanation": "No zero."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch03-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch03-s5-01",
+     "q": "Decimal 6 in binary:",
+     "options": [
+      "110",
+      "101",
+      "111",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "4 + 2."
+    },
+    {
+     "id": "m8-ch03-s5-02",
+     "q": "Roman XIX =",
+     "options": [
+      "19",
+      "21",
+      "11",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "10 + 9."
+    },
+    {
+     "id": "m8-ch03-s5-03",
+     "q": "Tally marks are an example of:",
+     "options": [
+      "Unary counting",
+      "Binary",
+      "Base 60",
+      "Roman"
+     ],
+     "answer": 0,
+     "explanation": "One mark each."
+    },
+    {
+     "id": "m8-ch03-s5-04",
+     "q": "Brahmagupta gave rules for:",
+     "options": [
+      "Operations with zero",
+      "Roman numerals",
+      "Binary",
+      "Fractions only"
+     ],
+     "answer": 0,
+     "explanation": "628 CE."
+    },
+    {
+     "id": "m8-ch03-s5-05",
+     "q": "In base 10, the digit 3 in 3,000 means:",
+     "options": [
+      "3 thousands",
+      "3 tens",
+      "3 hundreds",
+      "3 ones"
+     ],
+     "answer": 0,
+     "explanation": "Place."
+    },
+    {
+     "id": "m8-ch03-s5-06",
+     "q": "Computers use:",
+     "options": [
+      "Binary",
+      "Roman",
+      "Base 60",
+      "Base 20"
+     ],
+     "answer": 0,
+     "explanation": "On/off."
+    }
+   ]
   }
  ],
  "papers": [

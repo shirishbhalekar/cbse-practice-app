@@ -1,0 +1,68 @@
+{
+ "id": "s8-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (The Amazing World of Solutes, Solvents and Solutions) and Chapter 10 (Light: Mirrors and Lenses).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Define solute and solvent with an example.",
+     "answer": "Salt (solute) dissolves in water (solvent).",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the mirror used in vehicles' rear-view and give a reason.",
+     "answer": "Convex; wider field of view, erect image.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How will you show that solubility of a solid increases with temperature?",
+     "answer": "Add sugar to cold water till saturated; heat; more dissolves.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Differentiate convex and concave lenses (three points).",
+     "answer": "Convex: thick middle, converging, can form real images. Concave: thin middle, diverging, always virtual.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "25 g sugar is dissolved in 100 g water. Find the mass percentage. Explain why a straw looks bent in a glass of this sugar solution and name the phenomenon.",
+     "answer": "Mass of solution 125 g; 25/125 × 100 = 20%. Light bends when passing from solution to air (refraction), so the straw appears bent.",
+     "scheme": [
+      "3 marks calculation",
+      "2 marks refraction"
+     ]
+    }
+   ]
+  }
+ ]
+}

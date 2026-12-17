@@ -156,6 +156,237 @@
      "explanation": "Passive focuses on the action/receiver."
     }
    ]
+  },
+  {
+   "id": "e8-ch04-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch04-s3-01",
+     "q": "Passive: 'They have repaired the road.'",
+     "options": [
+      "The road has been repaired.",
+      "The road was repaired.",
+      "The road is repaired by them now.",
+      "The road has repaired."
+     ],
+     "answer": 0,
+     "explanation": "Present perfect."
+    },
+    {
+     "id": "e8-ch04-s3-02",
+     "q": "Passive: 'She was writing a letter.'",
+     "options": [
+      "A letter was being written by her.",
+      "A letter was written by her.",
+      "A letter is being written.",
+      "A letter had written."
+     ],
+     "answer": 0,
+     "explanation": "Past continuous."
+    },
+    {
+     "id": "e8-ch04-s3-03",
+     "q": "Passive: 'They will have finished the job.'",
+     "options": [
+      "The job will have been finished.",
+      "The job will be finished.",
+      "The job has been finished.",
+      "The job had finished."
+     ],
+     "answer": 0,
+     "explanation": "Future perfect."
+    },
+    {
+     "id": "e8-ch04-s3-04",
+     "q": "Passive: 'The chef had cooked the meal.'",
+     "options": [
+      "The meal had been cooked by the chef.",
+      "The meal was cooked.",
+      "The meal has been cooked.",
+      "The meal had cook."
+     ],
+     "answer": 0,
+     "explanation": "Past perfect."
+    },
+    {
+     "id": "e8-ch04-s3-05",
+     "q": "Passive: 'People must obey rules.'",
+     "options": [
+      "Rules must be obeyed.",
+      "Rules must obey.",
+      "Rules must been obeyed.",
+      "Rules obeyed must."
+     ],
+     "answer": 0,
+     "explanation": "Modal."
+    },
+    {
+     "id": "e8-ch04-s3-06",
+     "q": "Passive: 'Who wrote Gitanjali?'",
+     "options": [
+      "By whom was Gitanjali written?",
+      "Who was Gitanjali written?",
+      "Gitanjali was wrote by whom?",
+      "By who Gitanjali written?"
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch04-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch04-s4-01",
+     "q": "Passive: 'The police are questioning him.'",
+     "options": [
+      "He is being questioned by the police.",
+      "He was questioned by police.",
+      "He is questioned.",
+      "He has questioned."
+     ],
+     "answer": 0,
+     "explanation": "Present continuous."
+    },
+    {
+     "id": "e8-ch04-s4-02",
+     "q": "Passive: 'Somebody has stolen my cycle.'",
+     "options": [
+      "My cycle has been stolen.",
+      "My cycle was stolen by somebody now.",
+      "My cycle has stolen.",
+      "Somebody was stolen."
+     ],
+     "answer": 0,
+     "explanation": "Agent omitted."
+    },
+    {
+     "id": "e8-ch04-s4-03",
+     "q": "Passive: 'They gave me a gift.'",
+     "options": [
+      "I was given a gift.",
+      "I gave a gift.",
+      "A gift gave me.",
+      "I am given a gift by them yesterday."
+     ],
+     "answer": 0,
+     "explanation": "Indirect object."
+    },
+    {
+     "id": "e8-ch04-s4-04",
+     "q": "Passive: 'Don't waste water.'",
+     "options": [
+      "Let water not be wasted.",
+      "Water is not wasted.",
+      "Don't water be wasted.",
+      "Let not waste water."
+     ],
+     "answer": 0,
+     "explanation": "Negative imperative."
+    },
+    {
+     "id": "e8-ch04-s4-05",
+     "q": "Active: 'The match was won by India.'",
+     "options": [
+      "India won the match.",
+      "India wins the match.",
+      "India has won.",
+      "The match won India."
+     ],
+     "answer": 0,
+     "explanation": "Active."
+    },
+    {
+     "id": "e8-ch04-s4-06",
+     "q": "Passive: 'They should plant more trees.'",
+     "options": [
+      "More trees should be planted.",
+      "More trees should plant.",
+      "More trees should planted.",
+      "More trees are planted."
+     ],
+     "answer": 0,
+     "explanation": "Modal passive."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch04-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch04-s5-01",
+     "q": "Passive: 'They are going to build a bridge.'",
+     "options": [
+      "A bridge is going to be built.",
+      "A bridge will built.",
+      "A bridge is building.",
+      "A bridge was going build."
+     ],
+     "answer": 0,
+     "explanation": "Going to."
+    },
+    {
+     "id": "e8-ch04-s5-02",
+     "q": "Passive: 'The cat chased the mouse.'",
+     "options": [
+      "The mouse was chased by the cat.",
+      "The mouse chased the cat.",
+      "The mouse is chased.",
+      "The mouse has chased."
+     ],
+     "answer": 0,
+     "explanation": "Simple past."
+    },
+    {
+     "id": "e8-ch04-s5-03",
+     "q": "Passive: 'Has she posted the letter?'",
+     "options": [
+      "Has the letter been posted by her?",
+      "Was the letter posted by her?",
+      "Has the letter posted?",
+      "Is the letter posted?"
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    },
+    {
+     "id": "e8-ch04-s5-04",
+     "q": "Passive: 'One should keep promises.'",
+     "options": [
+      "Promises should be kept.",
+      "Promises keep.",
+      "Promises should kept.",
+      "One promises kept."
+     ],
+     "answer": 0,
+     "explanation": "Agent omitted."
+    },
+    {
+     "id": "e8-ch04-s5-05",
+     "q": "Passive form is common in:",
+     "options": [
+      "Scientific reports and news",
+      "Chats only",
+      "Poems only",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    },
+    {
+     "id": "e8-ch04-s5-06",
+     "q": "Passive: 'Workers paint the hall every year.'",
+     "options": [
+      "The hall is painted by workers every year.",
+      "The hall painted workers.",
+      "The hall was painting.",
+      "Workers are painted."
+     ],
+     "answer": 0,
+     "explanation": "Simple present."
+    }
+   ]
   }
  ],
  "papers": [

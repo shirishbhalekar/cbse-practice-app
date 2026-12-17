@@ -156,6 +156,237 @@
      "explanation": "Toasters use the heating effect."
     }
    ]
+  },
+  {
+   "id": "s8-ch04-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch04-s3-01",
+     "q": "Current through a wire produces a:",
+     "options": [
+      "Magnetic field",
+      "Sound",
+      "Smell",
+      "Colour"
+     ],
+     "answer": 0,
+     "explanation": "Oersted."
+    },
+    {
+     "id": "s8-ch04-s3-02",
+     "q": "An electromagnet is made by:",
+     "options": [
+      "Coiling wire around iron and passing current",
+      "Heating iron",
+      "Rubbing",
+      "Cooling"
+     ],
+     "answer": 0,
+     "explanation": "Coil."
+    },
+    {
+     "id": "s8-ch04-s3-03",
+     "q": "Heating effect is used in:",
+     "options": [
+      "Electric iron",
+      "Compass",
+      "Mirror",
+      "Lens"
+     ],
+     "answer": 0,
+     "explanation": "Heat."
+    },
+    {
+     "id": "s8-ch04-s3-04",
+     "q": "Fuse works on:",
+     "options": [
+      "Heating effect",
+      "Magnetic effect only",
+      "Chemical effect",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "Melts."
+    },
+    {
+     "id": "s8-ch04-s3-05",
+     "q": "Electric bell uses:",
+     "options": [
+      "Electromagnet",
+      "Permanent magnet only",
+      "Heater",
+      "Lens"
+     ],
+     "answer": 0,
+     "explanation": "Bell."
+    },
+    {
+     "id": "s8-ch04-s3-06",
+     "q": "Element in heaters is usually:",
+     "options": [
+      "Nichrome",
+      "Copper",
+      "Silver",
+      "Gold"
+     ],
+     "answer": 0,
+     "explanation": "High resistance."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch04-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch04-s4-01",
+     "q": "A compass needle deflects near a current-carrying wire because of:",
+     "options": [
+      "Magnetic field",
+      "Heat",
+      "Light",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "Field."
+    },
+    {
+     "id": "s8-ch04-s4-02",
+     "q": "Electromagnets can be:",
+     "options": [
+      "Switched on and off",
+      "Never turned off",
+      "Only permanent",
+      "Made of plastic"
+     ],
+     "answer": 0,
+     "explanation": "Control."
+    },
+    {
+     "id": "s8-ch04-s4-03",
+     "q": "Cranes in scrapyards use:",
+     "options": [
+      "Electromagnets",
+      "Bar magnets",
+      "Heaters",
+      "Fuses"
+     ],
+     "answer": 0,
+     "explanation": "Lifting."
+    },
+    {
+     "id": "s8-ch04-s4-04",
+     "q": "Increasing turns of coil makes electromagnet:",
+     "options": [
+      "Stronger",
+      "Weaker",
+      "Same",
+      "Non-magnetic"
+     ],
+     "answer": 0,
+     "explanation": "More turns."
+    },
+    {
+     "id": "s8-ch04-s4-05",
+     "q": "MCB stands for:",
+     "options": [
+      "Miniature Circuit Breaker",
+      "Main Copper Box",
+      "Magnetic Coil Bell",
+      "Motor Control Board"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "s8-ch04-s4-06",
+     "q": "Too much current in a circuit causes:",
+     "options": [
+      "Overheating",
+      "Cooling",
+      "Nothing",
+      "Lighting"
+     ],
+     "answer": 0,
+     "explanation": "Overload."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch04-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch04-s5-01",
+     "q": "Incandescent bulb wastes energy as:",
+     "options": [
+      "Heat",
+      "Sound",
+      "Magnetism",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Heat."
+    },
+    {
+     "id": "s8-ch04-s5-02",
+     "q": "LEDs are efficient because they:",
+     "options": [
+      "Produce less heat",
+      "Are bigger",
+      "Use more power",
+      "Are hot"
+     ],
+     "answer": 0,
+     "explanation": "Efficient."
+    },
+    {
+     "id": "s8-ch04-s5-03",
+     "q": "Electric motor converts:",
+     "options": [
+      "Electrical to mechanical energy",
+      "Heat to light",
+      "Mechanical to electrical",
+      "Sound to heat"
+     ],
+     "answer": 0,
+     "explanation": "Motor."
+    },
+    {
+     "id": "s8-ch04-s5-04",
+     "q": "Fuse wire has:",
+     "options": [
+      "Low melting point",
+      "High melting point",
+      "No resistance",
+      "Plastic coating only"
+     ],
+     "answer": 0,
+     "explanation": "Melts quickly."
+    },
+    {
+     "id": "s8-ch04-s5-05",
+     "q": "Speakers use:",
+     "options": [
+      "Electromagnets",
+      "Heaters",
+      "Lenses",
+      "Fuses"
+     ],
+     "answer": 0,
+     "explanation": "Coil + magnet."
+    },
+    {
+     "id": "s8-ch04-s5-06",
+     "q": "Never overload sockets because:",
+     "options": [
+      "It can cause fire",
+      "It saves power",
+      "It cools wires",
+      "Nothing happens"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    }
+   ]
   }
  ],
  "papers": [

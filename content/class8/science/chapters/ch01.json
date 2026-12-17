@@ -156,6 +156,237 @@
      "explanation": "Conclusions must follow from collected evidence."
     }
    ]
+  },
+  {
+   "id": "s8-ch01-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch01-s3-01",
+     "q": "A variable kept the same in an experiment is a:",
+     "options": [
+      "Controlled variable",
+      "Independent variable",
+      "Dependent variable",
+      "Result"
+     ],
+     "answer": 0,
+     "explanation": "Control."
+    },
+    {
+     "id": "s8-ch01-s3-02",
+     "q": "The factor you change on purpose:",
+     "options": [
+      "Independent variable",
+      "Dependent variable",
+      "Constant",
+      "Result"
+     ],
+     "answer": 0,
+     "explanation": "Changed."
+    },
+    {
+     "id": "s8-ch01-s3-03",
+     "q": "The factor you measure:",
+     "options": [
+      "Dependent variable",
+      "Independent variable",
+      "Control",
+      "Hypothesis"
+     ],
+     "answer": 0,
+     "explanation": "Measured."
+    },
+    {
+     "id": "s8-ch01-s3-04",
+     "q": "A hypothesis must be:",
+     "options": [
+      "Testable",
+      "Proven already",
+      "An opinion",
+      "A law"
+     ],
+     "answer": 0,
+     "explanation": "Testable."
+    },
+    {
+     "id": "s8-ch01-s3-05",
+     "q": "Data shown as a graph helps:",
+     "options": [
+      "See patterns",
+      "Hide results",
+      "Confuse",
+      "Waste paper"
+     ],
+     "answer": 0,
+     "explanation": "Patterns."
+    },
+    {
+     "id": "s8-ch01-s3-06",
+     "q": "Repeating trials improves:",
+     "options": [
+      "Reliability",
+      "Error",
+      "Bias",
+      "Cost only"
+     ],
+     "answer": 0,
+     "explanation": "Reliable."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch01-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch01-s4-01",
+     "q": "Qualitative data describes:",
+     "options": [
+      "Qualities (colour, smell)",
+      "Numbers only",
+      "Graphs",
+      "Units"
+     ],
+     "answer": 0,
+     "explanation": "Descriptive."
+    },
+    {
+     "id": "s8-ch01-s4-02",
+     "q": "Quantitative data is:",
+     "options": [
+      "Numerical",
+      "Descriptive only",
+      "Opinions",
+      "Pictures"
+     ],
+     "answer": 0,
+     "explanation": "Numbers."
+    },
+    {
+     "id": "s8-ch01-s4-03",
+     "q": "An inference is:",
+     "options": [
+      "A conclusion based on evidence",
+      "A raw observation",
+      "A guess without data",
+      "A tool"
+     ],
+     "answer": 0,
+     "explanation": "Inference."
+    },
+    {
+     "id": "s8-ch01-s4-04",
+     "q": "Peer review means:",
+     "options": [
+      "Other scientists check the work",
+      "Friends play",
+      "Self-praise",
+      "Voting"
+     ],
+     "answer": 0,
+     "explanation": "Review."
+    },
+    {
+     "id": "s8-ch01-s4-05",
+     "q": "Which is an observation?",
+     "options": [
+      "The water turned blue",
+      "Water likes blue",
+      "Blue is best",
+      "Water will be happy"
+     ],
+     "answer": 0,
+     "explanation": "Seen."
+    },
+    {
+     "id": "s8-ch01-s4-06",
+     "q": "Scientific investigation begins with a:",
+     "options": [
+      "Question",
+      "Conclusion",
+      "Award",
+      "Law"
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch01-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch01-s5-01",
+     "q": "Bias in an experiment can be reduced by:",
+     "options": [
+      "Fair testing and random samples",
+      "Choosing favourite results",
+      "Skipping data",
+      "Changing many variables"
+     ],
+     "answer": 0,
+     "explanation": "Fairness."
+    },
+    {
+     "id": "s8-ch01-s5-02",
+     "q": "Units help make measurements:",
+     "options": [
+      "Clear and comparable",
+      "Confusing",
+      "Longer",
+      "Useless"
+     ],
+     "answer": 0,
+     "explanation": "Standard."
+    },
+    {
+     "id": "s8-ch01-s5-03",
+     "q": "Line graphs suit:",
+     "options": [
+      "Continuous data",
+      "Names",
+      "Colours",
+      "Opinions"
+     ],
+     "answer": 0,
+     "explanation": "Continuous."
+    },
+    {
+     "id": "s8-ch01-s5-04",
+     "q": "An anomaly is a:",
+     "options": [
+      "Result that doesn't fit the pattern",
+      "Normal result",
+      "Hypothesis",
+      "Variable"
+     ],
+     "answer": 0,
+     "explanation": "Odd one."
+    },
+    {
+     "id": "s8-ch01-s5-05",
+     "q": "Model in science:",
+     "options": [
+      "Simplified representation",
+      "Exact copy always",
+      "Toy only",
+      "Final truth"
+     ],
+     "answer": 0,
+     "explanation": "Model."
+    },
+    {
+     "id": "s8-ch01-s5-06",
+     "q": "Scientific knowledge is:",
+     "options": [
+      "Open to revision",
+      "Fixed forever",
+      "Secret",
+      "Opinion"
+     ],
+     "answer": 0,
+     "explanation": "Tentative."
+    }
+   ]
   }
  ],
  "papers": [

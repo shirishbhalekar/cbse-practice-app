@@ -156,6 +156,237 @@
      "explanation": "240 ÷ 4."
     }
    ]
+  },
+  {
+   "id": "m8-ch10-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch10-s3-01",
+     "q": "Inverse proportion: as one increases the other:",
+     "options": [
+      "Decreases",
+      "Increases",
+      "Stays same",
+      "Doubles"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "m8-ch10-s3-02",
+     "q": "6 workers take 10 days; 12 workers take:",
+     "options": [
+      "5 days",
+      "20 days",
+      "10 days",
+      "8 days"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "m8-ch10-s3-03",
+     "q": "Speed doubles, time for same distance:",
+     "options": [
+      "Halves",
+      "Doubles",
+      "Same",
+      "Quadruples"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "m8-ch10-s3-04",
+     "q": "x and y inverse; xy =",
+     "options": [
+      "Constant",
+      "Zero",
+      "Increasing",
+      "x + y"
+     ],
+     "answer": 0,
+     "explanation": "Product constant."
+    },
+    {
+     "id": "m8-ch10-s3-05",
+     "q": "Food lasts 20 days for 50 people; for 100 people:",
+     "options": [
+      "10 days",
+      "40 days",
+      "20 days",
+      "5 days"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "m8-ch10-s3-06",
+     "q": "Number of pipes vs time to fill tank:",
+     "options": [
+      "Inverse",
+      "Direct",
+      "No relation",
+      "Equal"
+     ],
+     "answer": 0,
+     "explanation": "More pipes, less time."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch10-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch10-s4-01",
+     "q": "8 pipes fill in 6 h; 12 pipes:",
+     "options": [
+      "4 h",
+      "9 h",
+      "3 h",
+      "5 h"
+     ],
+     "answer": 0,
+     "explanation": "48 ÷ 12."
+    },
+    {
+     "id": "m8-ch10-s4-02",
+     "q": "Speed 40 km/h takes 3 h; at 60 km/h:",
+     "options": [
+      "2 h",
+      "4.5 h",
+      "1.5 h",
+      "3 h"
+     ],
+     "answer": 0,
+     "explanation": "120 ÷ 60."
+    },
+    {
+     "id": "m8-ch10-s4-03",
+     "q": "Which is inverse?",
+     "options": [
+      "Workers and days for a job",
+      "Cost and quantity",
+      "Distance and time at fixed speed",
+      "Weight and price"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "m8-ch10-s4-04",
+     "q": "If x = 4 when y = 15 (inverse), y when x = 10:",
+     "options": [
+      "6",
+      "37.5",
+      "10",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "60 ÷ 10."
+    },
+    {
+     "id": "m8-ch10-s4-05",
+     "q": "15 students share sweets: 8 each; 20 students:",
+     "options": [
+      "6 each",
+      "10 each",
+      "4 each",
+      "8 each"
+     ],
+     "answer": 0,
+     "explanation": "120 ÷ 20."
+    },
+    {
+     "id": "m8-ch10-s4-06",
+     "q": "Graph of inverse proportion is a:",
+     "options": [
+      "Curve (hyperbola)",
+      "Straight line through origin",
+      "Circle",
+      "Vertical line"
+     ],
+     "answer": 0,
+     "explanation": "Hyperbola."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch10-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch10-s5-01",
+     "q": "Width of rectangle with fixed area as length increases:",
+     "options": [
+      "Decreases",
+      "Increases",
+      "Constant",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "m8-ch10-s5-02",
+     "q": "3 taps fill in 40 min; to fill in 24 min, taps needed:",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "120 ÷ 24."
+    },
+    {
+     "id": "m8-ch10-s5-03",
+     "q": "A job: 9 men in 16 days; 12 men:",
+     "options": [
+      "12 days",
+      "21 days",
+      "10 days",
+      "14 days"
+     ],
+     "answer": 0,
+     "explanation": "144 ÷ 12."
+    },
+    {
+     "id": "m8-ch10-s5-04",
+     "q": "If x doubles and y halves, they are:",
+     "options": [
+      "Inversely proportional",
+      "Directly proportional",
+      "Equal",
+      "Unrelated"
+     ],
+     "answer": 0,
+     "explanation": "Product same."
+    },
+    {
+     "id": "m8-ch10-s5-05",
+     "q": "Gears: more teeth on driver means the driven gear turns:",
+     "options": [
+      "Faster (inverse with its teeth)",
+      "Slower always",
+      "Same",
+      "Stops"
+     ],
+     "answer": 0,
+     "explanation": "Gear ratio."
+    },
+    {
+     "id": "m8-ch10-s5-06",
+     "q": "Cost per person when a ₹ 600 bill is shared by 4 vs 6:",
+     "options": [
+      "₹ 150 vs ₹ 100",
+      "₹ 100 vs ₹ 150",
+      "₹ 150 vs ₹ 150",
+      "₹ 600 each"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    }
+   ]
   }
  ],
  "papers": [

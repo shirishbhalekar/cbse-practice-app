@@ -156,6 +156,237 @@
      "explanation": "Vaccines prepare the immune system to fight a specific germ."
     }
    ]
+  },
+  {
+   "id": "s8-ch02-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch02-s3-01",
+     "q": "Organisms too small to see with naked eyes:",
+     "options": [
+      "Microorganisms",
+      "Macro-organisms",
+      "Plants only",
+      "Fossils"
+     ],
+     "answer": 0,
+     "explanation": "Microbes."
+    },
+    {
+     "id": "s8-ch02-s3-02",
+     "q": "Yeast is a:",
+     "options": [
+      "Fungus",
+      "Bacterium",
+      "Virus",
+      "Alga"
+     ],
+     "answer": 0,
+     "explanation": "Fungus."
+    },
+    {
+     "id": "s8-ch02-s3-03",
+     "q": "Lactobacillus helps make:",
+     "options": [
+      "Curd",
+      "Bread only",
+      "Vinegar",
+      "Cheese only"
+     ],
+     "answer": 0,
+     "explanation": "Bacteria."
+    },
+    {
+     "id": "s8-ch02-s3-04",
+     "q": "Viruses multiply only:",
+     "options": [
+      "Inside living cells",
+      "In soil",
+      "In air",
+      "In water alone"
+     ],
+     "answer": 0,
+     "explanation": "Host."
+    },
+    {
+     "id": "s8-ch02-s3-05",
+     "q": "Microscope was improved by:",
+     "options": [
+      "Leeuwenhoek",
+      "Newton",
+      "Darwin",
+      "Galileo only"
+     ],
+     "answer": 0,
+     "explanation": "Pioneer."
+    },
+    {
+     "id": "s8-ch02-s3-06",
+     "q": "Cell is the:",
+     "options": [
+      "Basic unit of life",
+      "Largest organ",
+      "A virus",
+      "Tissue"
+     ],
+     "answer": 0,
+     "explanation": "Unit."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch02-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch02-s4-01",
+     "q": "Yeast in dough releases:",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "answer": 0,
+     "explanation": "Fermentation."
+    },
+    {
+     "id": "s8-ch02-s4-02",
+     "q": "Rhizobium fixes:",
+     "options": [
+      "Nitrogen",
+      "Carbon",
+      "Oxygen",
+      "Phosphorus"
+     ],
+     "answer": 0,
+     "explanation": "Nitrogen."
+    },
+    {
+     "id": "s8-ch02-s4-03",
+     "q": "Penicillin is an:",
+     "options": [
+      "Antibiotic",
+      "Vaccine",
+      "Virus",
+      "Vitamin"
+     ],
+     "answer": 0,
+     "explanation": "Fleming."
+    },
+    {
+     "id": "s8-ch02-s4-04",
+     "q": "Malaria is caused by a:",
+     "options": [
+      "Protozoan",
+      "Virus",
+      "Bacterium",
+      "Fungus"
+     ],
+     "answer": 0,
+     "explanation": "Plasmodium."
+    },
+    {
+     "id": "s8-ch02-s4-05",
+     "q": "Microbes that decompose waste:",
+     "options": [
+      "Decomposers",
+      "Producers",
+      "Parasites only",
+      "Herbivores"
+     ],
+     "answer": 0,
+     "explanation": "Recycle."
+    },
+    {
+     "id": "s8-ch02-s4-06",
+     "q": "Plant cell has ___ which animal cell lacks.",
+     "options": [
+      "Cell wall",
+      "Nucleus",
+      "Cytoplasm",
+      "Membrane"
+     ],
+     "answer": 0,
+     "explanation": "Cell wall."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch02-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch02-s5-01",
+     "q": "Vaccines work by:",
+     "options": [
+      "Training the immune system",
+      "Killing all microbes",
+      "Feeding microbes",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Immunity."
+    },
+    {
+     "id": "s8-ch02-s5-02",
+     "q": "Food preservation method:",
+     "options": [
+      "Refrigeration",
+      "Leaving in sun wet",
+      "Open storage",
+      "Adding water"
+     ],
+     "answer": 0,
+     "explanation": "Cold slows microbes."
+    },
+    {
+     "id": "s8-ch02-s5-03",
+     "q": "Amoeba is:",
+     "options": [
+      "Unicellular",
+      "Multicellular",
+      "A plant",
+      "A virus"
+     ],
+     "answer": 0,
+     "explanation": "One cell."
+    },
+    {
+     "id": "s8-ch02-s5-04",
+     "q": "Chloroplasts are found in:",
+     "options": [
+      "Plant cells",
+      "Animal cells",
+      "Viruses",
+      "Bacteria only"
+     ],
+     "answer": 0,
+     "explanation": "Photosynthesis."
+    },
+    {
+     "id": "s8-ch02-s5-05",
+     "q": "Covid-19 is caused by a:",
+     "options": [
+      "Virus",
+      "Bacterium",
+      "Fungus",
+      "Protozoan"
+     ],
+     "answer": 0,
+     "explanation": "Coronavirus."
+    },
+    {
+     "id": "s8-ch02-s5-06",
+     "q": "Algae are:",
+     "options": [
+      "Photosynthetic microbes",
+      "Animals",
+      "Viruses",
+      "Metals"
+     ],
+     "answer": 0,
+     "explanation": "Producers."
+    }
+   ]
   }
  ],
  "papers": [

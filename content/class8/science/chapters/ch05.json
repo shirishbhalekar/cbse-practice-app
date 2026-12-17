@@ -156,6 +156,237 @@
      "explanation": "Same direction: add, 8 + 3 = 11 N."
     }
    ]
+  },
+  {
+   "id": "s8-ch05-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch05-s3-01",
+     "q": "Force is a:",
+     "options": [
+      "Push or pull",
+      "Type of energy",
+      "Speed",
+      "Mass"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "s8-ch05-s3-02",
+     "q": "SI unit of force:",
+     "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+     ],
+     "answer": 0,
+     "explanation": "N."
+    },
+    {
+     "id": "s8-ch05-s3-03",
+     "q": "Friction acts:",
+     "options": [
+      "Opposite to motion",
+      "Along motion",
+      "Upward only",
+      "Randomly"
+     ],
+     "answer": 0,
+     "explanation": "Opposes."
+    },
+    {
+     "id": "s8-ch05-s3-04",
+     "q": "Gravity pulls objects:",
+     "options": [
+      "Towards Earth",
+      "Away",
+      "Sideways",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Down."
+    },
+    {
+     "id": "s8-ch05-s3-05",
+     "q": "Magnetic force is a:",
+     "options": [
+      "Non-contact force",
+      "Contact force",
+      "Friction",
+      "Tension only"
+     ],
+     "answer": 0,
+     "explanation": "At distance."
+    },
+    {
+     "id": "s8-ch05-s3-06",
+     "q": "Muscular force is a:",
+     "options": [
+      "Contact force",
+      "Non-contact force",
+      "Gravity",
+      "Electrostatic"
+     ],
+     "answer": 0,
+     "explanation": "Touch."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch05-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch05-s4-01",
+     "q": "Force can change an object's:",
+     "options": [
+      "Speed, direction, shape",
+      "Colour only",
+      "Mass",
+      "Name"
+     ],
+     "answer": 0,
+     "explanation": "Effects."
+    },
+    {
+     "id": "s8-ch05-s4-02",
+     "q": "Ball bearings reduce:",
+     "options": [
+      "Friction",
+      "Gravity",
+      "Mass",
+      "Weight"
+     ],
+     "answer": 0,
+     "explanation": "Rolling."
+    },
+    {
+     "id": "s8-ch05-s4-03",
+     "q": "Rubbed balloon attracts paper due to:",
+     "options": [
+      "Electrostatic force",
+      "Gravity",
+      "Magnetism",
+      "Friction only"
+     ],
+     "answer": 0,
+     "explanation": "Charge."
+    },
+    {
+     "id": "s8-ch05-s4-04",
+     "q": "Weight is:",
+     "options": [
+      "Force of gravity on mass",
+      "Mass itself",
+      "Volume",
+      "Density"
+     ],
+     "answer": 0,
+     "explanation": "mg."
+    },
+    {
+     "id": "s8-ch05-s4-05",
+     "q": "Treads on tyres increase:",
+     "options": [
+      "Friction/grip",
+      "Speed",
+      "Weight",
+      "Air"
+     ],
+     "answer": 0,
+     "explanation": "Grip."
+    },
+    {
+     "id": "s8-ch05-s4-06",
+     "q": "Balanced forces cause:",
+     "options": [
+      "No change in motion",
+      "Acceleration",
+      "Change of shape always",
+      "Explosion"
+     ],
+     "answer": 0,
+     "explanation": "Net zero."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch05-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch05-s5-01",
+     "q": "Fluid friction is also called:",
+     "options": [
+      "Drag",
+      "Weight",
+      "Tension",
+      "Pressure"
+     ],
+     "answer": 0,
+     "explanation": "Drag."
+    },
+    {
+     "id": "s8-ch05-s5-02",
+     "q": "Streamlined shapes reduce:",
+     "options": [
+      "Drag",
+      "Mass",
+      "Gravity",
+      "Weight"
+     ],
+     "answer": 0,
+     "explanation": "Smooth flow."
+    },
+    {
+     "id": "s8-ch05-s5-03",
+     "q": "Lubricants like oil reduce:",
+     "options": [
+      "Friction",
+      "Gravity",
+      "Mass",
+      "Inertia"
+     ],
+     "answer": 0,
+     "explanation": "Smooth."
+    },
+    {
+     "id": "s8-ch05-s5-04",
+     "q": "Spring balance measures:",
+     "options": [
+      "Force/weight",
+      "Length",
+      "Time",
+      "Temperature"
+     ],
+     "answer": 0,
+     "explanation": "Newtons."
+    },
+    {
+     "id": "s8-ch05-s5-05",
+     "q": "Two forces 5 N right and 3 N left; net:",
+     "options": [
+      "2 N right",
+      "8 N right",
+      "2 N left",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "Subtract."
+    },
+    {
+     "id": "s8-ch05-s5-06",
+     "q": "Friction produces:",
+     "options": [
+      "Heat",
+      "Cold",
+      "Light only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Rubbing hands."
+    }
+   ]
   }
  ],
  "papers": [

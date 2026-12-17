@@ -156,6 +156,237 @@
      "explanation": "Mosquitoes lay eggs in stagnant water."
     }
    ]
+  },
+  {
+   "id": "s8-ch03-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch03-s3-01",
+     "q": "Health means:",
+     "options": [
+      "Physical, mental and social well-being",
+      "Only no disease",
+      "Only strength",
+      "Only weight"
+     ],
+     "answer": 0,
+     "explanation": "WHO."
+    },
+    {
+     "id": "s8-ch03-s3-02",
+     "q": "Communicable diseases spread through:",
+     "options": [
+      "Microbes",
+      "Genes only",
+      "Diet only",
+      "Age"
+     ],
+     "answer": 0,
+     "explanation": "Infectious."
+    },
+    {
+     "id": "s8-ch03-s3-03",
+     "q": "Diabetes is a ___ disease.",
+     "options": [
+      "Non-communicable",
+      "Communicable",
+      "Viral",
+      "Bacterial"
+     ],
+     "answer": 0,
+     "explanation": "Lifestyle."
+    },
+    {
+     "id": "s8-ch03-s3-04",
+     "q": "Mosquitoes spread:",
+     "options": [
+      "Malaria and dengue",
+      "Diabetes",
+      "Cancer",
+      "Asthma"
+     ],
+     "answer": 0,
+     "explanation": "Vectors."
+    },
+    {
+     "id": "s8-ch03-s3-05",
+     "q": "Washing hands prevents:",
+     "options": [
+      "Spread of germs",
+      "Exercise",
+      "Sleep",
+      "Growth"
+     ],
+     "answer": 0,
+     "explanation": "Hygiene."
+    },
+    {
+     "id": "s8-ch03-s3-06",
+     "q": "Balanced diet includes:",
+     "options": [
+      "All nutrients in right amounts",
+      "Only carbohydrates",
+      "Only fats",
+      "Only sweets"
+     ],
+     "answer": 0,
+     "explanation": "Balance."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch03-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch03-s4-01",
+     "q": "Tuberculosis is caused by a:",
+     "options": [
+      "Bacterium",
+      "Virus",
+      "Fungus",
+      "Protozoan"
+     ],
+     "answer": 0,
+     "explanation": "TB."
+    },
+    {
+     "id": "s8-ch03-s4-02",
+     "q": "Polio is prevented by:",
+     "options": [
+      "Vaccination",
+      "Antibiotics",
+      "Surgery",
+      "Diet only"
+     ],
+     "answer": 0,
+     "explanation": "OPV."
+    },
+    {
+     "id": "s8-ch03-s4-03",
+     "q": "Typhoid spreads through:",
+     "options": [
+      "Contaminated food and water",
+      "Air only",
+      "Touch only",
+      "Mosquitoes"
+     ],
+     "answer": 0,
+     "explanation": "Food/water."
+    },
+    {
+     "id": "s8-ch03-s4-04",
+     "q": "Exercise helps:",
+     "options": [
+      "Heart and mind",
+      "Nothing",
+      "Only bones",
+      "Only weight gain"
+     ],
+     "answer": 0,
+     "explanation": "Health."
+    },
+    {
+     "id": "s8-ch03-s4-05",
+     "q": "Stress can be reduced by:",
+     "options": [
+      "Talking, yoga, rest",
+      "Skipping sleep",
+      "Junk food",
+      "Isolation"
+     ],
+     "answer": 0,
+     "explanation": "Mental health."
+    },
+    {
+     "id": "s8-ch03-s4-06",
+     "q": "Immunity means:",
+     "options": [
+      "Body's ability to fight disease",
+      "Getting sick often",
+      "Being tall",
+      "Eating more"
+     ],
+     "answer": 0,
+     "explanation": "Defence."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch03-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch03-s5-01",
+     "q": "Antibiotics do NOT work against:",
+     "options": [
+      "Viruses",
+      "Bacteria",
+      "Some infections",
+      "TB"
+     ],
+     "answer": 0,
+     "explanation": "Viral."
+    },
+    {
+     "id": "s8-ch03-s5-02",
+     "q": "Dengue mosquito breeds in:",
+     "options": [
+      "Clean stagnant water",
+      "Running rivers",
+      "Dry sand",
+      "Air"
+     ],
+     "answer": 0,
+     "explanation": "Aedes."
+    },
+    {
+     "id": "s8-ch03-s5-03",
+     "q": "Tobacco use harms:",
+     "options": [
+      "Lungs and heart",
+      "Nothing",
+      "Only teeth",
+      "Only hair"
+     ],
+     "answer": 0,
+     "explanation": "Harm."
+    },
+    {
+     "id": "s8-ch03-s5-04",
+     "q": "Healthy sleep for teens:",
+     "options": [
+      "8–10 hours",
+      "3–4 hours",
+      "12–14 hours",
+      "1–2 hours"
+     ],
+     "answer": 0,
+     "explanation": "Sleep."
+    },
+    {
+     "id": "s8-ch03-s5-05",
+     "q": "Cholera spreads mainly through:",
+     "options": [
+      "Contaminated water",
+      "Mosquitoes",
+      "Air",
+      "Genes"
+     ],
+     "answer": 0,
+     "explanation": "Water."
+    },
+    {
+     "id": "s8-ch03-s5-06",
+     "q": "Herd immunity is achieved when:",
+     "options": [
+      "Most people are vaccinated",
+      "Nobody is vaccinated",
+      "Only children",
+      "Only adults"
+     ],
+     "answer": 0,
+     "explanation": "Community."
+    }
+   ]
   }
  ],
  "papers": [

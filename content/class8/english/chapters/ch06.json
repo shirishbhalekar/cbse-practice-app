@@ -156,6 +156,237 @@
      "explanation": "Notices are short — about 50 words."
     }
    ]
+  },
+  {
+   "id": "e8-ch06-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch06-s3-01",
+     "q": "A report is usually written in:",
+     "options": [
+      "Past tense, passive often",
+      "Future tense only",
+      "Poetic form",
+      "Dialogue"
+     ],
+     "answer": 0,
+     "explanation": "Reports."
+    },
+    {
+     "id": "e8-ch06-s3-02",
+     "q": "A diary entry is:",
+     "options": [
+      "Personal and informal",
+      "Formal",
+      "Official",
+      "A notice"
+     ],
+     "answer": 0,
+     "explanation": "Personal."
+    },
+    {
+     "id": "e8-ch06-s3-03",
+     "q": "Formal letter must include:",
+     "options": [
+      "Subject line",
+      "Emojis",
+      "Slang",
+      "No address"
+     ],
+     "answer": 0,
+     "explanation": "Subject."
+    },
+    {
+     "id": "e8-ch06-s3-04",
+     "q": "Report heading should be:",
+     "options": [
+      "Short and informative",
+      "Long and vague",
+      "A question only",
+      "Absent"
+     ],
+     "answer": 0,
+     "explanation": "Heading."
+    },
+    {
+     "id": "e8-ch06-s3-05",
+     "q": "A diary entry begins with:",
+     "options": [
+      "Date, day and time",
+      "Subject line",
+      "Sir/Madam",
+      "To the editor"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    },
+    {
+     "id": "e8-ch06-s3-06",
+     "q": "Letter to the editor discusses:",
+     "options": [
+      "A public issue",
+      "Personal secrets",
+      "Recipes",
+      "Jokes"
+     ],
+     "answer": 0,
+     "explanation": "Public."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch06-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch06-s4-01",
+     "q": "Report byline gives:",
+     "options": [
+      "Writer's name",
+      "Date only",
+      "Place only",
+      "Title"
+     ],
+     "answer": 0,
+     "explanation": "Byline."
+    },
+    {
+     "id": "e8-ch06-s4-02",
+     "q": "Complaint letter tone:",
+     "options": [
+      "Firm but polite",
+      "Rude",
+      "Casual",
+      "Humorous"
+     ],
+     "answer": 0,
+     "explanation": "Tone."
+    },
+    {
+     "id": "e8-ch06-s4-03",
+     "q": "In a diary entry we express:",
+     "options": [
+      "Feelings and reflections",
+      "Only facts",
+      "Commands",
+      "Advertisements"
+     ],
+     "answer": 0,
+     "explanation": "Reflection."
+    },
+    {
+     "id": "e8-ch06-s4-04",
+     "q": "Closing for a formal letter to an unknown person:",
+     "options": [
+      "Yours faithfully",
+      "Yours lovingly",
+      "Your friend",
+      "Cheers"
+     ],
+     "answer": 0,
+     "explanation": "Faithfully."
+    },
+    {
+     "id": "e8-ch06-s4-05",
+     "q": "A report on a school event answers:",
+     "options": [
+      "What, when, where, who, how",
+      "Only who",
+      "Only when",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "5 Ws and H."
+    },
+    {
+     "id": "e8-ch06-s4-06",
+     "q": "Word limit for a school report usually:",
+     "options": [
+      "150–200 words",
+      "10 words",
+      "1000 words",
+      "No limit"
+     ],
+     "answer": 0,
+     "explanation": "Brief."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch06-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch06-s5-01",
+     "q": "Formal letters avoid:",
+     "options": [
+      "Contractions and slang",
+      "Polite words",
+      "Subject line",
+      "Date"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    },
+    {
+     "id": "e8-ch06-s5-02",
+     "q": "A good conclusion in a report:",
+     "options": [
+      "Sums up the event's significance",
+      "Starts a new story",
+      "Is absent",
+      "Is a joke"
+     ],
+     "answer": 0,
+     "explanation": "Wrap-up."
+    },
+    {
+     "id": "e8-ch06-s5-03",
+     "q": "Diary entries are written in:",
+     "options": [
+      "First person",
+      "Third person only",
+      "Second person",
+      "Passive only"
+     ],
+     "answer": 0,
+     "explanation": "I."
+    },
+    {
+     "id": "e8-ch06-s5-04",
+     "q": "Order letter includes:",
+     "options": [
+      "Item list with quantities",
+      "Poems",
+      "Complaints only",
+      "Diary notes"
+     ],
+     "answer": 0,
+     "explanation": "Order."
+    },
+    {
+     "id": "e8-ch06-s5-05",
+     "q": "A report is written for:",
+     "options": [
+      "Readers who were not there",
+      "Oneself only",
+      "Teachers only",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explanation": "Inform."
+    },
+    {
+     "id": "e8-ch06-s5-06",
+     "q": "Paragraphing in letters makes them:",
+     "options": [
+      "Clear and organised",
+      "Confusing",
+      "Long",
+      "Informal"
+     ],
+     "answer": 0,
+     "explanation": "Clarity."
+    }
+   ]
   }
  ],
  "papers": [

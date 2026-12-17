@@ -156,6 +156,237 @@
      "explanation": "Ice melts at 0 °C at normal pressure."
     }
    ]
+  },
+  {
+   "id": "s8-ch07-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch07-s3-01",
+     "q": "Matter is made of:",
+     "options": [
+      "Tiny particles",
+      "Continuous material",
+      "Light",
+      "Energy only"
+     ],
+     "answer": 0,
+     "explanation": "Particulate."
+    },
+    {
+     "id": "s8-ch07-s3-02",
+     "q": "Particles in solids are:",
+     "options": [
+      "Closely packed",
+      "Far apart",
+      "Moving freely",
+      "Absent"
+     ],
+     "answer": 0,
+     "explanation": "Solid."
+    },
+    {
+     "id": "s8-ch07-s3-03",
+     "q": "Diffusion is fastest in:",
+     "options": [
+      "Gases",
+      "Liquids",
+      "Solids",
+      "Metals"
+     ],
+     "answer": 0,
+     "explanation": "Free movement."
+    },
+    {
+     "id": "s8-ch07-s3-04",
+     "q": "Gases can be:",
+     "options": [
+      "Compressed easily",
+      "Not compressed",
+      "Poured like solids",
+      "Cut"
+     ],
+     "answer": 0,
+     "explanation": "Spaces."
+    },
+    {
+     "id": "s8-ch07-s3-05",
+     "q": "Heating increases particle:",
+     "options": [
+      "Movement (kinetic energy)",
+      "Size",
+      "Number",
+      "Mass"
+     ],
+     "answer": 0,
+     "explanation": "Motion."
+    },
+    {
+     "id": "s8-ch07-s3-06",
+     "q": "Smell of food spreads due to:",
+     "options": [
+      "Diffusion",
+      "Condensation",
+      "Freezing",
+      "Melting"
+     ],
+     "answer": 0,
+     "explanation": "Diffusion."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch07-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch07-s4-01",
+     "q": "Liquids have:",
+     "options": [
+      "Fixed volume, no fixed shape",
+      "Fixed shape",
+      "No fixed volume",
+      "No mass"
+     ],
+     "answer": 0,
+     "explanation": "Liquid."
+    },
+    {
+     "id": "s8-ch07-s4-02",
+     "q": "Ink spreading in water shows:",
+     "options": [
+      "Particles moving",
+      "No movement",
+      "Freezing",
+      "Burning"
+     ],
+     "answer": 0,
+     "explanation": "Diffusion."
+    },
+    {
+     "id": "s8-ch07-s4-03",
+     "q": "Sugar dissolving shows particles have:",
+     "options": [
+      "Spaces between them",
+      "No spaces",
+      "No motion",
+      "Fixed shape"
+     ],
+     "answer": 0,
+     "explanation": "Spaces."
+    },
+    {
+     "id": "s8-ch07-s4-04",
+     "q": "Interparticle attraction is strongest in:",
+     "options": [
+      "Solids",
+      "Liquids",
+      "Gases",
+      "Plasma"
+     ],
+     "answer": 0,
+     "explanation": "Solid."
+    },
+    {
+     "id": "s8-ch07-s4-05",
+     "q": "Melting point is when:",
+     "options": [
+      "Solid changes to liquid",
+      "Liquid boils",
+      "Gas condenses",
+      "Nothing changes"
+     ],
+     "answer": 0,
+     "explanation": "Melting."
+    },
+    {
+     "id": "s8-ch07-s4-06",
+     "q": "Evaporation causes:",
+     "options": [
+      "Cooling",
+      "Heating",
+      "Freezing",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Cooling."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch07-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch07-s5-01",
+     "q": "Brownian motion is:",
+     "options": [
+      "Random movement of particles",
+      "Straight-line motion",
+      "Rotation",
+      "Rest"
+     ],
+     "answer": 0,
+     "explanation": "Random."
+    },
+    {
+     "id": "s8-ch07-s5-02",
+     "q": "Gases fill:",
+     "options": [
+      "The whole container",
+      "Only bottom",
+      "Only top",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Expand."
+    },
+    {
+     "id": "s8-ch07-s5-03",
+     "q": "Boiling point of water at sea level:",
+     "options": [
+      "100 °C",
+      "0 °C",
+      "50 °C",
+      "200 °C"
+     ],
+     "answer": 0,
+     "explanation": "100."
+    },
+    {
+     "id": "s8-ch07-s5-04",
+     "q": "Solids have:",
+     "options": [
+      "Fixed shape and volume",
+      "No shape",
+      "No volume",
+      "Flow"
+     ],
+     "answer": 0,
+     "explanation": "Rigid."
+    },
+    {
+     "id": "s8-ch07-s5-05",
+     "q": "Sublimation example:",
+     "options": [
+      "Camphor",
+      "Ice",
+      "Water",
+      "Salt"
+     ],
+     "answer": 0,
+     "explanation": "Solid to gas."
+    },
+    {
+     "id": "s8-ch07-s5-06",
+     "q": "Hot tea cools faster in a saucer because:",
+     "options": [
+      "More surface area for evaporation",
+      "Saucer is cold",
+      "Less tea",
+      "Air enters"
+     ],
+     "answer": 0,
+     "explanation": "Area."
+    }
+   ]
   }
  ],
  "papers": [

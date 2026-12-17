@@ -156,6 +156,237 @@
      "explanation": "They were held in 1951–52."
     }
    ]
+  },
+  {
+   "id": "ss8-ch05-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch05-s3-01",
+     "q": "Universal adult franchise means:",
+     "options": [
+      "Every adult can vote",
+      "Only rich vote",
+      "Only men vote",
+      "Only literate vote"
+     ],
+     "answer": 0,
+     "explanation": "Equal vote."
+    },
+    {
+     "id": "ss8-ch05-s3-02",
+     "q": "Voting age in India:",
+     "options": [
+      "18",
+      "21",
+      "16",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "61st Amendment."
+    },
+    {
+     "id": "ss8-ch05-s3-03",
+     "q": "Elections are conducted by the:",
+     "options": [
+      "Election Commission",
+      "Supreme Court",
+      "Parliament",
+      "President"
+     ],
+     "answer": 0,
+     "explanation": "ECI."
+    },
+    {
+     "id": "ss8-ch05-s3-04",
+     "q": "EVM stands for:",
+     "options": [
+      "Electronic Voting Machine",
+      "Election Vote Mark",
+      "Every Voter's Mark",
+      "Electoral Verification Method"
+     ],
+     "answer": 0,
+     "explanation": "EVM."
+    },
+    {
+     "id": "ss8-ch05-s3-05",
+     "q": "Lok Sabha elections are held every:",
+     "options": [
+      "5 years",
+      "4 years",
+      "6 years",
+      "3 years"
+     ],
+     "answer": 0,
+     "explanation": "Five."
+    },
+    {
+     "id": "ss8-ch05-s3-06",
+     "q": "Secret ballot ensures:",
+     "options": [
+      "Free voting",
+      "Open voting",
+      "Forced voting",
+      "No voting"
+     ],
+     "answer": 0,
+     "explanation": "Secrecy."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch05-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch05-s4-01",
+     "q": "NOTA means:",
+     "options": [
+      "None of the Above",
+      "Not On The App",
+      "No Other Than All",
+      "New Option To All"
+     ],
+     "answer": 0,
+     "explanation": "Option."
+    },
+    {
+     "id": "ss8-ch05-s4-02",
+     "q": "VVPAT gives:",
+     "options": [
+      "Paper trail of vote",
+      "Voter ID",
+      "Ration card",
+      "Ballot box"
+     ],
+     "answer": 0,
+     "explanation": "Verification."
+    },
+    {
+     "id": "ss8-ch05-s4-03",
+     "q": "Model Code of Conduct guides:",
+     "options": [
+      "Parties and candidates during elections",
+      "Shops",
+      "Schools",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "Rules."
+    },
+    {
+     "id": "ss8-ch05-s4-04",
+     "q": "Constituency means:",
+     "options": [
+      "Area that elects a representative",
+      "A party",
+      "A court",
+      "A state"
+     ],
+     "answer": 0,
+     "explanation": "Area."
+    },
+    {
+     "id": "ss8-ch05-s4-05",
+     "q": "First general elections in India:",
+     "options": [
+      "1951–52",
+      "1947",
+      "1950",
+      "1962"
+     ],
+     "answer": 0,
+     "explanation": "First."
+    },
+    {
+     "id": "ss8-ch05-s4-06",
+     "q": "Indelible ink prevents:",
+     "options": [
+      "Double voting",
+      "Single voting",
+      "Counting",
+      "Campaigning"
+     ],
+     "answer": 0,
+     "explanation": "Fraud."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch05-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch05-s5-01",
+     "q": "Reserved constituencies are for:",
+     "options": [
+      "SC and ST",
+      "Only women",
+      "Only youth",
+      "Only rich"
+     ],
+     "answer": 0,
+     "explanation": "Representation."
+    },
+    {
+     "id": "ss8-ch05-s5-02",
+     "q": "Voter ID card is issued by:",
+     "options": [
+      "Election Commission",
+      "Police",
+      "Bank",
+      "School"
+     ],
+     "answer": 0,
+     "explanation": "EPIC."
+    },
+    {
+     "id": "ss8-ch05-s5-03",
+     "q": "Candidate with most votes wins in:",
+     "options": [
+      "First-past-the-post system",
+      "Proportional system",
+      "Lottery",
+      "Appointment"
+     ],
+     "answer": 0,
+     "explanation": "FPTP."
+    },
+    {
+     "id": "ss8-ch05-s5-04",
+     "q": "Rajya Sabha members are elected by:",
+     "options": [
+      "State legislatures",
+      "People directly",
+      "President",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "Indirect."
+    },
+    {
+     "id": "ss8-ch05-s5-05",
+     "q": "Free and fair elections are basic to:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Monarchy",
+      "Anarchy"
+     ],
+     "answer": 0,
+     "explanation": "Democracy."
+    },
+    {
+     "id": "ss8-ch05-s5-06",
+     "q": "Chief Election Commissioner heads:",
+     "options": [
+      "Election Commission",
+      "Parliament",
+      "Supreme Court",
+      "Cabinet"
+     ],
+     "answer": 0,
+     "explanation": "CEC."
+    }
+   ]
   }
  ],
  "papers": [

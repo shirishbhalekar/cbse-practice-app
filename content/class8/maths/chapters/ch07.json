@@ -156,6 +156,237 @@
      "explanation": "10 × 2/5."
     }
    ]
+  },
+  {
+   "id": "m8-ch07-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch07-s3-01",
+     "q": "Ratio 12 : 18 in simplest form:",
+     "options": [
+      "2 : 3",
+      "3 : 2",
+      "6 : 9",
+      "4 : 6"
+     ],
+     "answer": 0,
+     "explanation": "÷6."
+    },
+    {
+     "id": "m8-ch07-s3-02",
+     "q": "If 3 pens cost ₹ 45, 7 pens cost:",
+     "options": [
+      "₹ 105",
+      "₹ 90",
+      "₹ 115",
+      "₹ 135"
+     ],
+     "answer": 0,
+     "explanation": "₹ 15 each."
+    },
+    {
+     "id": "m8-ch07-s3-03",
+     "q": "Direct proportion means as one increases the other:",
+     "options": [
+      "Increases in same ratio",
+      "Decreases",
+      "Stays same",
+      "Becomes zero"
+     ],
+     "answer": 0,
+     "explanation": "Direct."
+    },
+    {
+     "id": "m8-ch07-s3-04",
+     "q": "Map scale 1 : 1000; 5 cm on map =",
+     "options": [
+      "50 m",
+      "5 m",
+      "500 m",
+      "5 km"
+     ],
+     "answer": 0,
+     "explanation": "5000 cm."
+    },
+    {
+     "id": "m8-ch07-s3-05",
+     "q": "Are 2 : 5 and 6 : 15 in proportion?",
+     "options": [
+      "Yes",
+      "No",
+      "Only if doubled",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "Equivalent."
+    },
+    {
+     "id": "m8-ch07-s3-06",
+     "q": "Unitary method: 8 kg cost ₹ 240, 1 kg:",
+     "options": [
+      "₹ 30",
+      "₹ 32",
+      "₹ 24",
+      "₹ 20"
+     ],
+     "answer": 0,
+     "explanation": "240 ÷ 8."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch07-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch07-s4-01",
+     "q": "Divide ₹ 600 in ratio 1 : 2:",
+     "options": [
+      "₹ 200, ₹ 400",
+      "₹ 300, ₹ 300",
+      "₹ 100, ₹ 500",
+      "₹ 250, ₹ 350"
+     ],
+     "answer": 0,
+     "explanation": "3 parts."
+    },
+    {
+     "id": "m8-ch07-s4-02",
+     "q": "Recipe for 4 needs 2 cups rice; for 10:",
+     "options": [
+      "5 cups",
+      "4 cups",
+      "8 cups",
+      "6 cups"
+     ],
+     "answer": 0,
+     "explanation": "Scale 2.5."
+    },
+    {
+     "id": "m8-ch07-s4-03",
+     "q": "Percentage form of 3/4:",
+     "options": [
+      "75%",
+      "34%",
+      "43%",
+      "25%"
+     ],
+     "answer": 0,
+     "explanation": "× 100."
+    },
+    {
+     "id": "m8-ch07-s4-04",
+     "q": "A car goes 150 km on 10 L; on 4 L:",
+     "options": [
+      "60 km",
+      "40 km",
+      "75 km",
+      "50 km"
+     ],
+     "answer": 0,
+     "explanation": "15 km/L."
+    },
+    {
+     "id": "m8-ch07-s4-05",
+     "q": "Mean proportional of 4 and 9:",
+     "options": [
+      "6",
+      "6.5",
+      "13",
+      "36"
+     ],
+     "answer": 0,
+     "explanation": "√36."
+    },
+    {
+     "id": "m8-ch07-s4-06",
+     "q": "If x : 6 = 5 : 3, x =",
+     "options": [
+      "10",
+      "9",
+      "8",
+      "18"
+     ],
+     "answer": 0,
+     "explanation": "Cross multiply."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch07-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch07-s5-01",
+     "q": "20% of 250:",
+     "options": [
+      "50",
+      "25",
+      "200",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "250/5."
+    },
+    {
+     "id": "m8-ch07-s5-02",
+     "q": "Ratio of 50 paise to ₹ 2:",
+     "options": [
+      "1 : 4",
+      "50 : 2",
+      "25 : 1",
+      "1 : 2"
+     ],
+     "answer": 0,
+     "explanation": "50 : 200."
+    },
+    {
+     "id": "m8-ch07-s5-03",
+     "q": "Height of a pole 3 m casts 2 m shadow; at same time a tree with 10 m shadow:",
+     "options": [
+      "15 m",
+      "20 m",
+      "6.7 m",
+      "13 m"
+     ],
+     "answer": 0,
+     "explanation": "Direct."
+    },
+    {
+     "id": "m8-ch07-s5-04",
+     "q": "Speed 60 km/h, distance in 2.5 h:",
+     "options": [
+      "150 km",
+      "120 km",
+      "24 km",
+      "180 km"
+     ],
+     "answer": 0,
+     "explanation": "Direct."
+    },
+    {
+     "id": "m8-ch07-s5-05",
+     "q": "Compare 3 : 4 and 5 : 7:",
+     "options": [
+      "3 : 4 is greater",
+      "5 : 7 is greater",
+      "Equal",
+      "Cannot compare"
+     ],
+     "answer": 0,
+     "explanation": "21/28 > 20/28."
+    },
+    {
+     "id": "m8-ch07-s5-06",
+     "q": "Increase 80 by 25%:",
+     "options": [
+      "100",
+      "105",
+      "85",
+      "120"
+     ],
+     "answer": 0,
+     "explanation": "80 × 1.25."
+    }
+   ]
   }
  ],
  "papers": [

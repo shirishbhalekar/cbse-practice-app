@@ -156,6 +156,237 @@
      "explanation": "2(15 + b) = 50."
     }
    ]
+  },
+  {
+   "id": "m8-ch13-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch13-s3-01",
+     "q": "Solve 2x + 5 = 17:",
+     "options": [
+      "6",
+      "11",
+      "8.5",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "2x = 12."
+    },
+    {
+     "id": "m8-ch13-s3-02",
+     "q": "Simplify 3(x − 2) + 4:",
+     "options": [
+      "3x − 2",
+      "3x + 2",
+      "3x − 6",
+      "x − 2"
+     ],
+     "answer": 0,
+     "explanation": "3x − 6 + 4."
+    },
+    {
+     "id": "m8-ch13-s3-03",
+     "q": "If a + b = 10 and a − b = 4, a =",
+     "options": [
+      "7",
+      "3",
+      "6",
+      "14"
+     ],
+     "answer": 0,
+     "explanation": "2a = 14."
+    },
+    {
+     "id": "m8-ch13-s3-04",
+     "q": "Solve x/3 − 2 = 4:",
+     "options": [
+      "18",
+      "6",
+      "2",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "x/3 = 6."
+    },
+    {
+     "id": "m8-ch13-s3-05",
+     "q": "Think of a number, double it, add 6, halve it, subtract original: result:",
+     "options": [
+      "3",
+      "6",
+      "0",
+      "Depends"
+     ],
+     "answer": 0,
+     "explanation": "(2n + 6)/2 − n."
+    },
+    {
+     "id": "m8-ch13-s3-06",
+     "q": "Expression for three consecutive numbers starting n:",
+     "options": [
+      "n, n + 1, n + 2",
+      "n, 2n, 3n",
+      "n, n + 2, n + 4",
+      "n − 1, n, n"
+     ],
+     "answer": 0,
+     "explanation": "Consecutive."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch13-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch13-s4-01",
+     "q": "Sum of three consecutive numbers 3n + 3 is always divisible by:",
+     "options": [
+      "3",
+      "2",
+      "5",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "Factor 3."
+    },
+    {
+     "id": "m8-ch13-s4-02",
+     "q": "Solve 5x − 3 = 2x + 9:",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "3x = 12."
+    },
+    {
+     "id": "m8-ch13-s4-03",
+     "q": "Factorise 6x + 9:",
+     "options": [
+      "3(2x + 3)",
+      "6(x + 9)",
+      "9(x + 6)",
+      "3(2x + 9)"
+     ],
+     "answer": 0,
+     "explanation": "HCF 3."
+    },
+    {
+     "id": "m8-ch13-s4-04",
+     "q": "If 3y = 2y + 7, y =",
+     "options": [
+      "7",
+      "1",
+      "5",
+      "14"
+     ],
+     "answer": 0,
+     "explanation": "Subtract 2y."
+    },
+    {
+     "id": "m8-ch13-s4-05",
+     "q": "Value of a² − b² for a = 7, b = 3:",
+     "options": [
+      "40",
+      "16",
+      "58",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "49 − 9."
+    },
+    {
+     "id": "m8-ch13-s4-06",
+     "q": "Rule for n-th even number:",
+     "options": [
+      "2n",
+      "n + 2",
+      "2n − 1",
+      "n²"
+     ],
+     "answer": 0,
+     "explanation": "Even."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch13-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch13-s5-01",
+     "q": "Solve (x + 4)/2 = 7:",
+     "options": [
+      "10",
+      "3",
+      "18",
+      "11"
+     ],
+     "answer": 0,
+     "explanation": "x + 4 = 14."
+    },
+    {
+     "id": "m8-ch13-s5-02",
+     "q": "Factorise x² − 9:",
+     "options": [
+      "(x − 3)(x + 3)",
+      "(x − 9)(x + 1)",
+      "(x − 3)²",
+      "x(x − 9)"
+     ],
+     "answer": 0,
+     "explanation": "Difference of squares."
+    },
+    {
+     "id": "m8-ch13-s5-03",
+     "q": "A number's 5 times exceeds its 3 times by 18; number:",
+     "options": [
+      "9",
+      "6",
+      "18",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "2n = 18."
+    },
+    {
+     "id": "m8-ch13-s5-04",
+     "q": "Simplify 2a + 3b − a + b:",
+     "options": [
+      "a + 4b",
+      "3a + 4b",
+      "a + 2b",
+      "a − 4b"
+     ],
+     "answer": 0,
+     "explanation": "Collect."
+    },
+    {
+     "id": "m8-ch13-s5-05",
+     "q": "If 4(x − 1) = 2(x + 3), x =",
+     "options": [
+      "5",
+      "2",
+      "4",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "2x = 10."
+    },
+    {
+     "id": "m8-ch13-s5-06",
+     "q": "Age puzzle: father is 3 times son; in 10 years twice; son now:",
+     "options": [
+      "10",
+      "20",
+      "15",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "3s + 10 = 2(s + 10)."
+    }
+   ]
   }
  ],
  "papers": [

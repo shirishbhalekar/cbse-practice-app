@@ -156,6 +156,237 @@
      "explanation": "'News' is singular."
     }
    ]
+  },
+  {
+   "id": "e8-ch02-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch02-s3-01",
+     "q": "'The list of items ___ on the desk.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Subject: list."
+    },
+    {
+     "id": "e8-ch02-s3-02",
+     "q": "'Neither the teacher nor the students ___ present.'",
+     "options": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "Nearer subject."
+    },
+    {
+     "id": "e8-ch02-s3-03",
+     "q": "'Each of the boys ___ a book.'",
+     "options": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "Each = singular."
+    },
+    {
+     "id": "e8-ch02-s3-04",
+     "q": "'The news ___ good.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Uncountable."
+    },
+    {
+     "id": "e8-ch02-s3-05",
+     "q": "'Bread and butter ___ my breakfast.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Single idea."
+    },
+    {
+     "id": "e8-ch02-s3-06",
+     "q": "'Mathematics ___ my favourite subject.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Singular."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch02-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch02-s4-01",
+     "q": "'The team ___ playing well.' (as a unit)",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Collective."
+    },
+    {
+     "id": "e8-ch02-s4-02",
+     "q": "'Everyone ___ invited.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have been all"
+     ],
+     "answer": 0,
+     "explanation": "Singular."
+    },
+    {
+     "id": "e8-ch02-s4-03",
+     "q": "'Either you or he ___ to go.'",
+     "options": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "Nearer: he."
+    },
+    {
+     "id": "e8-ch02-s4-04",
+     "q": "'The scissors ___ sharp.'",
+     "options": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "Plural noun."
+    },
+    {
+     "id": "e8-ch02-s4-05",
+     "q": "'One of my friends ___ a doctor.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "One."
+    },
+    {
+     "id": "e8-ch02-s4-06",
+     "q": "'A number of students ___ absent.'",
+     "options": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "A number of = plural."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch02-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch02-s5-01",
+     "q": "'The number of students ___ growing.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "The number = singular."
+    },
+    {
+     "id": "e8-ch02-s5-02",
+     "q": "'Ten kilometres ___ a long walk.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Distance as unit."
+    },
+    {
+     "id": "e8-ch02-s5-03",
+     "q": "'The pair of shoes ___ new.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Pair."
+    },
+    {
+     "id": "e8-ch02-s5-04",
+     "q": "'Not only the students but also the teacher ___ happy.'",
+     "options": [
+      "was",
+      "were",
+      "are",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Nearer."
+    },
+    {
+     "id": "e8-ch02-s5-05",
+     "q": "'Many a man ___ tried.'",
+     "options": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "Singular."
+    },
+    {
+     "id": "e8-ch02-s5-06",
+     "q": "'The furniture ___ expensive.'",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Uncountable."
+    }
+   ]
   }
  ],
  "papers": [

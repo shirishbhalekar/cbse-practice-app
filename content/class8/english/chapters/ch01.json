@@ -156,6 +156,237 @@
      "explanation": "Since + continuing action."
     }
    ]
+  },
+  {
+   "id": "e8-ch01-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch01-s3-01",
+     "q": "'She ___ (work) here for ten years.'",
+     "options": [
+      "has been working",
+      "is working",
+      "worked",
+      "works"
+     ],
+     "answer": 0,
+     "explanation": "Duration up to now."
+    },
+    {
+     "id": "e8-ch01-s3-02",
+     "q": "'By the time we reached, the film ___.'",
+     "options": [
+      "had started",
+      "has started",
+      "starts",
+      "was start"
+     ],
+     "answer": 0,
+     "explanation": "Past perfect."
+    },
+    {
+     "id": "e8-ch01-s3-03",
+     "q": "'I ___ my keys. Can you help me find them?'",
+     "options": [
+      "have lost",
+      "had lost",
+      "lose",
+      "am losing"
+     ],
+     "answer": 0,
+     "explanation": "Present result."
+    },
+    {
+     "id": "e8-ch01-s3-04",
+     "q": "'They ___ (wait) for an hour when the bus came.'",
+     "options": [
+      "had been waiting",
+      "have been waiting",
+      "waited",
+      "are waiting"
+     ],
+     "answer": 0,
+     "explanation": "Past perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s3-05",
+     "q": "'By 2030, she ___ (graduate).'",
+     "options": [
+      "will have graduated",
+      "graduates",
+      "has graduated",
+      "graduated"
+     ],
+     "answer": 0,
+     "explanation": "Future perfect."
+    },
+    {
+     "id": "e8-ch01-s3-06",
+     "q": "Present perfect uses:",
+     "options": [
+      "has/have + past participle",
+      "had + V3",
+      "will + V1",
+      "was + -ing"
+     ],
+     "answer": 0,
+     "explanation": "Form."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch01-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch01-s4-01",
+     "q": "'He ___ just ___ his lunch.'",
+     "options": [
+      "has, finished",
+      "had, finish",
+      "is, finishing",
+      "was, finished"
+     ],
+     "answer": 0,
+     "explanation": "Just."
+    },
+    {
+     "id": "e8-ch01-s4-02",
+     "q": "'How long ___ you ___ English?'",
+     "options": [
+      "have, been learning",
+      "had, learnt",
+      "are, learn",
+      "did, learning"
+     ],
+     "answer": 0,
+     "explanation": "Duration."
+    },
+    {
+     "id": "e8-ch01-s4-03",
+     "q": "'She was tired because she ___ all day.'",
+     "options": [
+      "had been running",
+      "has run",
+      "runs",
+      "will run"
+     ],
+     "answer": 0,
+     "explanation": "Cause in past."
+    },
+    {
+     "id": "e8-ch01-s4-04",
+     "q": "'I ___ never ___ to Paris.'",
+     "options": [
+      "have, been",
+      "had, go",
+      "am, going",
+      "was, went"
+     ],
+     "answer": 0,
+     "explanation": "Experience."
+    },
+    {
+     "id": "e8-ch01-s4-05",
+     "q": "'By next month, they ___ here for a year.'",
+     "options": [
+      "will have been living",
+      "are living",
+      "lived",
+      "have lived"
+     ],
+     "answer": 0,
+     "explanation": "Future perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s4-06",
+     "q": "Which signals present perfect?",
+     "options": [
+      "already, yet, since",
+      "yesterday, ago",
+      "tomorrow",
+      "last year"
+     ],
+     "answer": 0,
+     "explanation": "Markers."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch01-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch01-s5-01",
+     "q": "'Have you finished ___?' (question end)",
+     "options": [
+      "yet",
+      "already",
+      "ago",
+      "since"
+     ],
+     "answer": 0,
+     "explanation": "Yet."
+    },
+    {
+     "id": "e8-ch01-s5-02",
+     "q": "'She had left ___ I arrived.'",
+     "options": [
+      "before",
+      "since",
+      "for",
+      "yet"
+     ],
+     "answer": 0,
+     "explanation": "Sequence."
+    },
+    {
+     "id": "e8-ch01-s5-03",
+     "q": "'It ___ (rain) since morning.'",
+     "options": [
+      "has been raining",
+      "rained",
+      "is rain",
+      "had rained"
+     ],
+     "answer": 0,
+     "explanation": "Continuing."
+    },
+    {
+     "id": "e8-ch01-s5-04",
+     "q": "'They ___ the work before the deadline.' (future)",
+     "options": [
+      "will have completed",
+      "completed",
+      "have completed",
+      "complete"
+     ],
+     "answer": 0,
+     "explanation": "Future perfect."
+    },
+    {
+     "id": "e8-ch01-s5-05",
+     "q": "Past participle of 'drive':",
+     "options": [
+      "driven",
+      "drove",
+      "drived",
+      "driving"
+     ],
+     "answer": 0,
+     "explanation": "V3."
+    },
+    {
+     "id": "e8-ch01-s5-06",
+     "q": "'I ___ him for five years.'",
+     "options": [
+      "have known",
+      "know",
+      "am knowing",
+      "knew since"
+     ],
+     "answer": 0,
+     "explanation": "Stative verb."
+    }
+   ]
   }
  ],
  "papers": [

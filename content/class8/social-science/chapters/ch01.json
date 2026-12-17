@@ -156,6 +156,237 @@
      "explanation": "They help save resources."
     }
    ]
+  },
+  {
+   "id": "ss8-ch01-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch01-s3-01",
+     "q": "Resources that can be renewed:",
+     "options": [
+      "Renewable",
+      "Non-renewable",
+      "Abiotic only",
+      "Human-made only"
+     ],
+     "answer": 0,
+     "explanation": "Renewable."
+    },
+    {
+     "id": "ss8-ch01-s3-02",
+     "q": "Coal is:",
+     "options": [
+      "Non-renewable",
+      "Renewable",
+      "Biotic",
+      "Human-made"
+     ],
+     "answer": 0,
+     "explanation": "Fossil fuel."
+    },
+    {
+     "id": "ss8-ch01-s3-03",
+     "q": "Human resources means:",
+     "options": [
+      "People's skills and knowledge",
+      "Minerals",
+      "Forests",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "People."
+    },
+    {
+     "id": "ss8-ch01-s3-04",
+     "q": "Sustainable development:",
+     "options": [
+      "Meets present needs without harming future",
+      "Uses everything now",
+      "Stops development",
+      "Only industry"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss8-ch01-s3-05",
+     "q": "Soil erosion is reduced by:",
+     "options": [
+      "Planting trees",
+      "Cutting forests",
+      "Overgrazing",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Roots hold soil."
+    },
+    {
+     "id": "ss8-ch01-s3-06",
+     "q": "Water conservation method:",
+     "options": [
+      "Rainwater harvesting",
+      "Leaving taps open",
+      "Polluting rivers",
+      "Overpumping"
+     ],
+     "answer": 0,
+     "explanation": "Harvesting."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch01-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch01-s4-01",
+     "q": "Biotic resources:",
+     "options": [
+      "Forests, animals",
+      "Rocks",
+      "Minerals",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Living."
+    },
+    {
+     "id": "ss8-ch01-s4-02",
+     "q": "Abiotic resources:",
+     "options": [
+      "Minerals, water",
+      "Plants",
+      "Animals",
+      "Fungi"
+     ],
+     "answer": 0,
+     "explanation": "Non-living."
+    },
+    {
+     "id": "ss8-ch01-s4-03",
+     "q": "Potential resource:",
+     "options": [
+      "Not yet fully used",
+      "Fully used",
+      "Exhausted",
+      "Imported"
+     ],
+     "answer": 0,
+     "explanation": "Potential."
+    },
+    {
+     "id": "ss8-ch01-s4-04",
+     "q": "Contour ploughing helps:",
+     "options": [
+      "Prevent soil erosion on slopes",
+      "Increase erosion",
+      "Mining",
+      "Fishing"
+     ],
+     "answer": 0,
+     "explanation": "Slopes."
+    },
+    {
+     "id": "ss8-ch01-s4-05",
+     "q": "Wildlife sanctuaries help:",
+     "options": [
+      "Protect animals",
+      "Hunt animals",
+      "Build cities",
+      "Mine"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "ss8-ch01-s4-06",
+     "q": "Solar energy is:",
+     "options": [
+      "Renewable",
+      "Non-renewable",
+      "Fossil",
+      "Exhaustible soon"
+     ],
+     "answer": 0,
+     "explanation": "Sun."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch01-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch01-s5-01",
+     "q": "Overuse of groundwater causes:",
+     "options": [
+      "Falling water table",
+      "Floods",
+      "More rain",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Depletion."
+    },
+    {
+     "id": "ss8-ch01-s5-02",
+     "q": "Minerals are found in:",
+     "options": [
+      "Rocks",
+      "Clouds",
+      "Rivers only",
+      "Air"
+     ],
+     "answer": 0,
+     "explanation": "Ores."
+    },
+    {
+     "id": "ss8-ch01-s5-03",
+     "q": "Resource planning helps:",
+     "options": [
+      "Use resources wisely",
+      "Waste them",
+      "Ignore them",
+      "Sell all"
+     ],
+     "answer": 0,
+     "explanation": "Planning."
+    },
+    {
+     "id": "ss8-ch01-s5-04",
+     "q": "Chipko movement protected:",
+     "options": [
+      "Trees",
+      "Rivers",
+      "Mines",
+      "Cities"
+     ],
+     "answer": 0,
+     "explanation": "Uttarakhand."
+    },
+    {
+     "id": "ss8-ch01-s5-05",
+     "q": "3 Rs are:",
+     "options": [
+      "Reduce, Reuse, Recycle",
+      "Read, Write, Run",
+      "Rain, River, Rock",
+      "Rest, Relax, Repeat"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "ss8-ch01-s5-06",
+     "q": "Land use in India is mostly for:",
+     "options": [
+      "Agriculture",
+      "Mining",
+      "Industry",
+      "Forests only"
+     ],
+     "answer": 0,
+     "explanation": "Net sown area."
+    }
+   ]
   }
  ],
  "papers": [

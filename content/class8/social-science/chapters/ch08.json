@@ -156,6 +156,237 @@
      "explanation": "Hot, wet conditions near the Equator."
     }
    ]
+  },
+  {
+   "id": "ss8-ch08-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch08-s3-01",
+     "q": "Largest continent:",
+     "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "North America"
+     ],
+     "answer": 0,
+     "explanation": "Asia."
+    },
+    {
+     "id": "ss8-ch08-s3-02",
+     "q": "Longest river in the world (commonly):",
+     "options": [
+      "Nile",
+      "Ganga",
+      "Thames",
+      "Volga"
+     ],
+     "answer": 0,
+     "explanation": "Nile."
+    },
+    {
+     "id": "ss8-ch08-s3-03",
+     "q": "Amazon rainforest is in:",
+     "options": [
+      "South America",
+      "Africa",
+      "Asia",
+      "Europe"
+     ],
+     "answer": 0,
+     "explanation": "Brazil."
+    },
+    {
+     "id": "ss8-ch08-s3-04",
+     "q": "Sahara is in:",
+     "options": [
+      "Africa",
+      "Asia",
+      "Australia",
+      "Europe"
+     ],
+     "answer": 0,
+     "explanation": "Africa."
+    },
+    {
+     "id": "ss8-ch08-s3-05",
+     "q": "Rocky Mountains are in:",
+     "options": [
+      "North America",
+      "South America",
+      "Europe",
+      "Asia"
+     ],
+     "answer": 0,
+     "explanation": "USA/Canada."
+    },
+    {
+     "id": "ss8-ch08-s3-06",
+     "q": "Alps are in:",
+     "options": [
+      "Europe",
+      "Asia",
+      "Africa",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Europe."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch08-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch08-s4-01",
+     "q": "Great Barrier Reef is near:",
+     "options": [
+      "Australia",
+      "India",
+      "Brazil",
+      "Japan"
+     ],
+     "answer": 0,
+     "explanation": "Coral."
+    },
+    {
+     "id": "ss8-ch08-s4-02",
+     "q": "Andes run along:",
+     "options": [
+      "West of South America",
+      "East Africa",
+      "Europe",
+      "Asia"
+     ],
+     "answer": 0,
+     "explanation": "Andes."
+    },
+    {
+     "id": "ss8-ch08-s4-03",
+     "q": "Mount Everest is in:",
+     "options": [
+      "Himalayas",
+      "Alps",
+      "Andes",
+      "Rockies"
+     ],
+     "answer": 0,
+     "explanation": "Nepal–China."
+    },
+    {
+     "id": "ss8-ch08-s4-04",
+     "q": "Mediterranean climate has:",
+     "options": [
+      "Dry summers, wet winters",
+      "Wet summers",
+      "Snow always",
+      "No rain"
+     ],
+     "answer": 0,
+     "explanation": "Mediterranean."
+    },
+    {
+     "id": "ss8-ch08-s4-05",
+     "q": "Tundra is found near:",
+     "options": [
+      "Arctic",
+      "Equator",
+      "Tropics",
+      "Deserts"
+     ],
+     "answer": 0,
+     "explanation": "Cold."
+    },
+    {
+     "id": "ss8-ch08-s4-06",
+     "q": "Savannah grasslands are in:",
+     "options": [
+      "Africa",
+      "Antarctica",
+      "Greenland",
+      "Arctic"
+     ],
+     "answer": 0,
+     "explanation": "Tropical grass."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch08-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch08-s5-01",
+     "q": "Prairies are grasslands of:",
+     "options": [
+      "North America",
+      "Africa",
+      "Asia",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "USA."
+    },
+    {
+     "id": "ss8-ch08-s5-02",
+     "q": "Steppes are in:",
+     "options": [
+      "Central Asia/Eurasia",
+      "Africa",
+      "S. America",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Eurasia."
+    },
+    {
+     "id": "ss8-ch08-s5-03",
+     "q": "Pampas are in:",
+     "options": [
+      "Argentina",
+      "Kenya",
+      "Russia",
+      "Canada"
+     ],
+     "answer": 0,
+     "explanation": "S. America."
+    },
+    {
+     "id": "ss8-ch08-s5-04",
+     "q": "Ring of Fire is around the:",
+     "options": [
+      "Pacific Ocean",
+      "Atlantic",
+      "Indian Ocean",
+      "Arctic"
+     ],
+     "answer": 0,
+     "explanation": "Volcanoes."
+    },
+    {
+     "id": "ss8-ch08-s5-05",
+     "q": "Largest hot desert:",
+     "options": [
+      "Sahara",
+      "Thar",
+      "Gobi",
+      "Kalahari"
+     ],
+     "answer": 0,
+     "explanation": "Sahara."
+    },
+    {
+     "id": "ss8-ch08-s5-06",
+     "q": "Equatorial regions have:",
+     "options": [
+      "Hot and wet climate year-round",
+      "Cold climate",
+      "Dry climate",
+      "Snow"
+     ],
+     "answer": 0,
+     "explanation": "Equatorial."
+    }
+   ]
   }
  ],
  "papers": [

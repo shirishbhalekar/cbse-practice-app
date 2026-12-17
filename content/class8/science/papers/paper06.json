@@ -1,0 +1,67 @@
+{
+ "id": "s8-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Keeping Time with the Skies) and Chapter 12 (How Nature Works in Harmony).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Why do we have a leap year?",
+     "answer": "Earth takes about 365¼ days; extra day every 4 years.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Write a simple food chain with three organisms.",
+     "answer": "Grass → deer → tiger.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain the phases of the Moon.",
+     "answer": "Moon reflects sunlight; as it orbits Earth we see different portions of its lit half: new, crescent, quarter, gibbous, full.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What role do decomposers play in an ecosystem?",
+     "answer": "Break down dead matter, return nutrients to soil, clean environment.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How did ancient people use the Sun, Moon and stars to plan farming? How does a food web show that all living things are interdependent?",
+     "answer": "Tracking seasons by sunrise position and constellations, lunar months for festivals and sowing. Food web: many chains connected; removal of one species affects others, energy flows and nutrients cycle.",
+     "scheme": [
+      "2½ marks each part"
+     ]
+    }
+   ]
+  }
+ ]
+}

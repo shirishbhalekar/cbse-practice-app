@@ -1,0 +1,69 @@
+{
+ "id": "s8-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Health: The Ultimate Treasure) and Chapter 4 (Electricity: Magnetic and Heating Effects).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give one example each of a communicable and non-communicable disease.",
+     "answer": "Malaria/TB; diabetes/hypertension.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why is nichrome used in heaters?",
+     "answer": "High resistance, high melting point, does not oxidise easily.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How can we prevent the spread of dengue?",
+     "answer": "Remove stagnant water, use nets/repellents, wear full sleeves, cover water tanks.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How is an electromagnet made? Give two uses.",
+     "answer": "Coil insulated wire around iron nail, connect to cell. Uses: cranes, electric bell, speakers.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how a fuse protects a household circuit and why electrical safety is important for health. List three safety rules.",
+     "answer": "Fuse wire melts when current exceeds limit, breaking circuit, preventing fire. Shocks/burns harm health. Rules: don't touch with wet hands, don't overload sockets, use ISI-marked appliances, switch off mains in emergency.",
+     "scheme": [
+      "2 marks fuse",
+      "3 marks rules"
+     ]
+    }
+   ]
+  }
+ ]
+}

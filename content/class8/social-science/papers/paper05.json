@@ -1,0 +1,67 @@
+{
+ "id": "ss8-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (India's Long Road to Independence) and Chapter 10 (A Journey Through Indian Architecture).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two movements led by Gandhi.",
+     "answer": "Non-Cooperation, Civil Disobedience/Dandi, Quit India (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Who built the Taj Mahal and the Konark Sun Temple?",
+     "answer": "Shah Jahan; Eastern Ganga king Narasimhadeva I.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why was the Dandi March important?",
+     "answer": "Broke salt law, mass participation, non-violent protest, drew world attention.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Compare Nagara and Dravida temple styles.",
+     "answer": "Nagara: curved shikhara, north India. Dravida: pyramidal vimana, gopurams, south India.",
+     "scheme": [
+      "1½ marks each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How did monuments built in different periods reflect the ideas and power of their rulers? Give examples from three periods.",
+     "answer": "Mauryan stupas (Buddhist values); Chola temples (power, devotion); Mughal forts and tombs (grandeur, Persian influence); colonial buildings like Victoria Memorial (imperial power).",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

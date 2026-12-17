@@ -156,6 +156,237 @@
      "explanation": "Can → could."
     }
    ]
+  },
+  {
+   "id": "e8-ch03-s3",
+   "mcqs": [
+    {
+     "id": "e8-ch03-s3-01",
+     "q": "Indirect: He asked me, \"Do you like tea?\"",
+     "options": [
+      "He asked me if I liked tea.",
+      "He asked me do I like tea.",
+      "He asked if you liked tea?",
+      "He said I liked tea."
+     ],
+     "answer": 0,
+     "explanation": "Yes/no."
+    },
+    {
+     "id": "e8-ch03-s3-02",
+     "q": "Indirect: She said to him, \"Where are you going?\"",
+     "options": [
+      "She asked him where he was going.",
+      "She asked him where was he going.",
+      "She said where he goes.",
+      "She asked where are you going."
+     ],
+     "answer": 0,
+     "explanation": "Wh-question."
+    },
+    {
+     "id": "e8-ch03-s3-03",
+     "q": "Indirect: Teacher said, \"Open your books.\"",
+     "options": [
+      "The teacher told us to open our books.",
+      "The teacher said open books.",
+      "The teacher asked open.",
+      "The teacher said us to open."
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "e8-ch03-s3-04",
+     "q": "Indirect: He said, \"Please wait.\"",
+     "options": [
+      "He requested me to wait.",
+      "He said please wait.",
+      "He ordered wait.",
+      "He told wait please."
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    },
+    {
+     "id": "e8-ch03-s3-05",
+     "q": "Indirect: Mother said, \"Don't play in the rain.\"",
+     "options": [
+      "Mother told me not to play in the rain.",
+      "Mother said don't play.",
+      "Mother told me to not playing.",
+      "Mother asked play."
+     ],
+     "answer": 0,
+     "explanation": "Negative command."
+    },
+    {
+     "id": "e8-ch03-s3-06",
+     "q": "Indirect: He asked, \"Have you eaten?\"",
+     "options": [
+      "He asked if I had eaten.",
+      "He asked have I eaten.",
+      "He asked if I ate.",
+      "He asked that I have eaten."
+     ],
+     "answer": 0,
+     "explanation": "Backshift."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch03-s4",
+   "mcqs": [
+    {
+     "id": "e8-ch03-s4-01",
+     "q": "Indirect: She asked, \"Who broke the glass?\"",
+     "options": [
+      "She asked who had broken the glass.",
+      "She asked who broke the glass?",
+      "She asked who has broken.",
+      "She told who broke."
+     ],
+     "answer": 0,
+     "explanation": "Past → past perfect."
+    },
+    {
+     "id": "e8-ch03-s4-02",
+     "q": "Indirect: The officer said, \"Stand in a line.\"",
+     "options": [
+      "The officer ordered us to stand in a line.",
+      "The officer said stand.",
+      "The officer asked standing.",
+      "The officer told stand line."
+     ],
+     "answer": 0,
+     "explanation": "Order."
+    },
+    {
+     "id": "e8-ch03-s4-03",
+     "q": "Indirect: He said, \"Let's go out.\"",
+     "options": [
+      "He suggested that we should go out.",
+      "He said let's go.",
+      "He told go out.",
+      "He asked go out."
+     ],
+     "answer": 0,
+     "explanation": "Suggestion."
+    },
+    {
+     "id": "e8-ch03-s4-04",
+     "q": "Indirect: I asked her, \"Can you help me?\"",
+     "options": [
+      "I asked her if she could help me.",
+      "I asked her can she help me.",
+      "I asked her could you help.",
+      "I said help me."
+     ],
+     "answer": 0,
+     "explanation": "Modal."
+    },
+    {
+     "id": "e8-ch03-s4-05",
+     "q": "Indirect: She asked, \"Why are you late?\"",
+     "options": [
+      "She asked why I was late.",
+      "She asked why was I late.",
+      "She asked why I am late.",
+      "She said why late."
+     ],
+     "answer": 0,
+     "explanation": "Order of words."
+    },
+    {
+     "id": "e8-ch03-s4-06",
+     "q": "Indirect: The doctor said, \"Take this medicine twice a day.\"",
+     "options": [
+      "The doctor advised me to take that medicine twice a day.",
+      "The doctor said take medicine.",
+      "The doctor asked taking.",
+      "The doctor told medicine."
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch03-s5",
+   "mcqs": [
+    {
+     "id": "e8-ch03-s5-01",
+     "q": "Indirect: He said, \"Will you come tomorrow?\"",
+     "options": [
+      "He asked if I would come the next day.",
+      "He asked will I come tomorrow.",
+      "He asked if I will come tomorrow.",
+      "He said I come."
+     ],
+     "answer": 0,
+     "explanation": "will → would; tomorrow → next day."
+    },
+    {
+     "id": "e8-ch03-s5-02",
+     "q": "Indirect: Coach said, \"Don't give up.\"",
+     "options": [
+      "The coach urged us not to give up.",
+      "The coach said don't give.",
+      "The coach asked give up.",
+      "The coach told giving up."
+     ],
+     "answer": 0,
+     "explanation": "Encouragement."
+    },
+    {
+     "id": "e8-ch03-s5-03",
+     "q": "Indirect: She asked, \"How old is your sister?\"",
+     "options": [
+      "She asked how old my sister was.",
+      "She asked how old is my sister.",
+      "She asked how old was sister.",
+      "She told age."
+     ],
+     "answer": 0,
+     "explanation": "Statement order."
+    },
+    {
+     "id": "e8-ch03-s5-04",
+     "q": "Indirect: He said, \"Shall I open the window?\"",
+     "options": [
+      "He offered to open the window.",
+      "He said shall open.",
+      "He asked shall I.",
+      "He ordered window."
+     ],
+     "answer": 0,
+     "explanation": "Offer."
+    },
+    {
+     "id": "e8-ch03-s5-05",
+     "q": "Reporting verb for a request:",
+     "options": [
+      "requested",
+      "ordered",
+      "exclaimed",
+      "asked if"
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    },
+    {
+     "id": "e8-ch03-s5-06",
+     "q": "Indirect: The guide said, \"Do not touch the paintings.\"",
+     "options": [
+      "The guide told us not to touch the paintings.",
+      "The guide said not touching.",
+      "The guide asked touch.",
+      "The guide told don't touch."
+     ],
+     "answer": 0,
+     "explanation": "Prohibition."
+    }
+   ]
   }
  ],
  "papers": [

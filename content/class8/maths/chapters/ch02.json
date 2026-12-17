@@ -156,6 +156,237 @@
      "explanation": "1024 > 1000."
     }
    ]
+  },
+  {
+   "id": "m8-ch02-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch02-s3-01",
+     "q": "2⁵ =",
+     "options": [
+      "32",
+      "10",
+      "25",
+      "64"
+     ],
+     "answer": 0,
+     "explanation": "Power."
+    },
+    {
+     "id": "m8-ch02-s3-02",
+     "q": "a³ × a⁴ =",
+     "options": [
+      "a⁷",
+      "a¹²",
+      "a",
+      "2a⁷"
+     ],
+     "answer": 0,
+     "explanation": "Add powers."
+    },
+    {
+     "id": "m8-ch02-s3-03",
+     "q": "(5²)³ =",
+     "options": [
+      "5⁶",
+      "5⁵",
+      "5⁸",
+      "5⁹"
+     ],
+     "answer": 0,
+     "explanation": "Multiply powers."
+    },
+    {
+     "id": "m8-ch02-s3-04",
+     "q": "10⁰ =",
+     "options": [
+      "1",
+      "0",
+      "10",
+      "Undefined"
+     ],
+     "answer": 0,
+     "explanation": "Zero exponent."
+    },
+    {
+     "id": "m8-ch02-s3-05",
+     "q": "2⁻³ =",
+     "options": [
+      "1/8",
+      "−8",
+      "−6",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "Reciprocal."
+    },
+    {
+     "id": "m8-ch02-s3-06",
+     "q": "Standard form of 45,000:",
+     "options": [
+      "4.5 × 10⁴",
+      "45 × 10³",
+      "4.5 × 10³",
+      "0.45 × 10⁵"
+     ],
+     "answer": 0,
+     "explanation": "1 ≤ a < 10."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch02-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch02-s4-01",
+     "q": "x⁸ ÷ x³ =",
+     "options": [
+      "x⁵",
+      "x¹¹",
+      "x²⁴",
+      "x^(8/3)"
+     ],
+     "answer": 0,
+     "explanation": "Subtract."
+    },
+    {
+     "id": "m8-ch02-s4-02",
+     "q": "(2/3)² =",
+     "options": [
+      "4/9",
+      "4/6",
+      "2/9",
+      "6/9"
+     ],
+     "answer": 0,
+     "explanation": "Square both."
+    },
+    {
+     "id": "m8-ch02-s4-03",
+     "q": "(−1)¹⁰⁰ =",
+     "options": [
+      "1",
+      "−1",
+      "100",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "Even power."
+    },
+    {
+     "id": "m8-ch02-s4-04",
+     "q": "0.0007 in standard form:",
+     "options": [
+      "7 × 10⁻⁴",
+      "7 × 10⁴",
+      "7 × 10⁻³",
+      "0.7 × 10⁻³"
+     ],
+     "answer": 0,
+     "explanation": "Move 4."
+    },
+    {
+     "id": "m8-ch02-s4-05",
+     "q": "(3⁻¹)² =",
+     "options": [
+      "1/9",
+      "9",
+      "−9",
+      "−1/9"
+     ],
+     "answer": 0,
+     "explanation": "3⁻²."
+    },
+    {
+     "id": "m8-ch02-s4-06",
+     "q": "2³ × 3³ =",
+     "options": [
+      "6³",
+      "6⁶",
+      "5³",
+      "6⁹"
+     ],
+     "answer": 0,
+     "explanation": "Same power."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch02-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch02-s5-01",
+     "q": "Value of (2⁰ + 3⁰ + 4⁰):",
+     "options": [
+      "3",
+      "0",
+      "9",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "1+1+1."
+    },
+    {
+     "id": "m8-ch02-s5-02",
+     "q": "(−2)⁵ =",
+     "options": [
+      "−32",
+      "32",
+      "−10",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "Odd power."
+    },
+    {
+     "id": "m8-ch02-s5-03",
+     "q": "Speed of light 300,000,000 m/s in standard form:",
+     "options": [
+      "3 × 10⁸",
+      "3 × 10⁹",
+      "30 × 10⁷",
+      "3 × 10⁷"
+     ],
+     "answer": 0,
+     "explanation": "8 zeros."
+    },
+    {
+     "id": "m8-ch02-s5-04",
+     "q": "If 2ⁿ = 64, n =",
+     "options": [
+      "6",
+      "8",
+      "5",
+      "32"
+     ],
+     "answer": 0,
+     "explanation": "2⁶."
+    },
+    {
+     "id": "m8-ch02-s5-05",
+     "q": "a⁻ᵐ =",
+     "options": [
+      "1/aᵐ",
+      "−aᵐ",
+      "aᵐ",
+      "m/a"
+     ],
+     "answer": 0,
+     "explanation": "Negative exponent."
+    },
+    {
+     "id": "m8-ch02-s5-06",
+     "q": "5² × 5⁻² =",
+     "options": [
+      "1",
+      "0",
+      "25",
+      "5⁴"
+     ],
+     "answer": 0,
+     "explanation": "5⁰."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Distilled water contains only water."
     }
    ]
+  },
+  {
+   "id": "s8-ch08-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch08-s3-01",
+     "q": "An element contains:",
+     "options": [
+      "Only one kind of atom",
+      "Two kinds",
+      "Mixtures",
+      "Molecules of different atoms"
+     ],
+     "answer": 0,
+     "explanation": "Element."
+    },
+    {
+     "id": "s8-ch08-s3-02",
+     "q": "Water is a:",
+     "options": [
+      "Compound",
+      "Element",
+      "Mixture",
+      "Metal"
+     ],
+     "answer": 0,
+     "explanation": "H₂O."
+    },
+    {
+     "id": "s8-ch08-s3-03",
+     "q": "Air is a:",
+     "options": [
+      "Mixture",
+      "Compound",
+      "Element",
+      "Metal"
+     ],
+     "answer": 0,
+     "explanation": "Gases."
+    },
+    {
+     "id": "s8-ch08-s3-04",
+     "q": "Symbol of sodium:",
+     "options": [
+      "Na",
+      "S",
+      "So",
+      "Sd"
+     ],
+     "answer": 0,
+     "explanation": "Natrium."
+    },
+    {
+     "id": "s8-ch08-s3-05",
+     "q": "Compounds have properties:",
+     "options": [
+      "Different from their elements",
+      "Same as elements",
+      "Of mixtures",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "New."
+    },
+    {
+     "id": "s8-ch08-s3-06",
+     "q": "Mixtures can be separated by:",
+     "options": [
+      "Physical methods",
+      "Only chemical reactions",
+      "Never",
+      "Burning"
+     ],
+     "answer": 0,
+     "explanation": "Physical."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch08-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch08-s4-01",
+     "q": "Symbol of iron:",
+     "options": [
+      "Fe",
+      "Ir",
+      "I",
+      "In"
+     ],
+     "answer": 0,
+     "explanation": "Ferrum."
+    },
+    {
+     "id": "s8-ch08-s4-02",
+     "q": "CO₂ contains elements:",
+     "options": [
+      "Carbon and oxygen",
+      "Calcium and oxygen",
+      "Cobalt",
+      "Copper"
+     ],
+     "answer": 0,
+     "explanation": "C, O."
+    },
+    {
+     "id": "s8-ch08-s4-03",
+     "q": "Salt (NaCl) is a:",
+     "options": [
+      "Compound",
+      "Element",
+      "Mixture",
+      "Metal"
+     ],
+     "answer": 0,
+     "explanation": "Compound."
+    },
+    {
+     "id": "s8-ch08-s4-04",
+     "q": "Brass is a:",
+     "options": [
+      "Mixture (alloy)",
+      "Element",
+      "Compound",
+      "Gas"
+     ],
+     "answer": 0,
+     "explanation": "Alloy."
+    },
+    {
+     "id": "s8-ch08-s4-05",
+     "q": "Fixed ratio by mass is a property of:",
+     "options": [
+      "Compounds",
+      "Mixtures",
+      "Elements only",
+      "Alloys"
+     ],
+     "answer": 0,
+     "explanation": "Fixed composition."
+    },
+    {
+     "id": "s8-ch08-s4-06",
+     "q": "Oxygen symbol:",
+     "options": [
+      "O",
+      "Ox",
+      "Og",
+      "On"
+     ],
+     "answer": 0,
+     "explanation": "O."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch08-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch08-s5-01",
+     "q": "Iron + sulphur mixture can be separated by:",
+     "options": [
+      "Magnet",
+      "Heating",
+      "Water",
+      "Filter only"
+     ],
+     "answer": 0,
+     "explanation": "Physical."
+    },
+    {
+     "id": "s8-ch08-s5-02",
+     "q": "Iron sulphide (heated product) is:",
+     "options": [
+      "A compound",
+      "A mixture",
+      "An element",
+      "An alloy"
+     ],
+     "answer": 0,
+     "explanation": "New substance."
+    },
+    {
+     "id": "s8-ch08-s5-03",
+     "q": "Symbol of potassium:",
+     "options": [
+      "K",
+      "P",
+      "Po",
+      "Pt"
+     ],
+     "answer": 0,
+     "explanation": "Kalium."
+    },
+    {
+     "id": "s8-ch08-s5-04",
+     "q": "Homogeneous mixture:",
+     "options": [
+      "Salt solution",
+      "Sand and water",
+      "Oil and water",
+      "Iron and sand"
+     ],
+     "answer": 0,
+     "explanation": "Uniform."
+    },
+    {
+     "id": "s8-ch08-s5-05",
+     "q": "Heterogeneous mixture:",
+     "options": [
+      "Sand in water",
+      "Sugar solution",
+      "Air",
+      "Brass"
+     ],
+     "answer": 0,
+     "explanation": "Non-uniform."
+    },
+    {
+     "id": "s8-ch08-s5-06",
+     "q": "Molecule of oxygen gas:",
+     "options": [
+      "O₂",
+      "O",
+      "O₃ only",
+      "2O"
+     ],
+     "answer": 0,
+     "explanation": "Diatomic."
+    }
+   ]
   }
  ],
  "papers": [

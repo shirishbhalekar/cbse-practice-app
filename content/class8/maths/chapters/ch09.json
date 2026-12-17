@@ -156,6 +156,237 @@
      "explanation": "Equality gives right; less gives obtuse."
     }
    ]
+  },
+  {
+   "id": "m8-ch09-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch09-s3-01",
+     "q": "In a right triangle, hypotenuse² =",
+     "options": [
+      "Sum of squares of other two sides",
+      "Difference of squares",
+      "Product of sides",
+      "Twice a side"
+     ],
+     "answer": 0,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m8-ch09-s3-02",
+     "q": "Hypotenuse with legs 3 and 4:",
+     "options": [
+      "5",
+      "7",
+      "6",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "√25."
+    },
+    {
+     "id": "m8-ch09-s3-03",
+     "q": "Leg if hypotenuse 13, other leg 5:",
+     "options": [
+      "12",
+      "8",
+      "18",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "√144."
+    },
+    {
+     "id": "m8-ch09-s3-04",
+     "q": "Is (6, 8, 10) a Pythagorean triplet?",
+     "options": [
+      "Yes",
+      "No",
+      "Only if 6 is hypotenuse",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "36 + 64 = 100."
+    },
+    {
+     "id": "m8-ch09-s3-05",
+     "q": "Baudhayana's Sulba Sutra is linked to:",
+     "options": [
+      "This theorem (right triangles)",
+      "Zero",
+      "Negative numbers",
+      "Binary"
+     ],
+     "answer": 0,
+     "explanation": "Ancient India."
+    },
+    {
+     "id": "m8-ch09-s3-06",
+     "q": "Diagonal of a 5 × 12 rectangle:",
+     "options": [
+      "13",
+      "17",
+      "7",
+      "60"
+     ],
+     "answer": 0,
+     "explanation": "Pythagoras."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch09-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch09-s4-01",
+     "q": "Is (5, 6, 7) a right triangle?",
+     "options": [
+      "No",
+      "Yes",
+      "Only isosceles",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "25 + 36 ≠ 49."
+    },
+    {
+     "id": "m8-ch09-s4-02",
+     "q": "Ladder 10 m, foot 6 m from wall; height reached:",
+     "options": [
+      "8 m",
+      "4 m",
+      "16 m",
+      "12 m"
+     ],
+     "answer": 0,
+     "explanation": "√64."
+    },
+    {
+     "id": "m8-ch09-s4-03",
+     "q": "Diagonal of a square of side 1:",
+     "options": [
+      "√2",
+      "2",
+      "1",
+      "√3"
+     ],
+     "answer": 0,
+     "explanation": "√(1 + 1)."
+    },
+    {
+     "id": "m8-ch09-s4-04",
+     "q": "Longest side in a right triangle:",
+     "options": [
+      "Hypotenuse",
+      "Base",
+      "Height",
+      "All equal"
+     ],
+     "answer": 0,
+     "explanation": "Opposite 90°."
+    },
+    {
+     "id": "m8-ch09-s4-05",
+     "q": "(9, 40, ?) triplet:",
+     "options": [
+      "41",
+      "49",
+      "31",
+      "50"
+     ],
+     "answer": 0,
+     "explanation": "81 + 1600 = 1681."
+    },
+    {
+     "id": "m8-ch09-s4-06",
+     "q": "Converse: if a² + b² = c², triangle is:",
+     "options": [
+      "Right-angled",
+      "Equilateral",
+      "Obtuse",
+      "Acute"
+     ],
+     "answer": 0,
+     "explanation": "Converse."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch09-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch09-s5-01",
+     "q": "Distance between (0, 0) and (3, 4):",
+     "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "Pythagoras."
+    },
+    {
+     "id": "m8-ch09-s5-02",
+     "q": "Side of square with diagonal 10√2:",
+     "options": [
+      "10",
+      "20",
+      "5",
+      "√2"
+     ],
+     "answer": 0,
+     "explanation": "d = s√2."
+    },
+    {
+     "id": "m8-ch09-s5-03",
+     "q": "If legs are equal (a, a), hypotenuse:",
+     "options": [
+      "a√2",
+      "2a",
+      "a",
+      "a²"
+     ],
+     "answer": 0,
+     "explanation": "√(2a²)."
+    },
+    {
+     "id": "m8-ch09-s5-04",
+     "q": "Height of equilateral triangle of side 2:",
+     "options": [
+      "√3",
+      "2",
+      "1",
+      "√2"
+     ],
+     "answer": 0,
+     "explanation": "√(4 − 1)."
+    },
+    {
+     "id": "m8-ch09-s5-05",
+     "q": "Is (8, 15, 17) right-angled?",
+     "options": [
+      "Yes",
+      "No",
+      "Cannot tell",
+      "Only obtuse"
+     ],
+     "answer": 0,
+     "explanation": "64 + 225 = 289."
+    },
+    {
+     "id": "m8-ch09-s5-06",
+     "q": "Two poles 6 m and 11 m, 12 m apart; distance between tops:",
+     "options": [
+      "13 m",
+      "17 m",
+      "5 m",
+      "23 m"
+     ],
+     "answer": 0,
+     "explanation": "√(25 + 144)."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,68 @@
+{
+ "id": "ss8-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (Dynamics of Population) and Chapter 14 (India's Urban Landscape).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Define population density.",
+     "answer": "Number of people per square km.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give two problems of cities.",
+     "answer": "Traffic, pollution, slums, waste (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why do people migrate from villages to cities?",
+     "answer": "Jobs, education, healthcare, better facilities; push from droughts or low farm income.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Suggest three solutions to urban waste problems.",
+     "answer": "Segregation at source, composting, recycling, reduce plastic.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How is rapid population growth linked to urban problems? Suggest how cities can be made sustainable.",
+     "answer": "More migrants → housing shortage, slums, traffic, water scarcity, pollution. Solutions: affordable housing, public transport, green spaces, rainwater harvesting, waste management, satellite towns.",
+     "scheme": [
+      "2 marks link",
+      "3 marks solutions"
+     ]
+    }
+   ]
+  }
+ ]
+}

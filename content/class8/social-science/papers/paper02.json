@@ -1,0 +1,68 @@
+{
+ "id": "ss8-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (The Rise of the Marathas) and Chapter 4 (The Colonial Era in India).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What was the Ashtapradhan?",
+     "answer": "Shivaji's council of eight ministers.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "When and between whom was the Battle of Plassey fought?",
+     "answer": "1757; British (Clive) and Siraj-ud-Daulah.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Why were the Marathas successful against larger armies?",
+     "answer": "Guerrilla warfare, knowledge of terrain, hill forts, navy, able leaders.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Explain the Doctrine of Lapse with an example.",
+     "answer": "If a ruler died without a natural heir, the state was annexed. Jhansi, Satara.",
+     "scheme": [
+      "2 marks",
+      "1 mark example"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how colonial economic policies affected Indian farmers and weavers.",
+     "answer": "High land revenue (Permanent Settlement, Ryotwari), forced cash crops like indigo, famines, debt; cheap British cloth ruined handloom weavers, deindustrialisation, drain of wealth.",
+     "scheme": [
+      "2½ marks each"
+     ]
+    }
+   ]
+  }
+ ]
+}

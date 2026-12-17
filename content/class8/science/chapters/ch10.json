@@ -156,6 +156,237 @@
      "explanation": "Convex lenses can form real images."
     }
    ]
+  },
+  {
+   "id": "s8-ch10-s3",
+   "mcqs": [
+    {
+     "id": "s8-ch10-s3-01",
+     "q": "Concave mirror is used as:",
+     "options": [
+      "Shaving mirror",
+      "Rear-view mirror",
+      "Plane mirror",
+      "Window"
+     ],
+     "answer": 0,
+     "explanation": "Magnified."
+    },
+    {
+     "id": "s8-ch10-s3-02",
+     "q": "Convex mirror is used in:",
+     "options": [
+      "Rear-view mirrors",
+      "Torches",
+      "Shaving",
+      "Dentist"
+     ],
+     "answer": 0,
+     "explanation": "Wide view."
+    },
+    {
+     "id": "s8-ch10-s3-03",
+     "q": "Convex lens is:",
+     "options": [
+      "Converging",
+      "Diverging",
+      "Flat",
+      "Opaque"
+     ],
+     "answer": 0,
+     "explanation": "Converging."
+    },
+    {
+     "id": "s8-ch10-s3-04",
+     "q": "Concave lens is:",
+     "options": [
+      "Diverging",
+      "Converging",
+      "Flat",
+      "Mirror"
+     ],
+     "answer": 0,
+     "explanation": "Diverging."
+    },
+    {
+     "id": "s8-ch10-s3-05",
+     "q": "Magnifying glass is a:",
+     "options": [
+      "Convex lens",
+      "Concave lens",
+      "Plane mirror",
+      "Prism"
+     ],
+     "answer": 0,
+     "explanation": "Convex."
+    },
+    {
+     "id": "s8-ch10-s3-06",
+     "q": "Image by a convex mirror is always:",
+     "options": [
+      "Virtual, erect, diminished",
+      "Real, inverted",
+      "Enlarged",
+      "Same size"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch10-s4",
+   "mcqs": [
+    {
+     "id": "s8-ch10-s4-01",
+     "q": "Bending of light from one medium to another:",
+     "options": [
+      "Refraction",
+      "Reflection",
+      "Dispersion only",
+      "Absorption"
+     ],
+     "answer": 0,
+     "explanation": "Refraction."
+    },
+    {
+     "id": "s8-ch10-s4-02",
+     "q": "Splitting of white light into colours:",
+     "options": [
+      "Dispersion",
+      "Reflection",
+      "Scattering only",
+      "Absorption"
+     ],
+     "answer": 0,
+     "explanation": "Prism."
+    },
+    {
+     "id": "s8-ch10-s4-03",
+     "q": "Rainbow forms due to:",
+     "options": [
+      "Dispersion in raindrops",
+      "Reflection only",
+      "Clouds",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Droplets."
+    },
+    {
+     "id": "s8-ch10-s4-04",
+     "q": "Torch reflectors are:",
+     "options": [
+      "Concave",
+      "Convex",
+      "Plane",
+      "Lenses"
+     ],
+     "answer": 0,
+     "explanation": "Parallel beam."
+    },
+    {
+     "id": "s8-ch10-s4-05",
+     "q": "Short-sightedness is corrected by:",
+     "options": [
+      "Concave lens",
+      "Convex lens",
+      "Plane glass",
+      "Prism"
+     ],
+     "answer": 0,
+     "explanation": "Myopia."
+    },
+    {
+     "id": "s8-ch10-s4-06",
+     "q": "Long-sightedness is corrected by:",
+     "options": [
+      "Convex lens",
+      "Concave lens",
+      "Mirror",
+      "Prism"
+     ],
+     "answer": 0,
+     "explanation": "Hypermetropia."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch10-s5",
+   "mcqs": [
+    {
+     "id": "s8-ch10-s5-01",
+     "q": "A pencil in water looks bent due to:",
+     "options": [
+      "Refraction",
+      "Reflection",
+      "Diffraction",
+      "Dispersion"
+     ],
+     "answer": 0,
+     "explanation": "Refraction."
+    },
+    {
+     "id": "s8-ch10-s5-02",
+     "q": "Real image can be:",
+     "options": [
+      "Obtained on a screen",
+      "Seen only in mirror",
+      "Never formed",
+      "Always erect"
+     ],
+     "answer": 0,
+     "explanation": "Screen."
+    },
+    {
+     "id": "s8-ch10-s5-03",
+     "q": "Colours of rainbow (VIBGYOR):",
+     "options": [
+      "7",
+      "5",
+      "3",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "Seven."
+    },
+    {
+     "id": "s8-ch10-s5-04",
+     "q": "Dentists use:",
+     "options": [
+      "Concave mirror",
+      "Convex mirror",
+      "Plane mirror",
+      "Concave lens"
+     ],
+     "answer": 0,
+     "explanation": "Enlarged."
+    },
+    {
+     "id": "s8-ch10-s5-05",
+     "q": "Lens in our eye is:",
+     "options": [
+      "Convex",
+      "Concave",
+      "Plane",
+      "Cylindrical"
+     ],
+     "answer": 0,
+     "explanation": "Converging."
+    },
+    {
+     "id": "s8-ch10-s5-06",
+     "q": "Image in a spoon's inner side (near):",
+     "options": [
+      "Enlarged/erect when very close",
+      "Always diminished erect",
+      "No image",
+      "Always same size"
+     ],
+     "answer": 0,
+     "explanation": "Concave."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "India overtook China in 2023."
     }
    ]
+  },
+  {
+   "id": "ss8-ch13-s3",
+   "mcqs": [
+    {
+     "id": "ss8-ch13-s3-01",
+     "q": "Population density means:",
+     "options": [
+      "People per sq km",
+      "Total people",
+      "Births per year",
+      "Deaths"
+     ],
+     "answer": 0,
+     "explanation": "Density."
+    },
+    {
+     "id": "ss8-ch13-s3-02",
+     "q": "Census in India is held every:",
+     "options": [
+      "10 years",
+      "5 years",
+      "1 year",
+      "20 years"
+     ],
+     "answer": 0,
+     "explanation": "Decadal."
+    },
+    {
+     "id": "ss8-ch13-s3-03",
+     "q": "Most populous state (2011 Census):",
+     "options": [
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Bihar",
+      "West Bengal"
+     ],
+     "answer": 0,
+     "explanation": "UP."
+    },
+    {
+     "id": "ss8-ch13-s3-04",
+     "q": "Birth rate is births per:",
+     "options": [
+      "1000 people per year",
+      "100 people",
+      "1 million",
+      "Per day"
+     ],
+     "answer": 0,
+     "explanation": "Rate."
+    },
+    {
+     "id": "ss8-ch13-s3-05",
+     "q": "Migration is:",
+     "options": [
+      "Movement of people from one place to another",
+      "Birth",
+      "Death",
+      "Growth"
+     ],
+     "answer": 0,
+     "explanation": "Movement."
+    },
+    {
+     "id": "ss8-ch13-s3-06",
+     "q": "Sex ratio means:",
+     "options": [
+      "Females per 1000 males",
+      "Males per 100 females",
+      "Births per 1000",
+      "Deaths per 1000"
+     ],
+     "answer": 0,
+     "explanation": "India definition."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch13-s4",
+   "mcqs": [
+    {
+     "id": "ss8-ch13-s4-01",
+     "q": "Literacy rate means:",
+     "options": [
+      "Percentage of literate people (7+)",
+      "Number of schools",
+      "Teachers per student",
+      "Books"
+     ],
+     "answer": 0,
+     "explanation": "Literacy."
+    },
+    {
+     "id": "ss8-ch13-s4-02",
+     "q": "Rural-to-urban migration is due to:",
+     "options": [
+      "Jobs and facilities in cities",
+      "More farms",
+      "Less noise",
+      "Mountains"
+     ],
+     "answer": 0,
+     "explanation": "Push-pull."
+    },
+    {
+     "id": "ss8-ch13-s4-03",
+     "q": "Population growth = births − deaths +",
+     "options": [
+      "Net migration",
+      "Literacy",
+      "Area",
+      "Rainfall"
+     ],
+     "answer": 0,
+     "explanation": "Change."
+    },
+    {
+     "id": "ss8-ch13-s4-04",
+     "q": "Densely populated region:",
+     "options": [
+      "Ganga plains",
+      "Thar desert",
+      "Ladakh",
+      "Arunachal hills"
+     ],
+     "answer": 0,
+     "explanation": "Fertile."
+    },
+    {
+     "id": "ss8-ch13-s4-05",
+     "q": "Demographic dividend means:",
+     "options": [
+      "Large working-age population",
+      "More elderly",
+      "More babies",
+      "Fewer people"
+     ],
+     "answer": 0,
+     "explanation": "Advantage."
+    },
+    {
+     "id": "ss8-ch13-s4-06",
+     "q": "Sparsely populated area:",
+     "options": [
+      "Ladakh",
+      "Kolkata",
+      "Mumbai",
+      "Patna"
+     ],
+     "answer": 0,
+     "explanation": "Harsh climate."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch13-s5",
+   "mcqs": [
+    {
+     "id": "ss8-ch13-s5-01",
+     "q": "Life expectancy is:",
+     "options": [
+      "Average years a person is expected to live",
+      "Age at school",
+      "Retirement age",
+      "Voting age"
+     ],
+     "answer": 0,
+     "explanation": "Life."
+    },
+    {
+     "id": "ss8-ch13-s5-02",
+     "q": "Age structure shows:",
+     "options": [
+      "Proportion of people in age groups",
+      "Heights",
+      "Weights",
+      "Incomes"
+     ],
+     "answer": 0,
+     "explanation": "Pyramid."
+    },
+    {
+     "id": "ss8-ch13-s5-03",
+     "q": "Over-population can strain:",
+     "options": [
+      "Resources and services",
+      "Nothing",
+      "Only roads",
+      "Only forests"
+     ],
+     "answer": 0,
+     "explanation": "Pressure."
+    },
+    {
+     "id": "ss8-ch13-s5-04",
+     "q": "India's population is about:",
+     "options": [
+      "1.4 billion",
+      "400 million",
+      "4 billion",
+      "100 million"
+     ],
+     "answer": 0,
+     "explanation": "Most populous."
+    },
+    {
+     "id": "ss8-ch13-s5-05",
+     "q": "Healthy population needs:",
+     "options": [
+      "Healthcare, nutrition, education",
+      "Only food",
+      "Only jobs",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Quality."
+    },
+    {
+     "id": "ss8-ch13-s5-06",
+     "q": "Kerala has high:",
+     "options": [
+      "Literacy rate",
+      "Desert area",
+      "Snowfall",
+      "Population density lowest"
+     ],
+     "answer": 0,
+     "explanation": "Literacy."
+    }
+   ]
   }
  ],
  "papers": [

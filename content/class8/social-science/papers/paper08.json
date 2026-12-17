@@ -1,0 +1,68 @@
+{
+ "id": "ss8-paper08",
+ "title": "Practice Paper 8: Chapters 14 and 15",
+ "chapters": [
+  14,
+  15
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 14 (India's Urban Landscape) and Chapter 15 (Cultural Currents: 13th to 17th Centuries).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two Bhakti saints and their regions.",
+     "answer": "Kabir – UP; Mirabai – Rajasthan; Tukaram – Maharashtra; Sankardev – Assam (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name one planned city in India.",
+     "answer": "Chandigarh.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "What were the main teachings of the Bhakti and Sufi saints?",
+     "answer": "Devotion, equality, rejection of caste and rituals, love for all, regional languages.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How do green spaces improve city life?",
+     "answer": "Reduce pollution, cool temperature, recreation, biodiversity.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Cities like Delhi and Ajmer grew around shrines and markets in the past. How did Sufi and Bhakti centres shape urban culture, and what lessons can modern cities take from them?",
+     "answer": "Shrines drew pilgrims, traders, musicians (qawwali); langars and shared spaces promoted equality; cities became multicultural. Lessons: inclusive public spaces, community kitchens, respect for diversity.",
+     "scheme": [
+      "3 marks past",
+      "2 marks lessons"
+     ]
+    }
+   ]
+  }
+ ]
+}

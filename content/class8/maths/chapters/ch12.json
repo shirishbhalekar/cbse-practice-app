@@ -156,6 +156,237 @@
      "explanation": "Count of occurrences."
     }
    ]
+  },
+  {
+   "id": "m8-ch12-s3",
+   "mcqs": [
+    {
+     "id": "m8-ch12-s3-01",
+     "q": "A bar graph uses:",
+     "options": [
+      "Bars of equal width",
+      "Circles",
+      "Lines only",
+      "Pictures only"
+     ],
+     "answer": 0,
+     "explanation": "Bars."
+    },
+    {
+     "id": "m8-ch12-s3-02",
+     "q": "Pie chart total angle:",
+     "options": [
+      "360°",
+      "180°",
+      "100°",
+      "90°"
+     ],
+     "answer": 0,
+     "explanation": "Circle."
+    },
+    {
+     "id": "m8-ch12-s3-03",
+     "q": "Histogram shows data in:",
+     "options": [
+      "Class intervals",
+      "Single values only",
+      "Words",
+      "Sectors"
+     ],
+     "answer": 0,
+     "explanation": "Continuous."
+    },
+    {
+     "id": "m8-ch12-s3-04",
+     "q": "Line graph is good for:",
+     "options": [
+      "Changes over time",
+      "Parts of whole",
+      "Single value",
+      "Text"
+     ],
+     "answer": 0,
+     "explanation": "Trends."
+    },
+    {
+     "id": "m8-ch12-s3-05",
+     "q": "A sector of 90° in pie chart is ___ of total.",
+     "options": [
+      "1/4",
+      "1/2",
+      "1/3",
+      "1/9"
+     ],
+     "answer": 0,
+     "explanation": "90/360."
+    },
+    {
+     "id": "m8-ch12-s3-06",
+     "q": "Class interval 10–20 has width:",
+     "options": [
+      "10",
+      "20",
+      "30",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": "Upper − lower."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch12-s4",
+   "mcqs": [
+    {
+     "id": "m8-ch12-s4-01",
+     "q": "25% in a pie chart corresponds to:",
+     "options": [
+      "90°",
+      "25°",
+      "45°",
+      "180°"
+     ],
+     "answer": 0,
+     "explanation": "0.25 × 360."
+    },
+    {
+     "id": "m8-ch12-s4-02",
+     "q": "In a histogram bars are:",
+     "options": [
+      "Adjacent without gaps",
+      "Separated",
+      "Circular",
+      "Lines"
+     ],
+     "answer": 0,
+     "explanation": "Continuous."
+    },
+    {
+     "id": "m8-ch12-s4-03",
+     "q": "Frequency means:",
+     "options": [
+      "Number of times a value occurs",
+      "Largest value",
+      "Average",
+      "Range"
+     ],
+     "answer": 0,
+     "explanation": "Count."
+    },
+    {
+     "id": "m8-ch12-s4-04",
+     "q": "Line graph with a falling line shows:",
+     "options": [
+      "Decrease",
+      "Increase",
+      "No change",
+      "Error"
+     ],
+     "answer": 0,
+     "explanation": "Downward."
+    },
+    {
+     "id": "m8-ch12-s4-05",
+     "q": "Misleading graphs may:",
+     "options": [
+      "Start axis not at zero",
+      "Always be correct",
+      "Show labels clearly",
+      "Use equal scale"
+     ],
+     "answer": 0,
+     "explanation": "Caution."
+    },
+    {
+     "id": "m8-ch12-s4-06",
+     "q": "Coordinates (3, 5): x =",
+     "options": [
+      "3",
+      "5",
+      "8",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": "First number."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch12-s5",
+   "mcqs": [
+    {
+     "id": "m8-ch12-s5-01",
+     "q": "Point (0, 4) lies on:",
+     "options": [
+      "y-axis",
+      "x-axis",
+      "Origin",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "x = 0."
+    },
+    {
+     "id": "m8-ch12-s5-02",
+     "q": "Origin is:",
+     "options": [
+      "(0, 0)",
+      "(1, 1)",
+      "(0, 1)",
+      "(1, 0)"
+     ],
+     "answer": 0,
+     "explanation": "Start."
+    },
+    {
+     "id": "m8-ch12-s5-03",
+     "q": "Expenses ₹ 6000: food ₹ 1500 sector angle:",
+     "options": [
+      "90°",
+      "60°",
+      "150°",
+      "45°"
+     ],
+     "answer": 0,
+     "explanation": "1500/6000 × 360."
+    },
+    {
+     "id": "m8-ch12-s5-04",
+     "q": "A graph of y = 2x passes through:",
+     "options": [
+      "(1, 2)",
+      "(2, 1)",
+      "(1, 1)",
+      "(0, 2)"
+     ],
+     "answer": 0,
+     "explanation": "Substitute."
+    },
+    {
+     "id": "m8-ch12-s5-05",
+     "q": "Data in a table can be shown as:",
+     "options": [
+      "Graphs and charts",
+      "Only words",
+      "Only maps",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Visuals."
+    },
+    {
+     "id": "m8-ch12-s5-06",
+     "q": "Line joining (1, 1), (2, 2), (3, 3) is:",
+     "options": [
+      "Straight",
+      "Curved",
+      "Circle",
+      "Zigzag"
+     ],
+     "answer": 0,
+     "explanation": "y = x."
+    }
+   ]
   }
  ],
  "papers": [
