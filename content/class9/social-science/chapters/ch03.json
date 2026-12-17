@@ -1,0 +1,218 @@
+{
+ "id": "ss9-ch03",
+ "number": 3,
+ "name": "Atmosphere and Climate",
+ "sets": [
+  {
+   "id": "ss9-ch03-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch03-s1-01",
+     "q": "The layer of atmosphere where weather occurs is the:",
+     "options": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "answer": 1,
+     "explanation": "Lowest layer."
+    },
+    {
+     "id": "ss9-ch03-s1-02",
+     "q": "The ozone layer is found mainly in the:",
+     "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Exosphere",
+      "Ionosphere"
+     ],
+     "answer": 1,
+     "explanation": "It absorbs UV rays."
+    },
+    {
+     "id": "ss9-ch03-s1-03",
+     "q": "Weather refers to:",
+     "options": [
+      "Long-term average conditions",
+      "Day-to-day conditions of the atmosphere",
+      "Only rainfall",
+      "Only temperature"
+     ],
+     "answer": 1,
+     "explanation": "Climate is the long-term average."
+    },
+    {
+     "id": "ss9-ch03-s1-04",
+     "q": "India's climate is mainly of the ____ type.",
+     "options": [
+      "Polar",
+      "Monsoon",
+      "Desert",
+      "Mediterranean"
+     ],
+     "answer": 1,
+     "explanation": "Monsoon type."
+    },
+    {
+     "id": "ss9-ch03-s1-05",
+     "q": "Temperature generally ____ with altitude in the troposphere.",
+     "options": [
+      "Increases",
+      "Decreases",
+      "Stays the same",
+      "Doubles"
+     ],
+     "answer": 1,
+     "explanation": "About 6.5 °C per km."
+    },
+    {
+     "id": "ss9-ch03-s1-06",
+     "q": "Most abundant gas in the atmosphere is:",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Argon",
+      "Carbon dioxide"
+     ],
+     "answer": 1,
+     "explanation": "About 78%."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch03-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch03-s2-01",
+     "q": "The south-west monsoon brings rain to most of India during:",
+     "options": [
+      "December–February",
+      "June–September",
+      "March–May",
+      "October only"
+     ],
+     "answer": 1,
+     "explanation": "The rainy season."
+    },
+    {
+     "id": "ss9-ch03-s2-02",
+     "q": "Places near the sea have a ____ climate.",
+     "options": [
+      "Extreme",
+      "Moderate",
+      "Very dry",
+      "Freezing"
+     ],
+     "answer": 1,
+     "explanation": "The sea moderates temperatures."
+    },
+    {
+     "id": "ss9-ch03-s2-03",
+     "q": "Mawsynram receives very high rainfall because of:",
+     "options": [
+      "Desert winds",
+      "Moist monsoon winds rising over hills",
+      "Snow",
+      "Cyclones only"
+     ],
+     "answer": 1,
+     "explanation": "Orographic rainfall."
+    },
+    {
+     "id": "ss9-ch03-s2-04",
+     "q": "Which factor does NOT affect climate?",
+     "options": [
+      "Latitude",
+      "Altitude",
+      "Distance from sea",
+      "The colour of houses"
+     ],
+     "answer": 3,
+     "explanation": "The first three are major factors."
+    },
+    {
+     "id": "ss9-ch03-s2-05",
+     "q": "Global warming is mainly caused by an increase in:",
+     "options": [
+      "Oxygen",
+      "Greenhouse gases",
+      "Nitrogen",
+      "Argon"
+     ],
+     "answer": 1,
+     "explanation": "CO₂, methane etc."
+    },
+    {
+     "id": "ss9-ch03-s2-06",
+     "q": "The north-east monsoon brings winter rain to:",
+     "options": [
+      "Rajasthan",
+      "Tamil Nadu coast",
+      "Punjab",
+      "Gujarat"
+     ],
+     "answer": 1,
+     "explanation": "Retreating/NE monsoon."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch03-p1",
+   "title": "Chapter 3: Atmosphere and Climate — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between weather and climate.",
+       "answer": "Weather: day-to-day atmospheric conditions in a place. Climate: average weather over a long period (30+ years).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two factors that affect the climate of a place and explain one.",
+       "answer": "Latitude, altitude, distance from sea, winds, relief. E.g. altitude: higher places are cooler.",
+       "scheme": [
+        "1 mark names",
+        "1 mark explanation"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why is the monsoon important for India?",
+       "answer": "Most of India's rainfall comes from it; agriculture depends on it; it fills rivers, reservoirs and groundwater; it affects the economy and food supply.",
+       "scheme": [
+        "1 mark each, any 3"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three actions to reduce global warming.",
+       "answer": "Use public transport/cycles; save electricity; use renewable energy; plant trees; reduce waste and plastic.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

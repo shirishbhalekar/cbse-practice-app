@@ -1,0 +1,221 @@
+{
+ "id": "s9-ch05",
+ "number": 5,
+ "name": "Exploring Mixtures and their Separation",
+ "sets": [
+  {
+   "id": "s9-ch05-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch05-s1-01",
+     "q": "A mixture with uniform composition throughout is:",
+     "options": [
+      "Heterogeneous",
+      "Homogeneous",
+      "A compound",
+      "An element"
+     ],
+     "answer": 1,
+     "explanation": "e.g. salt solution."
+    },
+    {
+     "id": "s9-ch05-s1-02",
+     "q": "Sand and water is a:",
+     "options": [
+      "Homogeneous mixture",
+      "Heterogeneous mixture",
+      "Compound",
+      "Solution"
+     ],
+     "answer": 1,
+     "explanation": "Components are visible separately."
+    },
+    {
+     "id": "s9-ch05-s1-03",
+     "q": "Which method separates the components of ink?",
+     "options": [
+      "Filtration",
+      "Chromatography",
+      "Sieving",
+      "Magnetic separation"
+     ],
+     "answer": 1,
+     "explanation": "Dyes travel at different speeds."
+    },
+    {
+     "id": "s9-ch05-s1-04",
+     "q": "Cream is separated from milk by:",
+     "options": [
+      "Filtration",
+      "Centrifugation",
+      "Evaporation",
+      "Sublimation"
+     ],
+     "answer": 1,
+     "explanation": "Spinning separates lighter fat."
+    },
+    {
+     "id": "s9-ch05-s1-05",
+     "q": "Ammonium chloride can be separated from salt by:",
+     "options": [
+      "Filtration",
+      "Sublimation",
+      "Distillation",
+      "Chromatography"
+     ],
+     "answer": 1,
+     "explanation": "Ammonium chloride sublimes on heating."
+    },
+    {
+     "id": "s9-ch05-s1-06",
+     "q": "Particles of a true solution are:",
+     "options": [
+      "Visible",
+      "Too small to see and do not settle",
+      "Large and settle",
+      "Filtered out"
+     ],
+     "answer": 1,
+     "explanation": "Solutions are stable and clear."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch05-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch05-s2-01",
+     "q": "The Tyndall effect is shown by:",
+     "options": [
+      "True solutions",
+      "Colloids",
+      "Pure water",
+      "Salt solution"
+     ],
+     "answer": 1,
+     "explanation": "Colloid particles scatter light."
+    },
+    {
+     "id": "s9-ch05-s2-02",
+     "q": "Two miscible liquids with different boiling points are separated by:",
+     "options": [
+      "Separating funnel",
+      "Fractional distillation",
+      "Filtration",
+      "Sieving"
+     ],
+     "answer": 1,
+     "explanation": "e.g. separating gases of air or alcohol and water."
+    },
+    {
+     "id": "s9-ch05-s2-03",
+     "q": "Oil and water can be separated using a:",
+     "options": [
+      "Separating funnel",
+      "Magnet",
+      "Sieve",
+      "Centrifuge only"
+     ],
+     "answer": 0,
+     "explanation": "Immiscible liquids form layers."
+    },
+    {
+     "id": "s9-ch05-s2-04",
+     "q": "Milk and fog are examples of:",
+     "options": [
+      "Suspensions",
+      "Colloids",
+      "True solutions",
+      "Elements"
+     ],
+     "answer": 1,
+     "explanation": "They are colloidal."
+    },
+    {
+     "id": "s9-ch05-s2-05",
+     "q": "Muddy water is a:",
+     "options": [
+      "Suspension",
+      "True solution",
+      "Colloid",
+      "Compound"
+     ],
+     "answer": 0,
+     "explanation": "Particles settle down on standing."
+    },
+    {
+     "id": "s9-ch05-s2-06",
+     "q": "Pure salt is obtained from impure salt by:",
+     "options": [
+      "Crystallisation",
+      "Sieving",
+      "Sublimation",
+      "Magnetism"
+     ],
+     "answer": 0,
+     "explanation": "Crystallisation gives pure crystals."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch05-p1",
+   "title": "Chapter 5: Exploring Mixtures and their Separation — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between a suspension and a colloid with an example each.",
+       "answer": "Suspension: large particles, settle down, can be filtered (muddy water). Colloid: intermediate particles, do not settle, cannot be filtered, show Tyndall effect (milk).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "How would you separate a mixture of salt, sand and iron filings?",
+       "answer": "Use a magnet to remove iron filings; dissolve the rest in water and filter out sand; evaporate the filtrate to get salt.",
+       "scheme": [
+        "2 marks correct order"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe paper chromatography to separate the colours in black ink.",
+       "answer": "Put a spot of ink near the bottom of a filter paper strip, dip the end in water (not the spot). Water rises and carries dyes; more soluble dyes travel further, separating the colours.",
+       "scheme": [
+        "1 mark setup",
+        "1 mark process",
+        "1 mark principle"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is crystallisation better than evaporation for purifying salts?",
+       "answer": "Evaporation may decompose some solids and leaves soluble impurities behind with the product; crystallisation leaves impurities in solution and gives pure crystals.",
+       "scheme": [
+        "1 mark decomposition",
+        "1 mark impurities",
+        "1 mark pure crystals"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

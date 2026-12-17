@@ -1,0 +1,220 @@
+{
+ "id": "ss9-ch08",
+ "number": 8,
+ "name": "Building Blocks in Economics: The Problem of Choice",
+ "sets": [
+  {
+   "id": "ss9-ch08-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch08-s1-01",
+     "q": "The basic economic problem arises because:",
+     "options": [
+      "Wants are limited",
+      "Resources are limited and wants are unlimited",
+      "Money is unlimited",
+      "There are no wants"
+     ],
+     "answer": 1,
+     "explanation": "Scarcity forces choice."
+    },
+    {
+     "id": "ss9-ch08-s1-02",
+     "q": "Opportunity cost is:",
+     "options": [
+      "The price paid",
+      "The value of the next best alternative given up",
+      "A free gift",
+      "A tax"
+     ],
+     "answer": 1,
+     "explanation": "What you sacrifice when you choose."
+    },
+    {
+     "id": "ss9-ch08-s1-03",
+     "q": "Which is a free good?",
+     "options": [
+      "Air (usually)",
+      "Bread",
+      "Books",
+      "Petrol"
+     ],
+     "answer": 0,
+     "explanation": "Available in plenty without cost."
+    },
+    {
+     "id": "ss9-ch08-s1-04",
+     "q": "Goods that satisfy wants directly are:",
+     "options": [
+      "Capital goods",
+      "Consumer goods",
+      "Raw materials",
+      "Machines"
+     ],
+     "answer": 1,
+     "explanation": "e.g. food, clothes."
+    },
+    {
+     "id": "ss9-ch08-s1-05",
+     "q": "Scarcity means:",
+     "options": [
+      "Having too much",
+      "Limited availability compared to wants",
+      "Free availability",
+      "No demand"
+     ],
+     "answer": 1,
+     "explanation": "Wants exceed resources."
+    },
+    {
+     "id": "ss9-ch08-s1-06",
+     "q": "Needs include:",
+     "options": [
+      "Video games",
+      "Food, shelter and clothing",
+      "Jewellery",
+      "Luxury cars"
+     ],
+     "answer": 1,
+     "explanation": "Basic needs for survival."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch08-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch08-s2-01",
+     "q": "Riya has ₹100 and chooses a book over a movie ticket. The opportunity cost is:",
+     "options": [
+      "The book",
+      "The movie ticket",
+      "₹100",
+      "Nothing"
+     ],
+     "answer": 1,
+     "explanation": "The next best alternative."
+    },
+    {
+     "id": "ss9-ch08-s2-02",
+     "q": "Machines used to make other goods are:",
+     "options": [
+      "Consumer goods",
+      "Capital goods",
+      "Free goods",
+      "Services"
+     ],
+     "answer": 1,
+     "explanation": "They help in production."
+    },
+    {
+     "id": "ss9-ch08-s2-03",
+     "q": "The three central questions of economics are what, how and ____ to produce.",
+     "options": [
+      "Where",
+      "For whom",
+      "Why",
+      "When"
+     ],
+     "answer": 1,
+     "explanation": "What, how, for whom."
+    },
+    {
+     "id": "ss9-ch08-s2-04",
+     "q": "Services include:",
+     "options": [
+      "Wheat",
+      "Teaching and banking",
+      "Cars",
+      "Shoes"
+     ],
+     "answer": 1,
+     "explanation": "Intangible activities."
+    },
+    {
+     "id": "ss9-ch08-s2-05",
+     "q": "A budget helps a family to:",
+     "options": [
+      "Waste money",
+      "Plan spending within income",
+      "Increase prices",
+      "Avoid choices"
+     ],
+     "answer": 1,
+     "explanation": "Making choices within limits."
+    },
+    {
+     "id": "ss9-ch08-s2-06",
+     "q": "Which is a 'want' rather than a 'need'?",
+     "options": [
+      "Drinking water",
+      "Basic food",
+      "A new smartphone",
+      "Shelter"
+     ],
+     "answer": 2,
+     "explanation": "Not necessary for survival."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch08-p1",
+   "title": "Chapter 8: Building Blocks in Economics: The Problem of Choice — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Explain scarcity with an example.",
+       "answer": "Resources like money, time and land are limited while wants are many. E.g. a student has 2 hours and must choose between playing and studying.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is opportunity cost? Give an example.",
+       "answer": "The value of the next best alternative given up when making a choice. E.g. a farmer grows wheat instead of mustard; the mustard crop is the opportunity cost.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What are the three central problems of an economy? Explain briefly.",
+       "answer": "What to produce (which goods and how much); how to produce (which technique, labour or machines); for whom to produce (who gets the output).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Differentiate between needs and wants and give two examples of each.",
+       "answer": "Needs are essential for survival (food, water, shelter, clothing); wants are desires beyond needs (TV, car, holidays).",
+       "scheme": [
+        "1 mark difference",
+        "2 marks examples"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

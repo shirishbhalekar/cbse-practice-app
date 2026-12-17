@@ -1,0 +1,218 @@
+{
+ "id": "ss9-ch09",
+ "number": 9,
+ "name": "The Price Puzzle: What Drives the Market",
+ "sets": [
+  {
+   "id": "ss9-ch09-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch09-s1-01",
+     "q": "When the price of a good rises, demand usually:",
+     "options": [
+      "Rises",
+      "Falls",
+      "Stays the same",
+      "Doubles"
+     ],
+     "answer": 1,
+     "explanation": "Law of demand."
+    },
+    {
+     "id": "ss9-ch09-s1-02",
+     "q": "When the price of a good rises, supply usually:",
+     "options": [
+      "Falls",
+      "Rises",
+      "Becomes zero",
+      "Is unaffected"
+     ],
+     "answer": 1,
+     "explanation": "Law of supply."
+    },
+    {
+     "id": "ss9-ch09-s1-03",
+     "q": "The price at which demand equals supply is the:",
+     "options": [
+      "Maximum price",
+      "Equilibrium price",
+      "Cost price",
+      "Discount price"
+     ],
+     "answer": 1,
+     "explanation": "Market clears at equilibrium."
+    },
+    {
+     "id": "ss9-ch09-s1-04",
+     "q": "A market is a place or system where:",
+     "options": [
+      "Only goods are made",
+      "Buyers and sellers exchange goods and services",
+      "Only taxes are paid",
+      "Only money is printed"
+     ],
+     "answer": 1,
+     "explanation": "Physical or online."
+    },
+    {
+     "id": "ss9-ch09-s1-05",
+     "q": "If demand rises but supply stays the same, the price will:",
+     "options": [
+      "Fall",
+      "Rise",
+      "Stay the same",
+      "Become zero"
+     ],
+     "answer": 1,
+     "explanation": "Shortage pushes prices up."
+    },
+    {
+     "id": "ss9-ch09-s1-06",
+     "q": "Mango prices fall in summer mainly because:",
+     "options": [
+      "Demand is zero",
+      "Supply is high in season",
+      "Government bans mangoes",
+      "Mangoes are free"
+     ],
+     "answer": 1,
+     "explanation": "Abundant supply lowers price."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch09-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch09-s2-01",
+     "q": "A situation where supply is greater than demand is a:",
+     "options": [
+      "Shortage",
+      "Surplus",
+      "Equilibrium",
+      "Monopoly"
+     ],
+     "answer": 1,
+     "explanation": "Excess supply."
+    },
+    {
+     "id": "ss9-ch09-s2-02",
+     "q": "Which can increase demand for umbrellas?",
+     "options": [
+      "Dry season",
+      "Rainy season",
+      "Higher umbrella prices",
+      "Fewer people"
+     ],
+     "answer": 1,
+     "explanation": "Need rises in the rain."
+    },
+    {
+     "id": "ss9-ch09-s2-03",
+     "q": "A market with only one seller is a:",
+     "options": [
+      "Monopoly",
+      "Perfect competition",
+      "Barter",
+      "Auction"
+     ],
+     "answer": 0,
+     "explanation": "Mono = one."
+    },
+    {
+     "id": "ss9-ch09-s2-04",
+     "q": "If onion crops fail due to floods, onion prices will likely:",
+     "options": [
+      "Fall",
+      "Rise",
+      "Stay the same",
+      "Become zero"
+     ],
+     "answer": 1,
+     "explanation": "Supply falls."
+    },
+    {
+     "id": "ss9-ch09-s2-05",
+     "q": "Consumers are protected from unfair trade by:",
+     "options": [
+      "Consumer protection laws",
+      "Advertisements",
+      "Hoarding",
+      "Black marketing"
+     ],
+     "answer": 0,
+     "explanation": "e.g. Consumer Protection Act."
+    },
+    {
+     "id": "ss9-ch09-s2-06",
+     "q": "Competition among sellers usually leads to:",
+     "options": [
+      "Higher prices and poor quality",
+      "Lower prices and better quality",
+      "No products",
+      "Fewer choices"
+     ],
+     "answer": 1,
+     "explanation": "Sellers try to attract buyers."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch09-p1",
+   "title": "Chapter 9: The Price Puzzle: What Drives the Market — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State the law of demand with an example.",
+       "answer": "Other things remaining the same, when price falls, quantity demanded rises, and vice versa. E.g. when apples get cheaper, people buy more.",
+       "scheme": [
+        "1 mark law",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is equilibrium price?",
+       "answer": "The price at which the quantity demanded equals the quantity supplied, so there is neither shortage nor surplus.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain what happens to the price of tomatoes when (a) supply falls (b) demand falls (c) both rise equally.",
+       "answer": "(a) price rises (b) price falls (c) price stays about the same while quantity sold increases.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three factors other than price that affect demand for a good.",
+       "answer": "Income of buyers; tastes and preferences; prices of related goods; season/weather; population; advertising.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

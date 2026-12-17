@@ -1,0 +1,218 @@
+{
+ "id": "s9-ch03",
+ "number": 3,
+ "name": "Tissues in Action",
+ "sets": [
+  {
+   "id": "s9-ch03-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch03-s1-01",
+     "q": "A group of similar cells performing a specific function is a:",
+     "options": [
+      "Organ",
+      "Tissue",
+      "System",
+      "Organism"
+     ],
+     "answer": 1,
+     "explanation": "Definition of tissue."
+    },
+    {
+     "id": "s9-ch03-s1-02",
+     "q": "Plant tissue that helps in growth is:",
+     "options": [
+      "Permanent tissue",
+      "Meristematic tissue",
+      "Xylem",
+      "Cork"
+     ],
+     "answer": 1,
+     "explanation": "Meristems divide actively."
+    },
+    {
+     "id": "s9-ch03-s1-03",
+     "q": "Xylem conducts:",
+     "options": [
+      "Food",
+      "Water and minerals",
+      "Hormones only",
+      "Air"
+     ],
+     "answer": 1,
+     "explanation": "Xylem carries water upward."
+    },
+    {
+     "id": "s9-ch03-s1-04",
+     "q": "Phloem transports:",
+     "options": [
+      "Water",
+      "Food",
+      "Minerals only",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "explanation": "Phloem carries food made in leaves."
+    },
+    {
+     "id": "s9-ch03-s1-05",
+     "q": "Blood is a type of:",
+     "options": [
+      "Epithelial tissue",
+      "Connective tissue",
+      "Muscular tissue",
+      "Nervous tissue"
+     ],
+     "answer": 1,
+     "explanation": "Blood is a fluid connective tissue."
+    },
+    {
+     "id": "s9-ch03-s1-06",
+     "q": "Neurons are found in:",
+     "options": [
+      "Muscular tissue",
+      "Nervous tissue",
+      "Epithelial tissue",
+      "Bone"
+     ],
+     "answer": 1,
+     "explanation": "Neurons carry messages."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch03-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch03-s2-01",
+     "q": "Muscles of the heart are:",
+     "options": [
+      "Striated",
+      "Smooth",
+      "Cardiac",
+      "Skeletal"
+     ],
+     "answer": 2,
+     "explanation": "Cardiac muscle works without tiring."
+    },
+    {
+     "id": "s9-ch03-s2-02",
+     "q": "Tendons connect:",
+     "options": [
+      "Bone to bone",
+      "Muscle to bone",
+      "Nerve to muscle",
+      "Skin to bone"
+     ],
+     "answer": 1,
+     "explanation": "Ligaments connect bone to bone."
+    },
+    {
+     "id": "s9-ch03-s2-03",
+     "q": "The protective outer covering of the body is formed by:",
+     "options": [
+      "Epithelial tissue",
+      "Nervous tissue",
+      "Blood",
+      "Cartilage"
+     ],
+     "answer": 0,
+     "explanation": "Epithelium covers surfaces."
+    },
+    {
+     "id": "s9-ch03-s2-04",
+     "q": "Stomata are found in the:",
+     "options": [
+      "Root hair",
+      "Epidermis of leaves",
+      "Xylem",
+      "Pith"
+     ],
+     "answer": 1,
+     "explanation": "Stomata allow gas exchange."
+    },
+    {
+     "id": "s9-ch03-s2-05",
+     "q": "Smooth (involuntary) muscles are found in:",
+     "options": [
+      "Arms",
+      "Legs",
+      "Walls of the stomach and intestine",
+      "Heart only"
+     ],
+     "answer": 2,
+     "explanation": "They work without our control."
+    },
+    {
+     "id": "s9-ch03-s2-06",
+     "q": "Cartilage is found in:",
+     "options": [
+      "Nose and ear",
+      "Brain",
+      "Blood",
+      "Stomach lining"
+     ],
+     "answer": 0,
+     "explanation": "Cartilage is flexible connective tissue."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch03-p1",
+   "title": "Chapter 3: Tissues in Action — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between meristematic and permanent tissues.",
+       "answer": "Meristematic: cells divide actively, thin walls, dense cytoplasm, found at growing tips. Permanent: cells have lost the ability to divide and have specific shapes and functions.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name the two types of conducting tissues in plants and their functions.",
+       "answer": "Xylem – conducts water and minerals; phloem – conducts food.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Name the three types of muscle tissue and say where each is found.",
+       "answer": "Striated/skeletal – arms, legs; smooth/unstriated – stomach, intestine, blood vessels; cardiac – heart.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Draw a labelled outline (in words) of a neuron and state its function.",
+       "answer": "Parts: cell body with nucleus, dendrites, axon, nerve ending. Function: receives and transmits electrical impulses/messages in the body.",
+       "scheme": [
+        "2 marks parts",
+        "1 mark function"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

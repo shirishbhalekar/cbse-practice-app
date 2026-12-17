@@ -1,0 +1,217 @@
+{
+ "id": "e9-ch06",
+ "number": 6,
+ "name": "Grammar: Prepositions and Connectors",
+ "sets": [
+  {
+   "id": "e9-ch06-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch06-s1-01",
+     "q": "The book is ___ the table.",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "into"
+     ],
+     "answer": 0,
+     "explanation": "Surface → on."
+    },
+    {
+     "id": "e9-ch06-s1-02",
+     "q": "He jumped ___ the river.",
+     "options": [
+      "in",
+      "into",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explanation": "Movement inside → into."
+    },
+    {
+     "id": "e9-ch06-s1-03",
+     "q": "We will meet ___ 5 o'clock.",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "answer": 2,
+     "explanation": "Exact time → at."
+    },
+    {
+     "id": "e9-ch06-s1-04",
+     "q": "She was born ___ 2010.",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "since"
+     ],
+     "answer": 1,
+     "explanation": "Years → in."
+    },
+    {
+     "id": "e9-ch06-s1-05",
+     "q": "He is ill; ____, he came to school.",
+     "options": [
+      "because",
+      "however",
+      "so",
+      "therefore"
+     ],
+     "answer": 1,
+     "explanation": "Contrast → however."
+    },
+    {
+     "id": "e9-ch06-s1-06",
+     "q": "I stayed home ____ it was raining.",
+     "options": [
+      "although",
+      "because",
+      "but",
+      "unless"
+     ],
+     "answer": 1,
+     "explanation": "Reason → because."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch06-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch06-s2-01",
+     "q": "The cat ran ___ the road.",
+     "options": [
+      "across",
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "explanation": "From one side to the other."
+    },
+    {
+     "id": "e9-ch06-s2-02",
+     "q": "Divide the sweets ___ the two children.",
+     "options": [
+      "among",
+      "between",
+      "with",
+      "to"
+     ],
+     "answer": 1,
+     "explanation": "Two → between."
+    },
+    {
+     "id": "e9-ch06-s2-03",
+     "q": "____ he was tired, he kept working.",
+     "options": [
+      "Because",
+      "Although",
+      "So",
+      "Unless"
+     ],
+     "answer": 1,
+     "explanation": "Contrast → although."
+    },
+    {
+     "id": "e9-ch06-s2-04",
+     "q": "She is good ___ maths.",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "for"
+     ],
+     "answer": 1,
+     "explanation": "Good at."
+    },
+    {
+     "id": "e9-ch06-s2-05",
+     "q": "Work hard, ____ you will fail.",
+     "options": [
+      "and",
+      "otherwise",
+      "because",
+      "so"
+     ],
+     "answer": 1,
+     "explanation": "Warning → otherwise."
+    },
+    {
+     "id": "e9-ch06-s2-06",
+     "q": "He has lived here ___ ten years.",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "answer": 1,
+     "explanation": "Duration → for."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch06-p1",
+   "title": "Chapter 6: Grammar: Prepositions and Connectors — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in the prepositions: (a) The train arrived ___ time. (b) He was angry ___ me.",
+       "answer": "(a) on (b) with",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Combine using a suitable connector: (a) He was poor. He was honest. (b) It rained. The match was cancelled.",
+       "answer": "(a) Although he was poor, he was honest. / He was poor but honest. (b) It rained, so the match was cancelled.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Fill in the prepositions: 'The meeting is ___ (1) Monday ___ (2) 10 am ___ (3) the school hall.'",
+       "answer": "(1) on (2) at (3) in",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three sentences using 'unless', 'therefore' and 'in spite of'.",
+       "answer": "e.g. Unless you hurry, you'll miss it. He was ill; therefore, he stayed home. In spite of the rain, we played.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

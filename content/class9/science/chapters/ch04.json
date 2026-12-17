@@ -1,0 +1,220 @@
+{
+ "id": "s9-ch04",
+ "number": 4,
+ "name": "Describing Motion Around Us",
+ "sets": [
+  {
+   "id": "s9-ch04-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch04-s1-01",
+     "q": "The shortest distance between initial and final positions is:",
+     "options": [
+      "Distance",
+      "Displacement",
+      "Speed",
+      "Path"
+     ],
+     "answer": 1,
+     "explanation": "Displacement is a straight-line vector."
+    },
+    {
+     "id": "s9-ch04-s1-02",
+     "q": "Speed = ",
+     "options": [
+      "Distance × time",
+      "Distance ÷ time",
+      "Time ÷ distance",
+      "Displacement × time"
+     ],
+     "answer": 1,
+     "explanation": "Standard definition."
+    },
+    {
+     "id": "s9-ch04-s1-03",
+     "q": "SI unit of velocity is:",
+     "options": [
+      "m",
+      "m/s",
+      "m/s²",
+      "km"
+     ],
+     "answer": 1,
+     "explanation": "Metres per second."
+    },
+    {
+     "id": "s9-ch04-s1-04",
+     "q": "Acceleration is the rate of change of:",
+     "options": [
+      "Distance",
+      "Velocity",
+      "Mass",
+      "Time"
+     ],
+     "answer": 1,
+     "explanation": "a = (v − u)/t."
+    },
+    {
+     "id": "s9-ch04-s1-05",
+     "q": "A body moving in a circle at constant speed has:",
+     "options": [
+      "No acceleration",
+      "Changing velocity",
+      "Constant velocity",
+      "Zero speed"
+     ],
+     "answer": 1,
+     "explanation": "Direction changes continuously."
+    },
+    {
+     "id": "s9-ch04-s1-06",
+     "q": "A car covers 120 km in 2 hours. Its average speed is:",
+     "options": [
+      "240 km/h",
+      "60 km/h",
+      "122 km/h",
+      "30 km/h"
+     ],
+     "answer": 1,
+     "explanation": "120 ÷ 2."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch04-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch04-s2-01",
+     "q": "The slope of a distance–time graph gives:",
+     "options": [
+      "Acceleration",
+      "Speed",
+      "Distance",
+      "Force"
+     ],
+     "answer": 1,
+     "explanation": "Distance ÷ time."
+    },
+    {
+     "id": "s9-ch04-s2-02",
+     "q": "The area under a velocity–time graph gives:",
+     "options": [
+      "Acceleration",
+      "Displacement",
+      "Speed",
+      "Force"
+     ],
+     "answer": 1,
+     "explanation": "Velocity × time."
+    },
+    {
+     "id": "s9-ch04-s2-03",
+     "q": "A body starts from rest and reaches 20 m/s in 5 s. Its acceleration is:",
+     "options": [
+      "4 m/s²",
+      "100 m/s²",
+      "25 m/s²",
+      "0.25 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "20 ÷ 5."
+    },
+    {
+     "id": "s9-ch04-s2-04",
+     "q": "A person walks 4 m east then 3 m north. Displacement is:",
+     "options": [
+      "7 m",
+      "5 m",
+      "1 m",
+      "12 m"
+     ],
+     "answer": 1,
+     "explanation": "√(16 + 9)."
+    },
+    {
+     "id": "s9-ch04-s2-05",
+     "q": "The equation v = u + at relates velocity to:",
+     "options": [
+      "Distance only",
+      "Time",
+      "Mass",
+      "Force"
+     ],
+     "answer": 1,
+     "explanation": "First equation of motion."
+    },
+    {
+     "id": "s9-ch04-s2-06",
+     "q": "Negative acceleration (slowing down) is also called:",
+     "options": [
+      "Retardation",
+      "Velocity",
+      "Displacement",
+      "Momentum"
+     ],
+     "answer": 0,
+     "explanation": "Deceleration/retardation."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch04-p1",
+   "title": "Chapter 4: Describing Motion Around Us — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between distance and displacement.",
+       "answer": "Distance: total path length, scalar, always positive. Displacement: shortest straight-line distance from start to end with direction, vector, can be zero.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A bus slows from 20 m/s to 10 m/s in 5 s. Find its acceleration.",
+       "answer": "a = (10 − 20)/5 = −2 m/s² (retardation of 2 m/s²).",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A car starts from rest and accelerates at 2 m/s² for 10 s. Find its final velocity and the distance covered.",
+       "answer": "v = 0 + 2 × 10 = 20 m/s. s = ut + ½at² = 0 + ½ × 2 × 100 = 100 m.",
+       "scheme": [
+        "1 mark v",
+        "1 mark formula for s",
+        "1 mark 100 m"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "An athlete runs one full round of a circular track of radius 7 m in 22 s. Find distance, displacement and average speed (π = 22/7).",
+       "answer": "Distance = 2πr = 44 m; displacement = 0 (back to start); average speed = 44/22 = 2 m/s.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

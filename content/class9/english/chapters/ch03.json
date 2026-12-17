@@ -1,0 +1,217 @@
+{
+ "id": "e9-ch03",
+ "number": 3,
+ "name": "Grammar: Reported Speech (Mixed)",
+ "sets": [
+  {
+   "id": "e9-ch03-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch03-s1-01",
+     "q": "She said, \"I am tired.\" → She said that she ____ tired.",
+     "options": [
+      "is",
+      "was",
+      "were",
+      "has been"
+     ],
+     "answer": 1,
+     "explanation": "Present → past."
+    },
+    {
+     "id": "e9-ch03-s1-02",
+     "q": "He said, \"I have finished my work.\" → He said that he ____ his work.",
+     "options": [
+      "has finished",
+      "had finished",
+      "finished",
+      "finishes"
+     ],
+     "answer": 1,
+     "explanation": "Present perfect → past perfect."
+    },
+    {
+     "id": "e9-ch03-s1-03",
+     "q": "\"Where is the station?\" he asked. → He asked where the station ____.",
+     "options": [
+      "is",
+      "was",
+      "were",
+      "be"
+     ],
+     "answer": 1,
+     "explanation": "Statement order, backshift."
+    },
+    {
+     "id": "e9-ch03-s1-04",
+     "q": "\"Don't be late,\" said the teacher. → The teacher told us ____ late.",
+     "options": [
+      "not be",
+      "not to be",
+      "don't be",
+      "to not being"
+     ],
+     "answer": 1,
+     "explanation": "Negative command."
+    },
+    {
+     "id": "e9-ch03-s1-05",
+     "q": "She said, \"I will help you.\" → She said that she ____ help me.",
+     "options": [
+      "will",
+      "would",
+      "shall",
+      "can"
+     ],
+     "answer": 1,
+     "explanation": "Will → would."
+    },
+    {
+     "id": "e9-ch03-s1-06",
+     "q": "He said, \"The earth is round.\" → He said that the earth ____ round.",
+     "options": [
+      "was",
+      "is",
+      "has been",
+      "were"
+     ],
+     "answer": 1,
+     "explanation": "Universal truths do not change tense."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch03-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch03-s2-01",
+     "q": "\"What a beautiful view!\" she said. → She ____ that it was a very beautiful view.",
+     "options": [
+      "asked",
+      "exclaimed",
+      "ordered",
+      "requested"
+     ],
+     "answer": 1,
+     "explanation": "Exclamations → exclaimed."
+    },
+    {
+     "id": "e9-ch03-s2-02",
+     "q": "He said, \"I met her yesterday.\" → He said that he had met her ____.",
+     "options": [
+      "yesterday",
+      "the previous day",
+      "tomorrow",
+      "today"
+     ],
+     "answer": 1,
+     "explanation": "Yesterday → the previous day."
+    },
+    {
+     "id": "e9-ch03-s2-03",
+     "q": "\"Do you like music?\" she asked me. → She asked me ____ I liked music.",
+     "options": [
+      "that",
+      "whether",
+      "what",
+      "which"
+     ],
+     "answer": 1,
+     "explanation": "Yes/no question."
+    },
+    {
+     "id": "e9-ch03-s2-04",
+     "q": "He said, \"I may go to Delhi.\" → He said that he ____ go to Delhi.",
+     "options": [
+      "may",
+      "might",
+      "must",
+      "will"
+     ],
+     "answer": 1,
+     "explanation": "May → might."
+    },
+    {
+     "id": "e9-ch03-s2-05",
+     "q": "\"Let us play,\" said Ravi. → Ravi ____ that they should play.",
+     "options": [
+      "ordered",
+      "proposed",
+      "asked if",
+      "told to"
+     ],
+     "answer": 1,
+     "explanation": "'Let us' → proposed/suggested."
+    },
+    {
+     "id": "e9-ch03-s2-06",
+     "q": "The teacher said, \"Here are your books.\" → The teacher said that ____ were our books.",
+     "options": [
+      "here",
+      "there",
+      "these",
+      "this"
+     ],
+     "answer": 1,
+     "explanation": "Here → there."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch03-p1",
+   "title": "Chapter 3: Grammar: Reported Speech (Mixed) — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Report: (a) Ram said, \"I am reading a novel now.\" (b) Sita said to me, \"Can you help me?\"",
+       "answer": "(a) Ram said that he was reading a novel then. (b) Sita asked me if I could help her.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Report: (a) The doctor said to me, \"Take rest for two days.\" (b) She said, \"Alas! I have lost my purse.\"",
+       "answer": "(a) The doctor advised me to take rest for two days. (b) She exclaimed with sorrow that she had lost her purse.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Complete the report of this conversation: Mother: \"Have you done your homework?\" Son: \"Not yet. I'll do it after dinner.\" Mother: \"Do it now.\"",
+       "answer": "Mother asked her son if he had done his homework. The son replied that he had not done it yet and that he would do it after dinner. Mother told him to do it then.",
+       "scheme": [
+        "1 mark each line"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Change into direct speech: (a) He told me that he was busy. (b) She asked me where I lived. (c) The captain ordered the soldiers to stand still.",
+       "answer": "(a) He said to me, \"I am busy.\" (b) She said to me, \"Where do you live?\" (c) The captain said to the soldiers, \"Stand still.\"",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "e9-ch05",
+ "number": 5,
+ "name": "Writing: Descriptive Paragraph and Story Writing",
+ "sets": [
+  {
+   "id": "e9-ch05-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch05-s1-01",
+     "q": "A descriptive paragraph mainly uses:",
+     "options": [
+      "Numbers",
+      "Vivid details that appeal to the senses",
+      "Only dialogues",
+      "Instructions"
+     ],
+     "answer": 1,
+     "explanation": "Sight, sound, smell, touch, taste."
+    },
+    {
+     "id": "e9-ch05-s1-02",
+     "q": "A story is usually written in the:",
+     "options": [
+      "Future tense",
+      "Past tense",
+      "Imperative mood",
+      "Passive only"
+     ],
+     "answer": 1,
+     "explanation": "Narratives describe past events."
+    },
+    {
+     "id": "e9-ch05-s1-03",
+     "q": "The part of a story where tension is highest is the:",
+     "options": [
+      "Introduction",
+      "Climax",
+      "Title",
+      "Moral"
+     ],
+     "answer": 1,
+     "explanation": "Climax is the turning point."
+    },
+    {
+     "id": "e9-ch05-s1-04",
+     "q": "A good title for a story should be:",
+     "options": [
+      "Very long",
+      "Short and interesting",
+      "A full paragraph",
+      "Unrelated"
+     ],
+     "answer": 1,
+     "explanation": "It attracts readers."
+    },
+    {
+     "id": "e9-ch05-s1-05",
+     "q": "Which sentence is most descriptive?",
+     "options": [
+      "The market was busy.",
+      "The market buzzed with shouting vendors and the smell of fresh coriander.",
+      "There was a market.",
+      "Markets exist."
+     ],
+     "answer": 1,
+     "explanation": "It uses sensory detail."
+    },
+    {
+     "id": "e9-ch05-s1-06",
+     "q": "A paragraph should have one:",
+     "options": [
+      "Main idea (topic sentence)",
+      "Hundred ideas",
+      "Title only",
+      "Address"
+     ],
+     "answer": 0,
+     "explanation": "Unity of idea."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch05-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch05-s2-01",
+     "q": "Linking words like 'suddenly', 'then', 'finally' help a story to:",
+     "options": [
+      "Confuse readers",
+      "Flow in sequence",
+      "End early",
+      "Become a letter"
+     ],
+     "answer": 1,
+     "explanation": "They connect events."
+    },
+    {
+     "id": "e9-ch05-s2-02",
+     "q": "Describing a person includes:",
+     "options": [
+      "Appearance, personality and habits",
+      "Only age",
+      "Only address",
+      "Only name"
+     ],
+     "answer": 0,
+     "explanation": "Full picture."
+    },
+    {
+     "id": "e9-ch05-s2-03",
+     "q": "The ending of a story should:",
+     "options": [
+      "Be left blank",
+      "Resolve the conflict",
+      "Start a new story",
+      "Repeat the beginning"
+     ],
+     "answer": 1,
+     "explanation": "A satisfying conclusion."
+    },
+    {
+     "id": "e9-ch05-s2-04",
+     "q": "'The waves whispered to the shore' uses:",
+     "options": [
+      "Simile",
+      "Personification",
+      "Alliteration",
+      "Hyperbole"
+     ],
+     "answer": 1,
+     "explanation": "Waves given human action."
+    },
+    {
+     "id": "e9-ch05-s2-05",
+     "q": "A story outline helps to:",
+     "options": [
+      "Plan events before writing",
+      "Avoid writing",
+      "Count words only",
+      "Add pictures"
+     ],
+     "answer": 0,
+     "explanation": "Planning keeps the plot clear."
+    },
+    {
+     "id": "e9-ch05-s2-06",
+     "q": "The best word limit for a school story answer is usually:",
+     "options": [
+      "20 words",
+      "150–200 words",
+      "1000 words",
+      "5 words"
+     ],
+     "answer": 1,
+     "explanation": "Typical exam length."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch05-p1",
+   "title": "Chapter 5: Writing: Descriptive Paragraph and Story Writing — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write a descriptive paragraph (50 words) on 'A Rainy Day'.",
+       "answer": "Uses sensory details (sound of rain, smell of earth, puddles), topic sentence, vivid adjectives.",
+       "scheme": [
+        "1 mark content",
+        "1 mark language"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write a title and a moral for a story about a boy who always lied and lost his friends' trust.",
+       "answer": "Title: 'The Boy Who Cried Wolf' / 'Lost Trust'. Moral: Liars are not believed even when they speak the truth / Honesty is the best policy.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Complete the story (100 words): 'It was midnight when the lights suddenly went out. Riya heard a strange noise from the kitchen…'",
+       "answer": "Clear sequence, suspense, climax, resolution, past tense, title.",
+       "scheme": [
+        "1 mark plot",
+        "1 mark language",
+        "1 mark coherence"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe your favourite place in about 80 words.",
+       "answer": "Location, sights, sounds, feelings, why it is special; organised paragraph.",
+       "scheme": [
+        "1 mark content",
+        "1 mark organisation",
+        "1 mark language"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

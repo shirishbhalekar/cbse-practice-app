@@ -1,0 +1,222 @@
+{
+ "id": "s9-ch13",
+ "number": 13,
+ "name": "Earth as a System: Energy, Matter, and Life",
+ "sets": [
+  {
+   "id": "s9-ch13-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch13-s1-01",
+     "q": "The four spheres of the Earth system are atmosphere, hydrosphere, lithosphere and:",
+     "options": [
+      "Stratosphere",
+      "Biosphere",
+      "Ionosphere",
+      "Troposphere"
+     ],
+     "answer": 1,
+     "explanation": "Biosphere is the living part."
+    },
+    {
+     "id": "s9-ch13-s1-02",
+     "q": "The main source of energy for the Earth system is the:",
+     "options": [
+      "Moon",
+      "Sun",
+      "Core only",
+      "Wind"
+     ],
+     "answer": 1,
+     "explanation": "Solar energy drives climate and life."
+    },
+    {
+     "id": "s9-ch13-s1-03",
+     "q": "Evaporation, condensation and precipitation are parts of the:",
+     "options": [
+      "Carbon cycle",
+      "Water cycle",
+      "Nitrogen cycle",
+      "Rock cycle"
+     ],
+     "answer": 1,
+     "explanation": "Water cycle."
+    },
+    {
+     "id": "s9-ch13-s1-04",
+     "q": "Plants take carbon from the atmosphere as:",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Methane only"
+     ],
+     "answer": 1,
+     "explanation": "During photosynthesis."
+    },
+    {
+     "id": "s9-ch13-s1-05",
+     "q": "Nitrogen-fixing bacteria convert nitrogen gas into:",
+     "options": [
+      "Oxygen",
+      "Usable compounds like nitrates/ammonia",
+      "Carbon dioxide",
+      "Water"
+     ],
+     "answer": 1,
+     "explanation": "Plants can use these."
+    },
+    {
+     "id": "s9-ch13-s1-06",
+     "q": "Burning fossil fuels adds ____ to the atmosphere.",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Ozone"
+     ],
+     "answer": 1,
+     "explanation": "Increases greenhouse effect."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch13-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch13-s2-01",
+     "q": "Energy flow in an ecosystem is:",
+     "options": [
+      "Cyclic",
+      "Unidirectional",
+      "Random",
+      "Absent"
+     ],
+     "answer": 1,
+     "explanation": "Energy flows from sun → producers → consumers and is lost as heat."
+    },
+    {
+     "id": "s9-ch13-s2-02",
+     "q": "Matter (nutrients) in an ecosystem is:",
+     "options": [
+      "Lost forever",
+      "Recycled",
+      "Made from nothing",
+      "Only in animals"
+     ],
+     "answer": 1,
+     "explanation": "Biogeochemical cycles recycle matter."
+    },
+    {
+     "id": "s9-ch13-s2-03",
+     "q": "Only about ___ of energy passes to the next trophic level.",
+     "options": [
+      "10%",
+      "50%",
+      "90%",
+      "100%"
+     ],
+     "answer": 0,
+     "explanation": "The 10% law."
+    },
+    {
+     "id": "s9-ch13-s2-04",
+     "q": "Respiration returns ____ to the atmosphere.",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Ozone"
+     ],
+     "answer": 1,
+     "explanation": "Organisms release CO₂."
+    },
+    {
+     "id": "s9-ch13-s2-05",
+     "q": "Denitrifying bacteria return ____ to the air.",
+     "options": [
+      "Nitrogen gas",
+      "Oxygen",
+      "Carbon dioxide",
+      "Water vapour"
+     ],
+     "answer": 0,
+     "explanation": "Completes the nitrogen cycle."
+    },
+    {
+     "id": "s9-ch13-s2-06",
+     "q": "Which human action disturbs the carbon cycle most?",
+     "options": [
+      "Planting trees",
+      "Deforestation and burning fuels",
+      "Composting",
+      "Using solar panels"
+     ],
+     "answer": 1,
+     "explanation": "Both add CO₂ and reduce absorption."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch13-p1",
+   "title": "Chapter 13: Earth as a System: Energy, Matter, and Life — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is energy flow called unidirectional while matter is cycled?",
+       "answer": "Energy enters as sunlight, passes through food chains and is lost as heat, never returning to the sun. Matter like carbon and nitrogen is reused through cycles by decomposers and other processes.",
+       "scheme": [
+        "1 mark energy",
+        "1 mark matter"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Describe the water cycle in four steps.",
+       "answer": "Evaporation from water bodies and transpiration from plants → condensation into clouds → precipitation as rain/snow → runoff and infiltration back to water bodies.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain the carbon cycle in brief.",
+       "answer": "CO₂ in air is used by plants in photosynthesis to make food; carbon passes to animals through food; respiration, decomposition and combustion release CO₂ back to air; some carbon is stored as fossil fuels and in oceans.",
+       "scheme": [
+        "1 mark photosynthesis",
+        "1 mark transfer",
+        "1 mark return to air"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "If a producer has 10,000 J of energy, how much energy reaches the secondary consumer according to the 10% law? Explain.",
+       "answer": "Primary consumer gets 10% = 1000 J; secondary consumer gets 10% of that = 100 J. The rest is used in life processes or lost as heat.",
+       "scheme": [
+        "1 mark 1000 J",
+        "1 mark 100 J",
+        "1 mark explanation"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

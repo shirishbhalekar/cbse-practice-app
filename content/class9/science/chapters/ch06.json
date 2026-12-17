@@ -1,0 +1,220 @@
+{
+ "id": "s9-ch06",
+ "number": 6,
+ "name": "How Forces Affect Motion",
+ "sets": [
+  {
+   "id": "s9-ch06-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch06-s1-01",
+     "q": "Newton's first law is also called the law of:",
+     "options": [
+      "Acceleration",
+      "Inertia",
+      "Action–reaction",
+      "Gravitation"
+     ],
+     "answer": 1,
+     "explanation": "Objects resist change in motion."
+    },
+    {
+     "id": "s9-ch06-s1-02",
+     "q": "F = ma is Newton's:",
+     "options": [
+      "First law",
+      "Second law",
+      "Third law",
+      "Law of gravitation"
+     ],
+     "answer": 1,
+     "explanation": "Force equals mass × acceleration."
+    },
+    {
+     "id": "s9-ch06-s1-03",
+     "q": "Momentum = ",
+     "options": [
+      "mass × velocity",
+      "mass × acceleration",
+      "force × time",
+      "mass ÷ velocity"
+     ],
+     "answer": 0,
+     "explanation": "p = mv."
+    },
+    {
+     "id": "s9-ch06-s1-04",
+     "q": "For every action there is an equal and opposite reaction. This is Newton's:",
+     "options": [
+      "First law",
+      "Second law",
+      "Third law",
+      "Zero law"
+     ],
+     "answer": 2,
+     "explanation": "Third law."
+    },
+    {
+     "id": "s9-ch06-s1-05",
+     "q": "Passengers fall forward when a bus suddenly stops because of:",
+     "options": [
+      "Gravity",
+      "Inertia of motion",
+      "Friction",
+      "Reaction"
+     ],
+     "answer": 1,
+     "explanation": "Their bodies tend to keep moving."
+    },
+    {
+     "id": "s9-ch06-s1-06",
+     "q": "SI unit of force is:",
+     "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+     ],
+     "answer": 1,
+     "explanation": "1 N = 1 kg m/s²."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch06-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch06-s2-01",
+     "q": "A 2 kg object accelerates at 3 m/s². The force is:",
+     "options": [
+      "5 N",
+      "6 N",
+      "1.5 N",
+      "0.67 N"
+     ],
+     "answer": 1,
+     "explanation": "2 × 3."
+    },
+    {
+     "id": "s9-ch06-s2-02",
+     "q": "Momentum of a 5 kg ball moving at 4 m/s is:",
+     "options": [
+      "20 kg m/s",
+      "9 kg m/s",
+      "1.25 kg m/s",
+      "0.8 kg m/s"
+     ],
+     "answer": 0,
+     "explanation": "5 × 4."
+    },
+    {
+     "id": "s9-ch06-s2-03",
+     "q": "A gun recoils when fired because of:",
+     "options": [
+      "First law",
+      "Third law",
+      "Gravity",
+      "Friction"
+     ],
+     "answer": 1,
+     "explanation": "Bullet forward, gun backward."
+    },
+    {
+     "id": "s9-ch06-s2-04",
+     "q": "Which has more inertia?",
+     "options": [
+      "A cricket ball",
+      "A truck",
+      "A feather",
+      "A football"
+     ],
+     "answer": 1,
+     "explanation": "Inertia depends on mass."
+    },
+    {
+     "id": "s9-ch06-s2-05",
+     "q": "A cricketer lowers hands while catching a ball to:",
+     "options": [
+      "Increase force",
+      "Increase time and reduce force",
+      "Throw back faster",
+      "Show style"
+     ],
+     "answer": 1,
+     "explanation": "Force = change in momentum ÷ time."
+    },
+    {
+     "id": "s9-ch06-s2-06",
+     "q": "If no net force acts on a moving body, it will:",
+     "options": [
+      "Stop",
+      "Move with constant velocity",
+      "Accelerate",
+      "Move in a circle"
+     ],
+     "answer": 1,
+     "explanation": "Newton's first law."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch06-p1",
+   "title": "Chapter 6: How Forces Affect Motion — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State Newton's three laws of motion in one line each (any two for full marks).",
+       "answer": "1st: a body stays at rest or in uniform motion unless acted on by a net force. 2nd: F = ma (rate of change of momentum ∝ force). 3rd: every action has an equal and opposite reaction.",
+       "scheme": [
+        "1 mark each, max 2"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A force of 50 N acts on a 10 kg box. Find the acceleration.",
+       "answer": "a = F/m = 50/10 = 5 m/s².",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A 1000 kg car moving at 20 m/s is stopped in 4 s. Find the change in momentum and the braking force.",
+       "answer": "Δp = 1000 × (0 − 20) = −20,000 kg m/s. F = Δp/t = −5000 N (5000 N opposite to motion).",
+       "scheme": [
+        "1 mark Δp",
+        "1 mark formula",
+        "1 mark force"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three examples of Newton's third law in daily life.",
+       "answer": "Walking (foot pushes ground back, ground pushes forward); swimming; rocket launch; gun recoil; rowing a boat.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

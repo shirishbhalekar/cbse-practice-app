@@ -1,0 +1,218 @@
+{
+ "id": "s9-ch02",
+ "number": 2,
+ "name": "Cell: The Building Block of Life",
+ "sets": [
+  {
+   "id": "s9-ch02-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch02-s1-01",
+     "q": "The basic structural and functional unit of life is the:",
+     "options": [
+      "Tissue",
+      "Cell",
+      "Organ",
+      "Atom"
+     ],
+     "answer": 1,
+     "explanation": "All living things are made of cells."
+    },
+    {
+     "id": "s9-ch02-s1-02",
+     "q": "Cells were first observed by:",
+     "options": [
+      "Robert Hooke",
+      "Robert Brown",
+      "Darwin",
+      "Mendel"
+     ],
+     "answer": 0,
+     "explanation": "Hooke saw cork cells in 1665."
+    },
+    {
+     "id": "s9-ch02-s1-03",
+     "q": "The 'powerhouse of the cell' is the:",
+     "options": [
+      "Nucleus",
+      "Mitochondria",
+      "Ribosome",
+      "Golgi body"
+     ],
+     "answer": 1,
+     "explanation": "Mitochondria release energy."
+    },
+    {
+     "id": "s9-ch02-s1-04",
+     "q": "Which is found in plant cells but not in animal cells?",
+     "options": [
+      "Cell membrane",
+      "Cell wall",
+      "Mitochondria",
+      "Nucleus"
+     ],
+     "answer": 1,
+     "explanation": "Plant cells have a cellulose cell wall."
+    },
+    {
+     "id": "s9-ch02-s1-05",
+     "q": "The control centre of the cell is the:",
+     "options": [
+      "Vacuole",
+      "Nucleus",
+      "Cytoplasm",
+      "Plastid"
+     ],
+     "answer": 1,
+     "explanation": "The nucleus contains DNA."
+    },
+    {
+     "id": "s9-ch02-s1-06",
+     "q": "Chloroplasts are responsible for:",
+     "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Excretion",
+      "Protein synthesis"
+     ],
+     "answer": 1,
+     "explanation": "They contain chlorophyll."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch02-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch02-s2-01",
+     "q": "Prokaryotic cells lack a:",
+     "options": [
+      "Cell membrane",
+      "Well-defined nucleus",
+      "Cytoplasm",
+      "Ribosomes"
+     ],
+     "answer": 1,
+     "explanation": "Bacteria have a nucleoid, not a true nucleus."
+    },
+    {
+     "id": "s9-ch02-s2-02",
+     "q": "Movement of water across a semi-permeable membrane is:",
+     "options": [
+      "Diffusion",
+      "Osmosis",
+      "Transpiration",
+      "Absorption"
+     ],
+     "answer": 1,
+     "explanation": "Osmosis is water's movement from high to low water concentration."
+    },
+    {
+     "id": "s9-ch02-s2-03",
+     "q": "Ribosomes are the site of:",
+     "options": [
+      "Fat storage",
+      "Protein synthesis",
+      "Photosynthesis",
+      "Digestion"
+     ],
+     "answer": 1,
+     "explanation": "Ribosomes make proteins."
+    },
+    {
+     "id": "s9-ch02-s2-04",
+     "q": "Lysosomes are called 'suicide bags' because they:",
+     "options": [
+      "Store food",
+      "Contain digestive enzymes",
+      "Make energy",
+      "Divide cells"
+     ],
+     "answer": 1,
+     "explanation": "Their enzymes can digest the cell."
+    },
+    {
+     "id": "s9-ch02-s2-05",
+     "q": "A cell placed in a hypertonic solution will:",
+     "options": [
+      "Swell",
+      "Shrink",
+      "Burst",
+      "Stay the same"
+     ],
+     "answer": 1,
+     "explanation": "Water moves out of the cell."
+    },
+    {
+     "id": "s9-ch02-s2-06",
+     "q": "The cell membrane is described as:",
+     "options": [
+      "Fully permeable",
+      "Selectively permeable",
+      "Impermeable",
+      "Rigid"
+     ],
+     "answer": 1,
+     "explanation": "It lets some substances pass."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch02-p1",
+   "title": "Chapter 2: Cell: The Building Block of Life — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two differences between plant and animal cells.",
+       "answer": "Plant cells have a cell wall and chloroplasts and a large central vacuole; animal cells lack a cell wall and chloroplasts and have small vacuoles.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is osmosis? Give one example.",
+       "answer": "Movement of water molecules through a selectively permeable membrane from a region of higher water concentration to lower. Example: raisins swell in water.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write the function of: (a) nucleus (b) mitochondria (c) endoplasmic reticulum.",
+       "answer": "(a) Controls cell activities, contains DNA (b) Cellular respiration, releases energy as ATP (c) Transport of materials; rough ER helps make proteins, smooth ER makes lipids.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What happens to a plant cell kept in (a) pure water (b) strong salt solution? Explain.",
+       "answer": "(a) Water enters by osmosis, cell becomes turgid (cell wall prevents bursting). (b) Water leaves the cell, cytoplasm shrinks away from the wall – plasmolysis.",
+       "scheme": [
+        "1½ marks each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

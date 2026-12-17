@@ -1,0 +1,218 @@
+{
+ "id": "s9-ch12",
+ "number": 12,
+ "name": "Patterns in Life: Diversity and Classification",
+ "sets": [
+  {
+   "id": "s9-ch12-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch12-s1-01",
+     "q": "The basic unit of classification is:",
+     "options": [
+      "Genus",
+      "Species",
+      "Family",
+      "Kingdom"
+     ],
+     "answer": 1,
+     "explanation": "Species is the smallest unit."
+    },
+    {
+     "id": "s9-ch12-s1-02",
+     "q": "Who proposed binomial nomenclature?",
+     "options": [
+      "Darwin",
+      "Linnaeus",
+      "Whittaker",
+      "Mendel"
+     ],
+     "answer": 1,
+     "explanation": "Carl Linnaeus."
+    },
+    {
+     "id": "s9-ch12-s1-03",
+     "q": "The five-kingdom classification was given by:",
+     "options": [
+      "Whittaker",
+      "Linnaeus",
+      "Aristotle",
+      "Hooke"
+     ],
+     "answer": 0,
+     "explanation": "R. H. Whittaker, 1969."
+    },
+    {
+     "id": "s9-ch12-s1-04",
+     "q": "Bacteria belong to kingdom:",
+     "options": [
+      "Protista",
+      "Monera",
+      "Fungi",
+      "Plantae"
+     ],
+     "answer": 1,
+     "explanation": "Prokaryotes are in Monera."
+    },
+    {
+     "id": "s9-ch12-s1-05",
+     "q": "Mushrooms belong to kingdom:",
+     "options": [
+      "Plantae",
+      "Fungi",
+      "Animalia",
+      "Monera"
+     ],
+     "answer": 1,
+     "explanation": "Mushrooms are fungi."
+    },
+    {
+     "id": "s9-ch12-s1-06",
+     "q": "The scientific name of humans is:",
+     "options": [
+      "Homo sapiens",
+      "Felis catus",
+      "Panthera leo",
+      "Rana tigrina"
+     ],
+     "answer": 0,
+     "explanation": "Genus Homo, species sapiens."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch12-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch12-s2-01",
+     "q": "Animals with a backbone are called:",
+     "options": [
+      "Invertebrates",
+      "Vertebrates",
+      "Arthropods",
+      "Molluscs"
+     ],
+     "answer": 1,
+     "explanation": "They have a vertebral column."
+    },
+    {
+     "id": "s9-ch12-s2-02",
+     "q": "Insects belong to phylum:",
+     "options": [
+      "Mollusca",
+      "Arthropoda",
+      "Annelida",
+      "Porifera"
+     ],
+     "answer": 1,
+     "explanation": "Jointed legs."
+    },
+    {
+     "id": "s9-ch12-s2-03",
+     "q": "Plants without flowers and seeds that have vascular tissue, like ferns, are:",
+     "options": [
+      "Bryophytes",
+      "Pteridophytes",
+      "Gymnosperms",
+      "Angiosperms"
+     ],
+     "answer": 1,
+     "explanation": "Ferns are pteridophytes."
+    },
+    {
+     "id": "s9-ch12-s2-04",
+     "q": "Correct order of classification from largest to smallest:",
+     "options": [
+      "Kingdom, phylum, class, order, family, genus, species",
+      "Species, genus, family, kingdom",
+      "Kingdom, class, phylum, genus",
+      "Phylum, kingdom, species"
+     ],
+     "answer": 0,
+     "explanation": "Standard hierarchy."
+    },
+    {
+     "id": "s9-ch12-s2-05",
+     "q": "Frogs belong to class:",
+     "options": [
+      "Reptilia",
+      "Amphibia",
+      "Pisces",
+      "Aves"
+     ],
+     "answer": 1,
+     "explanation": "They live on land and in water."
+    },
+    {
+     "id": "s9-ch12-s2-06",
+     "q": "Flowering plants with seeds enclosed in fruits are:",
+     "options": [
+      "Gymnosperms",
+      "Angiosperms",
+      "Algae",
+      "Bryophytes"
+     ],
+     "answer": 1,
+     "explanation": "Angio = enclosed."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch12-p1",
+   "title": "Chapter 12: Patterns in Life: Diversity and Classification — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is binomial nomenclature? Write the rules for writing a scientific name.",
+       "answer": "Two-part naming (genus + species). Genus starts with a capital, species with small letter; printed in italics or underlined separately when handwritten.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark rules"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name the five kingdoms.",
+       "answer": "Monera, Protista, Fungi, Plantae, Animalia.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give one distinguishing feature each of mammals, birds and reptiles.",
+       "answer": "Mammals: hair, mammary glands, mostly give birth to young. Birds: feathers, beak, lay eggs, forelimbs as wings. Reptiles: dry scaly skin, cold-blooded, lay shelled eggs.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why do we need to classify living organisms? Give three reasons.",
+       "answer": "Makes study of huge diversity easier; shows relationships between organisms; helps identify and name organisms; shows evolutionary links.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "e9-ch04",
+ "number": 4,
+ "name": "Grammar: Editing and Omission",
+ "sets": [
+  {
+   "id": "e9-ch04-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch04-s1-01",
+     "q": "Find the error: 'She don't like coffee.'",
+     "options": [
+      "She",
+      "don't → doesn't",
+      "like",
+      "coffee"
+     ],
+     "answer": 1,
+     "explanation": "Third person singular → doesn't."
+    },
+    {
+     "id": "e9-ch04-s1-02",
+     "q": "Find the error: 'He go to school every day.'",
+     "options": [
+      "go → goes",
+      "school",
+      "every",
+      "day"
+     ],
+     "answer": 0,
+     "explanation": "Simple present, third person → goes."
+    },
+    {
+     "id": "e9-ch04-s1-03",
+     "q": "Find the error: 'I am living here since 2018.'",
+     "options": [
+      "am living → have been living",
+      "here",
+      "since",
+      "2018"
+     ],
+     "answer": 0,
+     "explanation": "'Since' → present perfect continuous."
+    },
+    {
+     "id": "e9-ch04-s1-04",
+     "q": "Supply the missing word: 'She is fond ___ music.'",
+     "options": [
+      "in",
+      "of",
+      "at",
+      "with"
+     ],
+     "answer": 1,
+     "explanation": "Fond of."
+    },
+    {
+     "id": "e9-ch04-s1-05",
+     "q": "Find the error: 'The childrens are playing.'",
+     "options": [
+      "The",
+      "childrens → children",
+      "are",
+      "playing"
+     ],
+     "answer": 1,
+     "explanation": "'Children' is already plural."
+    },
+    {
+     "id": "e9-ch04-s1-06",
+     "q": "Supply the missing word: 'He has been ill ___ Monday.'",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "answer": 1,
+     "explanation": "Point of time → since."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch04-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch04-s2-01",
+     "q": "Find the error: 'Neither of them are coming.'",
+     "options": [
+      "Neither",
+      "of",
+      "are → is",
+      "coming"
+     ],
+     "answer": 2,
+     "explanation": "Neither → singular."
+    },
+    {
+     "id": "e9-ch04-s2-02",
+     "q": "Supply the missing word: 'He is better ___ his brother at maths.'",
+     "options": [
+      "then",
+      "than",
+      "from",
+      "to"
+     ],
+     "answer": 1,
+     "explanation": "Comparison → than."
+    },
+    {
+     "id": "e9-ch04-s2-03",
+     "q": "Find the error: 'She is more taller than me.'",
+     "options": [
+      "She",
+      "more taller → taller",
+      "than",
+      "me"
+     ],
+     "answer": 1,
+     "explanation": "Double comparative."
+    },
+    {
+     "id": "e9-ch04-s2-04",
+     "q": "Supply the missing article: 'He is ___ engineer.'",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "answer": 1,
+     "explanation": "Vowel sound."
+    },
+    {
+     "id": "e9-ch04-s2-05",
+     "q": "Find the error: 'I have seen him yesterday.'",
+     "options": [
+      "have seen → saw",
+      "him",
+      "yesterday",
+      "I"
+     ],
+     "answer": 0,
+     "explanation": "Past time marker → simple past."
+    },
+    {
+     "id": "e9-ch04-s2-06",
+     "q": "Supply the missing word: 'She prefers tea ___ coffee.'",
+     "options": [
+      "than",
+      "to",
+      "over than",
+      "from"
+     ],
+     "answer": 1,
+     "explanation": "Prefer … to."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch04-p1",
+   "title": "Chapter 4: Grammar: Editing and Omission — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Edit the passage (one error per line): 'Once upon a time there live a king. / He have three sons.'",
+       "answer": "live → lived; have → had",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Supply the missing words: 'Yesterday I went ___ the market ___ buy vegetables.'",
+       "answer": "to; to",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Correct the three errors: 'Every students should brings their books. Teacher are waiting.'",
+       "answer": "Every student should bring his/her books. The teachers are waiting / The teacher is waiting.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Rewrite correctly: (a) Me and my friend went home. (b) He did not knew the answer. (c) She has went to Mumbai.",
+       "answer": "(a) My friend and I went home. (b) He did not know the answer. (c) She has gone to Mumbai.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

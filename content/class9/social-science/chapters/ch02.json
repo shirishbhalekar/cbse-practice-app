@@ -1,0 +1,218 @@
+{
+ "id": "ss9-ch02",
+ "number": 2,
+ "name": "Shaping of the Earth's Surface",
+ "sets": [
+  {
+   "id": "ss9-ch02-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch02-s1-01",
+     "q": "The outermost solid layer of the Earth is the:",
+     "options": [
+      "Mantle",
+      "Crust",
+      "Core",
+      "Atmosphere"
+     ],
+     "answer": 1,
+     "explanation": "The crust is thin and rocky."
+    },
+    {
+     "id": "ss9-ch02-s1-02",
+     "q": "Large moving slabs of the Earth's crust are called:",
+     "options": [
+      "Plates",
+      "Rocks",
+      "Faults",
+      "Valleys"
+     ],
+     "answer": 0,
+     "explanation": "Tectonic plates."
+    },
+    {
+     "id": "ss9-ch02-s1-03",
+     "q": "The Himalayas were formed by:",
+     "options": [
+      "Erosion by wind",
+      "Collision of the Indian and Eurasian plates",
+      "Volcanic eruption only",
+      "Rivers"
+     ],
+     "answer": 1,
+     "explanation": "Fold mountains from plate collision."
+    },
+    {
+     "id": "ss9-ch02-s1-04",
+     "q": "Sudden shaking of the Earth's surface is a/an:",
+     "options": [
+      "Volcano",
+      "Earthquake",
+      "Tsunami",
+      "Landslide"
+     ],
+     "answer": 1,
+     "explanation": "Caused by movements in the crust."
+    },
+    {
+     "id": "ss9-ch02-s1-05",
+     "q": "The process of wearing away of the land surface by wind, water or ice is:",
+     "options": [
+      "Deposition",
+      "Erosion",
+      "Folding",
+      "Faulting"
+     ],
+     "answer": 1,
+     "explanation": "Erosion removes material."
+    },
+    {
+     "id": "ss9-ch02-s1-06",
+     "q": "A V-shaped valley is formed by a:",
+     "options": [
+      "Glacier",
+      "River",
+      "Wind",
+      "Sea wave"
+     ],
+     "answer": 1,
+     "explanation": "Rivers cut V-shaped valleys."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch02-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch02-s2-01",
+     "q": "U-shaped valleys are formed by:",
+     "options": [
+      "Rivers",
+      "Glaciers",
+      "Wind",
+      "Earthquakes"
+     ],
+     "answer": 1,
+     "explanation": "Moving ice widens valleys."
+    },
+    {
+     "id": "ss9-ch02-s2-02",
+     "q": "Sand dunes are formed by the action of:",
+     "options": [
+      "Rivers",
+      "Wind",
+      "Glaciers",
+      "Groundwater"
+     ],
+     "answer": 1,
+     "explanation": "Wind deposits sand."
+    },
+    {
+     "id": "ss9-ch02-s2-03",
+     "q": "Forces from inside the Earth are called:",
+     "options": [
+      "Exogenic forces",
+      "Endogenic forces",
+      "Solar forces",
+      "Tidal forces"
+     ],
+     "answer": 1,
+     "explanation": "e.g. earthquakes, volcanoes."
+    },
+    {
+     "id": "ss9-ch02-s2-04",
+     "q": "Breaking down of rocks in place by weather is:",
+     "options": [
+      "Weathering",
+      "Transportation",
+      "Folding",
+      "Subduction"
+     ],
+     "answer": 0,
+     "explanation": "Physical/chemical weathering."
+    },
+    {
+     "id": "ss9-ch02-s2-05",
+     "q": "A delta is formed at the:",
+     "options": [
+      "Source of a river",
+      "Mouth of a river",
+      "Mountain top",
+      "Desert"
+     ],
+     "answer": 1,
+     "explanation": "Rivers deposit sediment where they meet the sea."
+    },
+    {
+     "id": "ss9-ch02-s2-06",
+     "q": "The point on the surface directly above an earthquake's origin is the:",
+     "options": [
+      "Focus",
+      "Epicentre",
+      "Crater",
+      "Fault"
+     ],
+     "answer": 1,
+     "explanation": "Focus is underground; epicentre above it."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch02-p1",
+   "title": "Chapter 2: Shaping of the Earth's Surface — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between endogenic and exogenic forces with examples.",
+       "answer": "Endogenic: from inside the Earth (earthquakes, volcanoes, folding). Exogenic: on the surface (weathering and erosion by wind, water, ice).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two landforms made by rivers and two made by wind.",
+       "answer": "Rivers: V-shaped valley, waterfall, meander, ox-bow lake, delta, floodplain. Wind: sand dunes, mushroom rocks, loess.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How were the Himalayas formed? Why do earthquakes occur often in this region?",
+       "answer": "The Indian plate moved north and collided with the Eurasian plate; the layers of rock folded and rose to form the Himalayas. The plates are still pushing, so stress builds and is released as earthquakes.",
+       "scheme": [
+        "2 marks formation",
+        "1 mark earthquakes"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three safety steps during an earthquake.",
+       "answer": "Drop, cover and hold under a sturdy table; stay away from windows and heavy objects; if outside, move to an open area away from buildings and wires; don't use lifts.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

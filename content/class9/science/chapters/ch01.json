@@ -1,0 +1,220 @@
+{
+ "id": "s9-ch01",
+ "number": 1,
+ "name": "Exploration: Entering the World of Secondary Science",
+ "sets": [
+  {
+   "id": "s9-ch01-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch01-s1-01",
+     "q": "The SI unit of length is the:",
+     "options": [
+      "Centimetre",
+      "Metre",
+      "Kilometre",
+      "Inch"
+     ],
+     "answer": 1,
+     "explanation": "SI base unit of length is the metre."
+    },
+    {
+     "id": "s9-ch01-s1-02",
+     "q": "The SI unit of mass is the:",
+     "options": [
+      "Gram",
+      "Kilogram",
+      "Newton",
+      "Pound"
+     ],
+     "answer": 1,
+     "explanation": "Kilogram is the SI base unit."
+    },
+    {
+     "id": "s9-ch01-s1-03",
+     "q": "A measurement 0.005 m written in scientific notation is:",
+     "options": [
+      "5 × 10⁻³ m",
+      "5 × 10³ m",
+      "0.5 × 10⁻² m",
+      "50 × 10⁻⁴ m"
+     ],
+     "answer": 0,
+     "explanation": "Move the decimal three places."
+    },
+    {
+     "id": "s9-ch01-s1-04",
+     "q": "A model in science is used to:",
+     "options": [
+      "Replace experiments",
+      "Represent and explain something complex",
+      "Decorate the lab",
+      "Avoid observation"
+     ],
+     "answer": 1,
+     "explanation": "Models simplify and explain."
+    },
+    {
+     "id": "s9-ch01-s1-05",
+     "q": "Repeating measurements and taking the average reduces:",
+     "options": [
+      "Accuracy",
+      "Random errors",
+      "Units",
+      "Mass"
+     ],
+     "answer": 1,
+     "explanation": "Averaging reduces random error."
+    },
+    {
+     "id": "s9-ch01-s1-06",
+     "q": "1 kilometre equals:",
+     "options": [
+      "100 m",
+      "1000 m",
+      "10 m",
+      "10,000 m"
+     ],
+     "answer": 1,
+     "explanation": "Kilo = 1000."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch01-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch01-s2-01",
+     "q": "The SI unit of time is the:",
+     "options": [
+      "Minute",
+      "Hour",
+      "Second",
+      "Day"
+     ],
+     "answer": 2,
+     "explanation": "Second is the SI unit."
+    },
+    {
+     "id": "s9-ch01-s2-02",
+     "q": "Which is a derived quantity?",
+     "options": [
+      "Length",
+      "Mass",
+      "Speed",
+      "Time"
+     ],
+     "answer": 2,
+     "explanation": "Speed = distance/time."
+    },
+    {
+     "id": "s9-ch01-s2-03",
+     "q": "Least count of a typical metre scale is:",
+     "options": [
+      "1 cm",
+      "1 mm",
+      "0.1 mm",
+      "1 m"
+     ],
+     "answer": 1,
+     "explanation": "The smallest division is 1 mm."
+    },
+    {
+     "id": "s9-ch01-s2-04",
+     "q": "A hypothesis that has been tested many times and explains many observations becomes a:",
+     "options": [
+      "Guess",
+      "Theory",
+      "Rumour",
+      "Question"
+     ],
+     "answer": 1,
+     "explanation": "Well-supported explanations become theories."
+    },
+    {
+     "id": "s9-ch01-s2-05",
+     "q": "Temperature in SI is measured in:",
+     "options": [
+      "Celsius",
+      "Fahrenheit",
+      "Kelvin",
+      "Joule"
+     ],
+     "answer": 2,
+     "explanation": "Kelvin is the SI unit."
+    },
+    {
+     "id": "s9-ch01-s2-06",
+     "q": "0 °C in kelvin is about:",
+     "options": [
+      "0 K",
+      "273 K",
+      "100 K",
+      "373 K"
+     ],
+     "answer": 1,
+     "explanation": "K = °C + 273."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch01-p1",
+   "title": "Chapter 1: Exploration: Entering the World of Secondary Science — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the SI units of length, mass, time and temperature.",
+       "answer": "Metre, kilogram, second, kelvin.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Convert: (a) 25 °C to kelvin (b) 3.5 km to metres.",
+       "answer": "(a) 298 K (b) 3500 m",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why do scientists use standard units? Give two reasons and one example of confusion without them.",
+       "answer": "So measurements are understood the same everywhere and results can be compared and repeated. Without them, 'a handspan' differs from person to person.",
+       "scheme": [
+        "2 marks reasons",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A student measures a pencil four times: 12.1, 12.3, 12.2, 12.2 cm. Find the average and explain why we average.",
+       "answer": "Average = 48.8 ÷ 4 = 12.2 cm. Averaging reduces the effect of random errors and gives a more reliable value.",
+       "scheme": [
+        "1 mark sum",
+        "1 mark average",
+        "1 mark reason"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -168,20 +168,56 @@ import c163 from '../../../content/class8/social-science/chapters/ch12.json';
 import c164 from '../../../content/class8/social-science/chapters/ch13.json';
 import c165 from '../../../content/class8/social-science/chapters/ch14.json';
 import c166 from '../../../content/class8/social-science/chapters/ch15.json';
-import c167 from '../../../content/class9/maths/chapters/ch01.json';
-import c168 from '../../../content/class9/maths/chapters/ch02.json';
-import c169 from '../../../content/class9/maths/chapters/ch03.json';
-import c170 from '../../../content/class9/maths/chapters/ch04.json';
-import c171 from '../../../content/class9/maths/chapters/ch05.json';
-import c172 from '../../../content/class9/maths/chapters/ch06.json';
-import c173 from '../../../content/class9/maths/chapters/ch07.json';
-import c174 from '../../../content/class9/maths/chapters/ch08.json';
-import c175 from '../../../content/class9/maths/chapters/ch09.json';
-import c176 from '../../../content/class9/maths/chapters/ch10.json';
-import c177 from '../../../content/class9/maths/chapters/ch11.json';
-import c178 from '../../../content/class9/maths/chapters/ch12.json';
-import c179 from '../../../content/class9/maths/chapters/ch13.json';
-import c180 from '../../../content/class9/maths/chapters/ch14.json';
+import c167 from '../../../content/class9/english/chapters/ch01.json';
+import c168 from '../../../content/class9/english/chapters/ch02.json';
+import c169 from '../../../content/class9/english/chapters/ch03.json';
+import c170 from '../../../content/class9/english/chapters/ch04.json';
+import c171 from '../../../content/class9/english/chapters/ch05.json';
+import c172 from '../../../content/class9/english/chapters/ch06.json';
+import c173 from '../../../content/class9/english/chapters/ch07.json';
+import c174 from '../../../content/class9/hindi/chapters/ch01.json';
+import c175 from '../../../content/class9/hindi/chapters/ch02.json';
+import c176 from '../../../content/class9/hindi/chapters/ch03.json';
+import c177 from '../../../content/class9/hindi/chapters/ch04.json';
+import c178 from '../../../content/class9/hindi/chapters/ch05.json';
+import c179 from '../../../content/class9/hindi/chapters/ch06.json';
+import c180 from '../../../content/class9/hindi/chapters/ch07.json';
+import c181 from '../../../content/class9/maths/chapters/ch01.json';
+import c182 from '../../../content/class9/maths/chapters/ch02.json';
+import c183 from '../../../content/class9/maths/chapters/ch03.json';
+import c184 from '../../../content/class9/maths/chapters/ch04.json';
+import c185 from '../../../content/class9/maths/chapters/ch05.json';
+import c186 from '../../../content/class9/maths/chapters/ch06.json';
+import c187 from '../../../content/class9/maths/chapters/ch07.json';
+import c188 from '../../../content/class9/maths/chapters/ch08.json';
+import c189 from '../../../content/class9/maths/chapters/ch09.json';
+import c190 from '../../../content/class9/maths/chapters/ch10.json';
+import c191 from '../../../content/class9/maths/chapters/ch11.json';
+import c192 from '../../../content/class9/maths/chapters/ch12.json';
+import c193 from '../../../content/class9/maths/chapters/ch13.json';
+import c194 from '../../../content/class9/maths/chapters/ch14.json';
+import c195 from '../../../content/class9/science/chapters/ch01.json';
+import c196 from '../../../content/class9/science/chapters/ch02.json';
+import c197 from '../../../content/class9/science/chapters/ch03.json';
+import c198 from '../../../content/class9/science/chapters/ch04.json';
+import c199 from '../../../content/class9/science/chapters/ch05.json';
+import c200 from '../../../content/class9/science/chapters/ch06.json';
+import c201 from '../../../content/class9/science/chapters/ch07.json';
+import c202 from '../../../content/class9/science/chapters/ch08.json';
+import c203 from '../../../content/class9/science/chapters/ch09.json';
+import c204 from '../../../content/class9/science/chapters/ch10.json';
+import c205 from '../../../content/class9/science/chapters/ch11.json';
+import c206 from '../../../content/class9/science/chapters/ch12.json';
+import c207 from '../../../content/class9/science/chapters/ch13.json';
+import c208 from '../../../content/class9/social-science/chapters/ch01.json';
+import c209 from '../../../content/class9/social-science/chapters/ch02.json';
+import c210 from '../../../content/class9/social-science/chapters/ch03.json';
+import c211 from '../../../content/class9/social-science/chapters/ch04.json';
+import c212 from '../../../content/class9/social-science/chapters/ch05.json';
+import c213 from '../../../content/class9/social-science/chapters/ch06.json';
+import c214 from '../../../content/class9/social-science/chapters/ch07.json';
+import c215 from '../../../content/class9/social-science/chapters/ch08.json';
+import c216 from '../../../content/class9/social-science/chapters/ch09.json';
 
 export const content = {
   '6': {
@@ -206,6 +242,10 @@ export const content = {
     'social-science': { chapters: [c152, c153, c154, c155, c156, c157, c158, c159, c160, c161, c162, c163, c164, c165, c166], papers: [] },
   },
   '9': {
-    'maths': { chapters: [c167, c168, c169, c170, c171, c172, c173, c174, c175, c176, c177, c178, c179, c180], papers: [] },
+    'english': { chapters: [c167, c168, c169, c170, c171, c172, c173], papers: [] },
+    'hindi': { chapters: [c174, c175, c176, c177, c178, c179, c180], papers: [] },
+    'maths': { chapters: [c181, c182, c183, c184, c185, c186, c187, c188, c189, c190, c191, c192, c193, c194], papers: [] },
+    'science': { chapters: [c195, c196, c197, c198, c199, c200, c201, c202, c203, c204, c205, c206, c207], papers: [] },
+    'social-science': { chapters: [c208, c209, c210, c211, c212, c213, c214, c215, c216], papers: [] },
   },
 } as unknown as ContentIndex;

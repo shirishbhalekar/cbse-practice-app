@@ -1,0 +1,219 @@
+{
+ "id": "s9-ch08",
+ "number": 8,
+ "name": "Journey Inside the Atom",
+ "sets": [
+  {
+   "id": "s9-ch08-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch08-s1-01",
+     "q": "The electron was discovered by:",
+     "options": [
+      "Rutherford",
+      "J. J. Thomson",
+      "Chadwick",
+      "Bohr"
+     ],
+     "answer": 1,
+     "explanation": "Thomson discovered electrons in 1897."
+    },
+    {
+     "id": "s9-ch08-s1-02",
+     "q": "The neutron was discovered by:",
+     "options": [
+      "Chadwick",
+      "Thomson",
+      "Goldstein",
+      "Dalton"
+     ],
+     "answer": 0,
+     "explanation": "Chadwick, 1932."
+    },
+    {
+     "id": "s9-ch08-s1-03",
+     "q": "The nucleus of an atom contains:",
+     "options": [
+      "Electrons only",
+      "Protons and neutrons",
+      "Electrons and protons",
+      "Only neutrons"
+     ],
+     "answer": 1,
+     "explanation": "Electrons move around the nucleus."
+    },
+    {
+     "id": "s9-ch08-s1-04",
+     "q": "Rutherford's gold foil experiment showed that:",
+     "options": [
+      "Atoms are solid spheres",
+      "Most of an atom is empty space with a small dense nucleus",
+      "Electrons are in the nucleus",
+      "Atoms cannot be divided"
+     ],
+     "answer": 1,
+     "explanation": "Most alpha particles passed straight through."
+    },
+    {
+     "id": "s9-ch08-s1-05",
+     "q": "Atomic number is the number of:",
+     "options": [
+      "Neutrons",
+      "Protons",
+      "Nucleons",
+      "Electrons + neutrons"
+     ],
+     "answer": 1,
+     "explanation": "Z = number of protons."
+    },
+    {
+     "id": "s9-ch08-s1-06",
+     "q": "The maximum number of electrons in the K shell is:",
+     "options": [
+      "2",
+      "8",
+      "18",
+      "32"
+     ],
+     "answer": 0,
+     "explanation": "2n² with n = 1."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch08-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch08-s2-01",
+     "q": "Electronic configuration of sodium (Z = 11) is:",
+     "options": [
+      "2, 8, 1",
+      "2, 9",
+      "2, 8, 2",
+      "8, 2, 1"
+     ],
+     "answer": 0,
+     "explanation": "K2, L8, M1."
+    },
+    {
+     "id": "s9-ch08-s2-02",
+     "q": "Atoms of the same element with different mass numbers are:",
+     "options": [
+      "Isobars",
+      "Isotopes",
+      "Ions",
+      "Molecules"
+     ],
+     "answer": 1,
+     "explanation": "Same protons, different neutrons."
+    },
+    {
+     "id": "s9-ch08-s2-03",
+     "q": "Mass number = ",
+     "options": [
+      "Protons only",
+      "Protons + neutrons",
+      "Electrons + protons",
+      "Neutrons only"
+     ],
+     "answer": 1,
+     "explanation": "A = p + n."
+    },
+    {
+     "id": "s9-ch08-s2-04",
+     "q": "An atom with 17 protons and 18 neutrons has mass number:",
+     "options": [
+      "17",
+      "18",
+      "35",
+      "1"
+     ],
+     "answer": 2,
+     "explanation": "17 + 18."
+    },
+    {
+     "id": "s9-ch08-s2-05",
+     "q": "Valence electrons of oxygen (Z = 8) are:",
+     "options": [
+      "2",
+      "6",
+      "8",
+      "4"
+     ],
+     "answer": 1,
+     "explanation": "2, 6 configuration."
+    },
+    {
+     "id": "s9-ch08-s2-06",
+     "q": "Bohr proposed that electrons move in:",
+     "options": [
+      "Random paths",
+      "Fixed orbits (energy levels)",
+      "The nucleus",
+      "Straight lines"
+     ],
+     "answer": 1,
+     "explanation": "Electrons occupy discrete shells."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch08-p1",
+   "title": "Chapter 8: Journey Inside the Atom — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State two observations of Rutherford's alpha-scattering experiment and what each showed.",
+       "answer": "Most particles passed straight → atom is mostly empty space. Some were deflected and very few bounced back → small, dense, positively charged nucleus.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write the electronic configurations of (a) chlorine (Z = 17) (b) magnesium (Z = 12).",
+       "answer": "(a) 2, 8, 7 (b) 2, 8, 2",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What are isotopes? Give an example and one use.",
+       "answer": "Atoms of the same element with the same atomic number but different mass numbers. Example: carbon-12 and carbon-14 / hydrogen, deuterium, tritium. Uses: cobalt-60 for cancer treatment, iodine-131 for thyroid, uranium-235 in reactors, C-14 dating.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark example",
+        "1 mark use"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "An atom has 13 protons and 14 neutrons. Find its atomic number, mass number and electronic configuration.",
+       "answer": "Z = 13, A = 27, configuration 2, 8, 3 (aluminium).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

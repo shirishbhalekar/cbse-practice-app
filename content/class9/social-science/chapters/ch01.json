@@ -1,0 +1,217 @@
+{
+ "id": "ss9-ch01",
+ "number": 1,
+ "name": "Understanding Social Science",
+ "sets": [
+  {
+   "id": "ss9-ch01-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch01-s1-01",
+     "q": "Social science studies:",
+     "options": [
+      "Only plants",
+      "Human society and how people live together",
+      "Only numbers",
+      "Only chemicals"
+     ],
+     "answer": 1,
+     "explanation": "It covers history, geography, political science, economics."
+    },
+    {
+     "id": "ss9-ch01-s1-02",
+     "q": "Which subject studies the past?",
+     "options": [
+      "Geography",
+      "History",
+      "Economics",
+      "Political science"
+     ],
+     "answer": 1,
+     "explanation": "History studies past events."
+    },
+    {
+     "id": "ss9-ch01-s1-03",
+     "q": "Economics mainly studies:",
+     "options": [
+      "Rocks",
+      "How people use limited resources to meet needs",
+      "Stars",
+      "Elections only"
+     ],
+     "answer": 1,
+     "explanation": "Choices about scarce resources."
+    },
+    {
+     "id": "ss9-ch01-s1-04",
+     "q": "Political science studies:",
+     "options": [
+      "Government, power and citizenship",
+      "Weather",
+      "Plants",
+      "Ancient tools only"
+     ],
+     "answer": 0,
+     "explanation": "How we are governed."
+    },
+    {
+     "id": "ss9-ch01-s1-05",
+     "q": "Geography studies:",
+     "options": [
+      "Earth, its places and people–environment relations",
+      "Only maps of cities",
+      "Only rivers",
+      "Only kings"
+     ],
+     "answer": 0,
+     "explanation": "Physical and human geography."
+    },
+    {
+     "id": "ss9-ch01-s1-06",
+     "q": "Primary sources in history include:",
+     "options": [
+      "Textbooks written today",
+      "Inscriptions, coins and manuscripts from the time",
+      "Movies",
+      "Novels"
+     ],
+     "answer": 1,
+     "explanation": "Evidence from the period itself."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch01-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch01-s2-01",
+     "q": "Social science helps us to:",
+     "options": [
+      "Become better informed citizens",
+      "Avoid thinking",
+      "Memorise only dates",
+      "Ignore society"
+     ],
+     "answer": 0,
+     "explanation": "It builds understanding of society."
+    },
+    {
+     "id": "ss9-ch01-s2-02",
+     "q": "Studying a problem using history, geography and economics together is a/an ____ approach.",
+     "options": [
+      "Interdisciplinary",
+      "Single-subject",
+      "Random",
+      "Unscientific"
+     ],
+     "answer": 0,
+     "explanation": "Combining disciplines."
+    },
+    {
+     "id": "ss9-ch01-s2-03",
+     "q": "Archaeology studies the past mainly through:",
+     "options": [
+      "Interviews",
+      "Material remains",
+      "Newspapers",
+      "Websites"
+     ],
+     "answer": 1,
+     "explanation": "Excavated objects and structures."
+    },
+    {
+     "id": "ss9-ch01-s2-04",
+     "q": "A survey to understand people's views is a method used in:",
+     "options": [
+      "Social science research",
+      "Chemistry only",
+      "Astronomy only",
+      "Mathematics only"
+     ],
+     "answer": 0,
+     "explanation": "Collecting data from people."
+    },
+    {
+     "id": "ss9-ch01-s2-05",
+     "q": "Which is a question for economics?",
+     "options": [
+      "Why do prices rise?",
+      "How are mountains formed?",
+      "Who built the Taj Mahal?",
+      "How does a cell divide?"
+     ],
+     "answer": 0,
+     "explanation": "Prices are an economic topic."
+    },
+    {
+     "id": "ss9-ch01-s2-06",
+     "q": "A map is a key tool of:",
+     "options": [
+      "Geography",
+      "Biology",
+      "Music",
+      "Physics"
+     ],
+     "answer": 0,
+     "explanation": "Maps represent places."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch01-p1",
+   "title": "Chapter 1: Understanding Social Science — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the four main branches of social science and what each studies.",
+       "answer": "History – past; geography – earth and people; political science – government and power; economics – resources and choices.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Differentiate between primary and secondary sources with an example each.",
+       "answer": "Primary: from the period studied (inscriptions, coins). Secondary: written later using primary sources (textbooks, articles).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How can studying social science help a student in daily life? Give three ways.",
+       "answer": "Understand rights and duties; make informed choices as consumers and voters; respect diversity; understand news and current problems; care for the environment.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Take the issue of water shortage in a city. Show how history, geography and economics can each help understand it.",
+       "answer": "History: how water use and supply changed over time. Geography: rainfall, rivers, groundwater. Economics: cost of supply, pricing, who gets access.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

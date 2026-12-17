@@ -1,0 +1,221 @@
+{
+ "id": "s9-ch10",
+ "number": 10,
+ "name": "Sound Waves: Characteristics and Applications",
+ "sets": [
+  {
+   "id": "s9-ch10-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch10-s1-01",
+     "q": "Sound travels as a:",
+     "options": [
+      "Transverse wave in air",
+      "Longitudinal wave",
+      "Light wave",
+      "Electromagnetic wave"
+     ],
+     "answer": 1,
+     "explanation": "Compressions and rarefactions."
+    },
+    {
+     "id": "s9-ch10-s1-02",
+     "q": "Sound cannot travel through:",
+     "options": [
+      "Water",
+      "Steel",
+      "Air",
+      "Vacuum"
+     ],
+     "answer": 3,
+     "explanation": "Sound needs a medium."
+    },
+    {
+     "id": "s9-ch10-s1-03",
+     "q": "The number of oscillations per second is:",
+     "options": [
+      "Wavelength",
+      "Frequency",
+      "Amplitude",
+      "Speed"
+     ],
+     "answer": 1,
+     "explanation": "Measured in hertz."
+    },
+    {
+     "id": "s9-ch10-s1-04",
+     "q": "Loudness of sound depends on:",
+     "options": [
+      "Frequency",
+      "Amplitude",
+      "Wavelength only",
+      "Speed"
+     ],
+     "answer": 1,
+     "explanation": "Larger amplitude → louder."
+    },
+    {
+     "id": "s9-ch10-s1-05",
+     "q": "Pitch of sound depends on:",
+     "options": [
+      "Amplitude",
+      "Frequency",
+      "Loudness",
+      "Medium only"
+     ],
+     "answer": 1,
+     "explanation": "Higher frequency → higher pitch."
+    },
+    {
+     "id": "s9-ch10-s1-06",
+     "q": "Humans can hear sounds of frequency about:",
+     "options": [
+      "2 Hz – 20 Hz",
+      "20 Hz – 20,000 Hz",
+      "20 kHz – 200 kHz",
+      "Above 1 MHz"
+     ],
+     "answer": 1,
+     "explanation": "Audible range."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch10-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch10-s2-01",
+     "q": "Speed of a wave = ",
+     "options": [
+      "Frequency × wavelength",
+      "Frequency ÷ wavelength",
+      "Amplitude × frequency",
+      "Wavelength ÷ time period × 2"
+     ],
+     "answer": 0,
+     "explanation": "v = fλ."
+    },
+    {
+     "id": "s9-ch10-s2-02",
+     "q": "A sound wave has frequency 500 Hz and wavelength 0.68 m. Its speed is:",
+     "options": [
+      "340 m/s",
+      "500 m/s",
+      "680 m/s",
+      "0.68 m/s"
+     ],
+     "answer": 0,
+     "explanation": "500 × 0.68."
+    },
+    {
+     "id": "s9-ch10-s2-03",
+     "q": "Reflection of sound heard after a delay is an:",
+     "options": [
+      "Echo",
+      "Pitch",
+      "Tone",
+      "Noise"
+     ],
+     "answer": 0,
+     "explanation": "Echo needs at least about 17 m distance in air."
+    },
+    {
+     "id": "s9-ch10-s2-04",
+     "q": "Ultrasound is used in:",
+     "options": [
+      "Radio",
+      "Sonography and SONAR",
+      "Cooking",
+      "Telescopes"
+     ],
+     "answer": 1,
+     "explanation": "Frequencies above 20 kHz."
+    },
+    {
+     "id": "s9-ch10-s2-05",
+     "q": "Sound travels fastest in:",
+     "options": [
+      "Air",
+      "Water",
+      "Steel",
+      "Vacuum"
+     ],
+     "answer": 2,
+     "explanation": "Solids transmit fastest."
+    },
+    {
+     "id": "s9-ch10-s2-06",
+     "q": "Bats navigate using:",
+     "options": [
+      "Infrasound",
+      "Ultrasound echoes",
+      "Light",
+      "Magnetism"
+     ],
+     "answer": 1,
+     "explanation": "Echolocation."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch10-p1",
+   "title": "Chapter 10: Sound Waves: Characteristics and Applications — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why can't sound travel through vacuum? Give a real-life consequence.",
+       "answer": "Sound needs particles of a medium to vibrate and pass on energy; vacuum has none. Astronauts in space must use radios to talk.",
+       "scheme": [
+        "1 mark reason",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A wave has speed 330 m/s and frequency 110 Hz. Find its wavelength.",
+       "answer": "λ = v/f = 330/110 = 3 m.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A person hears an echo 2 s after shouting in front of a cliff. If sound travels at 340 m/s, how far is the cliff?",
+       "answer": "Total distance = 340 × 2 = 680 m; cliff distance = 680/2 = 340 m.",
+       "scheme": [
+        "1 mark total distance",
+        "1 mark halving",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three uses of ultrasound.",
+       "answer": "Sonography/ultrasound scans; SONAR to find sea depth; cleaning delicate parts; detecting cracks in metal; breaking kidney stones.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

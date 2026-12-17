@@ -1,0 +1,217 @@
+{
+ "id": "e9-ch02",
+ "number": 2,
+ "name": "Grammar: Modals",
+ "sets": [
+  {
+   "id": "e9-ch02-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch02-s1-01",
+     "q": "You ____ wear a helmet while riding; it's the law.",
+     "options": [
+      "may",
+      "must",
+      "might",
+      "could"
+     ],
+     "answer": 1,
+     "explanation": "Obligation → must."
+    },
+    {
+     "id": "e9-ch02-s1-02",
+     "q": "____ I borrow your pen?",
+     "options": [
+      "Must",
+      "May",
+      "Should",
+      "Would"
+     ],
+     "answer": 1,
+     "explanation": "Polite permission → may."
+    },
+    {
+     "id": "e9-ch02-s1-03",
+     "q": "It ____ rain today; the sky is cloudy.",
+     "options": [
+      "must",
+      "might",
+      "shall",
+      "ought"
+     ],
+     "answer": 1,
+     "explanation": "Possibility → might."
+    },
+    {
+     "id": "e9-ch02-s1-04",
+     "q": "You ____ respect your elders.",
+     "options": [
+      "should",
+      "can",
+      "may",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Advice/moral duty → should."
+    },
+    {
+     "id": "e9-ch02-s1-05",
+     "q": "She ____ speak four languages.",
+     "options": [
+      "can",
+      "may",
+      "must",
+      "shall"
+     ],
+     "answer": 0,
+     "explanation": "Ability → can."
+    },
+    {
+     "id": "e9-ch02-s1-06",
+     "q": "When I was young, I ____ climb trees easily.",
+     "options": [
+      "can",
+      "could",
+      "may",
+      "shall"
+     ],
+     "answer": 1,
+     "explanation": "Past ability → could."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch02-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch02-s2-01",
+     "q": "You ____ not shout in the library.",
+     "options": [
+      "must",
+      "need",
+      "would",
+      "might"
+     ],
+     "answer": 0,
+     "explanation": "Prohibition → must not."
+    },
+    {
+     "id": "e9-ch02-s2-02",
+     "q": "____ you please open the window?",
+     "options": [
+      "Could",
+      "Must",
+      "Shall",
+      "Ought"
+     ],
+     "answer": 0,
+     "explanation": "Polite request → could/would."
+    },
+    {
+     "id": "e9-ch02-s2-03",
+     "q": "You ____ not come tomorrow; it's a holiday.",
+     "options": [
+      "need",
+      "must",
+      "should",
+      "can"
+     ],
+     "answer": 0,
+     "explanation": "No necessity → need not."
+    },
+    {
+     "id": "e9-ch02-s2-04",
+     "q": "We ____ to help the poor.",
+     "options": [
+      "should",
+      "ought",
+      "must",
+      "can"
+     ],
+     "answer": 1,
+     "explanation": "'Ought' takes 'to'."
+    },
+    {
+     "id": "e9-ch02-s2-05",
+     "q": "____ we go for a walk?",
+     "options": [
+      "Shall",
+      "Must",
+      "Would",
+      "Need"
+     ],
+     "answer": 0,
+     "explanation": "Suggestion → shall."
+    },
+    {
+     "id": "e9-ch02-s2-06",
+     "q": "He ____ have missed the bus; he is never late otherwise.",
+     "options": [
+      "must",
+      "can",
+      "shall",
+      "need"
+     ],
+     "answer": 0,
+     "explanation": "Strong deduction about the past."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch02-p1",
+   "title": "Chapter 2: Grammar: Modals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in with suitable modals: (a) ____ I come in, sir? (b) You ____ not touch the live wire.",
+       "answer": "(a) May (b) must",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "State the function of the modal in: (a) You should drink more water. (b) He can lift 50 kg.",
+       "answer": "(a) advice (b) ability",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write rules for your school library using must, must not and may (one each).",
+       "answer": "e.g. Students must keep silence. Students must not write in books. Students may borrow two books at a time.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Correct the errors: (a) You must to finish it. (b) He can swims well. (c) I would like that you come.",
+       "answer": "(a) You must finish it. (b) He can swim well. (c) I would like you to come.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

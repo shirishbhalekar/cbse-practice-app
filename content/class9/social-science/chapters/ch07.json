@@ -1,0 +1,217 @@
+{
+ "id": "ss9-ch07",
+ "number": 7,
+ "name": "Elections",
+ "sets": [
+  {
+   "id": "ss9-ch07-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch07-s1-01",
+     "q": "Elections help people to:",
+     "options": [
+      "Choose representatives",
+      "Avoid voting",
+      "Appoint judges",
+      "Collect taxes"
+     ],
+     "answer": 0,
+     "explanation": "Voters elect leaders."
+    },
+    {
+     "id": "ss9-ch07-s1-02",
+     "q": "The body that conducts elections in India is the:",
+     "options": [
+      "Parliament",
+      "Election Commission of India",
+      "Supreme Court",
+      "NITI Aayog"
+     ],
+     "answer": 1,
+     "explanation": "An independent constitutional body."
+    },
+    {
+     "id": "ss9-ch07-s1-03",
+     "q": "A candidate who gets the most votes in a constituency wins. This is the:",
+     "options": [
+      "Proportional system",
+      "First-past-the-post system",
+      "Lottery system",
+      "Nomination system"
+     ],
+     "answer": 1,
+     "explanation": "Used in Lok Sabha elections."
+    },
+    {
+     "id": "ss9-ch07-s1-04",
+     "q": "The minimum age to contest Lok Sabha elections is:",
+     "options": [
+      "18",
+      "21",
+      "25",
+      "30"
+     ],
+     "answer": 2,
+     "explanation": "25 years."
+    },
+    {
+     "id": "ss9-ch07-s1-05",
+     "q": "A political party that forms the government is the:",
+     "options": [
+      "Opposition",
+      "Ruling party",
+      "Pressure group",
+      "Election Commission"
+     ],
+     "answer": 1,
+     "explanation": "It has majority support."
+    },
+    {
+     "id": "ss9-ch07-s1-06",
+     "q": "Lok Sabha elections are held every:",
+     "options": [
+      "4 years",
+      "5 years",
+      "6 years",
+      "3 years"
+     ],
+     "answer": 1,
+     "explanation": "Unless dissolved earlier."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch07-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch07-s2-01",
+     "q": "Reserved constituencies are meant to ensure representation of:",
+     "options": [
+      "Rich people",
+      "SCs and STs",
+      "Foreign citizens",
+      "Officers"
+     ],
+     "answer": 1,
+     "explanation": "Seats reserved for weaker sections."
+    },
+    {
+     "id": "ss9-ch07-s2-02",
+     "q": "A by-election is held when:",
+     "options": [
+      "A seat falls vacant between general elections",
+      "Every year",
+      "The PM changes",
+      "Courts decide"
+     ],
+     "answer": 0,
+     "explanation": "To fill a vacant seat."
+    },
+    {
+     "id": "ss9-ch07-s2-03",
+     "q": "The Model Code of Conduct is enforced by the:",
+     "options": [
+      "Police",
+      "Election Commission",
+      "Ruling party",
+      "President"
+     ],
+     "answer": 1,
+     "explanation": "During the election period."
+    },
+    {
+     "id": "ss9-ch07-s2-04",
+     "q": "Booth capturing and rigging make elections:",
+     "options": [
+      "Free and fair",
+      "Unfair",
+      "Faster",
+      "Legal"
+     ],
+     "answer": 1,
+     "explanation": "They are malpractices."
+    },
+    {
+     "id": "ss9-ch07-s2-05",
+     "q": "The 'symbol' of a party helps:",
+     "options": [
+      "Voters identify the party on the EVM",
+      "Count votes",
+      "Collect taxes",
+      "Train soldiers"
+     ],
+     "answer": 0,
+     "explanation": "Useful especially for non-literate voters."
+    },
+    {
+     "id": "ss9-ch07-s2-06",
+     "q": "Total number of elected seats in the Lok Sabha is:",
+     "options": [
+      "250",
+      "543",
+      "545",
+      "552"
+     ],
+     "answer": 1,
+     "explanation": "543 constituencies."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch07-p1",
+   "title": "Chapter 7: Elections — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why do we need elections in a democracy?",
+       "answer": "To choose representatives, form the government, and allow people to change the government peacefully; they make leaders accountable.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two powers of the Election Commission.",
+       "answer": "Supervises the whole election process; enforces Model Code of Conduct; can order re-poll; recognises parties and allots symbols; controls officials on election duty.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "List three stages of the election process in India.",
+       "answer": "Announcement of schedule; filing and scrutiny of nominations; campaigning; polling; counting and result declaration.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What makes an election democratic? Give three conditions.",
+       "answer": "Everyone has one vote of equal value; there are parties and candidates to choose from; elections are held regularly; candidates chosen by people win; elections are free and fair.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

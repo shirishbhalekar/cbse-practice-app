@@ -1,0 +1,218 @@
+{
+ "id": "ss9-ch06",
+ "number": 6,
+ "name": "Understanding Democracy",
+ "sets": [
+  {
+   "id": "ss9-ch06-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch06-s1-01",
+     "q": "Democracy is a form of government in which rulers are:",
+     "options": [
+      "Hereditary",
+      "Elected by the people",
+      "Chosen by the army",
+      "Appointed by foreign powers"
+     ],
+     "answer": 1,
+     "explanation": "People choose their rulers."
+    },
+    {
+     "id": "ss9-ch06-s1-02",
+     "q": "'Government of the people, by the people, for the people' was said by:",
+     "options": [
+      "Gandhi",
+      "Abraham Lincoln",
+      "Nehru",
+      "Ambedkar"
+     ],
+     "answer": 1,
+     "explanation": "Gettysburg Address, 1863."
+    },
+    {
+     "id": "ss9-ch06-s1-03",
+     "q": "In a democracy, final decision-making power rests with:",
+     "options": [
+      "The army",
+      "Those elected by the people",
+      "One family",
+      "Foreign rulers"
+     ],
+     "answer": 1,
+     "explanation": "Elected representatives."
+    },
+    {
+     "id": "ss9-ch06-s1-04",
+     "q": "Which is a feature of democracy?",
+     "options": [
+      "No elections",
+      "Free and fair elections",
+      "One-party rule always",
+      "No rights"
+     ],
+     "answer": 1,
+     "explanation": "Elections must offer real choice."
+    },
+    {
+     "id": "ss9-ch06-s1-05",
+     "q": "Rule of law means:",
+     "options": [
+      "Rulers are above law",
+      "Everyone, including rulers, is subject to law",
+      "No laws",
+      "Only poor follow law"
+     ],
+     "answer": 1,
+     "explanation": "Equality before law."
+    },
+    {
+     "id": "ss9-ch06-s1-06",
+     "q": "Sabhas and samitis in Vedic times were early examples of:",
+     "options": [
+      "Armies",
+      "Assemblies",
+      "Temples",
+      "Markets"
+     ],
+     "answer": 1,
+     "explanation": "They show early deliberative traditions."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch06-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch06-s2-01",
+     "q": "Universal adult franchise means:",
+     "options": [
+      "One person, one vote, one value",
+      "Only rich vote",
+      "Only men vote",
+      "No voting"
+     ],
+     "answer": 0,
+     "explanation": "Political equality."
+    },
+    {
+     "id": "ss9-ch06-s2-02",
+     "q": "Which is NOT a feature of democracy?",
+     "options": [
+      "Respect for rights",
+      "Independent judiciary",
+      "Censorship of all opposition",
+      "Free press"
+     ],
+     "answer": 2,
+     "explanation": "Opposition must be allowed."
+    },
+    {
+     "id": "ss9-ch06-s2-03",
+     "q": "An advantage of democracy is that it:",
+     "options": [
+      "Ignores people",
+      "Improves quality of decision-making through discussion",
+      "Avoids accountability",
+      "Is always fastest"
+     ],
+     "answer": 1,
+     "explanation": "Deliberation leads to better decisions."
+    },
+    {
+     "id": "ss9-ch06-s2-04",
+     "q": "In a direct democracy, citizens:",
+     "options": [
+      "Elect representatives",
+      "Decide matters themselves",
+      "Never vote",
+      "Obey a king"
+     ],
+     "answer": 1,
+     "explanation": "Small communities can do this."
+    },
+    {
+     "id": "ss9-ch06-s2-05",
+     "q": "India is a:",
+     "options": [
+      "Direct democracy",
+      "Representative (parliamentary) democracy",
+      "Monarchy",
+      "Dictatorship"
+     ],
+     "answer": 1,
+     "explanation": "We elect representatives."
+    },
+    {
+     "id": "ss9-ch06-s2-06",
+     "q": "Democracy allows people to correct their mistakes because:",
+     "options": [
+      "Leaders are permanent",
+      "Governments can be changed through elections",
+      "There is no debate",
+      "Laws never change"
+     ],
+     "answer": 1,
+     "explanation": "Peaceful change of government."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch06-p1",
+   "title": "Chapter 6: Understanding Democracy — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two arguments in favour of democracy.",
+       "answer": "It is more accountable; improves decision-making; allows correction of mistakes; enhances dignity of citizens; settles conflicts peacefully.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Differentiate between direct and representative democracy.",
+       "answer": "Direct: citizens make decisions themselves (small communities, gram sabha). Representative: citizens elect representatives who make decisions (Parliament).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "State three essential features of a democracy.",
+       "answer": "Major decisions by elected representatives; free and fair elections; one person one vote one value; rule of law and respect for rights; independent judiciary; free media.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What does 'rule of law' mean? Why is it important in a democracy?",
+       "answer": "Everyone, including rulers, is equal before and bound by the law. It prevents misuse of power, protects rights and ensures justice and fairness.",
+       "scheme": [
+        "1 mark meaning",
+        "2 marks importance"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

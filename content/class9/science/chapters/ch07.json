@@ -1,0 +1,223 @@
+{
+ "id": "s9-ch07",
+ "number": 7,
+ "name": "Work, Energy, and Simple Machines",
+ "sets": [
+  {
+   "id": "s9-ch07-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch07-s1-01",
+     "q": "Work is done when a force:",
+     "options": [
+      "Is applied only",
+      "Causes displacement",
+      "Is very large",
+      "Acts on a wall"
+     ],
+     "answer": 1,
+     "explanation": "W = F × s in the direction of force."
+    },
+    {
+     "id": "s9-ch07-s1-02",
+     "q": "SI unit of work is:",
+     "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+     ],
+     "answer": 1,
+     "explanation": "1 J = 1 N × 1 m."
+    },
+    {
+     "id": "s9-ch07-s1-03",
+     "q": "Energy of a moving body is:",
+     "options": [
+      "Potential energy",
+      "Kinetic energy",
+      "Chemical energy",
+      "Nuclear energy"
+     ],
+     "answer": 1,
+     "explanation": "KE = ½mv²."
+    },
+    {
+     "id": "s9-ch07-s1-04",
+     "q": "Energy stored due to height is:",
+     "options": [
+      "Kinetic energy",
+      "Gravitational potential energy",
+      "Sound energy",
+      "Heat"
+     ],
+     "answer": 1,
+     "explanation": "PE = mgh."
+    },
+    {
+     "id": "s9-ch07-s1-05",
+     "q": "Power = ",
+     "options": [
+      "Work × time",
+      "Work ÷ time",
+      "Force × time",
+      "Energy × distance"
+     ],
+     "answer": 1,
+     "explanation": "Rate of doing work."
+    },
+    {
+     "id": "s9-ch07-s1-06",
+     "q": "A lever, pulley and inclined plane are:",
+     "options": [
+      "Complex machines",
+      "Simple machines",
+      "Engines",
+      "Electric devices"
+     ],
+     "answer": 1,
+     "explanation": "Basic simple machines."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch07-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch07-s2-01",
+     "q": "Work done to lift 10 kg by 2 m (g = 10 m/s²) is:",
+     "options": [
+      "20 J",
+      "200 J",
+      "100 J",
+      "12 J"
+     ],
+     "answer": 1,
+     "explanation": "mgh = 10 × 10 × 2."
+    },
+    {
+     "id": "s9-ch07-s2-02",
+     "q": "KE of a 2 kg ball at 3 m/s is:",
+     "options": [
+      "9 J",
+      "6 J",
+      "18 J",
+      "3 J"
+     ],
+     "answer": 0,
+     "explanation": "½ × 2 × 9."
+    },
+    {
+     "id": "s9-ch07-s2-03",
+     "q": "Mechanical advantage of a machine = ",
+     "options": [
+      "Effort ÷ load",
+      "Load ÷ effort",
+      "Load × effort",
+      "Distance ÷ time"
+     ],
+     "answer": 1,
+     "explanation": "MA = load/effort."
+    },
+    {
+     "id": "s9-ch07-s2-04",
+     "q": "If velocity doubles, kinetic energy becomes:",
+     "options": [
+      "Double",
+      "Four times",
+      "Half",
+      "Same"
+     ],
+     "answer": 1,
+     "explanation": "KE ∝ v²."
+    },
+    {
+     "id": "s9-ch07-s2-05",
+     "q": "1 kW =",
+     "options": [
+      "100 W",
+      "1000 W",
+      "10 W",
+      "1 J"
+     ],
+     "answer": 1,
+     "explanation": "Kilo = 1000."
+    },
+    {
+     "id": "s9-ch07-s2-06",
+     "q": "A see-saw is an example of a lever of class:",
+     "options": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "answer": 0,
+     "explanation": "Fulcrum is between load and effort."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch07-p1",
+   "title": "Chapter 7: Work, Energy, and Simple Machines — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State the law of conservation of energy with an example.",
+       "answer": "Energy can neither be created nor destroyed, only changed from one form to another. Example: a falling ball's PE changes to KE.",
+       "scheme": [
+        "1 mark law",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A pump lifts 500 kg of water to 10 m in 50 s. Find its power (g = 10 m/s²).",
+       "answer": "W = 500 × 10 × 10 = 50,000 J; P = 50,000/50 = 1000 W = 1 kW.",
+       "scheme": [
+        "1 mark work",
+        "1 mark power"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A 2 kg ball is dropped from 5 m. Find its PE at the top and its speed just before hitting the ground (g = 10 m/s²).",
+       "answer": "PE = 2 × 10 × 5 = 100 J. KE at bottom = 100 J → ½ × 2 × v² = 100 → v = 10 m/s.",
+       "scheme": [
+        "1 mark PE",
+        "1 mark conservation",
+        "1 mark speed"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A lever lifts a 600 N load with an effort of 150 N. Find the mechanical advantage and explain how a machine helps us.",
+       "answer": "MA = 600/150 = 4. Machines let a smaller effort lift a larger load, change the direction of force or increase speed, making work easier.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark 4",
+        "1 mark explanation"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

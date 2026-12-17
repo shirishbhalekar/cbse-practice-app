@@ -1,0 +1,217 @@
+{
+ "id": "ss9-ch04",
+ "number": 4,
+ "name": "Early Humans and Beginning of Civilization",
+ "sets": [
+  {
+   "id": "ss9-ch04-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch04-s1-01",
+     "q": "Early humans who moved from place to place for food were:",
+     "options": [
+      "Farmers",
+      "Hunter-gatherers",
+      "Traders",
+      "Kings"
+     ],
+     "answer": 1,
+     "explanation": "They hunted and collected food."
+    },
+    {
+     "id": "ss9-ch04-s1-02",
+     "q": "The period when humans started farming is the:",
+     "options": [
+      "Palaeolithic",
+      "Neolithic",
+      "Iron Age",
+      "Modern age"
+     ],
+     "answer": 1,
+     "explanation": "New Stone Age."
+    },
+    {
+     "id": "ss9-ch04-s1-03",
+     "q": "Bhimbetka is famous for:",
+     "options": [
+      "Iron tools",
+      "Rock shelters with paintings",
+      "Temples",
+      "Forts"
+     ],
+     "answer": 1,
+     "explanation": "In Madhya Pradesh."
+    },
+    {
+     "id": "ss9-ch04-s1-04",
+     "q": "The Harappan Civilization is also called the:",
+     "options": [
+      "Vedic civilization",
+      "Indus–Sarasvati Civilization",
+      "Mauryan civilization",
+      "Gupta civilization"
+     ],
+     "answer": 1,
+     "explanation": "It developed along the Indus and Sarasvati/Ghaggar-Hakra."
+    },
+    {
+     "id": "ss9-ch04-s1-05",
+     "q": "A famous Harappan site with a Great Bath is:",
+     "options": [
+      "Mohenjo-daro",
+      "Pataliputra",
+      "Hampi",
+      "Taxila"
+     ],
+     "answer": 0,
+     "explanation": "The Great Bath is at Mohenjo-daro."
+    },
+    {
+     "id": "ss9-ch04-s1-06",
+     "q": "The first metal used widely by humans was:",
+     "options": [
+      "Iron",
+      "Copper",
+      "Aluminium",
+      "Steel"
+     ],
+     "answer": 1,
+     "explanation": "Copper, then bronze."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch04-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch04-s2-01",
+     "q": "Harappan cities had:",
+     "options": [
+      "No planning",
+      "Planned streets and drainage systems",
+      "Only villages",
+      "Steel bridges"
+     ],
+     "answer": 1,
+     "explanation": "Well-planned cities."
+    },
+    {
+     "id": "ss9-ch04-s2-02",
+     "q": "Lothal in Gujarat is known for its:",
+     "options": [
+      "Dockyard",
+      "Pyramid",
+      "Iron pillar",
+      "Stupa"
+     ],
+     "answer": 0,
+     "explanation": "Evidence of a dockyard."
+    },
+    {
+     "id": "ss9-ch04-s2-03",
+     "q": "Domestication of animals means:",
+     "options": [
+      "Hunting them",
+      "Taming and rearing them",
+      "Painting them",
+      "Worshipping them"
+     ],
+     "answer": 1,
+     "explanation": "Raising animals for use."
+    },
+    {
+     "id": "ss9-ch04-s2-04",
+     "q": "Harappan seals often show:",
+     "options": [
+      "Coins",
+      "Animals and a script",
+      "Kings' portraits",
+      "Maps"
+     ],
+     "answer": 1,
+     "explanation": "Script still undeciphered."
+    },
+    {
+     "id": "ss9-ch04-s2-05",
+     "q": "Mehrgarh is one of the earliest sites of:",
+     "options": [
+      "Farming in the subcontinent",
+      "Iron making",
+      "Temple building",
+      "Printing"
+     ],
+     "answer": 0,
+     "explanation": "In present-day Pakistan."
+    },
+    {
+     "id": "ss9-ch04-s2-06",
+     "q": "The Harappan script:",
+     "options": [
+      "Has been fully read",
+      "Is not yet deciphered",
+      "Is Sanskrit",
+      "Is Brahmi"
+     ],
+     "answer": 1,
+     "explanation": "Scholars cannot yet read it."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch04-p1",
+   "title": "Chapter 4: Early Humans and Beginning of Civilization — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "How did the life of humans change after farming began?",
+       "answer": "They settled in villages, stored food, domesticated animals, made pottery and better tools, and populations grew.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two Harappan sites and one feature of each.",
+       "answer": "Mohenjo-daro – Great Bath; Harappa – granaries; Lothal – dockyard; Dholavira – water reservoirs; Kalibangan – ploughed field.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe three features of Harappan town planning.",
+       "answer": "Grid-pattern streets; covered drainage system; houses of baked bricks; citadel and lower town; public buildings like the Great Bath and granaries.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What do rock paintings at Bhimbetka tell us about early humans?",
+       "answer": "They show hunting, animals, dancing and group activities, telling us about their food, tools, social life and beliefs, and their artistic skill.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

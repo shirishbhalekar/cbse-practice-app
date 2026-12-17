@@ -1,0 +1,219 @@
+{
+ "id": "s9-ch09",
+ "number": 9,
+ "name": "Atomic Foundations of Matter",
+ "sets": [
+  {
+   "id": "s9-ch09-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch09-s1-01",
+     "q": "According to Dalton, atoms of the same element are:",
+     "options": [
+      "Different in mass",
+      "Identical in mass and properties",
+      "Divisible",
+      "Always charged"
+     ],
+     "answer": 1,
+     "explanation": "A postulate of Dalton's theory."
+    },
+    {
+     "id": "s9-ch09-s1-02",
+     "q": "The law of conservation of mass states that in a chemical reaction mass is:",
+     "options": [
+      "Created",
+      "Destroyed",
+      "Neither created nor destroyed",
+      "Doubled"
+     ],
+     "answer": 2,
+     "explanation": "Total mass remains the same."
+    },
+    {
+     "id": "s9-ch09-s1-03",
+     "q": "The chemical formula of water is:",
+     "options": [
+      "HO",
+      "H₂O",
+      "H₂O₂",
+      "OH₂"
+     ],
+     "answer": 1,
+     "explanation": "Two hydrogen, one oxygen."
+    },
+    {
+     "id": "s9-ch09-s1-04",
+     "q": "Molecular mass of H₂O (H = 1, O = 16) is:",
+     "options": [
+      "17 u",
+      "18 u",
+      "16 u",
+      "34 u"
+     ],
+     "answer": 1,
+     "explanation": "2 + 16."
+    },
+    {
+     "id": "s9-ch09-s1-05",
+     "q": "One mole contains about ____ particles.",
+     "options": [
+      "6.022 × 10²³",
+      "6.022 × 10²²",
+      "1000",
+      "3.14 × 10²³"
+     ],
+     "answer": 0,
+     "explanation": "Avogadro's number."
+    },
+    {
+     "id": "s9-ch09-s1-06",
+     "q": "The valency of oxygen is usually:",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "explanation": "It needs two electrons."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch09-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch09-s2-01",
+     "q": "The formula of sodium chloride is:",
+     "options": [
+      "NaCl₂",
+      "NaCl",
+      "Na₂Cl",
+      "SCl"
+     ],
+     "answer": 1,
+     "explanation": "Na⁺ and Cl⁻ combine 1 : 1."
+    },
+    {
+     "id": "s9-ch09-s2-02",
+     "q": "Molecular mass of CO₂ (C = 12, O = 16) is:",
+     "options": [
+      "28 u",
+      "44 u",
+      "32 u",
+      "60 u"
+     ],
+     "answer": 1,
+     "explanation": "12 + 32."
+    },
+    {
+     "id": "s9-ch09-s2-03",
+     "q": "The law of constant proportions says a compound always has elements in a:",
+     "options": [
+      "Variable ratio",
+      "Fixed ratio by mass",
+      "Random ratio",
+      "Equal ratio"
+     ],
+     "answer": 1,
+     "explanation": "e.g. water H : O = 1 : 8 by mass."
+    },
+    {
+     "id": "s9-ch09-s2-04",
+     "q": "Number of moles in 36 g of water is:",
+     "options": [
+      "1",
+      "2",
+      "18",
+      "0.5"
+     ],
+     "answer": 1,
+     "explanation": "36 ÷ 18."
+    },
+    {
+     "id": "s9-ch09-s2-05",
+     "q": "Formula of calcium oxide (Ca²⁺, O²⁻) is:",
+     "options": [
+      "CaO",
+      "CaO₂",
+      "Ca₂O",
+      "Ca₂O₂"
+     ],
+     "answer": 0,
+     "explanation": "Charges balance 1 : 1."
+    },
+    {
+     "id": "s9-ch09-s2-06",
+     "q": "Positively charged ions are called:",
+     "options": [
+      "Anions",
+      "Cations",
+      "Molecules",
+      "Isotopes"
+     ],
+     "answer": 1,
+     "explanation": "e.g. Na⁺."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch09-p1",
+   "title": "Chapter 9: Atomic Foundations of Matter — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State the law of conservation of mass and the law of constant proportions.",
+       "answer": "Mass is neither created nor destroyed in a chemical reaction. A pure compound always contains the same elements combined in a fixed proportion by mass.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write the formulae of: (a) magnesium chloride (b) aluminium oxide.",
+       "answer": "(a) MgCl₂ (b) Al₂O₃",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Calculate the molecular mass of (a) NH₃ (b) H₂SO₄ (c) CaCO₃. (H = 1, N = 14, S = 32, O = 16, Ca = 40, C = 12)",
+       "answer": "(a) 14 + 3 = 17 u (b) 2 + 32 + 64 = 98 u (c) 40 + 12 + 48 = 100 u",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How many moles and molecules are present in 88 g of CO₂?",
+       "answer": "Molar mass 44 g; moles = 88/44 = 2 mol; molecules = 2 × 6.022 × 10²³ = 1.2044 × 10²⁴.",
+       "scheme": [
+        "1 mark molar mass",
+        "1 mark moles",
+        "1 mark molecules"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

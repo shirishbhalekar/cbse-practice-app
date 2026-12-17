@@ -1,0 +1,218 @@
+{
+ "id": "ss9-ch05",
+ "number": 5,
+ "name": "State and Society up to 1000 CE",
+ "sets": [
+  {
+   "id": "ss9-ch05-s1",
+   "mcqs": [
+    {
+     "id": "ss9-ch05-s1-01",
+     "q": "The Mauryan Empire was founded by:",
+     "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Samudragupta"
+     ],
+     "answer": 1,
+     "explanation": "Around 321 BCE."
+    },
+    {
+     "id": "ss9-ch05-s1-02",
+     "q": "Ashoka gave up war after the battle of:",
+     "options": [
+      "Panipat",
+      "Kalinga",
+      "Plassey",
+      "Tarain"
+     ],
+     "answer": 1,
+     "explanation": "He then followed dhamma."
+    },
+    {
+     "id": "ss9-ch05-s1-03",
+     "q": "Arthashastra was written by:",
+     "options": [
+      "Kalidasa",
+      "Kautilya (Chanakya)",
+      "Aryabhata",
+      "Banabhatta"
+     ],
+     "answer": 1,
+     "explanation": "A treatise on statecraft."
+    },
+    {
+     "id": "ss9-ch05-s1-04",
+     "q": "The Gupta period is famous for:",
+     "options": [
+      "Iron pillars only",
+      "Achievements in science, art and literature",
+      "European trade",
+      "Railways"
+     ],
+     "answer": 1,
+     "explanation": "e.g. Aryabhata, Kalidasa."
+    },
+    {
+     "id": "ss9-ch05-s1-05",
+     "q": "Ashoka's messages were written on:",
+     "options": [
+      "Paper",
+      "Rock and pillar edicts",
+      "Palm leaves only",
+      "Coins only"
+     ],
+     "answer": 1,
+     "explanation": "Edicts across the empire."
+    },
+    {
+     "id": "ss9-ch05-s1-06",
+     "q": "Mahajanapadas were:",
+     "options": [
+      "Large kingdoms/republics in ancient India",
+      "Temples",
+      "Rivers",
+      "Ports"
+     ],
+     "answer": 0,
+     "explanation": "Sixteen major states."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch05-s2",
+   "mcqs": [
+    {
+     "id": "ss9-ch05-s2-01",
+     "q": "The mathematician Aryabhata belonged to the:",
+     "options": [
+      "Maurya period",
+      "Gupta period",
+      "Mughal period",
+      "Vedic period"
+     ],
+     "answer": 1,
+     "explanation": "5th century CE."
+    },
+    {
+     "id": "ss9-ch05-s2-02",
+     "q": "Nalanda was a famous:",
+     "options": [
+      "Fort",
+      "Centre of learning (university)",
+      "Port",
+      "Market"
+     ],
+     "answer": 1,
+     "explanation": "In present-day Bihar."
+    },
+    {
+     "id": "ss9-ch05-s2-03",
+     "q": "Which southern dynasty built a strong navy and ruled parts of Southeast Asia's trade routes around 1000 CE?",
+     "options": [
+      "Cholas",
+      "Mauryas",
+      "Kushanas",
+      "Guptas"
+     ],
+     "answer": 0,
+     "explanation": "Rajaraja and Rajendra Chola."
+    },
+    {
+     "id": "ss9-ch05-s2-04",
+     "q": "Megasthenes, who wrote Indica, was an ambassador to the court of:",
+     "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Harsha",
+      "Kanishka"
+     ],
+     "answer": 1,
+     "explanation": "Greek envoy of Seleucus."
+    },
+    {
+     "id": "ss9-ch05-s2-05",
+     "q": "Ganas or sanghas were:",
+     "options": [
+      "Monarchies",
+      "Republics/assemblies",
+      "Temples",
+      "Armies"
+     ],
+     "answer": 1,
+     "explanation": "Ruled by groups."
+    },
+    {
+     "id": "ss9-ch05-s2-06",
+     "q": "The Chinese traveller Xuanzang visited during the reign of:",
+     "options": [
+      "Ashoka",
+      "Harshavardhana",
+      "Akbar",
+      "Chandragupta II"
+     ],
+     "answer": 1,
+     "explanation": "7th century CE."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss9-ch05-p1",
+   "title": "Chapter 5: State and Society up to 1000 CE — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What was Ashoka's dhamma? Give two of its teachings.",
+       "answer": "A code of conduct to promote moral living and harmony: respect elders, kindness to animals and servants, tolerance of all religions, non-violence.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark teachings"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is the Gupta age called a period of great achievements? Give two examples.",
+       "answer": "Advances in mathematics (Aryabhata, decimal place value, zero), astronomy, literature (Kalidasa), art and temples, metallurgy (Iron Pillar).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the administration of the Mauryan Empire.",
+       "answer": "Emperor at the top with ministers; empire divided into provinces under princes/governors; officials collected taxes; a large army; spies kept the king informed (Arthashastra).",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three centres of learning or famous scholars of ancient India and their contributions.",
+       "answer": "Nalanda/Takshashila – universities; Aryabhata – astronomy, mathematics; Charaka/Sushruta – medicine and surgery; Panini – Sanskrit grammar.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

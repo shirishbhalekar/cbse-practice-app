@@ -1,0 +1,218 @@
+{
+ "id": "s9-ch11",
+ "number": 11,
+ "name": "Reproduction: How Life Continues",
+ "sets": [
+  {
+   "id": "s9-ch11-s1",
+   "mcqs": [
+    {
+     "id": "s9-ch11-s1-01",
+     "q": "Reproduction in which only one parent is involved is:",
+     "options": [
+      "Sexual",
+      "Asexual",
+      "Pollination",
+      "Fertilisation"
+     ],
+     "answer": 1,
+     "explanation": "No gametes are needed."
+    },
+    {
+     "id": "s9-ch11-s1-02",
+     "q": "Amoeba reproduces by:",
+     "options": [
+      "Budding",
+      "Binary fission",
+      "Spores",
+      "Seeds"
+     ],
+     "answer": 1,
+     "explanation": "It splits into two."
+    },
+    {
+     "id": "s9-ch11-s1-03",
+     "q": "Yeast reproduces by:",
+     "options": [
+      "Budding",
+      "Binary fission",
+      "Fragmentation",
+      "Seeds"
+     ],
+     "answer": 0,
+     "explanation": "A bud grows from the parent."
+    },
+    {
+     "id": "s9-ch11-s1-04",
+     "q": "The male reproductive part of a flower is the:",
+     "options": [
+      "Pistil",
+      "Stamen",
+      "Sepal",
+      "Petal"
+     ],
+     "answer": 1,
+     "explanation": "Stamens produce pollen."
+    },
+    {
+     "id": "s9-ch11-s1-05",
+     "q": "Transfer of pollen from anther to stigma is:",
+     "options": [
+      "Fertilisation",
+      "Pollination",
+      "Germination",
+      "Budding"
+     ],
+     "answer": 1,
+     "explanation": "Pollination."
+    },
+    {
+     "id": "s9-ch11-s1-06",
+     "q": "Fusion of male and female gametes is called:",
+     "options": [
+      "Pollination",
+      "Fertilisation",
+      "Fission",
+      "Regeneration"
+     ],
+     "answer": 1,
+     "explanation": "It forms a zygote."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch11-s2",
+   "mcqs": [
+    {
+     "id": "s9-ch11-s2-01",
+     "q": "New plants from potato 'eyes' is an example of:",
+     "options": [
+      "Seed formation",
+      "Vegetative propagation",
+      "Binary fission",
+      "Pollination"
+     ],
+     "answer": 1,
+     "explanation": "Plants grow from stem tubers."
+    },
+    {
+     "id": "s9-ch11-s2-02",
+     "q": "After fertilisation, the ovary develops into the:",
+     "options": [
+      "Seed",
+      "Fruit",
+      "Flower",
+      "Leaf"
+     ],
+     "answer": 1,
+     "explanation": "Ovules become seeds."
+    },
+    {
+     "id": "s9-ch11-s2-03",
+     "q": "Spirogyra reproduces by:",
+     "options": [
+      "Fragmentation",
+      "Budding",
+      "Seeds",
+      "Spores only"
+     ],
+     "answer": 0,
+     "explanation": "Each piece grows into a new filament."
+    },
+    {
+     "id": "s9-ch11-s2-04",
+     "q": "The fertilised egg is called a:",
+     "options": [
+      "Gamete",
+      "Zygote",
+      "Spore",
+      "Bud"
+     ],
+     "answer": 1,
+     "explanation": "Zygote develops into an embryo."
+    },
+    {
+     "id": "s9-ch11-s2-05",
+     "q": "Offspring from asexual reproduction are:",
+     "options": [
+      "Very different from the parent",
+      "Nearly identical to the parent",
+      "Always weaker",
+      "Always male"
+     ],
+     "answer": 1,
+     "explanation": "They are clones."
+    },
+    {
+     "id": "s9-ch11-s2-06",
+     "q": "Sexual reproduction leads to:",
+     "options": [
+      "No variation",
+      "Variation among offspring",
+      "Only one offspring",
+      "Fission"
+     ],
+     "answer": 1,
+     "explanation": "Mixing of genes from two parents."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s9-ch11-p1",
+   "title": "Chapter 11: Reproduction: How Life Continues — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between asexual and sexual reproduction (two points).",
+       "answer": "Asexual: one parent, no gametes, offspring identical. Sexual: two parents, gametes fuse, offspring show variation.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name the parts of a pistil and the function of the stigma.",
+       "answer": "Stigma, style, ovary. Stigma receives pollen grains.",
+       "scheme": [
+        "1 mark parts",
+        "1 mark function"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three methods of asexual reproduction with an example each.",
+       "answer": "Binary fission – Amoeba; budding – Hydra/yeast; fragmentation – Spirogyra; spore formation – Rhizopus; vegetative propagation – potato.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is variation from sexual reproduction important for a species?",
+       "answer": "Variation creates differences among individuals; some may survive changes in environment like disease or climate, helping the species survive and evolve.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

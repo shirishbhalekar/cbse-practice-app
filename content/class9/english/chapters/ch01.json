@@ -1,0 +1,217 @@
+{
+ "id": "e9-ch01",
+ "number": 1,
+ "name": "Grammar: Determiners",
+ "sets": [
+  {
+   "id": "e9-ch01-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch01-s1-01",
+     "q": "I saw ____ owl in the garden.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "some"
+     ],
+     "answer": 1,
+     "explanation": "'Owl' begins with a vowel sound."
+    },
+    {
+     "id": "e9-ch01-s1-02",
+     "q": "____ sun rises in the east.",
+     "options": [
+      "A",
+      "An",
+      "The",
+      "Some"
+     ],
+     "answer": 2,
+     "explanation": "Unique things take 'the'."
+    },
+    {
+     "id": "e9-ch01-s1-03",
+     "q": "There isn't ____ milk left.",
+     "options": [
+      "many",
+      "much",
+      "few",
+      "a few"
+     ],
+     "answer": 1,
+     "explanation": "Uncountable noun in a negative → much."
+    },
+    {
+     "id": "e9-ch01-s1-04",
+     "q": "He has ____ friends, so he is never lonely.",
+     "options": [
+      "a few",
+      "few",
+      "little",
+      "much"
+     ],
+     "answer": 0,
+     "explanation": "'A few' = some (positive)."
+    },
+    {
+     "id": "e9-ch01-s1-05",
+     "q": "____ of the two roads leads to the village.",
+     "options": [
+      "Either",
+      "All",
+      "Every",
+      "Many"
+     ],
+     "answer": 0,
+     "explanation": "Either = one of two."
+    },
+    {
+     "id": "e9-ch01-s1-06",
+     "q": "She is ____ honest woman.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "any"
+     ],
+     "answer": 1,
+     "explanation": "'Honest' begins with a vowel sound (silent h)."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch01-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch01-s2-01",
+     "q": "There is ____ hope of his recovery; he is very ill.",
+     "options": [
+      "little",
+      "a little",
+      "few",
+      "many"
+     ],
+     "answer": 0,
+     "explanation": "'Little' = hardly any."
+    },
+    {
+     "id": "e9-ch01-s2-02",
+     "q": "____ student must carry an ID card.",
+     "options": [
+      "All",
+      "Every",
+      "Many",
+      "Few"
+     ],
+     "answer": 1,
+     "explanation": "'Every' with a singular noun."
+    },
+    {
+     "id": "e9-ch01-s2-03",
+     "q": "He is ____ European.",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "some"
+     ],
+     "answer": 0,
+     "explanation": "'European' starts with a 'y' sound."
+    },
+    {
+     "id": "e9-ch01-s2-04",
+     "q": "How ____ apples did you buy?",
+     "options": [
+      "much",
+      "many",
+      "little",
+      "less"
+     ],
+     "answer": 1,
+     "explanation": "Countable → many."
+    },
+    {
+     "id": "e9-ch01-s2-05",
+     "q": "I have ____ money; I can lend you some.",
+     "options": [
+      "little",
+      "a little",
+      "few",
+      "many"
+     ],
+     "answer": 1,
+     "explanation": "'A little' = some."
+    },
+    {
+     "id": "e9-ch01-s2-06",
+     "q": "____ boys in my class like cricket.",
+     "options": [
+      "Much",
+      "Most",
+      "Every",
+      "Each"
+     ],
+     "answer": 1,
+     "explanation": "'Most' with plural countable nouns."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch01-p1",
+   "title": "Chapter 1: Grammar: Determiners — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in with a/an/the: (a) ____ Ganga is ____ holy river. (b) He gave me ____ umbrella.",
+       "answer": "(a) The, a (b) an",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Fill in with few/a few/little/a little: (a) There are ____ mangoes left; take one. (b) ____ knowledge is a dangerous thing.",
+       "answer": "(a) a few (b) A little",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Correct the errors: (a) He is a MLA. (b) I need an information. (c) Each of the girls have a pen.",
+       "answer": "(a) He is an MLA. (b) I need some information / a piece of information. (c) Each of the girls has a pen.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three sentences using 'much', 'many' and 'every' correctly.",
+       "answer": "e.g. There isn't much sugar. Many people came. Every child got a gift.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

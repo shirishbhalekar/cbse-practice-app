@@ -1,0 +1,217 @@
+{
+ "id": "e9-ch07",
+ "number": 7,
+ "name": "Vocabulary: Synonyms, Antonyms and One-word Substitution",
+ "sets": [
+  {
+   "id": "e9-ch07-s1",
+   "mcqs": [
+    {
+     "id": "e9-ch07-s1-01",
+     "q": "Synonym of 'brave':",
+     "options": [
+      "Coward",
+      "Courageous",
+      "Weak",
+      "Lazy"
+     ],
+     "answer": 1,
+     "explanation": "Brave = courageous."
+    },
+    {
+     "id": "e9-ch07-s1-02",
+     "q": "Antonym of 'ancient':",
+     "options": [
+      "Old",
+      "Modern",
+      "Historic",
+      "Aged"
+     ],
+     "answer": 1,
+     "explanation": "Ancient × modern."
+    },
+    {
+     "id": "e9-ch07-s1-03",
+     "q": "One who cannot read or write:",
+     "options": [
+      "Literate",
+      "Illiterate",
+      "Ignorant",
+      "Scholar"
+     ],
+     "answer": 1,
+     "explanation": "Illiterate."
+    },
+    {
+     "id": "e9-ch07-s1-04",
+     "q": "Synonym of 'enormous':",
+     "options": [
+      "Tiny",
+      "Huge",
+      "Narrow",
+      "Weak"
+     ],
+     "answer": 1,
+     "explanation": "Enormous = huge."
+    },
+    {
+     "id": "e9-ch07-s1-05",
+     "q": "A person who loves his country:",
+     "options": [
+      "Traitor",
+      "Patriot",
+      "Tourist",
+      "Citizen"
+     ],
+     "answer": 1,
+     "explanation": "Patriot."
+    },
+    {
+     "id": "e9-ch07-s1-06",
+     "q": "Antonym of 'generous':",
+     "options": [
+      "Kind",
+      "Miserly",
+      "Giving",
+      "Liberal"
+     ],
+     "answer": 1,
+     "explanation": "Generous × miserly."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch07-s2",
+   "mcqs": [
+    {
+     "id": "e9-ch07-s2-01",
+     "q": "A place where bees are kept:",
+     "options": [
+      "Aviary",
+      "Apiary",
+      "Aquarium",
+      "Zoo"
+     ],
+     "answer": 1,
+     "explanation": "Apiary."
+    },
+    {
+     "id": "e9-ch07-s2-02",
+     "q": "Synonym of 'rapid':",
+     "options": [
+      "Slow",
+      "Quick",
+      "Steady",
+      "Calm"
+     ],
+     "answer": 1,
+     "explanation": "Rapid = quick."
+    },
+    {
+     "id": "e9-ch07-s2-03",
+     "q": "Antonym of 'victory':",
+     "options": [
+      "Win",
+      "Defeat",
+      "Success",
+      "Triumph"
+     ],
+     "answer": 1,
+     "explanation": "Victory × defeat."
+    },
+    {
+     "id": "e9-ch07-s2-04",
+     "q": "A speech made without preparation:",
+     "options": [
+      "Extempore",
+      "Lecture",
+      "Dialogue",
+      "Rehearsal"
+     ],
+     "answer": 0,
+     "explanation": "Extempore."
+    },
+    {
+     "id": "e9-ch07-s2-05",
+     "q": "One who does not believe in God:",
+     "options": [
+      "Theist",
+      "Atheist",
+      "Priest",
+      "Saint"
+     ],
+     "answer": 1,
+     "explanation": "Atheist."
+    },
+    {
+     "id": "e9-ch07-s2-06",
+     "q": "Antonym of 'transparent':",
+     "options": [
+      "Clear",
+      "Opaque",
+      "Bright",
+      "Glass"
+     ],
+     "answer": 1,
+     "explanation": "Transparent × opaque."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e9-ch07-p1",
+   "title": "Chapter 7: Vocabulary: Synonyms, Antonyms and One-word Substitution — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give synonyms: (a) begin (b) happy (c) answer (d) big",
+       "answer": "(a) start/commence (b) glad/joyful (c) reply/respond (d) large/huge",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give antonyms: (a) accept (b) increase (c) arrival (d) honest",
+       "answer": "(a) reject (b) decrease (c) departure (d) dishonest",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "One-word substitution: (a) a person who writes poems (b) a medicine that kills germs (c) a life story written by oneself",
+       "answer": "(a) poet (b) antiseptic (c) autobiography",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Use these words in sentences to show meaning: (a) diligent (b) fragile (c) reluctant",
+       "answer": "(a) A diligent student works hard daily. (b) Handle the fragile glass carefully. (c) He was reluctant to leave his friends.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
