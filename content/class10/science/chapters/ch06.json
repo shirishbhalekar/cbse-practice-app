@@ -1,0 +1,218 @@
+{
+ "id": "s10-ch06",
+ "number": 6,
+ "name": "Control and Coordination",
+ "sets": [
+  {
+   "id": "s10-ch06-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch06-s1-01",
+     "q": "The structural and functional unit of the nervous system is the:",
+     "options": [
+      "Nephron",
+      "Neuron",
+      "Alveolus",
+      "Axon only"
+     ],
+     "answer": 1,
+     "explanation": "Nerve cell."
+    },
+    {
+     "id": "s10-ch06-s1-02",
+     "q": "Reflex actions are controlled by the:",
+     "options": [
+      "Cerebrum",
+      "Spinal cord",
+      "Heart",
+      "Stomach"
+     ],
+     "answer": 1,
+     "explanation": "Reflex arc."
+    },
+    {
+     "id": "s10-ch06-s1-03",
+     "q": "The largest part of the brain is the:",
+     "options": [
+      "Cerebellum",
+      "Cerebrum",
+      "Medulla",
+      "Pons"
+     ],
+     "answer": 1,
+     "explanation": "Thinking and voluntary actions."
+    },
+    {
+     "id": "s10-ch06-s1-04",
+     "q": "Balance and posture are controlled by the:",
+     "options": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla",
+      "Hypothalamus"
+     ],
+     "answer": 1,
+     "explanation": "Hindbrain part."
+    },
+    {
+     "id": "s10-ch06-s1-05",
+     "q": "Plant hormone that promotes cell elongation and bending towards light:",
+     "options": [
+      "Auxin",
+      "Abscisic acid",
+      "Ethylene",
+      "Insulin"
+     ],
+     "answer": 0,
+     "explanation": "Phototropism."
+    },
+    {
+     "id": "s10-ch06-s1-06",
+     "q": "Insulin is secreted by the:",
+     "options": [
+      "Thyroid",
+      "Pancreas",
+      "Adrenal",
+      "Pituitary"
+     ],
+     "answer": 1,
+     "explanation": "Regulates blood sugar."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch06-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch06-s2-01",
+     "q": "Iodine is needed to make:",
+     "options": [
+      "Insulin",
+      "Thyroxine",
+      "Adrenaline",
+      "Growth hormone"
+     ],
+     "answer": 1,
+     "explanation": "Lack causes goitre."
+    },
+    {
+     "id": "s10-ch06-s2-02",
+     "q": "Adrenaline is called the:",
+     "options": [
+      "Growth hormone",
+      "Fight or flight hormone",
+      "Sleep hormone",
+      "Sugar hormone"
+     ],
+     "answer": 1,
+     "explanation": "Prepares body for emergencies."
+    },
+    {
+     "id": "s10-ch06-s2-03",
+     "q": "Movement of a plant's roots towards gravity is:",
+     "options": [
+      "Phototropism",
+      "Geotropism (positive)",
+      "Hydrotropism",
+      "Chemotropism"
+     ],
+     "answer": 1,
+     "explanation": "Roots grow downward."
+    },
+    {
+     "id": "s10-ch06-s2-04",
+     "q": "Touch-me-not plant (Mimosa) leaves fold because of:",
+     "options": [
+      "Growth",
+      "Changes in water content of cells",
+      "Hormone insulin",
+      "Gravity"
+     ],
+     "answer": 1,
+     "explanation": "A quick non-growth movement."
+    },
+    {
+     "id": "s10-ch06-s2-05",
+     "q": "The gap between two neurons is a:",
+     "options": [
+      "Synapse",
+      "Dendrite",
+      "Axon",
+      "Nerve"
+     ],
+     "answer": 0,
+     "explanation": "Chemical signals cross it."
+    },
+    {
+     "id": "s10-ch06-s2-06",
+     "q": "Abscisic acid in plants:",
+     "options": [
+      "Promotes growth",
+      "Inhibits growth, causes wilting of leaves",
+      "Causes fruit ripening only",
+      "Makes roots grow"
+     ],
+     "answer": 1,
+     "explanation": "Stress hormone."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch06-p1",
+   "title": "Chapter 6: Control and Coordination — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is a reflex action? Give one example.",
+       "answer": "A quick, automatic response to a stimulus without conscious thought, controlled by the spinal cord. Example: pulling hand away from a hot object.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name the hormone and gland: (a) regulates blood sugar (b) controls growth.",
+       "answer": "(a) Insulin – pancreas (b) Growth hormone – pituitary",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Trace the path of a reflex arc.",
+       "answer": "Receptor (skin) → sensory neuron → spinal cord (relay neuron) → motor neuron → effector (muscle) → response.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three plant hormones and one function of each.",
+       "answer": "Auxin – cell elongation, phototropism; gibberellin – stem growth; cytokinin – cell division; abscisic acid – inhibits growth, closes stomata; ethylene – fruit ripening.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

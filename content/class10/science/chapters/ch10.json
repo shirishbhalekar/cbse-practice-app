@@ -1,0 +1,222 @@
+{
+ "id": "s10-ch10",
+ "number": 10,
+ "name": "The Human Eye and the Colourful World",
+ "sets": [
+  {
+   "id": "s10-ch10-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch10-s1-01",
+     "q": "The image in the human eye is formed on the:",
+     "options": [
+      "Cornea",
+      "Retina",
+      "Iris",
+      "Lens"
+     ],
+     "answer": 1,
+     "explanation": "Light-sensitive screen."
+    },
+    {
+     "id": "s10-ch10-s1-02",
+     "q": "The least distance of distinct vision for a normal eye:",
+     "options": [
+      "25 cm",
+      "25 m",
+      "2.5 cm",
+      "Infinity"
+     ],
+     "answer": 0,
+     "explanation": "Near point."
+    },
+    {
+     "id": "s10-ch10-s1-03",
+     "q": "Myopia is corrected by a:",
+     "options": [
+      "Convex lens",
+      "Concave lens",
+      "Bifocal only",
+      "Cylindrical lens"
+     ],
+     "answer": 1,
+     "explanation": "Short-sightedness."
+    },
+    {
+     "id": "s10-ch10-s1-04",
+     "q": "Hypermetropia is corrected by a:",
+     "options": [
+      "Concave lens",
+      "Convex lens",
+      "Plane glass",
+      "Prism"
+     ],
+     "answer": 1,
+     "explanation": "Long-sightedness."
+    },
+    {
+     "id": "s10-ch10-s1-05",
+     "q": "Splitting of white light into colours is called:",
+     "options": [
+      "Reflection",
+      "Dispersion",
+      "Scattering",
+      "Refraction only"
+     ],
+     "answer": 1,
+     "explanation": "e.g. through a prism."
+    },
+    {
+     "id": "s10-ch10-s1-06",
+     "q": "The sky appears blue due to:",
+     "options": [
+      "Reflection",
+      "Scattering of light",
+      "Dispersion",
+      "Absorption"
+     ],
+     "answer": 1,
+     "explanation": "Blue light scattered most."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch10-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch10-s2-01",
+     "q": "The ability of the eye to change focal length is:",
+     "options": [
+      "Power of accommodation",
+      "Persistence of vision",
+      "Dispersion",
+      "Refraction"
+     ],
+     "answer": 0,
+     "explanation": "Ciliary muscles adjust the lens."
+    },
+    {
+     "id": "s10-ch10-s2-02",
+     "q": "Stars twinkle because of:",
+     "options": [
+      "Reflection",
+      "Atmospheric refraction",
+      "Dispersion",
+      "Scattering only"
+     ],
+     "answer": 1,
+     "explanation": "Changing refractive index of air."
+    },
+    {
+     "id": "s10-ch10-s2-03",
+     "q": "Red is used for danger signals because it:",
+     "options": [
+      "Is scattered the least",
+      "Is scattered the most",
+      "Is the brightest",
+      "Is cheap"
+     ],
+     "answer": 0,
+     "explanation": "Longest wavelength, travels far."
+    },
+    {
+     "id": "s10-ch10-s2-04",
+     "q": "Presbyopia is corrected using:",
+     "options": [
+      "Bifocal lenses",
+      "Plane mirror",
+      "Prism",
+      "Concave mirror"
+     ],
+     "answer": 0,
+     "explanation": "Both near and far defects."
+    },
+    {
+     "id": "s10-ch10-s2-05",
+     "q": "The colour of light deviated most by a prism:",
+     "options": [
+      "Red",
+      "Violet",
+      "Yellow",
+      "Green"
+     ],
+     "answer": 1,
+     "explanation": "Shortest wavelength."
+    },
+    {
+     "id": "s10-ch10-s2-06",
+     "q": "The Sun appears reddish at sunrise because:",
+     "options": [
+      "It is cooler then",
+      "Blue light is scattered away over the long path",
+      "Clouds are red",
+      "The Sun changes colour"
+     ],
+     "answer": 1,
+     "explanation": "Mostly red reaches us."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch10-p1",
+   "title": "Chapter 10: The Human Eye and the Colourful World — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is myopia? Give two causes.",
+       "answer": "Near-sightedness: distant objects look blurred because the image forms in front of the retina. Causes: elongated eyeball, excessive curvature of the eye lens.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark causes"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does the sky appear dark to an astronaut in space?",
+       "answer": "There is no atmosphere in space to scatter sunlight, so no light reaches the eye from the sky.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A person cannot see objects beyond 1.2 m clearly. Name the defect and find the power of the correcting lens.",
+       "answer": "Myopia. Lens: f = −1.2 m (concave); P = 1/f = −0.83 D.",
+       "scheme": [
+        "1 mark defect",
+        "1 mark lens type",
+        "1 mark power"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain the formation of a rainbow.",
+       "answer": "Sunlight enters raindrops, refracts and disperses into colours, reflects internally inside the drop, and refracts again as it exits; drops act as tiny prisms and the observer sees colours with the Sun behind.",
+       "scheme": [
+        "1 mark refraction/dispersion",
+        "1 mark internal reflection",
+        "1 mark position"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

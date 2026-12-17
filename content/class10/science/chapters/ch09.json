@@ -1,0 +1,220 @@
+{
+ "id": "s10-ch09",
+ "number": 9,
+ "name": "Light – Reflection and Refraction",
+ "sets": [
+  {
+   "id": "s10-ch09-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch09-s1-01",
+     "q": "Focal length of a mirror with radius of curvature 20 cm is:",
+     "options": [
+      "10 cm",
+      "20 cm",
+      "40 cm",
+      "5 cm"
+     ],
+     "answer": 0,
+     "explanation": "f = R/2."
+    },
+    {
+     "id": "s10-ch09-s1-02",
+     "q": "Mirror formula:",
+     "options": [
+      "1/f = 1/v + 1/u",
+      "f = u + v",
+      "1/f = 1/v − 1/u",
+      "m = u/v"
+     ],
+     "answer": 0,
+     "explanation": "Mirror formula."
+    },
+    {
+     "id": "s10-ch09-s1-03",
+     "q": "Lens formula:",
+     "options": [
+      "1/f = 1/v − 1/u",
+      "1/f = 1/v + 1/u",
+      "f = uv",
+      "m = −v/u"
+     ],
+     "answer": 0,
+     "explanation": "Lens formula."
+    },
+    {
+     "id": "s10-ch09-s1-04",
+     "q": "Refractive index of a medium = ",
+     "options": [
+      "Speed of light in vacuum / speed in medium",
+      "Speed in medium / speed in vacuum",
+      "Angle of incidence",
+      "Focal length"
+     ],
+     "answer": 0,
+     "explanation": "n = c/v."
+    },
+    {
+     "id": "s10-ch09-s1-05",
+     "q": "Power of a lens of focal length 0.5 m:",
+     "options": [
+      "+2 D",
+      "+0.5 D",
+      "−2 D",
+      "+5 D"
+     ],
+     "answer": 0,
+     "explanation": "P = 1/f."
+    },
+    {
+     "id": "s10-ch09-s1-06",
+     "q": "Image formed by a plane mirror has magnification:",
+     "options": [
+      "+1",
+      "−1",
+      "0",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "Same size, erect."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch09-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch09-s2-01",
+     "q": "Light bends ____ the normal when going from air to glass.",
+     "options": [
+      "Away from",
+      "Towards",
+      "Along",
+      "Not at all"
+     ],
+     "answer": 1,
+     "explanation": "Denser medium."
+    },
+    {
+     "id": "s10-ch09-s2-02",
+     "q": "Convex mirrors are used as rear-view mirrors because they:",
+     "options": [
+      "Form real images",
+      "Give a wider field of view",
+      "Magnify",
+      "Invert images"
+     ],
+     "answer": 1,
+     "explanation": "Erect, diminished, wide view."
+    },
+    {
+     "id": "s10-ch09-s2-03",
+     "q": "A concave lens always forms an image that is:",
+     "options": [
+      "Real, inverted",
+      "Virtual, erect, diminished",
+      "Real, enlarged",
+      "Same size"
+     ],
+     "answer": 1,
+     "explanation": "Diverging lens."
+    },
+    {
+     "id": "s10-ch09-s2-04",
+     "q": "An object at 2F of a convex lens gives an image at:",
+     "options": [
+      "F",
+      "2F, same size, inverted",
+      "Infinity",
+      "Between F and O"
+     ],
+     "answer": 1,
+     "explanation": "Real, inverted, same size."
+    },
+    {
+     "id": "s10-ch09-s2-05",
+     "q": "SI unit of power of lens:",
+     "options": [
+      "Watt",
+      "Dioptre",
+      "Metre",
+      "Joule"
+     ],
+     "answer": 1,
+     "explanation": "D = m⁻¹."
+    },
+    {
+     "id": "s10-ch09-s2-06",
+     "q": "Refractive index of glass is 1.5. Speed of light in glass (c = 3 × 10⁸ m/s):",
+     "options": [
+      "2 × 10⁸ m/s",
+      "4.5 × 10⁸ m/s",
+      "1.5 × 10⁸ m/s",
+      "3 × 10⁸ m/s"
+     ],
+     "answer": 0,
+     "explanation": "c/n."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch09-p1",
+   "title": "Chapter 9: Light – Reflection and Refraction — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "An object is 30 cm in front of a concave mirror of focal length 15 cm. Find the image position.",
+       "answer": "1/v = 1/f − 1/u = 1/(−15) − 1/(−30) = −1/30 → v = −30 cm (real, at C, same size, inverted).",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "State the laws of refraction.",
+       "answer": "(1) Incident ray, refracted ray and normal lie in the same plane. (2) sin i / sin r = constant (Snell's law) for a given pair of media.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A convex lens of focal length 10 cm forms an image of an object placed 15 cm away. Find image distance, magnification and nature.",
+       "answer": "1/v = 1/f + 1/u = 1/10 + 1/(−15) = 1/30 → v = 30 cm. m = v/u = 30/(−15) = −2. Real, inverted, enlarged.",
+       "scheme": [
+        "1 mark v",
+        "1 mark m",
+        "1 mark nature"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Two lenses of power +3.5 D and −2.5 D are placed in contact. Find the net power and focal length. Is the combination converging or diverging?",
+       "answer": "P = +1 D; f = 1 m = 100 cm; converging.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

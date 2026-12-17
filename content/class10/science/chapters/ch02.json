@@ -1,0 +1,219 @@
+{
+ "id": "s10-ch02",
+ "number": 2,
+ "name": "Acids, Bases and Salts",
+ "sets": [
+  {
+   "id": "s10-ch02-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch02-s1-01",
+     "q": "Acids turn blue litmus:",
+     "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Colourless"
+     ],
+     "answer": 0,
+     "explanation": "Acids are sour and turn blue litmus red."
+    },
+    {
+     "id": "s10-ch02-s1-02",
+     "q": "pH of a neutral solution is:",
+     "options": [
+      "0",
+      "7",
+      "14",
+      "1"
+     ],
+     "answer": 1,
+     "explanation": "Pure water pH 7."
+    },
+    {
+     "id": "s10-ch02-s1-03",
+     "q": "Common salt is:",
+     "options": [
+      "NaCl",
+      "NaOH",
+      "Na₂CO₃",
+      "NaHCO₃"
+     ],
+     "answer": 0,
+     "explanation": "Sodium chloride."
+    },
+    {
+     "id": "s10-ch02-s1-04",
+     "q": "Baking soda is:",
+     "options": [
+      "Na₂CO₃",
+      "NaHCO₃",
+      "CaOCl₂",
+      "NaOH"
+     ],
+     "answer": 1,
+     "explanation": "Sodium hydrogencarbonate."
+    },
+    {
+     "id": "s10-ch02-s1-05",
+     "q": "Acid + base → salt + water is called:",
+     "options": [
+      "Oxidation",
+      "Neutralisation",
+      "Decomposition",
+      "Precipitation"
+     ],
+     "answer": 1,
+     "explanation": "Neutralisation reaction."
+    },
+    {
+     "id": "s10-ch02-s1-06",
+     "q": "Tooth decay starts when mouth pH falls below:",
+     "options": [
+      "5.5",
+      "7",
+      "9",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "Acid attacks enamel."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch02-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch02-s2-01",
+     "q": "Bleaching powder is:",
+     "options": [
+      "CaOCl₂",
+      "CaCO₃",
+      "CaSO₄",
+      "Ca(OH)₂"
+     ],
+     "answer": 0,
+     "explanation": "Calcium oxychloride."
+    },
+    {
+     "id": "s10-ch02-s2-02",
+     "q": "Washing soda is:",
+     "options": [
+      "Na₂CO₃·10H₂O",
+      "NaHCO₃",
+      "NaCl",
+      "CaSO₄·½H₂O"
+     ],
+     "answer": 0,
+     "explanation": "Sodium carbonate decahydrate."
+    },
+    {
+     "id": "s10-ch02-s2-03",
+     "q": "Plaster of Paris is:",
+     "options": [
+      "CaSO₄·2H₂O",
+      "CaSO₄·½H₂O",
+      "CaCO₃",
+      "CaO"
+     ],
+     "answer": 1,
+     "explanation": "Calcium sulphate hemihydrate."
+    },
+    {
+     "id": "s10-ch02-s2-04",
+     "q": "A solution with pH 12 is:",
+     "options": [
+      "Strongly acidic",
+      "Neutral",
+      "Strongly basic",
+      "Weakly acidic"
+     ],
+     "answer": 2,
+     "explanation": "pH > 7 is basic."
+    },
+    {
+     "id": "s10-ch02-s2-05",
+     "q": "Acids react with metals to give:",
+     "options": [
+      "Oxygen",
+      "Hydrogen gas",
+      "Nitrogen",
+      "Carbon dioxide only"
+     ],
+     "answer": 1,
+     "explanation": "e.g. Zn + H₂SO₄."
+    },
+    {
+     "id": "s10-ch02-s2-06",
+     "q": "Antacids used for acidity contain:",
+     "options": [
+      "Strong acids",
+      "Mild bases like Mg(OH)₂",
+      "Salts only",
+      "Water"
+     ],
+     "answer": 1,
+     "explanation": "They neutralise excess acid."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch02-p1",
+   "title": "Chapter 2: Acids, Bases and Salts — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why does dry HCl gas not change the colour of dry litmus paper?",
+       "answer": "Acidic behaviour needs H⁺ ions, which form only in water. Dry HCl does not release H⁺, so no colour change.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write two uses each of baking soda and washing soda.",
+       "answer": "Baking soda: baking powder, antacid, fire extinguishers. Washing soda: cleaning, softening hard water, glass/soap industries.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How is Plaster of Paris prepared? Write the reaction and one use.",
+       "answer": "By heating gypsum at 373 K: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O. Uses: plaster for fractures, toys, decorations, smooth walls.",
+       "scheme": [
+        "1 mark method",
+        "1 mark equation",
+        "1 mark use"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Five solutions A–E have pH 4, 1, 11, 7 and 9. Identify neutral, strongly acidic, strongly basic, weakly acidic and weakly basic.",
+       "answer": "Neutral D (7); strongly acidic B (1); strongly basic C (11); weakly acidic A (4); weakly basic E (9).",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

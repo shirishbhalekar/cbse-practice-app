@@ -1,0 +1,220 @@
+{
+ "id": "s10-ch07",
+ "number": 7,
+ "name": "How do Organisms Reproduce?",
+ "sets": [
+  {
+   "id": "s10-ch07-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch07-s1-01",
+     "q": "Binary fission occurs in:",
+     "options": [
+      "Amoeba",
+      "Hydra",
+      "Yeast",
+      "Spirogyra"
+     ],
+     "answer": 0,
+     "explanation": "Splits into two."
+    },
+    {
+     "id": "s10-ch07-s1-02",
+     "q": "Hydra reproduces asexually by:",
+     "options": [
+      "Fission",
+      "Budding",
+      "Spores",
+      "Fragmentation"
+     ],
+     "answer": 1,
+     "explanation": "A bud develops."
+    },
+    {
+     "id": "s10-ch07-s1-03",
+     "q": "Planaria can regrow from pieces. This is:",
+     "options": [
+      "Budding",
+      "Regeneration",
+      "Fission",
+      "Pollination"
+     ],
+     "answer": 1,
+     "explanation": "Specialised cells regrow parts."
+    },
+    {
+     "id": "s10-ch07-s1-04",
+     "q": "The male gamete in humans is:",
+     "options": [
+      "Ovum",
+      "Sperm",
+      "Zygote",
+      "Embryo"
+     ],
+     "answer": 1,
+     "explanation": "Produced in testes."
+    },
+    {
+     "id": "s10-ch07-s1-05",
+     "q": "Fertilisation in humans usually takes place in the:",
+     "options": [
+      "Uterus",
+      "Fallopian tube (oviduct)",
+      "Ovary",
+      "Vagina"
+     ],
+     "answer": 1,
+     "explanation": "Egg meets sperm there."
+    },
+    {
+     "id": "s10-ch07-s1-06",
+     "q": "The part of a flower that becomes the fruit:",
+     "options": [
+      "Ovule",
+      "Ovary",
+      "Stigma",
+      "Anther"
+     ],
+     "answer": 1,
+     "explanation": "Ovary develops into fruit."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch07-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch07-s2-01",
+     "q": "Rhizopus reproduces by:",
+     "options": [
+      "Budding",
+      "Spore formation",
+      "Fission",
+      "Seeds"
+     ],
+     "answer": 1,
+     "explanation": "Sporangia release spores."
+    },
+    {
+     "id": "s10-ch07-s2-02",
+     "q": "Bryophyllum reproduces vegetatively through:",
+     "options": [
+      "Stems",
+      "Leaves (buds on margins)",
+      "Seeds",
+      "Roots only"
+     ],
+     "answer": 1,
+     "explanation": "Leaf buds."
+    },
+    {
+     "id": "s10-ch07-s2-03",
+     "q": "The placenta helps the embryo by:",
+     "options": [
+      "Producing eggs",
+      "Providing nutrition and oxygen from mother",
+      "Making sperm",
+      "Producing pollen"
+     ],
+     "answer": 1,
+     "explanation": "Exchange with mother's blood."
+    },
+    {
+     "id": "s10-ch07-s2-04",
+     "q": "Which is a method of contraception that also prevents STDs?",
+     "options": [
+      "Condom",
+      "Copper-T",
+      "Oral pills",
+      "Surgery"
+     ],
+     "answer": 0,
+     "explanation": "Barrier method."
+    },
+    {
+     "id": "s10-ch07-s2-05",
+     "q": "Puberty in girls involves the start of:",
+     "options": [
+      "Menstruation",
+      "Voice breaking",
+      "Beard growth",
+      "Shaving"
+     ],
+     "answer": 0,
+     "explanation": "Menstrual cycle begins."
+    },
+    {
+     "id": "s10-ch07-s2-06",
+     "q": "Self-pollination is transfer of pollen to the stigma of:",
+     "options": [
+      "Another plant",
+      "The same flower or plant",
+      "An animal",
+      "Soil"
+     ],
+     "answer": 1,
+     "explanation": "Same flower/plant."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch07-p1",
+   "title": "Chapter 7: How do Organisms Reproduce? — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is DNA copying essential in reproduction?",
+       "answer": "It passes genetic information to offspring so they have the same body design; slight variations in copying help species survive changes.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two methods of vegetative propagation and one advantage.",
+       "answer": "Cutting, layering, grafting, tissue culture. Advantage: plants produced faster, identical to parent, plants without seeds (banana) can be grown.",
+       "scheme": [
+        "1 mark methods",
+        "1 mark advantage"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the process of fertilisation in flowering plants.",
+       "answer": "Pollen lands on stigma, grows a pollen tube through the style to the ovule; male gamete fuses with the female gamete (egg) in the ovule to form a zygote. Ovule becomes seed, ovary becomes fruit.",
+       "scheme": [
+        "1 mark pollen tube",
+        "1 mark fusion",
+        "1 mark seed/fruit"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three differences between asexual and sexual reproduction.",
+       "answer": "Asexual: one parent, no gametes, offspring identical, fast. Sexual: two parents, gametes fuse, variation, slower.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

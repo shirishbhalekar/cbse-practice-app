@@ -1,0 +1,218 @@
+{
+ "id": "s10-ch12",
+ "number": 12,
+ "name": "Magnetic Effects of Electric Current",
+ "sets": [
+  {
+   "id": "s10-ch12-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch12-s1-01",
+     "q": "Magnetic field lines outside a bar magnet go from:",
+     "options": [
+      "South to north",
+      "North to south",
+      "East to west",
+      "Nowhere"
+     ],
+     "answer": 1,
+     "explanation": "N → S outside."
+    },
+    {
+     "id": "s10-ch12-s1-02",
+     "q": "Magnetic field lines never:",
+     "options": [
+      "Form closed loops",
+      "Intersect each other",
+      "Exist inside a magnet",
+      "Start at north"
+     ],
+     "answer": 1,
+     "explanation": "Field would have two directions."
+    },
+    {
+     "id": "s10-ch12-s1-03",
+     "q": "The right-hand thumb rule gives the direction of:",
+     "options": [
+      "Current from field",
+      "Magnetic field around a current-carrying wire",
+      "Force on a charge",
+      "Induced current"
+     ],
+     "answer": 1,
+     "explanation": "Thumb = current, fingers = field."
+    },
+    {
+     "id": "s10-ch12-s1-04",
+     "q": "A current-carrying solenoid behaves like a:",
+     "options": [
+      "Bar magnet",
+      "Battery",
+      "Resistor",
+      "Capacitor"
+     ],
+     "answer": 0,
+     "explanation": "Has N and S poles."
+    },
+    {
+     "id": "s10-ch12-s1-05",
+     "q": "Fleming's left-hand rule gives the direction of:",
+     "options": [
+      "Induced current",
+      "Force on a current-carrying conductor",
+      "Magnetic field",
+      "Voltage"
+     ],
+     "answer": 1,
+     "explanation": "Motor rule."
+    },
+    {
+     "id": "s10-ch12-s1-06",
+     "q": "Earth wire is used for:",
+     "options": [
+      "Increasing current",
+      "Safety against leakage current",
+      "Lighting",
+      "Decoration"
+     ],
+     "answer": 1,
+     "explanation": "Protects from shocks."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch12-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch12-s2-01",
+     "q": "The field inside a long solenoid is:",
+     "options": [
+      "Zero",
+      "Uniform",
+      "Circular",
+      "Random"
+     ],
+     "answer": 1,
+     "explanation": "Parallel field lines."
+    },
+    {
+     "id": "s10-ch12-s2-02",
+     "q": "Overloading in household circuits can cause:",
+     "options": [
+      "More light",
+      "Overheating and fire",
+      "Lower bills",
+      "Nothing"
+     ],
+     "answer": 1,
+     "explanation": "Too many appliances."
+    },
+    {
+     "id": "s10-ch12-s2-03",
+     "q": "The colour of the live wire is usually:",
+     "options": [
+      "Green",
+      "Red/brown",
+      "Black/blue",
+      "White"
+     ],
+     "answer": 1,
+     "explanation": "Neutral is black/blue, earth green."
+    },
+    {
+     "id": "s10-ch12-s2-04",
+     "q": "Strength of field around a straight wire increases when:",
+     "options": [
+      "Current increases",
+      "Distance increases",
+      "Current decreases",
+      "Wire is cut"
+     ],
+     "answer": 0,
+     "explanation": "B ∝ I."
+    },
+    {
+     "id": "s10-ch12-s2-05",
+     "q": "Fuse is connected in the:",
+     "options": [
+      "Neutral wire",
+      "Live wire",
+      "Earth wire",
+      "Any wire"
+     ],
+     "answer": 1,
+     "explanation": "Cuts the live supply."
+    },
+    {
+     "id": "s10-ch12-s2-06",
+     "q": "A compass needle near a current-carrying wire:",
+     "options": [
+      "Stays still",
+      "Deflects",
+      "Melts",
+      "Spins forever"
+     ],
+     "answer": 1,
+     "explanation": "Oersted's observation."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch12-p1",
+   "title": "Chapter 12: Magnetic Effects of Electric Current — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State Fleming's left-hand rule.",
+       "answer": "Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular. Forefinger = field, middle finger = current, thumb = force/motion of the conductor.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two properties of magnetic field lines.",
+       "answer": "They form closed loops; never intersect; go N → S outside; crowded where field is strong.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "List three ways to make a solenoid's magnetic field stronger and name one use of a solenoid.",
+       "answer": "Increase current; increase number of turns; use a soft-iron core. Use: electromagnet (cranes, electric bell).",
+       "scheme": [
+        "2 marks ways",
+        "1 mark use"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain the function of a fuse, earth wire and MCB in domestic circuits.",
+       "answer": "Fuse: melts on overcurrent, breaking the circuit. Earth wire: carries leakage current to ground, preventing shocks. MCB: switch that trips automatically on overload and can be reset.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "s10-ch05",
+ "number": 5,
+ "name": "Life Processes",
+ "sets": [
+  {
+   "id": "s10-ch05-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch05-s1-01",
+     "q": "Autotrophic nutrition occurs in:",
+     "options": [
+      "Animals",
+      "Green plants",
+      "Fungi",
+      "Bacteria only"
+     ],
+     "answer": 1,
+     "explanation": "They make food by photosynthesis."
+    },
+    {
+     "id": "s10-ch05-s1-02",
+     "q": "The site of photosynthesis is:",
+     "options": [
+      "Mitochondria",
+      "Chloroplast",
+      "Nucleus",
+      "Ribosome"
+     ],
+     "answer": 1,
+     "explanation": "Contains chlorophyll."
+    },
+    {
+     "id": "s10-ch05-s1-03",
+     "q": "The enzyme in saliva is:",
+     "options": [
+      "Pepsin",
+      "Salivary amylase",
+      "Trypsin",
+      "Lipase"
+     ],
+     "answer": 1,
+     "explanation": "Breaks down starch."
+    },
+    {
+     "id": "s10-ch05-s1-04",
+     "q": "Anaerobic respiration in yeast produces:",
+     "options": [
+      "Lactic acid",
+      "Ethanol and CO₂",
+      "Only water",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "explanation": "Fermentation."
+    },
+    {
+     "id": "s10-ch05-s1-05",
+     "q": "The functional unit of the kidney is the:",
+     "options": [
+      "Neuron",
+      "Nephron",
+      "Alveolus",
+      "Villus"
+     ],
+     "answer": 1,
+     "explanation": "Filters blood."
+    },
+    {
+     "id": "s10-ch05-s1-06",
+     "q": "Exchange of gases in human lungs takes place in:",
+     "options": [
+      "Trachea",
+      "Alveoli",
+      "Bronchi",
+      "Larynx"
+     ],
+     "answer": 1,
+     "explanation": "Thin-walled air sacs."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch05-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch05-s2-01",
+     "q": "The human heart has ____ chambers.",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "Two atria, two ventricles."
+    },
+    {
+     "id": "s10-ch05-s2-02",
+     "q": "Blood vessels carrying blood away from the heart:",
+     "options": [
+      "Veins",
+      "Arteries",
+      "Capillaries",
+      "Lymph"
+     ],
+     "answer": 1,
+     "explanation": "Arteries."
+    },
+    {
+     "id": "s10-ch05-s2-03",
+     "q": "Xylem transports:",
+     "options": [
+      "Food",
+      "Water and minerals",
+      "Hormones",
+      "Oxygen only"
+     ],
+     "answer": 1,
+     "explanation": "Upward conduction."
+    },
+    {
+     "id": "s10-ch05-s2-04",
+     "q": "Bile is secreted by the:",
+     "options": [
+      "Pancreas",
+      "Liver",
+      "Stomach",
+      "Gall bladder"
+     ],
+     "answer": 1,
+     "explanation": "Stored in gall bladder."
+    },
+    {
+     "id": "s10-ch05-s2-05",
+     "q": "Lactic acid builds up in muscles during:",
+     "options": [
+      "Rest",
+      "Vigorous exercise (lack of oxygen)",
+      "Sleep",
+      "Eating"
+     ],
+     "answer": 1,
+     "explanation": "Causes cramps."
+    },
+    {
+     "id": "s10-ch05-s2-06",
+     "q": "Villi in the small intestine increase:",
+     "options": [
+      "Acid production",
+      "Surface area for absorption",
+      "Bile",
+      "Blood pressure"
+     ],
+     "answer": 1,
+     "explanation": "Better absorption."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch05-p1",
+   "title": "Chapter 5: Life Processes — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the balanced equation for photosynthesis and name two raw materials.",
+       "answer": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in sunlight, chlorophyll). Raw materials: CO₂ and water.",
+       "scheme": [
+        "1 mark equation",
+        "1 mark raw materials"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is double circulation needed in humans?",
+       "answer": "It keeps oxygenated and deoxygenated blood separate, giving an efficient oxygen supply needed for high energy use and maintaining body temperature.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the role of the stomach in digestion.",
+       "answer": "Gastric glands release HCl (kills germs, acidic medium), pepsin (digests proteins) and mucus (protects the lining). Muscles churn food.",
+       "scheme": [
+        "1 mark each component"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Differentiate between aerobic and anaerobic respiration (three points).",
+       "answer": "Aerobic: needs oxygen; complete breakdown of glucose to CO₂ and water; much energy; in mitochondria. Anaerobic: no oxygen; incomplete breakdown to ethanol/lactic acid; less energy; in cytoplasm.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

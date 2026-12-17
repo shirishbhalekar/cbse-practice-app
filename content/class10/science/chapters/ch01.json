@@ -1,0 +1,218 @@
+{
+ "id": "s10-ch01",
+ "number": 1,
+ "name": "Chemical Reactions and Equations",
+ "sets": [
+  {
+   "id": "s10-ch01-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch01-s1-01",
+     "q": "Burning of magnesium ribbon in air gives:",
+     "options": [
+      "Magnesium chloride",
+      "Magnesium oxide",
+      "Magnesium hydroxide",
+      "Magnesium carbonate"
+     ],
+     "answer": 1,
+     "explanation": "2Mg + O₂ → 2MgO."
+    },
+    {
+     "id": "s10-ch01-s1-02",
+     "q": "A reaction in which two or more substances combine to form one product is:",
+     "options": [
+      "Decomposition",
+      "Combination",
+      "Displacement",
+      "Double displacement"
+     ],
+     "answer": 1,
+     "explanation": "e.g. CaO + H₂O → Ca(OH)₂."
+    },
+    {
+     "id": "s10-ch01-s1-03",
+     "q": "Fe + CuSO₄ → FeSO₄ + Cu is a ____ reaction.",
+     "options": [
+      "Combination",
+      "Displacement",
+      "Decomposition",
+      "Redox only"
+     ],
+     "answer": 1,
+     "explanation": "Iron displaces copper."
+    },
+    {
+     "id": "s10-ch01-s1-04",
+     "q": "Rusting of iron is an example of:",
+     "options": [
+      "Reduction",
+      "Corrosion (oxidation)",
+      "Neutralisation",
+      "Sublimation"
+     ],
+     "answer": 1,
+     "explanation": "Iron reacts with oxygen and moisture."
+    },
+    {
+     "id": "s10-ch01-s1-05",
+     "q": "Balancing a chemical equation follows the law of:",
+     "options": [
+      "Conservation of mass",
+      "Gravitation",
+      "Constant speed",
+      "Reflection"
+     ],
+     "answer": 0,
+     "explanation": "Atoms are conserved."
+    },
+    {
+     "id": "s10-ch01-s1-06",
+     "q": "Rancidity of fats can be prevented by:",
+     "options": [
+      "Adding antioxidants / nitrogen flushing",
+      "Exposing to air",
+      "Heating",
+      "Adding water"
+     ],
+     "answer": 0,
+     "explanation": "Prevents oxidation."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch01-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch01-s2-01",
+     "q": "Decomposition of silver chloride in sunlight is a ____ reaction.",
+     "options": [
+      "Thermal decomposition",
+      "Photolytic decomposition",
+      "Electrolytic",
+      "Combination"
+     ],
+     "answer": 1,
+     "explanation": "Light causes it."
+    },
+    {
+     "id": "s10-ch01-s2-02",
+     "q": "Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl is a:",
+     "options": [
+      "Double displacement reaction",
+      "Combination",
+      "Decomposition",
+      "Single displacement"
+     ],
+     "answer": 0,
+     "explanation": "Ions are exchanged; white precipitate."
+    },
+    {
+     "id": "s10-ch01-s2-03",
+     "q": "In CuO + H₂ → Cu + H₂O, the substance oxidised is:",
+     "options": [
+      "CuO",
+      "H₂",
+      "Cu",
+      "H₂O"
+     ],
+     "answer": 1,
+     "explanation": "Hydrogen gains oxygen."
+    },
+    {
+     "id": "s10-ch01-s2-04",
+     "q": "Heating limestone (CaCO₃) gives:",
+     "options": [
+      "CaO + CO₂",
+      "Ca + CO₂",
+      "CaO + O₂",
+      "CaCl₂"
+     ],
+     "answer": 0,
+     "explanation": "Thermal decomposition."
+    },
+    {
+     "id": "s10-ch01-s2-05",
+     "q": "A reaction that releases heat is:",
+     "options": [
+      "Endothermic",
+      "Exothermic",
+      "Photochemical",
+      "Reversible only"
+     ],
+     "answer": 1,
+     "explanation": "e.g. respiration."
+    },
+    {
+     "id": "s10-ch01-s2-06",
+     "q": "Electrolysis of water gives hydrogen and oxygen in volume ratio:",
+     "options": [
+      "1 : 1",
+      "2 : 1",
+      "1 : 2",
+      "3 : 1"
+     ],
+     "answer": 1,
+     "explanation": "2H₂O → 2H₂ + O₂."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch01-p1",
+   "title": "Chapter 1: Chemical Reactions and Equations — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Balance: (a) H₂ + O₂ → H₂O (b) Fe + H₂O → Fe₃O₄ + H₂",
+       "answer": "(a) 2H₂ + O₂ → 2H₂O (b) 3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why should a magnesium ribbon be cleaned before burning?",
+       "answer": "To remove the layer of magnesium oxide on its surface, which prevents it from burning properly.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Identify the type of reaction: (a) 2KClO₃ → 2KCl + 3O₂ (b) Zn + 2HCl → ZnCl₂ + H₂ (c) NaOH + HCl → NaCl + H₂O",
+       "answer": "(a) Decomposition (b) Displacement (c) Double displacement / neutralisation",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What is a redox reaction? Identify oxidising and reducing agents in ZnO + C → Zn + CO.",
+       "answer": "A reaction in which oxidation and reduction take place together. ZnO is reduced (oxidising agent); C is oxidised (reducing agent).",
+       "scheme": [
+        "1 mark definition",
+        "1 mark each agent"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

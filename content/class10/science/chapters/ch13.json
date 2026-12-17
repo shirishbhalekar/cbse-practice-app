@@ -1,0 +1,220 @@
+{
+ "id": "s10-ch13",
+ "number": 13,
+ "name": "Our Environment",
+ "sets": [
+  {
+   "id": "s10-ch13-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch13-s1-01",
+     "q": "An ecosystem consists of:",
+     "options": [
+      "Only plants",
+      "Biotic and abiotic components",
+      "Only animals",
+      "Only water"
+     ],
+     "answer": 1,
+     "explanation": "Living + non-living."
+    },
+    {
+     "id": "s10-ch13-s1-02",
+     "q": "Producers in a food chain are:",
+     "options": [
+      "Herbivores",
+      "Green plants",
+      "Carnivores",
+      "Decomposers"
+     ],
+     "answer": 1,
+     "explanation": "Make food."
+    },
+    {
+     "id": "s10-ch13-s1-03",
+     "q": "Only about ___% of energy is transferred to the next trophic level.",
+     "options": [
+      "1",
+      "10",
+      "50",
+      "90"
+     ],
+     "answer": 1,
+     "explanation": "10% law."
+    },
+    {
+     "id": "s10-ch13-s1-04",
+     "q": "Accumulation of harmful chemicals at higher trophic levels is:",
+     "options": [
+      "Biological magnification",
+      "Decomposition",
+      "Pollination",
+      "Respiration"
+     ],
+     "answer": 0,
+     "explanation": "e.g. DDT."
+    },
+    {
+     "id": "s10-ch13-s1-05",
+     "q": "Ozone layer depletion is mainly caused by:",
+     "options": [
+      "CO₂",
+      "CFCs",
+      "Oxygen",
+      "Nitrogen"
+     ],
+     "answer": 1,
+     "explanation": "Chlorofluorocarbons."
+    },
+    {
+     "id": "s10-ch13-s1-06",
+     "q": "Which is biodegradable?",
+     "options": [
+      "Plastic bag",
+      "Vegetable peels",
+      "Glass",
+      "Aluminium can"
+     ],
+     "answer": 1,
+     "explanation": "Broken down by microbes."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch13-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch13-s2-01",
+     "q": "Decomposers include:",
+     "options": [
+      "Bacteria and fungi",
+      "Lions",
+      "Grass",
+      "Deer"
+     ],
+     "answer": 0,
+     "explanation": "Break down dead matter."
+    },
+    {
+     "id": "s10-ch13-s2-02",
+     "q": "In grass → deer → tiger, the tiger is a:",
+     "options": [
+      "Primary consumer",
+      "Secondary consumer",
+      "Producer",
+      "Decomposer"
+     ],
+     "answer": 1,
+     "explanation": "Third trophic level."
+    },
+    {
+     "id": "s10-ch13-s2-03",
+     "q": "Ozone (O₃) at higher levels:",
+     "options": [
+      "Is poisonous to us there",
+      "Shields from UV radiation",
+      "Causes rain",
+      "Has no role"
+     ],
+     "answer": 1,
+     "explanation": "Protective layer."
+    },
+    {
+     "id": "s10-ch13-s2-04",
+     "q": "Which practice reduces waste?",
+     "options": [
+      "Using disposable cups",
+      "Segregating and composting waste",
+      "Burning plastic",
+      "Littering"
+     ],
+     "answer": 1,
+     "explanation": "Reduces landfill."
+    },
+    {
+     "id": "s10-ch13-s2-05",
+     "q": "If a plant has 1000 J, the energy at the third trophic level is:",
+     "options": [
+      "100 J",
+      "10 J",
+      "1 J",
+      "1000 J"
+     ],
+     "answer": 1,
+     "explanation": "1000 → 100 → 10."
+    },
+    {
+     "id": "s10-ch13-s2-06",
+     "q": "Non-biodegradable substances:",
+     "options": [
+      "Decompose quickly",
+      "Persist for a long time",
+      "Are always natural",
+      "Are food for microbes"
+     ],
+     "answer": 1,
+     "explanation": "e.g. plastics."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch13-p1",
+   "title": "Chapter 13: Our Environment — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why are food chains usually limited to 3–4 trophic levels?",
+       "answer": "Only about 10% energy passes to each next level; after 3–4 levels too little energy remains to support more organisms.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is biological magnification? Why is it harmful?",
+       "answer": "Increase in concentration of non-biodegradable chemicals (like pesticides) at each higher trophic level. Top consumers like humans get the highest amount, harming health.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark harm"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How is the ozone layer formed and why is its depletion a concern?",
+       "answer": "UV radiation splits O₂ into O atoms, which combine with O₂ to form O₃. Depletion by CFCs lets more UV reach Earth, causing skin cancer, eye damage and harm to plants and animals.",
+       "scheme": [
+        "1 mark formation",
+        "1 mark cause",
+        "1 mark effects"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three ways to reduce the problem of waste disposal.",
+       "answer": "Segregate biodegradable and non-biodegradable waste; compost kitchen waste; recycle plastic, paper, metal; reduce use of disposables; reuse items.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

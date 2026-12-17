@@ -1,0 +1,219 @@
+{
+ "id": "s10-ch03",
+ "number": 3,
+ "name": "Metals and Non-metals",
+ "sets": [
+  {
+   "id": "s10-ch03-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch03-s1-01",
+     "q": "Which metal is liquid at room temperature?",
+     "options": [
+      "Sodium",
+      "Mercury",
+      "Iron",
+      "Aluminium"
+     ],
+     "answer": 1,
+     "explanation": "Mercury."
+    },
+    {
+     "id": "s10-ch03-s1-02",
+     "q": "Which non-metal is a good conductor of electricity?",
+     "options": [
+      "Sulphur",
+      "Graphite",
+      "Phosphorus",
+      "Iodine"
+     ],
+     "answer": 1,
+     "explanation": "Graphite conducts."
+    },
+    {
+     "id": "s10-ch03-s1-03",
+     "q": "The most reactive metal among these:",
+     "options": [
+      "Iron",
+      "Copper",
+      "Potassium",
+      "Gold"
+     ],
+     "answer": 2,
+     "explanation": "Top of the reactivity series."
+    },
+    {
+     "id": "s10-ch03-s1-04",
+     "q": "Metals that are kept in kerosene:",
+     "options": [
+      "Sodium and potassium",
+      "Iron and copper",
+      "Gold and silver",
+      "Zinc and lead"
+     ],
+     "answer": 0,
+     "explanation": "They react vigorously with air and water."
+    },
+    {
+     "id": "s10-ch03-s1-05",
+     "q": "Metals generally form ____ oxides.",
+     "options": [
+      "Acidic",
+      "Basic",
+      "Neutral only",
+      "No"
+     ],
+     "answer": 1,
+     "explanation": "e.g. Na₂O, MgO."
+    },
+    {
+     "id": "s10-ch03-s1-06",
+     "q": "The process of coating iron with zinc is:",
+     "options": [
+      "Galvanisation",
+      "Electroplating with silver",
+      "Alloying",
+      "Rusting"
+     ],
+     "answer": 0,
+     "explanation": "Prevents rusting."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch03-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch03-s2-01",
+     "q": "Amphoteric oxides react with:",
+     "options": [
+      "Only acids",
+      "Only bases",
+      "Both acids and bases",
+      "Neither"
+     ],
+     "answer": 2,
+     "explanation": "e.g. Al₂O₃, ZnO."
+    },
+    {
+     "id": "s10-ch03-s2-02",
+     "q": "Ionic compounds have:",
+     "options": [
+      "Low melting points",
+      "High melting points",
+      "No charge",
+      "Covalent bonds"
+     ],
+     "answer": 1,
+     "explanation": "Strong electrostatic forces."
+    },
+    {
+     "id": "s10-ch03-s2-03",
+     "q": "Brass is an alloy of:",
+     "options": [
+      "Copper and tin",
+      "Copper and zinc",
+      "Iron and carbon",
+      "Lead and tin"
+     ],
+     "answer": 1,
+     "explanation": "Copper + zinc."
+    },
+    {
+     "id": "s10-ch03-s2-04",
+     "q": "Aqua regia is a mixture of:",
+     "options": [
+      "HCl and HNO₃ (3 : 1)",
+      "H₂SO₄ and HCl",
+      "HNO₃ and H₂SO₄",
+      "Water and HCl"
+     ],
+     "answer": 0,
+     "explanation": "It dissolves gold."
+    },
+    {
+     "id": "s10-ch03-s2-05",
+     "q": "Metals low in the reactivity series (like mercury) are extracted by:",
+     "options": [
+      "Electrolysis",
+      "Heating alone",
+      "Reduction with carbon only",
+      "Not extracted"
+     ],
+     "answer": 1,
+     "explanation": "HgS → HgO → Hg by heating."
+    },
+    {
+     "id": "s10-ch03-s2-06",
+     "q": "Which metal does not react with dilute HCl?",
+     "options": [
+      "Zinc",
+      "Magnesium",
+      "Copper",
+      "Iron"
+     ],
+     "answer": 2,
+     "explanation": "Copper is below hydrogen."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch03-p1",
+   "title": "Chapter 3: Metals and Non-metals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two differences between metals and non-metals (physical properties).",
+       "answer": "Metals are lustrous, malleable, ductile, good conductors; non-metals are dull, brittle, poor conductors (except graphite).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Show the formation of NaCl by electron transfer.",
+       "answer": "Na (2,8,1) loses 1 electron → Na⁺; Cl (2,8,7) gains 1 electron → Cl⁻. Na⁺ and Cl⁻ attract to form NaCl.",
+       "scheme": [
+        "1 mark transfer",
+        "1 mark ions"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What is an alloy? Name two alloys with their components and uses.",
+       "answer": "A homogeneous mixture of a metal with other metals or a non-metal. Brass (Cu + Zn) – utensils, fittings. Bronze (Cu + Sn) – statues, medals. Solder (Pb + Sn) – joining wires. Stainless steel (Fe + Ni + Cr) – utensils.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark each alloy"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain three methods to prevent rusting.",
+       "answer": "Painting/oiling/greasing; galvanising with zinc; alloying (stainless steel); electroplating; chrome plating.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

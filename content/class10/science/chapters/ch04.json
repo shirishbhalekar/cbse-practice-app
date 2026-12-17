@@ -1,0 +1,220 @@
+{
+ "id": "s10-ch04",
+ "number": 4,
+ "name": "Carbon and its Compounds",
+ "sets": [
+  {
+   "id": "s10-ch04-s1",
+   "mcqs": [
+    {
+     "id": "s10-ch04-s1-01",
+     "q": "Carbon forms bonds by:",
+     "options": [
+      "Losing electrons",
+      "Gaining electrons",
+      "Sharing electrons (covalent)",
+      "Ionic transfer"
+     ],
+     "answer": 2,
+     "explanation": "C has 4 valence electrons."
+    },
+    {
+     "id": "s10-ch04-s1-02",
+     "q": "Property of carbon to form long chains is:",
+     "options": [
+      "Tetravalency",
+      "Catenation",
+      "Isomerism",
+      "Allotropy"
+     ],
+     "answer": 1,
+     "explanation": "Self-linking."
+    },
+    {
+     "id": "s10-ch04-s1-03",
+     "q": "General formula of alkanes:",
+     "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+     ],
+     "answer": 1,
+     "explanation": "Saturated hydrocarbons."
+    },
+    {
+     "id": "s10-ch04-s1-04",
+     "q": "Functional group in ethanol:",
+     "options": [
+      "–COOH",
+      "–OH",
+      "–CHO",
+      "C=O"
+     ],
+     "answer": 1,
+     "explanation": "Alcohol group."
+    },
+    {
+     "id": "s10-ch04-s1-05",
+     "q": "Ethanoic acid is commonly called:",
+     "options": [
+      "Vinegar (acetic acid)",
+      "Alcohol",
+      "Soap",
+      "Methane"
+     ],
+     "answer": 0,
+     "explanation": "5–8% solution is vinegar."
+    },
+    {
+     "id": "s10-ch04-s1-06",
+     "q": "Diamond and graphite are ____ of carbon.",
+     "options": [
+      "Isomers",
+      "Allotropes",
+      "Isotopes",
+      "Compounds"
+     ],
+     "answer": 1,
+     "explanation": "Different forms of the same element."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch04-s2",
+   "mcqs": [
+    {
+     "id": "s10-ch04-s2-01",
+     "q": "Next member after methane (CH₄) in the homologous series:",
+     "options": [
+      "C₂H₄",
+      "C₂H₆",
+      "C₃H₈",
+      "C₂H₂"
+     ],
+     "answer": 1,
+     "explanation": "Ethane; differs by CH₂."
+    },
+    {
+     "id": "s10-ch04-s2-02",
+     "q": "Esters are formed by reaction of:",
+     "options": [
+      "Acid and alcohol",
+      "Two acids",
+      "Alcohol and water",
+      "Soap and water"
+     ],
+     "answer": 0,
+     "explanation": "Esterification."
+    },
+    {
+     "id": "s10-ch04-s2-03",
+     "q": "Soaps clean by forming:",
+     "options": [
+      "Crystals",
+      "Micelles",
+      "Precipitates",
+      "Bubbles only"
+     ],
+     "answer": 1,
+     "explanation": "Oily dirt is trapped inside micelles."
+    },
+    {
+     "id": "s10-ch04-s2-04",
+     "q": "Ethene is an:",
+     "options": [
+      "Alkane",
+      "Alkene",
+      "Alkyne",
+      "Alcohol"
+     ],
+     "answer": 1,
+     "explanation": "Has a C=C double bond."
+    },
+    {
+     "id": "s10-ch04-s2-05",
+     "q": "Hard water does not lather well with soap because of:",
+     "options": [
+      "Sodium salts",
+      "Calcium and magnesium salts",
+      "Chlorine",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "explanation": "Scum forms."
+    },
+    {
+     "id": "s10-ch04-s2-06",
+     "q": "Number of covalent bonds in CH₄:",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "1"
+     ],
+     "answer": 1,
+     "explanation": "Four C–H bonds."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s10-ch04-p1",
+   "title": "Chapter 4: Carbon and its Compounds — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is a homologous series? Give two characteristics.",
+       "answer": "A series of carbon compounds with the same functional group and similar chemical properties. Successive members differ by –CH₂; physical properties change gradually; same general formula.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark characteristics"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Draw (in words) the electron dot structure of CO₂.",
+       "answer": "O::C::O — carbon shares two pairs of electrons with each oxygen, forming two double bonds; each O has two lone pairs.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain how soap removes oily dirt.",
+       "answer": "Soap molecules have a hydrophobic tail (dissolves in oil) and a hydrophilic head (dissolves in water). Tails trap oil and form micelles with heads outward; micelles are washed away by water.",
+       "scheme": [
+        "1 mark structure",
+        "1 mark micelle",
+        "1 mark washing"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write the chemical equations for: (a) combustion of methane (b) ethanol with sodium (c) esterification of ethanoic acid with ethanol.",
+       "answer": "(a) CH₄ + 2O₂ → CO₂ + 2H₂O (b) 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ (c) CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O (acid catalyst)",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
