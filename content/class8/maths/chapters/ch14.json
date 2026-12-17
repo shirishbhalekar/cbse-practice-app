@@ -1,0 +1,223 @@
+{
+ "id": "m8-ch14",
+ "number": 14,
+ "name": "Area",
+ "sets": [
+  {
+   "id": "m8-ch14-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch14-s1-01",
+     "q": "Area of a parallelogram with base 10 cm and height 6 cm:",
+     "options": [
+      "16 sq cm",
+      "30 sq cm",
+      "60 sq cm",
+      "32 sq cm"
+     ],
+     "answer": 2,
+     "explanation": "Base × height."
+    },
+    {
+     "id": "m8-ch14-s1-02",
+     "q": "Area of a triangle with base 8 cm and height 5 cm:",
+     "options": [
+      "40 sq cm",
+      "20 sq cm",
+      "13 sq cm",
+      "26 sq cm"
+     ],
+     "answer": 1,
+     "explanation": "½ × 8 × 5."
+    },
+    {
+     "id": "m8-ch14-s1-03",
+     "q": "Area of a trapezium = ½ × (sum of parallel sides) ×",
+     "options": [
+      "Height",
+      "Diagonal",
+      "Perimeter",
+      "Base"
+     ],
+     "answer": 0,
+     "explanation": "½(a + b)h."
+    },
+    {
+     "id": "m8-ch14-s1-04",
+     "q": "Area of a circle of radius 7 cm (π = 22/7):",
+     "options": [
+      "44 sq cm",
+      "154 sq cm",
+      "49 sq cm",
+      "22 sq cm"
+     ],
+     "answer": 1,
+     "explanation": "22/7 × 49."
+    },
+    {
+     "id": "m8-ch14-s1-05",
+     "q": "Area of a rhombus with diagonals 10 cm and 8 cm:",
+     "options": [
+      "80 sq cm",
+      "40 sq cm",
+      "18 sq cm",
+      "36 sq cm"
+     ],
+     "answer": 1,
+     "explanation": "½ × d₁ × d₂."
+    },
+    {
+     "id": "m8-ch14-s1-06",
+     "q": "Circumference of a circle with diameter 14 cm:",
+     "options": [
+      "44 cm",
+      "22 cm",
+      "154 cm",
+      "88 cm"
+     ],
+     "answer": 0,
+     "explanation": "πd = 22/7 × 14."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch14-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch14-s2-01",
+     "q": "Trapezium with parallel sides 6 cm and 10 cm, height 4 cm. Area:",
+     "options": [
+      "32 sq cm",
+      "64 sq cm",
+      "40 sq cm",
+      "24 sq cm"
+     ],
+     "answer": 0,
+     "explanation": "½ × 16 × 4."
+    },
+    {
+     "id": "m8-ch14-s2-02",
+     "q": "1 hectare =",
+     "options": [
+      "100 sq m",
+      "1,000 sq m",
+      "10,000 sq m",
+      "1,00,000 sq m"
+     ],
+     "answer": 2,
+     "explanation": "1 ha = 10,000 m²."
+    },
+    {
+     "id": "m8-ch14-s2-03",
+     "q": "If the radius of a circle is doubled, area becomes:",
+     "options": [
+      "Double",
+      "Four times",
+      "Half",
+      "Same"
+     ],
+     "answer": 1,
+     "explanation": "Area ∝ r²."
+    },
+    {
+     "id": "m8-ch14-s2-04",
+     "q": "Area of a square with diagonal 10 cm:",
+     "options": [
+      "100 sq cm",
+      "50 sq cm",
+      "25 sq cm",
+      "20 sq cm"
+     ],
+     "answer": 1,
+     "explanation": "½ × d²."
+    },
+    {
+     "id": "m8-ch14-s2-05",
+     "q": "A path 1 m wide around a 10 m × 8 m garden (outside). Outer dimensions:",
+     "options": [
+      "12 m × 10 m",
+      "11 m × 9 m",
+      "10 m × 8 m",
+      "9 m × 7 m"
+     ],
+     "answer": 0,
+     "explanation": "Add 1 m on each side."
+    },
+    {
+     "id": "m8-ch14-s2-06",
+     "q": "Area of a semicircle of radius 14 cm (π = 22/7):",
+     "options": [
+      "308 sq cm",
+      "616 sq cm",
+      "154 sq cm",
+      "44 sq cm"
+     ],
+     "answer": 0,
+     "explanation": "½ × 22/7 × 196."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch14-p1",
+   "title": "Chapter 14: Area — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the area of a trapezium with parallel sides 12 cm and 18 cm and height 7 cm.",
+       "answer": "½ × 30 × 7 = 105 sq cm",
+       "scheme": [
+        "1 mark formula",
+        "1 mark 105"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the area of a circle whose circumference is 88 cm (π = 22/7).",
+       "answer": "r = 14 cm; area = 616 sq cm",
+       "scheme": [
+        "1 mark radius",
+        "1 mark area"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A rectangular park 60 m × 40 m has a 2 m wide path inside along its boundary. Find the area of the path.",
+       "answer": "Inner 56 × 36 = 2016; outer 2400; path = 384 sq m",
+       "scheme": [
+        "1 mark inner dims",
+        "1 mark areas",
+        "1 mark 384"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A field is a rhombus with diagonals 24 m and 18 m. Find its area and the cost of levelling at ₹15 per sq m.",
+       "answer": "Area = 216 sq m; cost = ₹3,240",
+       "scheme": [
+        "1 mark formula",
+        "1 mark area",
+        "1 mark cost"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "m8-ch01",
+ "number": 1,
+ "name": "A Square and a Cube",
+ "sets": [
+  {
+   "id": "m8-ch01-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch01-s1-01",
+     "q": "Which is a perfect square?",
+     "options": [
+      "48",
+      "64",
+      "72",
+      "98"
+     ],
+     "answer": 1,
+     "explanation": "64 = 8 × 8."
+    },
+    {
+     "id": "m8-ch01-s1-02",
+     "q": "√169 =",
+     "options": [
+      "12",
+      "13",
+      "14",
+      "17"
+     ],
+     "answer": 1,
+     "explanation": "13 × 13 = 169."
+    },
+    {
+     "id": "m8-ch01-s1-03",
+     "q": "Which is a perfect cube?",
+     "options": [
+      "36",
+      "125",
+      "100",
+      "150"
+     ],
+     "answer": 1,
+     "explanation": "125 = 5 × 5 × 5."
+    },
+    {
+     "id": "m8-ch01-s1-04",
+     "q": "∛216 =",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "explanation": "6³ = 216."
+    },
+    {
+     "id": "m8-ch01-s1-05",
+     "q": "A square number never ends in:",
+     "options": [
+      "1",
+      "4",
+      "7",
+      "9"
+     ],
+     "answer": 2,
+     "explanation": "Squares end in 0, 1, 4, 5, 6 or 9."
+    },
+    {
+     "id": "m8-ch01-s1-06",
+     "q": "The square of an odd number is:",
+     "options": [
+      "Even",
+      "Odd",
+      "Zero",
+      "Prime"
+     ],
+     "answer": 1,
+     "explanation": "Odd × odd = odd."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch01-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch01-s2-01",
+     "q": "11² =",
+     "options": [
+      "111",
+      "121",
+      "112",
+      "122"
+     ],
+     "answer": 1,
+     "explanation": "11 × 11 = 121."
+    },
+    {
+     "id": "m8-ch01-s2-02",
+     "q": "The smallest number to multiply 18 by to get a perfect square is:",
+     "options": [
+      "2",
+      "3",
+      "6",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "18 = 2 × 3²; multiply by 2 to get 36."
+    },
+    {
+     "id": "m8-ch01-s2-03",
+     "q": "How many perfect squares are there between 1 and 100 (inclusive)?",
+     "options": [
+      "9",
+      "10",
+      "11",
+      "50"
+     ],
+     "answer": 1,
+     "explanation": "1², 2², ..., 10²."
+    },
+    {
+     "id": "m8-ch01-s2-04",
+     "q": "Cube of 0.2 is:",
+     "options": [
+      "0.6",
+      "0.008",
+      "0.08",
+      "0.8"
+     ],
+     "answer": 1,
+     "explanation": "0.2 × 0.2 × 0.2 = 0.008."
+    },
+    {
+     "id": "m8-ch01-s2-05",
+     "q": "√(0.49) =",
+     "options": [
+      "0.07",
+      "0.7",
+      "7",
+      "0.49"
+     ],
+     "answer": 1,
+     "explanation": "0.7 × 0.7 = 0.49."
+    },
+    {
+     "id": "m8-ch01-s2-06",
+     "q": "Number of zeros at the end of 400² is:",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "explanation": "400² = 1,60,000."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch01-p1",
+   "title": "Chapter 1: A Square and a Cube — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find √784 by prime factorisation.",
+       "answer": "784 = 2⁴ × 7²; √784 = 2² × 7 = 28",
+       "scheme": [
+        "1 mark factorisation",
+        "1 mark 28"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Is 243 a perfect cube? If not, find the smallest number to multiply it by to make it a cube.",
+       "answer": "243 = 3⁵; multiply by 3 to get 3⁶ = 729 = 9³.",
+       "scheme": [
+        "1 mark for not a cube",
+        "1 mark for 3"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A square garden has area 1,225 m². Find its side and the length of fencing needed around it.",
+       "answer": "Side = 35 m; fencing = 140 m",
+       "scheme": [
+        "1 mark √1225",
+        "1 mark 35 m",
+        "1 mark 140 m"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Find the smallest number by which 1,350 must be divided to get a perfect cube. Find the cube root of the result.",
+       "answer": "1350 = 2 × 3³ × 5²; divide by 2 × 25 = 50 → 27; ∛27 = 3",
+       "scheme": [
+        "1 mark factorisation",
+        "1 mark 50",
+        "1 mark 3"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

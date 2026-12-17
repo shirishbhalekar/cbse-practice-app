@@ -1,0 +1,221 @@
+{
+ "id": "m8-ch05",
+ "number": 5,
+ "name": "Number Play",
+ "sets": [
+  {
+   "id": "m8-ch05-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch05-s1-01",
+     "q": "A number is divisible by 9 if:",
+     "options": [
+      "Its last digit is 9",
+      "Sum of digits is divisible by 9",
+      "It is odd",
+      "Last two digits divisible by 9"
+     ],
+     "answer": 1,
+     "explanation": "Digit-sum rule."
+    },
+    {
+     "id": "m8-ch05-s1-02",
+     "q": "Which number is divisible by 11?",
+     "options": [
+      "2,431",
+      "1,234",
+      "5,678",
+      "9,876"
+     ],
+     "answer": 0,
+     "explanation": "(2 + 3) − (4 + 1) = 0."
+    },
+    {
+     "id": "m8-ch05-s1-03",
+     "q": "If 3A4 is divisible by 9, A is:",
+     "options": [
+      "2",
+      "5",
+      "7",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "3 + A + 4 = 9 → A = 2."
+    },
+    {
+     "id": "m8-ch05-s1-04",
+     "q": "A 2-digit number ab plus its reverse ba is always divisible by:",
+     "options": [
+      "11",
+      "7",
+      "13",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "(10a + b) + (10b + a) = 11(a + b)."
+    },
+    {
+     "id": "m8-ch05-s1-05",
+     "q": "Remainder when 1000 is divided by 9:",
+     "options": [
+      "0",
+      "1",
+      "8",
+      "9"
+     ],
+     "answer": 1,
+     "explanation": "Digit sum 1 → remainder 1."
+    },
+    {
+     "id": "m8-ch05-s1-06",
+     "q": "ab − ba (for a 2-digit number, a > b) is always divisible by:",
+     "options": [
+      "9",
+      "11",
+      "10",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": "9(a − b)."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch05-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch05-s2-01",
+     "q": "Which digit should replace * to make 52*6 divisible by 4?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "36 is divisible by 4."
+    },
+    {
+     "id": "m8-ch05-s2-02",
+     "q": "The smallest 3-digit number divisible by 7 is:",
+     "options": [
+      "100",
+      "105",
+      "107",
+      "112"
+     ],
+     "answer": 1,
+     "explanation": "7 × 15 = 105."
+    },
+    {
+     "id": "m8-ch05-s2-03",
+     "q": "A number divisible by both 3 and 5 is divisible by:",
+     "options": [
+      "8",
+      "15",
+      "35",
+      "53"
+     ],
+     "answer": 1,
+     "explanation": "3 and 5 are co-prime."
+    },
+    {
+     "id": "m8-ch05-s2-04",
+     "q": "Sum of the digits of a multiple of 3 is:",
+     "options": [
+      "A multiple of 3",
+      "Always 3",
+      "Even",
+      "Prime"
+     ],
+     "answer": 0,
+     "explanation": "That is the test for 3."
+    },
+    {
+     "id": "m8-ch05-s2-05",
+     "q": "If a number leaves remainder 2 when divided by 5, its last digit is:",
+     "options": [
+      "2 or 7",
+      "5",
+      "0",
+      "3 or 8"
+     ],
+     "answer": 0,
+     "explanation": "Numbers ending in 2 or 7."
+    },
+    {
+     "id": "m8-ch05-s2-06",
+     "q": "Day of the week after 100 days from Monday is:",
+     "options": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "answer": 1,
+     "explanation": "100 = 14 × 7 + 2 → Wednesday."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch05-p1",
+   "title": "Chapter 5: Number Play — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the digit A if 7A5 is divisible by 9.",
+       "answer": "7 + A + 5 = 18 → A = 6",
+       "scheme": [
+        "1 mark rule",
+        "1 mark A = 6"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Show that the sum of a 2-digit number and its reverse is a multiple of 11, with an example.",
+       "answer": "(10a + b) + (10b + a) = 11(a + b); e.g. 47 + 74 = 121 = 11 × 11.",
+       "scheme": [
+        "1 mark algebra",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Check divisibility of 3,960 by 2, 3, 4, 5, 9 and 11.",
+       "answer": "Div by 2 (even), 3 (sum 18), 4 (60), 5 (ends 0), 9 (sum 18), 11 ((3 + 6) − (9 + 0) = 0). Divisible by all.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Find the smallest number which when divided by 6, 8 and 12 leaves remainder 5 each time.",
+       "answer": "LCM = 24; 24 + 5 = 29",
+       "scheme": [
+        "1 mark LCM method",
+        "1 mark 24",
+        "1 mark 29"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

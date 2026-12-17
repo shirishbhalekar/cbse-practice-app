@@ -1,0 +1,222 @@
+{
+ "id": "m8-ch06",
+ "number": 6,
+ "name": "We Distribute, Yet Things Multiply",
+ "sets": [
+  {
+   "id": "m8-ch06-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch06-s1-01",
+     "q": "(a + b)² =",
+     "options": [
+      "a² + b²",
+      "a² + 2ab + b²",
+      "a² − 2ab + b²",
+      "2a + 2b"
+     ],
+     "answer": 1,
+     "explanation": "Standard identity."
+    },
+    {
+     "id": "m8-ch06-s1-02",
+     "q": "(a − b)² =",
+     "options": [
+      "a² − b²",
+      "a² − 2ab + b²",
+      "a² + 2ab + b²",
+      "a² + b²"
+     ],
+     "answer": 1,
+     "explanation": "Standard identity."
+    },
+    {
+     "id": "m8-ch06-s1-03",
+     "q": "(a + b)(a − b) =",
+     "options": [
+      "a² + b²",
+      "a² − b²",
+      "2ab",
+      "(a − b)²"
+     ],
+     "answer": 1,
+     "explanation": "Difference of squares."
+    },
+    {
+     "id": "m8-ch06-s1-04",
+     "q": "Using an identity, 101² =",
+     "options": [
+      "10101",
+      "10201",
+      "10001",
+      "10200"
+     ],
+     "answer": 1,
+     "explanation": "(100 + 1)² = 10000 + 200 + 1."
+    },
+    {
+     "id": "m8-ch06-s1-05",
+     "q": "3x(2x + 5) =",
+     "options": [
+      "6x² + 15x",
+      "6x + 15",
+      "5x² + 15",
+      "6x² + 5"
+     ],
+     "answer": 0,
+     "explanation": "Distribute 3x."
+    },
+    {
+     "id": "m8-ch06-s1-06",
+     "q": "(x + 2)(x + 3) =",
+     "options": [
+      "x² + 5x + 6",
+      "x² + 6x + 5",
+      "x² + 6",
+      "2x + 5"
+     ],
+     "answer": 0,
+     "explanation": "x² + (2 + 3)x + 6."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch06-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch06-s2-01",
+     "q": "99 × 101 using an identity equals:",
+     "options": [
+      "9999",
+      "10000",
+      "9899",
+      "10099"
+     ],
+     "answer": 0,
+     "explanation": "(100 − 1)(100 + 1) = 10000 − 1."
+    },
+    {
+     "id": "m8-ch06-s2-02",
+     "q": "(2a + 3)² =",
+     "options": [
+      "4a² + 9",
+      "4a² + 12a + 9",
+      "4a² + 6a + 9",
+      "2a² + 12a + 9"
+     ],
+     "answer": 1,
+     "explanation": "(2a)² + 2(2a)(3) + 3²."
+    },
+    {
+     "id": "m8-ch06-s2-03",
+     "q": "x² − 16 factorises as:",
+     "options": [
+      "(x − 4)²",
+      "(x + 4)(x − 4)",
+      "(x − 8)(x + 2)",
+      "x(x − 16)"
+     ],
+     "answer": 1,
+     "explanation": "Difference of squares."
+    },
+    {
+     "id": "m8-ch06-s2-04",
+     "q": "(y − 5)(y + 2) =",
+     "options": [
+      "y² − 3y − 10",
+      "y² + 3y − 10",
+      "y² − 7y + 10",
+      "y² − 10"
+     ],
+     "answer": 0,
+     "explanation": "y² + (−5 + 2)y + (−10)."
+    },
+    {
+     "id": "m8-ch06-s2-05",
+     "q": "98² =",
+     "options": [
+      "9604",
+      "9804",
+      "9404",
+      "9600"
+     ],
+     "answer": 0,
+     "explanation": "(100 − 2)² = 10000 − 400 + 4."
+    },
+    {
+     "id": "m8-ch06-s2-06",
+     "q": "Area of a rectangle with sides (x + 3) and (x − 3):",
+     "options": [
+      "x² − 9",
+      "x² + 9",
+      "x² − 6",
+      "2x"
+     ],
+     "answer": 0,
+     "explanation": "(x + 3)(x − 3)."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch06-p1",
+   "title": "Chapter 6: We Distribute, Yet Things Multiply — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Expand: (a) (3x + 4)² (b) (5y − 2)².",
+       "answer": "(a) 9x² + 24x + 16 (b) 25y² − 20y + 4",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Use an identity to find 103 × 97.",
+       "answer": "(100 + 3)(100 − 3) = 10000 − 9 = 9991",
+       "scheme": [
+        "1 mark identity",
+        "1 mark 9991"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Multiply: (2x + 3)(x² − x + 4).",
+       "answer": "2x³ − 2x² + 8x + 3x² − 3x + 12 = 2x³ + x² + 5x + 12",
+       "scheme": [
+        "1 mark distribution",
+        "1 mark collecting",
+        "1 mark final"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "If a + b = 10 and ab = 21, find a² + b².",
+       "answer": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58",
+       "scheme": [
+        "1 mark identity",
+        "1 mark substitution",
+        "1 mark 58"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

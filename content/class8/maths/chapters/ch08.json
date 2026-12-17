@@ -1,0 +1,220 @@
+{
+ "id": "m8-ch08",
+ "number": 8,
+ "name": "Fractions in Disguise",
+ "sets": [
+  {
+   "id": "m8-ch08-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch08-s1-01",
+     "q": "25% as a fraction is:",
+     "options": [
+      "1/25",
+      "1/4",
+      "1/2",
+      "2/5"
+     ],
+     "answer": 1,
+     "explanation": "25/100."
+    },
+    {
+     "id": "m8-ch08-s1-02",
+     "q": "3/5 as a percentage is:",
+     "options": [
+      "35%",
+      "60%",
+      "53%",
+      "30%"
+     ],
+     "answer": 1,
+     "explanation": "3/5 × 100."
+    },
+    {
+     "id": "m8-ch08-s1-03",
+     "q": "20% of 450 is:",
+     "options": [
+      "45",
+      "90",
+      "20",
+      "225"
+     ],
+     "answer": 1,
+     "explanation": "450 × 0.2."
+    },
+    {
+     "id": "m8-ch08-s1-04",
+     "q": "A shirt of ₹800 is sold at 25% discount. Selling price:",
+     "options": [
+      "₹200",
+      "₹600",
+      "₹775",
+      "₹1000"
+     ],
+     "answer": 1,
+     "explanation": "800 − 200."
+    },
+    {
+     "id": "m8-ch08-s1-05",
+     "q": "If CP = ₹500 and SP = ₹575, profit % is:",
+     "options": [
+      "15%",
+      "75%",
+      "13%",
+      "7.5%"
+     ],
+     "answer": 0,
+     "explanation": "75/500 × 100."
+    },
+    {
+     "id": "m8-ch08-s1-06",
+     "q": "0.075 as a percentage is:",
+     "options": [
+      "75%",
+      "7.5%",
+      "0.75%",
+      "750%"
+     ],
+     "answer": 1,
+     "explanation": "Multiply by 100."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch08-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch08-s2-01",
+     "q": "A number increased by 10% becomes 220. The number is:",
+     "options": [
+      "198",
+      "200",
+      "210",
+      "242"
+     ],
+     "answer": 1,
+     "explanation": "220 ÷ 1.1."
+    },
+    {
+     "id": "m8-ch08-s2-02",
+     "q": "Simple interest on ₹2,000 at 5% for 3 years:",
+     "options": [
+      "₹300",
+      "₹100",
+      "₹30",
+      "₹3000"
+     ],
+     "answer": 0,
+     "explanation": "2000 × 5 × 3 ÷ 100."
+    },
+    {
+     "id": "m8-ch08-s2-03",
+     "q": "If 40% of a class of 50 are girls, number of boys:",
+     "options": [
+      "20",
+      "30",
+      "40",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "60% of 50."
+    },
+    {
+     "id": "m8-ch08-s2-04",
+     "q": "Price rises from ₹40 to ₹50. Percentage increase:",
+     "options": [
+      "10%",
+      "20%",
+      "25%",
+      "50%"
+     ],
+     "answer": 2,
+     "explanation": "10/40 × 100."
+    },
+    {
+     "id": "m8-ch08-s2-05",
+     "q": "Marked price ₹1,200, discount 15%. Discount amount:",
+     "options": [
+      "₹150",
+      "₹180",
+      "₹120",
+      "₹1,020"
+     ],
+     "answer": 1,
+     "explanation": "1200 × 0.15."
+    },
+    {
+     "id": "m8-ch08-s2-06",
+     "q": "GST of 18% on ₹500 is:",
+     "options": [
+      "₹18",
+      "₹90",
+      "₹80",
+      "₹518"
+     ],
+     "answer": 1,
+     "explanation": "500 × 0.18."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch08-p1",
+   "title": "Chapter 8: Fractions in Disguise — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Convert: (a) 7/8 to percent (b) 45% to a fraction in simplest form.",
+       "answer": "(a) 87.5% (b) 9/20",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A bicycle bought for ₹4,000 is sold for ₹3,400. Find the loss percent.",
+       "answer": "Loss ₹600; 600/4000 × 100 = 15%",
+       "scheme": [
+        "1 mark loss",
+        "1 mark 15%"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Find the compound interest on ₹10,000 for 2 years at 10% per annum, compounded yearly.",
+       "answer": "Amount = 10000 × 1.1² = ₹12,100; CI = ₹2,100",
+       "scheme": [
+        "1 mark method",
+        "1 mark amount",
+        "1 mark CI"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A TV marked at ₹25,000 is sold with 10% discount, and then 18% GST is added on the discounted price. Find the final price.",
+       "answer": "Discounted: ₹22,500; GST ₹4,050; final ₹26,550",
+       "scheme": [
+        "1 mark each step"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

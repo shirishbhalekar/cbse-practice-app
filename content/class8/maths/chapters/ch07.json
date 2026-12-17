@@ -1,0 +1,221 @@
+{
+ "id": "m8-ch07",
+ "number": 7,
+ "name": "Proportional Reasoning–1",
+ "sets": [
+  {
+   "id": "m8-ch07-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch07-s1-01",
+     "q": "The ratio 12 : 18 in simplest form is:",
+     "options": [
+      "2 : 3",
+      "3 : 2",
+      "6 : 9",
+      "4 : 5"
+     ],
+     "answer": 0,
+     "explanation": "Divide by 6."
+    },
+    {
+     "id": "m8-ch07-s1-02",
+     "q": "If 4 pens cost ₹60, 7 pens cost:",
+     "options": [
+      "₹95",
+      "₹105",
+      "₹100",
+      "₹110"
+     ],
+     "answer": 1,
+     "explanation": "₹15 each × 7."
+    },
+    {
+     "id": "m8-ch07-s1-03",
+     "q": "Are 3 : 5 and 12 : 20 proportional?",
+     "options": [
+      "Yes",
+      "No",
+      "Only sometimes",
+      "Cannot say"
+     ],
+     "answer": 0,
+     "explanation": "12/20 = 3/5."
+    },
+    {
+     "id": "m8-ch07-s1-04",
+     "q": "Map scale 1 cm : 5 km. 7 cm on the map is:",
+     "options": [
+      "12 km",
+      "35 km",
+      "5 km",
+      "70 km"
+     ],
+     "answer": 1,
+     "explanation": "7 × 5."
+    },
+    {
+     "id": "m8-ch07-s1-05",
+     "q": "Divide ₹900 in the ratio 4 : 5. The larger share is:",
+     "options": [
+      "₹400",
+      "₹500",
+      "₹450",
+      "₹540"
+     ],
+     "answer": 1,
+     "explanation": "900 × 5/9."
+    },
+    {
+     "id": "m8-ch07-s1-06",
+     "q": "If x : 6 = 10 : 15, x =",
+     "options": [
+      "4",
+      "5",
+      "9",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "x = 6 × 10 ÷ 15 = 4."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch07-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch07-s2-01",
+     "q": "A recipe for 4 people uses 300 g of rice. For 10 people:",
+     "options": [
+      "600 g",
+      "750 g",
+      "700 g",
+      "1000 g"
+     ],
+     "answer": 1,
+     "explanation": "75 g per person × 10."
+    },
+    {
+     "id": "m8-ch07-s2-02",
+     "q": "Speed 60 km/h means in 2.5 hours a car travels:",
+     "options": [
+      "120 km",
+      "150 km",
+      "140 km",
+      "24 km"
+     ],
+     "answer": 1,
+     "explanation": "60 × 2.5."
+    },
+    {
+     "id": "m8-ch07-s2-03",
+     "q": "Which pair is in direct proportion?",
+     "options": [
+      "Number of workers and time to finish a job",
+      "Cost and number of items at fixed price",
+      "Speed and time for fixed distance",
+      "None"
+     ],
+     "answer": 1,
+     "explanation": "More items, more cost."
+    },
+    {
+     "id": "m8-ch07-s2-04",
+     "q": "Ratio of 50 paise to ₹2 is:",
+     "options": [
+      "1 : 4",
+      "25 : 1",
+      "1 : 2",
+      "50 : 2"
+     ],
+     "answer": 0,
+     "explanation": "50 : 200 = 1 : 4."
+    },
+    {
+     "id": "m8-ch07-s2-05",
+     "q": "If 3 : x = x : 12, x =",
+     "options": [
+      "4",
+      "6",
+      "9",
+      "36"
+     ],
+     "answer": 1,
+     "explanation": "x² = 36."
+    },
+    {
+     "id": "m8-ch07-s2-06",
+     "q": "Mixing paint in ratio 2 : 3 (blue : white). For 10 L of mix, blue needed:",
+     "options": [
+      "4 L",
+      "6 L",
+      "5 L",
+      "2 L"
+     ],
+     "answer": 0,
+     "explanation": "10 × 2/5."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch07-p1",
+   "title": "Chapter 7: Proportional Reasoning–1 — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the fourth proportional to 3, 5 and 12.",
+       "answer": "3 : 5 = 12 : x → x = 20",
+       "scheme": [
+        "1 mark set-up",
+        "1 mark 20"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A train covers 240 km in 4 hours. How long will it take for 420 km at the same speed?",
+       "answer": "Speed 60 km/h; time = 7 hours",
+       "scheme": [
+        "1 mark speed",
+        "1 mark 7 h"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "₹2,400 is divided among A, B and C in the ratio 2 : 3 : 5. Find each share.",
+       "answer": "₹480, ₹720, ₹1,200",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "On a map, 2 cm represents 15 km. Two towns are 9 cm apart on the map. Find the real distance. What map distance shows 60 km?",
+       "answer": "9 × 7.5 = 67.5 km; 60 ÷ 7.5 = 8 cm",
+       "scheme": [
+        "1 mark scale",
+        "1 mark 67.5 km",
+        "1 mark 8 cm"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

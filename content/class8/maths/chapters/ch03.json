@@ -1,0 +1,220 @@
+{
+ "id": "m8-ch03",
+ "number": 3,
+ "name": "A Story of Numbers",
+ "sets": [
+  {
+   "id": "m8-ch03-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch03-s1-01",
+     "q": "The Hindu–Arabic numeral system is a:",
+     "options": [
+      "Place-value system with zero",
+      "System without zero",
+      "Tally system",
+      "Roman system"
+     ],
+     "answer": 0,
+     "explanation": "Value depends on position; zero is a digit."
+    },
+    {
+     "id": "m8-ch03-s1-02",
+     "q": "In Roman numerals, X stands for:",
+     "options": [
+      "5",
+      "10",
+      "50",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "X = 10."
+    },
+    {
+     "id": "m8-ch03-s1-03",
+     "q": "Roman numeral for 49 is:",
+     "options": [
+      "IL",
+      "XLIX",
+      "XXXXIX",
+      "LIX"
+     ],
+     "answer": 1,
+     "explanation": "XL = 40, IX = 9."
+    },
+    {
+     "id": "m8-ch03-s1-04",
+     "q": "The base of our number system is:",
+     "options": [
+      "2",
+      "5",
+      "10",
+      "60"
+     ],
+     "answer": 2,
+     "explanation": "Decimal system: base 10."
+    },
+    {
+     "id": "m8-ch03-s1-05",
+     "q": "Which ancient civilisation used a base-60 system?",
+     "options": [
+      "Babylonians (Mesopotamia)",
+      "Romans",
+      "Egyptians only",
+      "Greeks only"
+     ],
+     "answer": 0,
+     "explanation": "We still use 60 for minutes and seconds."
+    },
+    {
+     "id": "m8-ch03-s1-06",
+     "q": "In binary (base 2), the number 101 equals:",
+     "options": [
+      "3",
+      "5",
+      "101",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "1×4 + 0×2 + 1×1 = 5."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch03-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch03-s2-01",
+     "q": "Who is credited with early use of zero as a number in Indian mathematics (7th century)?",
+     "options": [
+      "Brahmagupta",
+      "Newton",
+      "Euclid",
+      "Pythagoras"
+     ],
+     "answer": 0,
+     "explanation": "Brahmagupta gave rules for zero."
+    },
+    {
+     "id": "m8-ch03-s2-02",
+     "q": "Place value of 7 in 4,72,315 is:",
+     "options": [
+      "7",
+      "70,000",
+      "7,000",
+      "700"
+     ],
+     "answer": 1,
+     "explanation": "7 is in the ten-thousands place."
+    },
+    {
+     "id": "m8-ch03-s2-03",
+     "q": "Roman numeral M stands for:",
+     "options": [
+      "100",
+      "500",
+      "1000",
+      "50"
+     ],
+     "answer": 2,
+     "explanation": "M = 1000."
+    },
+    {
+     "id": "m8-ch03-s2-04",
+     "q": "Why is a place-value system better than Roman numerals?",
+     "options": [
+      "Easy to write large numbers and calculate",
+      "It has no zero",
+      "It uses letters",
+      "It is older"
+     ],
+     "answer": 0,
+     "explanation": "Arithmetic is much easier."
+    },
+    {
+     "id": "m8-ch03-s2-05",
+     "q": "In base 5, the digits used are:",
+     "options": [
+      "0 to 4",
+      "1 to 5",
+      "0 to 5",
+      "0 to 9"
+     ],
+     "answer": 0,
+     "explanation": "A base-b system uses digits 0 to b − 1."
+    },
+    {
+     "id": "m8-ch03-s2-06",
+     "q": "Binary 1000 in decimal is:",
+     "options": [
+      "8",
+      "1000",
+      "4",
+      "16"
+     ],
+     "answer": 0,
+     "explanation": "2³ = 8."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch03-p1",
+   "title": "Chapter 3: A Story of Numbers — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write in Roman numerals: (a) 94 (b) 2026.",
+       "answer": "(a) XCIV (b) MMXXVI",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Convert binary 1101 to decimal.",
+       "answer": "8 + 4 + 0 + 1 = 13",
+       "scheme": [
+        "1 mark method",
+        "1 mark 13"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why was the invention of zero important? Give three reasons.",
+       "answer": "Placeholder in place-value system, allows writing large numbers easily, needed for arithmetic and algebra, concept of nothing as a number.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Convert 25 to binary. Show working.",
+       "answer": "25 = 16 + 8 + 1 → 11001",
+       "scheme": [
+        "1 mark for powers of 2",
+        "1 mark for working",
+        "1 mark for 11001"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

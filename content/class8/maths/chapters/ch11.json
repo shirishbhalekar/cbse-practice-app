@@ -1,0 +1,220 @@
+{
+ "id": "m8-ch11",
+ "number": 11,
+ "name": "Exploring Some Geometric Themes",
+ "sets": [
+  {
+   "id": "m8-ch11-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch11-s1-01",
+     "q": "A solid with 6 square faces is a:",
+     "options": [
+      "Cuboid",
+      "Cube",
+      "Pyramid",
+      "Prism"
+     ],
+     "answer": 1,
+     "explanation": "Cube."
+    },
+    {
+     "id": "m8-ch11-s1-02",
+     "q": "Euler's formula for polyhedra: F + V − E =",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 2,
+     "explanation": "F + V − E = 2."
+    },
+    {
+     "id": "m8-ch11-s1-03",
+     "q": "A cube has how many edges?",
+     "options": [
+      "6",
+      "8",
+      "12",
+      "24"
+     ],
+     "answer": 2,
+     "explanation": "12 edges."
+    },
+    {
+     "id": "m8-ch11-s1-04",
+     "q": "A triangular prism has how many faces?",
+     "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "explanation": "2 triangles + 3 rectangles."
+    },
+    {
+     "id": "m8-ch11-s1-05",
+     "q": "A net is a:",
+     "options": [
+      "2-D pattern that folds into a 3-D shape",
+      "Fishing tool",
+      "3-D solid",
+      "Type of angle"
+     ],
+     "answer": 0,
+     "explanation": "Unfolded surface."
+    },
+    {
+     "id": "m8-ch11-s1-06",
+     "q": "A square pyramid has how many vertices?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": 1,
+     "explanation": "4 base + 1 apex."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch11-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch11-s2-01",
+     "q": "A cylinder has how many curved surfaces?",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "One curved surface, two flat circles."
+    },
+    {
+     "id": "m8-ch11-s2-02",
+     "q": "Which is NOT a polyhedron?",
+     "options": [
+      "Cube",
+      "Pyramid",
+      "Sphere",
+      "Prism"
+     ],
+     "answer": 2,
+     "explanation": "A sphere has a curved surface."
+    },
+    {
+     "id": "m8-ch11-s2-03",
+     "q": "Fractals are shapes that:",
+     "options": [
+      "Repeat similar patterns at smaller scales",
+      "Are always circles",
+      "Have no pattern",
+      "Are only 3-D"
+     ],
+     "answer": 0,
+     "explanation": "Self-similar patterns."
+    },
+    {
+     "id": "m8-ch11-s2-04",
+     "q": "Number of faces of a cuboid:",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "explanation": "Six faces."
+    },
+    {
+     "id": "m8-ch11-s2-05",
+     "q": "Faces 5, vertices 6. Edges by Euler's formula:",
+     "options": [
+      "9",
+      "8",
+      "11",
+      "13"
+     ],
+     "answer": 0,
+     "explanation": "5 + 6 − 2 = 9 (triangular prism)."
+    },
+    {
+     "id": "m8-ch11-s2-06",
+     "q": "Front, top and side views help us to:",
+     "options": [
+      "Understand 3-D shapes on paper",
+      "Measure weight",
+      "Find colour",
+      "Calculate time"
+     ],
+     "answer": 0,
+     "explanation": "Views represent solids."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch11-p1",
+   "title": "Chapter 11: Exploring Some Geometric Themes — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Verify Euler's formula for a cube.",
+       "answer": "F = 6, V = 8, E = 12: 6 + 8 − 12 = 2",
+       "scheme": [
+        "1 mark counts",
+        "1 mark verification"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Draw a net of a cube.",
+       "answer": "Any correct 6-square net (e.g. cross shape).",
+       "scheme": [
+        "2 marks for a correct net"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Complete for a pentagonal prism: faces, vertices, edges, and check Euler's formula.",
+       "answer": "F = 7, V = 10, E = 15: 7 + 10 − 15 = 2",
+       "scheme": [
+        "1 mark F and V",
+        "1 mark E",
+        "1 mark check"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Draw the front, side and top views of a cylinder standing upright.",
+       "answer": "Front: rectangle. Side: rectangle. Top: circle.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

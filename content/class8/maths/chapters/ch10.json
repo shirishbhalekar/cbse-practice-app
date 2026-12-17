@@ -1,0 +1,220 @@
+{
+ "id": "m8-ch10",
+ "number": 10,
+ "name": "Proportional Reasoning–2",
+ "sets": [
+  {
+   "id": "m8-ch10-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch10-s1-01",
+     "q": "If 6 workers finish a job in 10 days, 12 workers take:",
+     "options": [
+      "20 days",
+      "5 days",
+      "10 days",
+      "8 days"
+     ],
+     "answer": 1,
+     "explanation": "Inverse proportion: 60 worker-days ÷ 12."
+    },
+    {
+     "id": "m8-ch10-s1-02",
+     "q": "Speed and time for a fixed distance are in:",
+     "options": [
+      "Direct proportion",
+      "Inverse proportion",
+      "No relation",
+      "Equal"
+     ],
+     "answer": 1,
+     "explanation": "Faster means less time."
+    },
+    {
+     "id": "m8-ch10-s1-03",
+     "q": "x and y are in inverse proportion: x = 4, y = 15. When x = 6, y =",
+     "options": [
+      "10",
+      "22.5",
+      "9",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "xy = 60."
+    },
+    {
+     "id": "m8-ch10-s1-04",
+     "q": "Food for 100 students lasts 20 days. For 125 students, it lasts:",
+     "options": [
+      "16 days",
+      "25 days",
+      "15 days",
+      "18 days"
+     ],
+     "answer": 0,
+     "explanation": "2000 ÷ 125."
+    },
+    {
+     "id": "m8-ch10-s1-05",
+     "q": "A car at 60 km/h takes 3 hours. At 90 km/h it takes:",
+     "options": [
+      "2 hours",
+      "4.5 hours",
+      "1.5 hours",
+      "3 hours"
+     ],
+     "answer": 0,
+     "explanation": "180 ÷ 90."
+    },
+    {
+     "id": "m8-ch10-s1-06",
+     "q": "Which pair is in inverse proportion?",
+     "options": [
+      "Number of pipes and time to fill a tank",
+      "Cost and quantity",
+      "Distance and fuel used",
+      "Weight and price"
+     ],
+     "answer": 0,
+     "explanation": "More pipes, less time."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch10-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch10-s2-01",
+     "q": "10 taps fill a tank in 6 h. 15 taps take:",
+     "options": [
+      "4 h",
+      "9 h",
+      "3 h",
+      "5 h"
+     ],
+     "answer": 0,
+     "explanation": "60 ÷ 15."
+    },
+    {
+     "id": "m8-ch10-s2-02",
+     "q": "Sharing 36 sweets equally: 4 children get 9 each. 6 children get:",
+     "options": [
+      "6",
+      "12",
+      "4",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "36 ÷ 6."
+    },
+    {
+     "id": "m8-ch10-s2-03",
+     "q": "If y = k/x and y = 8 when x = 3, k =",
+     "options": [
+      "24",
+      "11",
+      "5",
+      "8/3"
+     ],
+     "answer": 0,
+     "explanation": "k = xy."
+    },
+    {
+     "id": "m8-ch10-s2-04",
+     "q": "A rectangle has area 48. If length doubles, breadth:",
+     "options": [
+      "Doubles",
+      "Halves",
+      "Stays same",
+      "Triples"
+     ],
+     "answer": 1,
+     "explanation": "Area fixed: inverse."
+    },
+    {
+     "id": "m8-ch10-s2-05",
+     "q": "In inverse proportion, as x increases, y:",
+     "options": [
+      "Increases",
+      "Decreases",
+      "Stays same",
+      "Becomes 0"
+     ],
+     "answer": 1,
+     "explanation": "Product stays constant."
+    },
+    {
+     "id": "m8-ch10-s2-06",
+     "q": "A journey takes 5 h at 48 km/h. Speed needed to do it in 4 h:",
+     "options": [
+      "60 km/h",
+      "38.4 km/h",
+      "52 km/h",
+      "64 km/h"
+     ],
+     "answer": 0,
+     "explanation": "240 ÷ 4."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch10-p1",
+   "title": "Chapter 10: Proportional Reasoning–2 — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "12 men can build a wall in 15 days. How many men are needed to build it in 10 days?",
+       "answer": "180 man-days ÷ 10 = 18 men",
+       "scheme": [
+        "1 mark method",
+        "1 mark 18"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "State whether direct or inverse: (a) number of books and their total weight (b) speed and time for a fixed journey.",
+       "answer": "(a) Direct (b) Inverse",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A hostel has food for 150 students for 40 days. If 50 more students join, how long will the food last?",
+       "answer": "6000 ÷ 200 = 30 days",
+       "scheme": [
+        "1 mark total",
+        "1 mark division",
+        "1 mark 30 days"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Complete the table if x and y are inversely proportional: x = 2, 4, 5, 10; y = 50, ?, ?, ?.",
+       "answer": "k = 100; y = 25, 20, 10",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

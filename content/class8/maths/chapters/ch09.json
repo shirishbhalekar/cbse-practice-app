@@ -1,0 +1,222 @@
+{
+ "id": "m8-ch09",
+ "number": 9,
+ "name": "The Baudhayana–Pythagoras Theorem",
+ "sets": [
+  {
+   "id": "m8-ch09-s1",
+   "mcqs": [
+    {
+     "id": "m8-ch09-s1-01",
+     "q": "In a right triangle, hypotenuse² =",
+     "options": [
+      "Sum of squares of the other two sides",
+      "Difference of squares",
+      "Sum of sides",
+      "Product of sides"
+     ],
+     "answer": 0,
+     "explanation": "a² + b² = c²."
+    },
+    {
+     "id": "m8-ch09-s1-02",
+     "q": "Sides 3, 4, ? form a right triangle with hypotenuse:",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "9 + 16 = 25."
+    },
+    {
+     "id": "m8-ch09-s1-03",
+     "q": "Which is a Pythagorean triple?",
+     "options": [
+      "(5, 12, 13)",
+      "(4, 5, 6)",
+      "(2, 3, 4)",
+      "(6, 7, 8)"
+     ],
+     "answer": 0,
+     "explanation": "25 + 144 = 169."
+    },
+    {
+     "id": "m8-ch09-s1-04",
+     "q": "Legs 6 and 8. Hypotenuse:",
+     "options": [
+      "10",
+      "14",
+      "12",
+      "48"
+     ],
+     "answer": 0,
+     "explanation": "36 + 64 = 100."
+    },
+    {
+     "id": "m8-ch09-s1-05",
+     "q": "The ancient Indian mathematician who stated this theorem in the Sulba Sutras:",
+     "options": [
+      "Baudhayana",
+      "Aryabhata",
+      "Bhaskara",
+      "Ramanujan"
+     ],
+     "answer": 0,
+     "explanation": "Baudhayana Sulba Sutra."
+    },
+    {
+     "id": "m8-ch09-s1-06",
+     "q": "Hypotenuse 13, one leg 5. Other leg:",
+     "options": [
+      "8",
+      "12",
+      "18",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "169 − 25 = 144."
+    }
+   ]
+  },
+  {
+   "id": "m8-ch09-s2",
+   "mcqs": [
+    {
+     "id": "m8-ch09-s2-01",
+     "q": "Is (7, 24, 25) a right triangle?",
+     "options": [
+      "Yes",
+      "No",
+      "Only isosceles",
+      "Cannot say"
+     ],
+     "answer": 0,
+     "explanation": "49 + 576 = 625."
+    },
+    {
+     "id": "m8-ch09-s2-02",
+     "q": "Diagonal of a square with side 1 is:",
+     "options": [
+      "1",
+      "√2",
+      "2",
+      "√3"
+     ],
+     "answer": 1,
+     "explanation": "1² + 1² = 2."
+    },
+    {
+     "id": "m8-ch09-s2-03",
+     "q": "A 10 m ladder reaches 8 m up a wall. Distance of its foot from the wall:",
+     "options": [
+      "2 m",
+      "6 m",
+      "18 m",
+      "4 m"
+     ],
+     "answer": 1,
+     "explanation": "100 − 64 = 36."
+    },
+    {
+     "id": "m8-ch09-s2-04",
+     "q": "Diagonal of a rectangle 12 cm × 5 cm:",
+     "options": [
+      "13 cm",
+      "17 cm",
+      "7 cm",
+      "60 cm"
+     ],
+     "answer": 0,
+     "explanation": "144 + 25 = 169."
+    },
+    {
+     "id": "m8-ch09-s2-05",
+     "q": "The longest side of a right triangle is opposite the:",
+     "options": [
+      "Right angle",
+      "Smallest angle",
+      "Base",
+      "Vertex"
+     ],
+     "answer": 0,
+     "explanation": "Hypotenuse."
+    },
+    {
+     "id": "m8-ch09-s2-06",
+     "q": "If a² + b² > c² for the longest side c, the triangle is:",
+     "options": [
+      "Acute-angled",
+      "Right-angled",
+      "Obtuse-angled",
+      "Not a triangle"
+     ],
+     "answer": 0,
+     "explanation": "Equality gives right; less gives obtuse."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m8-ch09-p1",
+   "title": "Chapter 9: The Baudhayana–Pythagoras Theorem — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Check whether 9 cm, 12 cm, 15 cm form a right triangle.",
+       "answer": "81 + 144 = 225 = 15²; yes",
+       "scheme": [
+        "1 mark calculation",
+        "1 mark conclusion"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the diagonal of a rectangular field 40 m by 30 m.",
+       "answer": "√(1600 + 900) = 50 m",
+       "scheme": [
+        "1 mark set-up",
+        "1 mark 50 m"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A tree breaks at 9 m height and its top touches the ground 12 m from the base. Find the original height of the tree.",
+       "answer": "Broken part = √(81 + 144) = 15 m; height = 24 m",
+       "scheme": [
+        "1 mark set-up",
+        "1 mark 15 m",
+        "1 mark 24 m"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Generate a Pythagorean triple using m = 3, n = 2 with (m² − n², 2mn, m² + n²) and verify it.",
+       "answer": "(5, 12, 13): 25 + 144 = 169",
+       "scheme": [
+        "1 mark triple",
+        "2 marks verification"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
