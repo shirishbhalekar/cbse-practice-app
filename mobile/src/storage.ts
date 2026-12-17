@@ -28,6 +28,8 @@ export type PaperSubmission = {
 };
 
 export type AppData = {
+  /** Student's name; empty until the start screen is completed. */
+  studentName: string;
   grade: string;
   /** Address of the grading server, e.g. http://192.168.1.5:8787. Empty = default. */
   graderUrl?: string;
@@ -36,7 +38,7 @@ export type AppData = {
 };
 
 const KEY = 'cbse-practice:v1';
-const DEFAULT: AppData = { grade: '6', attempts: [], submissions: [] };
+const DEFAULT: AppData = { studentName: '', grade: '6', attempts: [], submissions: [] };
 
 let cache: AppData | null = null;
 

@@ -9,6 +9,7 @@ export default function RootLayout() {
         <Stack.Screen name="index" options={{ title: 'CBSE Practice' }} />
         <Stack.Screen name="progress" options={{ title: 'My progress' }} />
         <Stack.Screen name="settings" options={{ title: 'Settings' }} />
+        <Stack.Screen name="welcome" options={{ headerShown: false }} />
       </Stack>
     </>
   );

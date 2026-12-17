@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ScrollView, Text, TextInput } from 'react-native';
+import { ClassPicker } from '../src/ClassPicker';
 import { DEFAULT_GRADER_URL } from '../src/grader';
 import { update, useAppData } from '../src/storage';
 import { Button, Card, colors, styles } from '../src/ui';
@@ -7,11 +8,22 @@ import { Button, Card, colors, styles } from '../src/ui';
 export default function Settings() {
   const data = useAppData();
   const [url, setUrl] = useState('');
+  const [name, setName] = useState('');
+  const [saved, setSaved] = useState(false);
   const [status, setStatus] = useState<{ ok: boolean; text: string } | null>(null);
 
   useEffect(() => {
-    if (data) setUrl(data.graderUrl ?? '');
-  }, [data?.graderUrl]);
+    if (data) {
+      setUrl(data.graderUrl ?? '');
+      setName(data.studentName);
+    }
+  }, [data?.graderUrl, data?.studentName]);
+
+  async function saveName() {
+    if (!name.trim()) return;
+    await update((d) => ({ ...d, studentName: name.trim() }));
+    setSaved(true);
+  }
 
   async function save() {
     await update((d) => ({ ...d, graderUrl: url.trim() }));
@@ -27,6 +39,24 @@ export default function Settings() {
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
+      <Card style={{ gap: 10 }}>
+        <Text style={styles.h2}>Class</Text>
+        <Text style={styles.muted}>Your progress for each class is kept separately.</Text>
+        <ClassPicker value={data?.grade ?? '6'} onChange={(g) => update((d) => ({ ...d, grade: g }))} />
+      </Card>
+      <Card style={{ gap: 10 }}>
+        <Text style={styles.h2}>Name</Text>
+        <TextInput
+          value={name}
+          onChangeText={(t) => {
+            setName(t);
+            setSaved(false);
+          }}
+          autoCapitalize="words"
+          style={{ borderWidth: 1, borderColor: colors.border, borderRadius: 8, padding: 12, fontSize: 16, backgroundColor: '#fff' }}
+        />
+        <Button title={saved ? 'Saved ✓' : 'Save name'} onPress={saveName} disabled={!name.trim()} />
+      </Card>
       <Card style={{ gap: 10 }}>
         <Text style={styles.h2}>Grading server address</Text>
         <Text style={styles.muted}>

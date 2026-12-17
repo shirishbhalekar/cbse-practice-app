@@ -31,7 +31,7 @@ createServer(async (req, res) => {
 
     const paper = loadPaper(String(grade), String(subject), String(paperId));
     const started = Date.now();
-    const result = await gradePaper(client, paper, pages as UploadedPage[]);
+    const result = await gradePaper(client, String(grade), paper, pages as UploadedPage[]);
     console.log(`${paperId}: ${result.score}/${result.totalMarks}, ${pages.length} pages, ${result.usage.inputTokens} in / ${result.usage.outputTokens} out tokens, ${Date.now() - started} ms`);
     send(200, result);
   } catch (e) {

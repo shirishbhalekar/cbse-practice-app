@@ -11,7 +11,8 @@ export const SUBJECTS: SubjectInfo[] = [
   { id: 'hindi', name: 'Hindi', color: '#DC2626', icon: 'अ' },
 ];
 
-export const GRADES = Object.keys(content).sort((a, b) => Number(a) - Number(b));
+/** Classes the app supports. A class with no content yet shows its subjects as "Coming soon". */
+export const GRADES = ['6', '7', '8', '9', '10'];
 
 export function getSubject(id: string): SubjectInfo {
   return SUBJECTS.find((s) => s.id === id) ?? { id, name: id, color: '#475569', icon: '📘' };
