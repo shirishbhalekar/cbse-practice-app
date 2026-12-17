@@ -1,0 +1,67 @@
+{
+ "id": "ss10-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (History: The Rise of Nationalism in Europe) and Chapter 2 (History: Nationalism in India).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What was the main aim of the Treaty of Vienna (1815)?",
+     "answer": "To undo changes of the Napoleonic wars and restore conservative monarchies.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why was the Simon Commission opposed in India?",
+     "answer": "It had no Indian member.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Describe the process of unification of Germany.",
+     "answer": "Prussia led by Bismarck; three wars with Austria, Denmark, France; Kaiser William I proclaimed in 1871 at Versailles.",
+     "scheme": [
+      "1 mark each step"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why did Gandhiji choose salt for the Civil Disobedience Movement?",
+     "answer": "Salt used by rich and poor; tax hit everyone; simple symbol uniting all; 11 demands.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Compare the role of culture in creating nationalism in Europe and India with two examples each.",
+     "answer": "Europe: folk songs, romanticism, language (Grimm brothers, Polish language), allegories Marianne/Germania. India: Bharat Mata image, Vande Mataram, folklore, flag.",
+     "scheme": [
+      "2.5 marks each region"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -156,6 +156,237 @@
      "explanation": "Practical benefit."
     }
    ]
+  },
+  {
+   "id": "ss10-ch13-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch13-s3-01",
+     "q": "Belgium's majority community speaks:",
+     "options": [
+      "Dutch",
+      "French",
+      "German",
+      "English"
+     ],
+     "answer": 0,
+     "explanation": "Flemish region."
+    },
+    {
+     "id": "ss10-ch13-s3-02",
+     "q": "Sri Lanka's majority community:",
+     "options": [
+      "Sinhala",
+      "Tamil",
+      "Muslim",
+      "Burgher"
+     ],
+     "answer": 0,
+     "explanation": "74%."
+    },
+    {
+     "id": "ss10-ch13-s3-03",
+     "q": "Sri Lanka's 1956 Act made the official language:",
+     "options": [
+      "Sinhala",
+      "Tamil",
+      "English",
+      "Hindi"
+     ],
+     "answer": 0,
+     "explanation": "Majoritarianism."
+    },
+    {
+     "id": "ss10-ch13-s3-04",
+     "q": "Belgium's accommodation included:",
+     "options": [
+      "Equal Dutch and French ministers in central govt",
+      "One-language rule",
+      "Army rule",
+      "Ban on languages"
+     ],
+     "answer": 0,
+     "explanation": "Power sharing."
+    },
+    {
+     "id": "ss10-ch13-s3-05",
+     "q": "Community government in Belgium is elected by:",
+     "options": [
+      "People of one language community",
+      "Only Brussels",
+      "King",
+      "EU"
+     ],
+     "answer": 0,
+     "explanation": "Third type."
+    },
+    {
+     "id": "ss10-ch13-s3-06",
+     "q": "Power sharing reduces:",
+     "options": [
+      "Conflict between social groups",
+      "Democracy",
+      "Rights",
+      "Elections"
+     ],
+     "answer": 0,
+     "explanation": "Prudential reason."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch13-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch13-s4-01",
+     "q": "Horizontal distribution of power is among:",
+     "options": [
+      "Legislature, executive, judiciary",
+      "Centre and states",
+      "Religions",
+      "Parties only"
+     ],
+     "answer": 0,
+     "explanation": "Same level."
+    },
+    {
+     "id": "ss10-ch13-s4-02",
+     "q": "Vertical division of power is among:",
+     "options": [
+      "Different levels of government",
+      "Organs of govt",
+      "Courts",
+      "Ministers"
+     ],
+     "answer": 0,
+     "explanation": "Federal."
+    },
+    {
+     "id": "ss10-ch13-s4-03",
+     "q": "Checks and balances means:",
+     "options": [
+      "Each organ checks others",
+      "One organ rules",
+      "No courts",
+      "No elections"
+     ],
+     "answer": 0,
+     "explanation": "Horizontal."
+    },
+    {
+     "id": "ss10-ch13-s4-04",
+     "q": "Coalition government shares power among:",
+     "options": [
+      "Political parties",
+      "States",
+      "Courts",
+      "Countries"
+     ],
+     "answer": 0,
+     "explanation": "Parties."
+    },
+    {
+     "id": "ss10-ch13-s4-05",
+     "q": "Pressure groups share power by:",
+     "options": [
+      "Influencing decisions",
+      "Running govt",
+      "Making laws directly",
+      "Judging"
+     ],
+     "answer": 0,
+     "explanation": "Interests."
+    },
+    {
+     "id": "ss10-ch13-s4-06",
+     "q": "Moral reason for power sharing:",
+     "options": [
+      "It is the spirit of democracy",
+      "It is cheaper",
+      "Kings like it",
+      "It reduces taxes"
+     ],
+     "answer": 0,
+     "explanation": "Legitimacy."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch13-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch13-s5-01",
+     "q": "Tamil demands in Sri Lanka included:",
+     "options": [
+      "Recognition of Tamil and regional autonomy",
+      "Sinhala only",
+      "Army rule",
+      "No elections"
+     ],
+     "answer": 0,
+     "explanation": "Demands."
+    },
+    {
+     "id": "ss10-ch13-s5-02",
+     "q": "Brussels has a separate govt where:",
+     "options": [
+      "Both communities have equal representation",
+      "Only Dutch rule",
+      "Only French rule",
+      "King rules"
+     ],
+     "answer": 0,
+     "explanation": "Capital."
+    },
+    {
+     "id": "ss10-ch13-s5-03",
+     "q": "Majoritarianism means:",
+     "options": [
+      "Majority dominates without regard for minority",
+      "Equal sharing",
+      "Federalism",
+      "Coalition"
+     ],
+     "answer": 0,
+     "explanation": "Sri Lanka."
+    },
+    {
+     "id": "ss10-ch13-s5-04",
+     "q": "Prudential reason for power sharing:",
+     "options": [
+      "Reduces conflict, ensures stability",
+      "Moral duty",
+      "Kings decide",
+      "Religious rule"
+     ],
+     "answer": 0,
+     "explanation": "Outcomes."
+    },
+    {
+     "id": "ss10-ch13-s5-05",
+     "q": "Sri Lanka became independent in:",
+     "options": [
+      "1948",
+      "1947",
+      "1956",
+      "1960"
+     ],
+     "answer": 0,
+     "explanation": "From Britain."
+    },
+    {
+     "id": "ss10-ch13-s5-06",
+     "q": "Belgium's model was adopted between:",
+     "options": [
+      "1970 and 1993",
+      "1900 and 1920",
+      "1947 and 1950",
+      "2000 and 2010"
+     ],
+     "answer": 0,
+     "explanation": "Four amendments."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,68 @@
+{
+ "id": "s10-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (Light – Reflection and Refraction) and Chapter 10 (The Human Eye and the Colourful World).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Define power of a lens and give its SI unit.",
+     "answer": "Reciprocal of focal length in metres; dioptre.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why does the sky appear blue?",
+     "answer": "Fine particles scatter shorter (blue) wavelengths more.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "An object 4 cm high is placed 30 cm from a convex lens of focal length 15 cm. Find image position and size.",
+     "answer": "1/v = 1/15 − 1/30 → v = 30 cm; m = −1; image 4 cm, inverted.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Name the defect, cause and correction: a person cannot see distant objects clearly.",
+     "answer": "Myopia; elongated eyeball/excess lens curvature; concave lens.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A concave mirror has focal length 10 cm. An object is placed 15 cm in front. Find image distance, magnification and nature. Then explain why stars twinkle.",
+     "answer": "1/v = −1/10 + 1/15 = −1/30 → v = −30 cm; m = −2; real, inverted, magnified. Atmospheric refraction with changing density.",
+     "scheme": [
+      "3 marks mirror",
+      "2 marks twinkle"
+     ]
+    }
+   ]
+  }
+ ]
+}

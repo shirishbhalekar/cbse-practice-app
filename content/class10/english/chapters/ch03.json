@@ -156,6 +156,237 @@
      "explanation": "Will → would."
     }
    ]
+  },
+  {
+   "id": "e10-ch03-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch03-s3-01",
+     "q": "He said, 'I am tired.' → He said that he ___ tired.",
+     "options": [
+      "was",
+      "is",
+      "am",
+      "has been"
+     ],
+     "answer": 0,
+     "explanation": "Backshift."
+    },
+    {
+     "id": "e10-ch03-s3-02",
+     "q": "She said, 'I will come.' → She said she ___ come.",
+     "options": [
+      "would",
+      "will",
+      "shall",
+      "can"
+     ],
+     "answer": 0,
+     "explanation": "Will → would."
+    },
+    {
+     "id": "e10-ch03-s3-03",
+     "q": "He said to me, 'Close the door.' → He ___ me to close the door.",
+     "options": [
+      "told",
+      "said",
+      "says",
+      "spoke"
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "e10-ch03-s3-04",
+     "q": "She asked, 'Where do you live?' → She asked where I ___.",
+     "options": [
+      "lived",
+      "live",
+      "do live",
+      "did live"
+     ],
+     "answer": 0,
+     "explanation": "Question order."
+    },
+    {
+     "id": "e10-ch03-s3-05",
+     "q": "He asked, 'Are you ready?' → He asked ___ I was ready.",
+     "options": [
+      "if",
+      "that",
+      "what",
+      "when"
+     ],
+     "answer": 0,
+     "explanation": "Yes/no question."
+    },
+    {
+     "id": "e10-ch03-s3-06",
+     "q": "'Please help me,' she said. → She ___ me to help her.",
+     "options": [
+      "requested",
+      "ordered",
+      "said",
+      "exclaimed"
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch03-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch03-s4-01",
+     "q": "'I met him yesterday,' he said. → He said he had met him ___.",
+     "options": [
+      "the previous day",
+      "yesterday",
+      "tomorrow",
+      "today"
+     ],
+     "answer": 0,
+     "explanation": "Time word change."
+    },
+    {
+     "id": "e10-ch03-s4-02",
+     "q": "'This is my book,' she said. → She said that ___ was her book.",
+     "options": [
+      "that",
+      "this",
+      "these",
+      "it's"
+     ],
+     "answer": 0,
+     "explanation": "This → that."
+    },
+    {
+     "id": "e10-ch03-s4-03",
+     "q": "He said, 'The earth is round.' → He said the earth ___ round.",
+     "options": [
+      "is",
+      "was",
+      "were",
+      "had been"
+     ],
+     "answer": 0,
+     "explanation": "Universal truth."
+    },
+    {
+     "id": "e10-ch03-s4-04",
+     "q": "'Don't touch it,' Mother said. → Mother told me ___ touch it.",
+     "options": [
+      "not to",
+      "to not",
+      "don't",
+      "no"
+     ],
+     "answer": 0,
+     "explanation": "Negative command."
+    },
+    {
+     "id": "e10-ch03-s4-05",
+     "q": "'What a lovely view!' he said. → He ___ that it was a lovely view.",
+     "options": [
+      "exclaimed",
+      "asked",
+      "ordered",
+      "requested"
+     ],
+     "answer": 0,
+     "explanation": "Exclamation."
+    },
+    {
+     "id": "e10-ch03-s4-06",
+     "q": "'Can you swim?' she asked me. → She asked me if I ___ swim.",
+     "options": [
+      "could",
+      "can",
+      "will",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Can → could."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch03-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch03-s5-01",
+     "q": "Reporting verb for advice:",
+     "options": [
+      "advised",
+      "ordered",
+      "exclaimed",
+      "replied"
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    },
+    {
+     "id": "e10-ch03-s5-02",
+     "q": "'Let's go out,' he said. → He ___ that we should go out.",
+     "options": [
+      "suggested",
+      "ordered",
+      "asked",
+      "told"
+     ],
+     "answer": 0,
+     "explanation": "Proposal."
+    },
+    {
+     "id": "e10-ch03-s5-03",
+     "q": "'I have finished,' Ravi said. → Ravi said he ___ finished.",
+     "options": [
+      "had",
+      "has",
+      "have",
+      "is"
+     ],
+     "answer": 0,
+     "explanation": "Has → had."
+    },
+    {
+     "id": "e10-ch03-s5-04",
+     "q": "Doctor: 'Take rest for a week.' → The doctor ___ the patient to take rest for a week.",
+     "options": [
+      "advised",
+      "asked if",
+      "exclaimed",
+      "said"
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    },
+    {
+     "id": "e10-ch03-s5-05",
+     "q": "'Why are you late?' asked the teacher. → The teacher asked me why I ___ late.",
+     "options": [
+      "was",
+      "am",
+      "were",
+      "had"
+     ],
+     "answer": 0,
+     "explanation": "Backshift."
+    },
+    {
+     "id": "e10-ch03-s5-06",
+     "q": "'Here' in indirect speech usually becomes:",
+     "options": [
+      "there",
+      "here",
+      "where",
+      "now"
+     ],
+     "answer": 0,
+     "explanation": "Place change."
+    }
+   ]
   }
  ],
  "papers": [

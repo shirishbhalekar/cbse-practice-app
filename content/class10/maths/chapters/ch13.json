@@ -156,6 +156,237 @@
      "explanation": "Median is robust."
     }
    ]
+  },
+  {
+   "id": "m10-ch13-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch13-s3-01",
+     "q": "Mean by direct method:",
+     "options": [
+      "Σfx/Σf",
+      "Σx/n only",
+      "Σf/Σx",
+      "Σfx"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m10-ch13-s3-02",
+     "q": "Mode formula uses:",
+     "options": [
+      "l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h",
+      "l + (n/2 − cf)/f × h",
+      "Σfx/Σf",
+      "Range"
+     ],
+     "answer": 0,
+     "explanation": "Grouped mode."
+    },
+    {
+     "id": "m10-ch13-s3-03",
+     "q": "Median formula uses:",
+     "options": [
+      "l + [(n/2 − cf)/f] × h",
+      "Σfx/Σf",
+      "Modal class only",
+      "Max − min"
+     ],
+     "answer": 0,
+     "explanation": "Grouped median."
+    },
+    {
+     "id": "m10-ch13-s3-04",
+     "q": "Empirical relation:",
+     "options": [
+      "3 Median = Mode + 2 Mean",
+      "Mean = Median",
+      "Mode = Mean",
+      "2 Mode = Median"
+     ],
+     "answer": 0,
+     "explanation": "Relation."
+    },
+    {
+     "id": "m10-ch13-s3-05",
+     "q": "Class mark of 10–20:",
+     "options": [
+      "15",
+      "10",
+      "20",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "Midpoint."
+    },
+    {
+     "id": "m10-ch13-s3-06",
+     "q": "Ogive is a graph of:",
+     "options": [
+      "Cumulative frequency",
+      "Frequency only",
+      "Mean",
+      "Mode"
+     ],
+     "answer": 0,
+     "explanation": "Cumulative."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch13-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch13-s4-01",
+     "q": "Modal class has:",
+     "options": [
+      "Highest frequency",
+      "Lowest frequency",
+      "Median value",
+      "Largest class mark"
+     ],
+     "answer": 0,
+     "explanation": "Mode."
+    },
+    {
+     "id": "m10-ch13-s4-02",
+     "q": "If mode = 12, mean = 10, median ≈",
+     "options": [
+      "10.67",
+      "11",
+      "12",
+      "22"
+     ],
+     "answer": 0,
+     "explanation": "(12 + 20)/3."
+    },
+    {
+     "id": "m10-ch13-s4-03",
+     "q": "Assumed mean method reduces:",
+     "options": [
+      "Calculation effort",
+      "Accuracy",
+      "Frequency",
+      "Data"
+     ],
+     "answer": 0,
+     "explanation": "Shortcut."
+    },
+    {
+     "id": "m10-ch13-s4-04",
+     "q": "Intersection of less-than and more-than ogives gives:",
+     "options": [
+      "Median",
+      "Mean",
+      "Mode",
+      "Range"
+     ],
+     "answer": 0,
+     "explanation": "Median."
+    },
+    {
+     "id": "m10-ch13-s4-05",
+     "q": "Cumulative frequency of last class equals:",
+     "options": [
+      "Total frequency n",
+      "0",
+      "Mean",
+      "Mode"
+     ],
+     "answer": 0,
+     "explanation": "Total."
+    },
+    {
+     "id": "m10-ch13-s4-06",
+     "q": "Mean of 1, 2, 3, …, 10:",
+     "options": [
+      "5.5",
+      "5",
+      "55",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "55/10."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch13-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch13-s5-01",
+     "q": "Step-deviation uses uᵢ =",
+     "options": [
+      "(xᵢ − a)/h",
+      "xᵢ − a",
+      "xᵢ/h",
+      "a/h"
+     ],
+     "answer": 0,
+     "explanation": "Coding."
+    },
+    {
+     "id": "m10-ch13-s5-02",
+     "q": "Median class is the class whose cf first exceeds:",
+     "options": [
+      "n/2",
+      "n",
+      "n/4",
+      "Mean"
+     ],
+     "answer": 0,
+     "explanation": "Locate."
+    },
+    {
+     "id": "m10-ch13-s5-03",
+     "q": "Mean is affected most by:",
+     "options": [
+      "Extreme values",
+      "Mode",
+      "Median",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Outliers."
+    },
+    {
+     "id": "m10-ch13-s5-04",
+     "q": "Frequency of a class is:",
+     "options": [
+      "Number of observations in it",
+      "Its width",
+      "Its midpoint",
+      "Total"
+     ],
+     "answer": 0,
+     "explanation": "Count."
+    },
+    {
+     "id": "m10-ch13-s5-05",
+     "q": "Class width of 20–30, 30–40:",
+     "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+     ],
+     "answer": 0,
+     "explanation": "Width."
+    },
+    {
+     "id": "m10-ch13-s5-06",
+     "q": "For symmetric distribution, mean, median, mode are:",
+     "options": [
+      "Equal",
+      "Very different",
+      "Zero",
+      "Undefined"
+     ],
+     "answer": 0,
+     "explanation": "Symmetry."
+    }
+   ]
   }
  ],
  "papers": [

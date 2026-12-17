@@ -156,6 +156,237 @@
      "explanation": "Countable, positive."
     }
    ]
+  },
+  {
+   "id": "e10-ch02-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch02-s3-01",
+     "q": "You ___ wear a helmet while riding.",
+     "options": [
+      "must",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Obligation."
+    },
+    {
+     "id": "e10-ch02-s3-02",
+     "q": "___ I come in, sir?",
+     "options": [
+      "May",
+      "Must",
+      "Should",
+      "Need"
+     ],
+     "answer": 0,
+     "explanation": "Permission."
+    },
+    {
+     "id": "e10-ch02-s3-03",
+     "q": "You ___ see a doctor; you look ill.",
+     "options": [
+      "should",
+      "can",
+      "may",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    },
+    {
+     "id": "e10-ch02-s3-04",
+     "q": "She ___ swim when she was five.",
+     "options": [
+      "could",
+      "can",
+      "may",
+      "must"
+     ],
+     "answer": 0,
+     "explanation": "Past ability."
+    },
+    {
+     "id": "e10-ch02-s3-05",
+     "q": "It ___ rain later; take an umbrella.",
+     "options": [
+      "might",
+      "must",
+      "shall",
+      "ought"
+     ],
+     "answer": 0,
+     "explanation": "Possibility."
+    },
+    {
+     "id": "e10-ch02-s3-06",
+     "q": "You ___ not shout in the library.",
+     "options": [
+      "must",
+      "can",
+      "would",
+      "might"
+     ],
+     "answer": 0,
+     "explanation": "Prohibition."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch02-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch02-s4-01",
+     "q": "___ apple a day keeps the doctor away.",
+     "options": [
+      "An",
+      "A",
+      "The",
+      "Some"
+     ],
+     "answer": 0,
+     "explanation": "Vowel sound."
+    },
+    {
+     "id": "e10-ch02-s4-02",
+     "q": "She is ___ honest girl.",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "much"
+     ],
+     "answer": 0,
+     "explanation": "Silent h."
+    },
+    {
+     "id": "e10-ch02-s4-03",
+     "q": "There isn't ___ milk left.",
+     "options": [
+      "much",
+      "many",
+      "few",
+      "a few"
+     ],
+     "answer": 0,
+     "explanation": "Uncountable."
+    },
+    {
+     "id": "e10-ch02-s4-04",
+     "q": "___ students were absent today.",
+     "options": [
+      "Many",
+      "Much",
+      "Little",
+      "A little"
+     ],
+     "answer": 0,
+     "explanation": "Countable plural."
+    },
+    {
+     "id": "e10-ch02-s4-05",
+     "q": "He has ___ friends, so he feels lonely.",
+     "options": [
+      "few",
+      "a few",
+      "much",
+      "little"
+     ],
+     "answer": 0,
+     "explanation": "Negative sense."
+    },
+    {
+     "id": "e10-ch02-s4-06",
+     "q": "I have ___ money left, enough for a snack.",
+     "options": [
+      "a little",
+      "few",
+      "many",
+      "a few"
+     ],
+     "answer": 0,
+     "explanation": "Positive, uncountable."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch02-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch02-s5-01",
+     "q": "Each of the boys ___ a book.",
+     "options": [
+      "has",
+      "have",
+      "are having",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "Each = singular."
+    },
+    {
+     "id": "e10-ch02-s5-02",
+     "q": "Neither the teacher nor the students ___ present.",
+     "options": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "Nearer subject."
+    },
+    {
+     "id": "e10-ch02-s5-03",
+     "q": "The news ___ good.",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Uncountable singular."
+    },
+    {
+     "id": "e10-ch02-s5-04",
+     "q": "Bread and butter ___ my breakfast.",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Single idea."
+    },
+    {
+     "id": "e10-ch02-s5-05",
+     "q": "The number of students ___ increasing.",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "The number = singular."
+    },
+    {
+     "id": "e10-ch02-s5-06",
+     "q": "A number of students ___ absent.",
+     "options": [
+      "were",
+      "was",
+      "is",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "A number = plural."
+    }
+   ]
   }
  ],
  "papers": [

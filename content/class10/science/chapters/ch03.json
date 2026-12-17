@@ -156,6 +156,237 @@
      "explanation": "Copper is below hydrogen."
     }
    ]
+  },
+  {
+   "id": "s10-ch03-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch03-s3-01",
+     "q": "Metals are generally:",
+     "options": [
+      "Malleable and ductile",
+      "Brittle",
+      "Poor conductors",
+      "Dull"
+     ],
+     "answer": 0,
+     "explanation": "Properties."
+    },
+    {
+     "id": "s10-ch03-s3-02",
+     "q": "A liquid metal at room temperature:",
+     "options": [
+      "Mercury",
+      "Sodium",
+      "Iron",
+      "Copper"
+     ],
+     "answer": 0,
+     "explanation": "Hg."
+    },
+    {
+     "id": "s10-ch03-s3-03",
+     "q": "A non-metal that conducts electricity:",
+     "options": [
+      "Graphite",
+      "Sulphur",
+      "Iodine",
+      "Phosphorus"
+     ],
+     "answer": 0,
+     "explanation": "Carbon form."
+    },
+    {
+     "id": "s10-ch03-s3-04",
+     "q": "Sodium is stored in:",
+     "options": [
+      "Kerosene",
+      "Water",
+      "Air",
+      "Alcohol"
+     ],
+     "answer": 0,
+     "explanation": "Highly reactive."
+    },
+    {
+     "id": "s10-ch03-s3-05",
+     "q": "Metal oxides are generally:",
+     "options": [
+      "Basic",
+      "Acidic",
+      "Neutral always",
+      "Sweet"
+     ],
+     "answer": 0,
+     "explanation": "Basic oxides."
+    },
+    {
+     "id": "s10-ch03-s3-06",
+     "q": "Oxides that react with both acids and bases:",
+     "options": [
+      "Amphoteric",
+      "Neutral",
+      "Acidic",
+      "Basic"
+     ],
+     "answer": 0,
+     "explanation": "Al₂O₃, ZnO."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch03-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch03-s4-01",
+     "q": "Most reactive among these:",
+     "options": [
+      "Potassium",
+      "Iron",
+      "Copper",
+      "Gold"
+     ],
+     "answer": 0,
+     "explanation": "Reactivity series."
+    },
+    {
+     "id": "s10-ch03-s4-02",
+     "q": "Ionic compounds have:",
+     "options": [
+      "High melting points",
+      "Low melting points",
+      "No charges",
+      "Covalent bonds"
+     ],
+     "answer": 0,
+     "explanation": "Strong attraction."
+    },
+    {
+     "id": "s10-ch03-s4-03",
+     "q": "Ionic compounds conduct electricity:",
+     "options": [
+      "In molten or aqueous state",
+      "In solid state",
+      "Never",
+      "Only as gas"
+     ],
+     "answer": 0,
+     "explanation": "Free ions."
+    },
+    {
+     "id": "s10-ch03-s4-04",
+     "q": "Electron-dot: Na loses one electron to form:",
+     "options": [
+      "Na⁺",
+      "Na⁻",
+      "Na²⁺",
+      "Na atom"
+     ],
+     "answer": 0,
+     "explanation": "Cation."
+    },
+    {
+     "id": "s10-ch03-s4-05",
+     "q": "Ore of aluminium:",
+     "options": [
+      "Bauxite",
+      "Haematite",
+      "Cinnabar",
+      "Galena"
+     ],
+     "answer": 0,
+     "explanation": "Al₂O₃·2H₂O."
+    },
+    {
+     "id": "s10-ch03-s4-06",
+     "q": "Roasting is heating ore in:",
+     "options": [
+      "Excess air",
+      "Absence of air",
+      "Water",
+      "Vacuum"
+     ],
+     "answer": 0,
+     "explanation": "Sulphide ores."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch03-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch03-s5-01",
+     "q": "Calcination is heating ore in:",
+     "options": [
+      "Limited or no air",
+      "Excess oxygen",
+      "Water",
+      "Acid"
+     ],
+     "answer": 0,
+     "explanation": "Carbonate ores."
+    },
+    {
+     "id": "s10-ch03-s5-02",
+     "q": "Thermit reaction uses aluminium to reduce:",
+     "options": [
+      "Iron oxide",
+      "Sodium chloride",
+      "Water",
+      "Copper sulphate only"
+     ],
+     "answer": 0,
+     "explanation": "Welding rails."
+    },
+    {
+     "id": "s10-ch03-s5-03",
+     "q": "Electrolytic refining: pure metal deposits at the:",
+     "options": [
+      "Cathode",
+      "Anode",
+      "Solution top",
+      "Anode mud"
+     ],
+     "answer": 0,
+     "explanation": "Cathode."
+    },
+    {
+     "id": "s10-ch03-s5-04",
+     "q": "Aqua regia is HCl and HNO₃ in ratio:",
+     "options": [
+      "3 : 1",
+      "1 : 3",
+      "1 : 1",
+      "2 : 1"
+     ],
+     "answer": 0,
+     "explanation": "Dissolves gold."
+    },
+    {
+     "id": "s10-ch03-s5-05",
+     "q": "Galvanisation coats iron with:",
+     "options": [
+      "Zinc",
+      "Tin",
+      "Copper",
+      "Lead"
+     ],
+     "answer": 0,
+     "explanation": "Prevents rust."
+    },
+    {
+     "id": "s10-ch03-s5-06",
+     "q": "Alloy of copper and zinc:",
+     "options": [
+      "Brass",
+      "Bronze",
+      "Solder",
+      "Steel"
+     ],
+     "answer": 0,
+     "explanation": "Brass."
+    }
+   ]
   }
  ],
  "papers": [

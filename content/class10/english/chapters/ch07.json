@@ -156,6 +156,237 @@
      "explanation": "Late work."
     }
    ]
+  },
+  {
+   "id": "e10-ch07-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch07-s3-01",
+     "q": "'Break the ice' means:",
+     "options": [
+      "Start a conversation",
+      "Break something",
+      "Be cold",
+      "Fight"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    },
+    {
+     "id": "e10-ch07-s3-02",
+     "q": "'Once in a blue moon' means:",
+     "options": [
+      "Rarely",
+      "Often",
+      "Every night",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    },
+    {
+     "id": "e10-ch07-s3-03",
+     "q": "'Hit the books' means:",
+     "options": [
+      "Study hard",
+      "Throw books",
+      "Buy books",
+      "Read lightly"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    },
+    {
+     "id": "e10-ch07-s3-04",
+     "q": "'Cost an arm and a leg' means:",
+     "options": [
+      "Very expensive",
+      "Painful",
+      "Cheap",
+      "Free"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    },
+    {
+     "id": "e10-ch07-s3-05",
+     "q": "'Under the weather' means:",
+     "options": [
+      "Feeling unwell",
+      "In the rain",
+      "Very happy",
+      "Outdoors"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    },
+    {
+     "id": "e10-ch07-s3-06",
+     "q": "'Spill the beans' means:",
+     "options": [
+      "Reveal a secret",
+      "Cook beans",
+      "Waste food",
+      "Get angry"
+     ],
+     "answer": 0,
+     "explanation": "Idiom."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch07-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch07-s4-01",
+     "q": "'Give up' means:",
+     "options": [
+      "Stop trying",
+      "Donate",
+      "Climb",
+      "Start"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    },
+    {
+     "id": "e10-ch07-s4-02",
+     "q": "'Look after' means:",
+     "options": [
+      "Take care of",
+      "Look behind",
+      "Search",
+      "Ignore"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    },
+    {
+     "id": "e10-ch07-s4-03",
+     "q": "'Put off' means:",
+     "options": [
+      "Postpone",
+      "Wear",
+      "Switch on",
+      "Finish"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    },
+    {
+     "id": "e10-ch07-s4-04",
+     "q": "'Run out of' means:",
+     "options": [
+      "Have none left",
+      "Run fast",
+      "Escape",
+      "Win"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    },
+    {
+     "id": "e10-ch07-s4-05",
+     "q": "'Turn down' an offer means:",
+     "options": [
+      "Reject it",
+      "Accept it",
+      "Lower it",
+      "Sign it"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    },
+    {
+     "id": "e10-ch07-s4-06",
+     "q": "'Bring up' a child means:",
+     "options": [
+      "Raise",
+      "Lift",
+      "Scold",
+      "Teach maths"
+     ],
+     "answer": 0,
+     "explanation": "Phrasal verb."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch07-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch07-s5-01",
+     "q": "Correct word: 'The ___ of the story is honesty.'",
+     "options": [
+      "moral",
+      "morale",
+      "mortal",
+      "morel"
+     ],
+     "answer": 0,
+     "explanation": "Confusable."
+    },
+    {
+     "id": "e10-ch07-s5-02",
+     "q": "Correct word: 'He gave me good ___.'",
+     "options": [
+      "advice",
+      "advise",
+      "advices",
+      "advising"
+     ],
+     "answer": 0,
+     "explanation": "Noun."
+    },
+    {
+     "id": "e10-ch07-s5-03",
+     "q": "Correct word: 'Please ___ my apology.'",
+     "options": [
+      "accept",
+      "except",
+      "expect",
+      "excess"
+     ],
+     "answer": 0,
+     "explanation": "Confusable."
+    },
+    {
+     "id": "e10-ch07-s5-04",
+     "q": "Correct word: 'The ___ is too loud.'",
+     "options": [
+      "noise",
+      "noice",
+      "nois",
+      "noisy"
+     ],
+     "answer": 0,
+     "explanation": "Spelling/noun."
+    },
+    {
+     "id": "e10-ch07-s5-05",
+     "q": "Correct word: '___ going to the fair?'",
+     "options": [
+      "Are you",
+      "Is you",
+      "Am you",
+      "Be you"
+     ],
+     "answer": 0,
+     "explanation": "Agreement."
+    },
+    {
+     "id": "e10-ch07-s5-06",
+     "q": "Correct word: 'It's ___ turn now.'",
+     "options": [
+      "your",
+      "you're",
+      "yours",
+      "you"
+     ],
+     "answer": 0,
+     "explanation": "Possessive."
+    }
+   ]
   }
  ],
  "papers": [

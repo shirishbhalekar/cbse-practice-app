@@ -156,6 +156,237 @@
      "explanation": "Experience → present perfect."
     }
    ]
+  },
+  {
+   "id": "e10-ch01-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch01-s3-01",
+     "q": "She ___ to school every day.",
+     "options": [
+      "walks",
+      "walk",
+      "walking",
+      "is walk"
+     ],
+     "answer": 0,
+     "explanation": "Simple present, third person."
+    },
+    {
+     "id": "e10-ch01-s3-02",
+     "q": "Look! The baby ___.",
+     "options": [
+      "is sleeping",
+      "sleeps",
+      "slept",
+      "has sleep"
+     ],
+     "answer": 0,
+     "explanation": "Present continuous."
+    },
+    {
+     "id": "e10-ch01-s3-03",
+     "q": "I ___ my homework already.",
+     "options": [
+      "have finished",
+      "finished already have",
+      "am finishing",
+      "finish"
+     ],
+     "answer": 0,
+     "explanation": "Present perfect."
+    },
+    {
+     "id": "e10-ch01-s3-04",
+     "q": "They ___ cricket when it started raining.",
+     "options": [
+      "were playing",
+      "are playing",
+      "played",
+      "have played"
+     ],
+     "answer": 0,
+     "explanation": "Past continuous."
+    },
+    {
+     "id": "e10-ch01-s3-05",
+     "q": "By the time we arrived, the train ___.",
+     "options": [
+      "had left",
+      "has left",
+      "leaves",
+      "was leave"
+     ],
+     "answer": 0,
+     "explanation": "Past perfect."
+    },
+    {
+     "id": "e10-ch01-s3-06",
+     "q": "We ___ for two hours now.",
+     "options": [
+      "have been waiting",
+      "are waiting",
+      "waited",
+      "had waited"
+     ],
+     "answer": 0,
+     "explanation": "Present perfect continuous."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch01-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch01-s4-01",
+     "q": "Water ___ at 100 °C.",
+     "options": [
+      "boils",
+      "is boiling",
+      "boiled",
+      "has boiled"
+     ],
+     "answer": 0,
+     "explanation": "Universal truth."
+    },
+    {
+     "id": "e10-ch01-s4-02",
+     "q": "I ___ you tomorrow.",
+     "options": [
+      "will call",
+      "called",
+      "have called",
+      "calling"
+     ],
+     "answer": 0,
+     "explanation": "Simple future."
+    },
+    {
+     "id": "e10-ch01-s4-03",
+     "q": "This time next week, I ___ in Goa.",
+     "options": [
+      "will be holidaying",
+      "holiday",
+      "had holidayed",
+      "have holidayed"
+     ],
+     "answer": 0,
+     "explanation": "Future continuous."
+    },
+    {
+     "id": "e10-ch01-s4-04",
+     "q": "By 2030, she ___ her degree.",
+     "options": [
+      "will have completed",
+      "completes",
+      "completed",
+      "is completing"
+     ],
+     "answer": 0,
+     "explanation": "Future perfect."
+    },
+    {
+     "id": "e10-ch01-s4-05",
+     "q": "He ___ in Delhi since 2015.",
+     "options": [
+      "has lived",
+      "lives",
+      "lived",
+      "is living since"
+     ],
+     "answer": 0,
+     "explanation": "Since + perfect."
+    },
+    {
+     "id": "e10-ch01-s4-06",
+     "q": "Choose the correct sentence:",
+     "options": [
+      "I saw him yesterday.",
+      "I have seen him yesterday.",
+      "I see him yesterday.",
+      "I had see him yesterday."
+     ],
+     "answer": 0,
+     "explanation": "Past time marker."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch01-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch01-s5-01",
+     "q": "If it rains, we ___ indoors.",
+     "options": [
+      "will stay",
+      "stayed",
+      "would stayed",
+      "stay will"
+     ],
+     "answer": 0,
+     "explanation": "First conditional."
+    },
+    {
+     "id": "e10-ch01-s5-02",
+     "q": "The match ___ at 4 pm tomorrow (timetable).",
+     "options": [
+      "starts",
+      "started",
+      "has started",
+      "had started"
+     ],
+     "answer": 0,
+     "explanation": "Scheduled future."
+    },
+    {
+     "id": "e10-ch01-s5-03",
+     "q": "She ___ the letter before lunch yesterday.",
+     "options": [
+      "had written",
+      "has written",
+      "writes",
+      "is writing"
+     ],
+     "answer": 0,
+     "explanation": "Earlier past."
+    },
+    {
+     "id": "e10-ch01-s5-04",
+     "q": "I usually ___ tea, but today I ___ coffee.",
+     "options": [
+      "drink; am drinking",
+      "am drinking; drink",
+      "drank; drink",
+      "drinks; drinking"
+     ],
+     "answer": 0,
+     "explanation": "Habit vs now."
+    },
+    {
+     "id": "e10-ch01-s5-05",
+     "q": "He ___ just ___ the news.",
+     "options": [
+      "has; heard",
+      "is; hear",
+      "had; hearing",
+      "was; heard"
+     ],
+     "answer": 0,
+     "explanation": "Just + perfect."
+    },
+    {
+     "id": "e10-ch01-s5-06",
+     "q": "Identify the tense: 'They had been working all night.'",
+     "options": [
+      "Past perfect continuous",
+      "Past continuous",
+      "Present perfect",
+      "Past perfect"
+     ],
+     "answer": 0,
+     "explanation": "Had been + -ing."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Interest spread."
     }
    ]
+  },
+  {
+   "id": "ss10-ch20-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch20-s3-01",
+     "q": "Money as medium of exchange removes:",
+     "options": [
+      "Double coincidence of wants",
+      "Need for goods",
+      "Trade",
+      "Banks"
+     ],
+     "answer": 0,
+     "explanation": "Barter problem."
+    },
+    {
+     "id": "ss10-ch20-s3-02",
+     "q": "Modern currency is accepted because:",
+     "options": [
+      "Authorised by govt",
+      "Made of gold",
+      "It's paper",
+      "Banks like it"
+     ],
+     "answer": 0,
+     "explanation": "Legal tender."
+    },
+    {
+     "id": "ss10-ch20-s3-03",
+     "q": "In India, currency notes are issued by:",
+     "options": [
+      "RBI",
+      "SBI",
+      "Finance Ministry only",
+      "Parliament"
+     ],
+     "answer": 0,
+     "explanation": "Central bank."
+    },
+    {
+     "id": "ss10-ch20-s3-04",
+     "q": "Demand deposits can be withdrawn:",
+     "options": [
+      "On demand",
+      "Only yearly",
+      "Never",
+      "After 10 years"
+     ],
+     "answer": 0,
+     "explanation": "Cheques."
+    },
+    {
+     "id": "ss10-ch20-s3-05",
+     "q": "Banks keep as cash reserve:",
+     "options": [
+      "A small part of deposits",
+      "All deposits",
+      "None",
+      "Double"
+     ],
+     "answer": 0,
+     "explanation": "Rest lent."
+    },
+    {
+     "id": "ss10-ch20-s3-06",
+     "q": "Bank's main income comes from:",
+     "options": [
+      "Difference between loan and deposit interest",
+      "Printing money",
+      "Taxes",
+      "Donations"
+     ],
+     "answer": 0,
+     "explanation": "Spread."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch20-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch20-s4-01",
+     "q": "Collateral is:",
+     "options": [
+      "Asset pledged against a loan",
+      "Interest",
+      "Salary",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Security."
+    },
+    {
+     "id": "ss10-ch20-s4-02",
+     "q": "Terms of credit include:",
+     "options": [
+      "Interest rate, collateral, repayment mode",
+      "Only colour",
+      "Only time",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Conditions."
+    },
+    {
+     "id": "ss10-ch20-s4-03",
+     "q": "Informal lenders include:",
+     "options": [
+      "Moneylenders, traders",
+      "Banks",
+      "Cooperatives",
+      "RBI"
+     ],
+     "answer": 0,
+     "explanation": "Unregulated."
+    },
+    {
+     "id": "ss10-ch20-s4-04",
+     "q": "Debt trap happens when:",
+     "options": [
+      "Borrower can't repay and borrows more",
+      "Loan repaid",
+      "No loan",
+      "Savings grow"
+     ],
+     "answer": 0,
+     "explanation": "Risk."
+    },
+    {
+     "id": "ss10-ch20-s4-05",
+     "q": "Formal credit is supervised by:",
+     "options": [
+      "RBI",
+      "Moneylenders",
+      "Traders",
+      "Landlords"
+     ],
+     "answer": 0,
+     "explanation": "Regulation."
+    },
+    {
+     "id": "ss10-ch20-s4-06",
+     "q": "Rich households get credit mostly from:",
+     "options": [
+      "Formal sources",
+      "Informal sources",
+      "Nobody",
+      "Friends only"
+     ],
+     "answer": 0,
+     "explanation": "Inequality."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch20-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch20-s5-01",
+     "q": "SHGs usually have members:",
+     "options": [
+      "15–20",
+      "2",
+      "500",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Small group."
+    },
+    {
+     "id": "ss10-ch20-s5-02",
+     "q": "SHGs help:",
+     "options": [
+      "Poor women save and borrow",
+      "Big companies",
+      "Kings",
+      "Only banks"
+     ],
+     "answer": 0,
+     "explanation": "Empowerment."
+    },
+    {
+     "id": "ss10-ch20-s5-03",
+     "q": "Grameen Bank was founded by:",
+     "options": [
+      "Muhammad Yunus",
+      "Amartya Sen",
+      "Manmohan Singh",
+      "Raghuram Rajan"
+     ],
+     "answer": 0,
+     "explanation": "Bangladesh."
+    },
+    {
+     "id": "ss10-ch20-s5-04",
+     "q": "Cheque is:",
+     "options": [
+      "A paper instructing bank to pay",
+      "Currency",
+      "Loan",
+      "Coin"
+     ],
+     "answer": 0,
+     "explanation": "Demand deposit."
+    },
+    {
+     "id": "ss10-ch20-s5-05",
+     "q": "Cheap and affordable credit is vital for:",
+     "options": [
+      "Development",
+      "Debt traps",
+      "Inflation only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Growth."
+    },
+    {
+     "id": "ss10-ch20-s5-06",
+     "q": "High informal interest rates:",
+     "options": [
+      "Reduce borrower's income",
+      "Increase it",
+      "Help always",
+      "Are illegal everywhere"
+     ],
+     "answer": 0,
+     "explanation": "Burden."
+    }
+   ]
   }
  ],
  "papers": [

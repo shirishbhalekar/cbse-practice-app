@@ -156,6 +156,237 @@
      "explanation": "They neutralise excess acid."
     }
    ]
+  },
+  {
+   "id": "s10-ch02-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch02-s3-01",
+     "q": "Acids turn blue litmus:",
+     "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Colourless"
+     ],
+     "answer": 0,
+     "explanation": "Acid test."
+    },
+    {
+     "id": "s10-ch02-s3-02",
+     "q": "Phenolphthalein in a base turns:",
+     "options": [
+      "Pink",
+      "Colourless",
+      "Yellow",
+      "Blue"
+     ],
+     "answer": 0,
+     "explanation": "Indicator."
+    },
+    {
+     "id": "s10-ch02-s3-03",
+     "q": "Acid + metal usually gives:",
+     "options": [
+      "Salt + hydrogen",
+      "Salt + water",
+      "Base + oxygen",
+      "Only water"
+     ],
+     "answer": 0,
+     "explanation": "H₂ gas."
+    },
+    {
+     "id": "s10-ch02-s3-04",
+     "q": "Acid + metal carbonate gives:",
+     "options": [
+      "Salt + CO₂ + water",
+      "Salt + H₂",
+      "Only salt",
+      "Base"
+     ],
+     "answer": 0,
+     "explanation": "Effervescence."
+    },
+    {
+     "id": "s10-ch02-s3-05",
+     "q": "Neutralisation gives:",
+     "options": [
+      "Salt and water",
+      "Acid and base",
+      "Hydrogen",
+      "Oxygen"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "s10-ch02-s3-06",
+     "q": "Bases soluble in water are called:",
+     "options": [
+      "Alkalis",
+      "Acids",
+      "Salts",
+      "Oxides"
+     ],
+     "answer": 0,
+     "explanation": "Alkali."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch02-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch02-s4-01",
+     "q": "pH of pure water:",
+     "options": [
+      "7",
+      "0",
+      "14",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Neutral."
+    },
+    {
+     "id": "s10-ch02-s4-02",
+     "q": "A solution with pH 2 is:",
+     "options": [
+      "Strongly acidic",
+      "Weakly acidic",
+      "Neutral",
+      "Basic"
+     ],
+     "answer": 0,
+     "explanation": "Low pH."
+    },
+    {
+     "id": "s10-ch02-s4-03",
+     "q": "Tooth decay starts when mouth pH falls below:",
+     "options": [
+      "5.5",
+      "8",
+      "7.5",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "Enamel dissolves."
+    },
+    {
+     "id": "s10-ch02-s4-04",
+     "q": "Bee sting is treated with:",
+     "options": [
+      "Baking soda",
+      "Vinegar",
+      "Lemon juice",
+      "Salt water"
+     ],
+     "answer": 0,
+     "explanation": "Neutralise methanoic acid."
+    },
+    {
+     "id": "s10-ch02-s4-05",
+     "q": "Chemical name of baking soda:",
+     "options": [
+      "Sodium hydrogencarbonate",
+      "Sodium carbonate",
+      "Calcium carbonate",
+      "Sodium chloride"
+     ],
+     "answer": 0,
+     "explanation": "NaHCO₃."
+    },
+    {
+     "id": "s10-ch02-s4-06",
+     "q": "Washing soda is:",
+     "options": [
+      "Na₂CO₃·10H₂O",
+      "NaHCO₃",
+      "CaOCl₂",
+      "CaSO₄·½H₂O"
+     ],
+     "answer": 0,
+     "explanation": "Decahydrate."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch02-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch02-s5-01",
+     "q": "Bleaching powder is made by passing chlorine over:",
+     "options": [
+      "Dry slaked lime",
+      "Washing soda",
+      "Gypsum",
+      "Common salt"
+     ],
+     "answer": 0,
+     "explanation": "Ca(OH)₂."
+    },
+    {
+     "id": "s10-ch02-s5-02",
+     "q": "Plaster of Paris on adding water becomes:",
+     "options": [
+      "Gypsum",
+      "Lime",
+      "Soda",
+      "Chalk"
+     ],
+     "answer": 0,
+     "explanation": "Sets hard."
+    },
+    {
+     "id": "s10-ch02-s5-03",
+     "q": "Chlor-alkali process electrolyses:",
+     "options": [
+      "Brine",
+      "Pure water",
+      "Vinegar",
+      "Milk"
+     ],
+     "answer": 0,
+     "explanation": "NaCl solution."
+    },
+    {
+     "id": "s10-ch02-s5-04",
+     "q": "Water of crystallisation in CuSO₄·5H₂O:",
+     "options": [
+      "5 molecules",
+      "1 molecule",
+      "10 molecules",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Pentahydrate."
+    },
+    {
+     "id": "s10-ch02-s5-05",
+     "q": "Diluting an acid: add:",
+     "options": [
+      "Acid slowly to water",
+      "Water to acid quickly",
+      "Both at once",
+      "Acid to ice only"
+     ],
+     "answer": 0,
+     "explanation": "Exothermic, safety."
+    },
+    {
+     "id": "s10-ch02-s5-06",
+     "q": "Antacids contain:",
+     "options": [
+      "Mild bases like Mg(OH)₂",
+      "Strong acids",
+      "Salt",
+      "Sugar"
+     ],
+     "answer": 0,
+     "explanation": "Neutralise acidity."
+    }
+   ]
   }
  ],
  "papers": [

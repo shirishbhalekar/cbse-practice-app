@@ -156,6 +156,237 @@
      "explanation": "Shared infrastructure."
     }
    ]
+  },
+  {
+   "id": "ss10-ch11-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch11-s3-01",
+     "q": "Manufacturing is part of the:",
+     "options": [
+      "Secondary sector",
+      "Primary",
+      "Tertiary",
+      "Quaternary only"
+     ],
+     "answer": 0,
+     "explanation": "Processing."
+    },
+    {
+     "id": "ss10-ch11-s3-02",
+     "q": "Agro-based industry example:",
+     "options": [
+      "Cotton textile",
+      "Iron and steel",
+      "Cement",
+      "Petrochemicals"
+     ],
+     "answer": 0,
+     "explanation": "Raw material from farms."
+    },
+    {
+     "id": "ss10-ch11-s3-03",
+     "q": "First successful cotton mill in India:",
+     "options": [
+      "Mumbai, 1854",
+      "Kolkata, 1900",
+      "Delhi, 1947",
+      "Chennai, 1800"
+     ],
+     "answer": 0,
+     "explanation": "Bombay."
+    },
+    {
+     "id": "ss10-ch11-s3-04",
+     "q": "Jute mills are concentrated along the:",
+     "options": [
+      "Hugli river",
+      "Narmada",
+      "Ganga in UP",
+      "Kaveri"
+     ],
+     "answer": 0,
+     "explanation": "Bengal."
+    },
+    {
+     "id": "ss10-ch11-s3-05",
+     "q": "Sugar mills are shifting to the south because of:",
+     "options": [
+      "Higher sucrose cane and longer season",
+      "More snow",
+      "Cold",
+      "Deserts"
+     ],
+     "answer": 0,
+     "explanation": "Cane quality."
+    },
+    {
+     "id": "ss10-ch11-s3-06",
+     "q": "Iron and steel industry is a:",
+     "options": [
+      "Basic industry",
+      "Small-scale",
+      "Cottage",
+      "Agro"
+     ],
+     "answer": 0,
+     "explanation": "Heavy."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch11-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch11-s4-01",
+     "q": "Cement plants need:",
+     "options": [
+      "Limestone, silica, gypsum",
+      "Cotton",
+      "Jute",
+      "Tea"
+     ],
+     "answer": 0,
+     "explanation": "Raw materials."
+    },
+    {
+     "id": "ss10-ch11-s4-02",
+     "q": "Bengaluru is known as India's:",
+     "options": [
+      "Electronics/IT capital",
+      "Steel city",
+      "Jute city",
+      "Tea capital"
+     ],
+     "answer": 0,
+     "explanation": "Silicon Valley."
+    },
+    {
+     "id": "ss10-ch11-s4-03",
+     "q": "Fertilizer industry is centred on:",
+     "options": [
+      "Nitrogenous fertilizers (urea)",
+      "Only potash",
+      "Silk",
+      "Coal"
+     ],
+     "answer": 0,
+     "explanation": "Urea."
+    },
+    {
+     "id": "ss10-ch11-s4-04",
+     "q": "NTPC is linked to:",
+     "options": [
+      "Power generation",
+      "Textiles",
+      "Tea",
+      "Shipping only"
+     ],
+     "answer": 0,
+     "explanation": "Thermal power."
+    },
+    {
+     "id": "ss10-ch11-s4-05",
+     "q": "Public sector industry example:",
+     "options": [
+      "SAIL",
+      "Tata Steel",
+      "Bajaj Auto",
+      "Dabur"
+     ],
+     "answer": 0,
+     "explanation": "Govt owned."
+    },
+    {
+     "id": "ss10-ch11-s4-06",
+     "q": "Joint sector example:",
+     "options": [
+      "Oil India Ltd",
+      "SAIL",
+      "Dabur",
+      "TISCO"
+     ],
+     "answer": 0,
+     "explanation": "Public + private."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch11-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch11-s5-01",
+     "q": "Industries cause air pollution through:",
+     "options": [
+      "Smoke and harmful gases",
+      "Planting trees",
+      "Clean water",
+      "Solar panels"
+     ],
+     "answer": 0,
+     "explanation": "Emissions."
+    },
+    {
+     "id": "ss10-ch11-s5-02",
+     "q": "Thermal pollution is caused by:",
+     "options": [
+      "Hot water from factories/power plants",
+      "Cold rain",
+      "Ice",
+      "Sunlight only"
+     ],
+     "answer": 0,
+     "explanation": "Rivers."
+    },
+    {
+     "id": "ss10-ch11-s5-03",
+     "q": "Chotanagpur plateau has many steel plants because:",
+     "options": [
+      "Iron ore, coal and cheap labour are nearby",
+      "Snow",
+      "Sea",
+      "Deserts"
+     ],
+     "answer": 0,
+     "explanation": "Raw materials."
+    },
+    {
+     "id": "ss10-ch11-s5-04",
+     "q": "Automobile hubs include:",
+     "options": [
+      "Gurugram, Pune, Chennai",
+      "Shimla",
+      "Leh",
+      "Port Blair"
+     ],
+     "answer": 0,
+     "explanation": "Clusters."
+    },
+    {
+     "id": "ss10-ch11-s5-05",
+     "q": "Aluminium smelting needs a lot of:",
+     "options": [
+      "Electricity",
+      "Water only",
+      "Wood",
+      "Cotton"
+     ],
+     "answer": 0,
+     "explanation": "Energy-intensive."
+    },
+    {
+     "id": "ss10-ch11-s5-06",
+     "q": "Treatment of industrial effluents is done in:",
+     "options": [
+      "Primary, secondary and tertiary stages",
+      "One step",
+      "No steps",
+      "Only air"
+     ],
+     "answer": 0,
+     "explanation": "Treatment."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "r² scales by 4."
     }
    ]
+  },
+  {
+   "id": "m10-ch11-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch11-s3-01",
+     "q": "Area of sector with angle θ:",
+     "options": [
+      "(θ/360) × πr²",
+      "(θ/360) × 2πr",
+      "πr²",
+      "θr"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m10-ch11-s3-02",
+     "q": "Length of arc with angle θ:",
+     "options": [
+      "(θ/360) × 2πr",
+      "(θ/360) × πr²",
+      "2πr",
+      "θr²"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m10-ch11-s3-03",
+     "q": "Area of quadrant of circle r = 14 (π = 22/7):",
+     "options": [
+      "154",
+      "616",
+      "308",
+      "44"
+     ],
+     "answer": 0,
+     "explanation": "¼ × 616."
+    },
+    {
+     "id": "m10-ch11-s3-04",
+     "q": "Arc length of 60° sector, r = 21 (π = 22/7):",
+     "options": [
+      "22",
+      "44",
+      "66",
+      "11"
+     ],
+     "answer": 0,
+     "explanation": "1/6 × 132."
+    },
+    {
+     "id": "m10-ch11-s3-05",
+     "q": "Area of segment = area of sector −",
+     "options": [
+      "Area of triangle",
+      "Area of circle",
+      "Arc length",
+      "Radius²"
+     ],
+     "answer": 0,
+     "explanation": "Segment."
+    },
+    {
+     "id": "m10-ch11-s3-06",
+     "q": "Minute hand 14 cm sweeps in 5 minutes area (π = 22/7):",
+     "options": [
+      "51.33 cm²",
+      "154 cm²",
+      "616 cm²",
+      "25 cm²"
+     ],
+     "answer": 0,
+     "explanation": "30° sector: 616/12."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch11-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch11-s4-01",
+     "q": "Area of circle with circumference 44 cm:",
+     "options": [
+      "154 cm²",
+      "616 cm²",
+      "44 cm²",
+      "77 cm²"
+     ],
+     "answer": 0,
+     "explanation": "r = 7."
+    },
+    {
+     "id": "m10-ch11-s4-02",
+     "q": "Perimeter of semicircle r = 7 (π = 22/7):",
+     "options": [
+      "36 cm",
+      "22 cm",
+      "44 cm",
+      "29 cm"
+     ],
+     "answer": 0,
+     "explanation": "πr + 2r."
+    },
+    {
+     "id": "m10-ch11-s4-03",
+     "q": "Sector of 90° from circle r = 10 (π = 3.14):",
+     "options": [
+      "78.5",
+      "314",
+      "157",
+      "31.4"
+     ],
+     "answer": 0,
+     "explanation": "¼ × 314."
+    },
+    {
+     "id": "m10-ch11-s4-04",
+     "q": "Wheel radius 35 cm; revolutions in 1.1 km (π = 22/7):",
+     "options": [
+      "500",
+      "250",
+      "1000",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "110000/220."
+    },
+    {
+     "id": "m10-ch11-s4-05",
+     "q": "Area of a ring with R = 10, r = 6 (π = 3.14):",
+     "options": [
+      "200.96",
+      "314",
+      "113.04",
+      "50.24"
+     ],
+     "answer": 0,
+     "explanation": "π(100 − 36)."
+    },
+    {
+     "id": "m10-ch11-s4-06",
+     "q": "If radius is halved, area becomes:",
+     "options": [
+      "1/4",
+      "1/2",
+      "2 times",
+      "4 times"
+     ],
+     "answer": 0,
+     "explanation": "r²."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch11-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch11-s5-01",
+     "q": "Area of minor segment, 90°, r = 10 (π = 3.14):",
+     "options": [
+      "28.5",
+      "78.5",
+      "50",
+      "21.5"
+     ],
+     "answer": 0,
+     "explanation": "78.5 − 50."
+    },
+    {
+     "id": "m10-ch11-s5-02",
+     "q": "Major sector area = πr² −",
+     "options": [
+      "Minor sector area",
+      "Arc length",
+      "Triangle area",
+      "Radius"
+     ],
+     "answer": 0,
+     "explanation": "Complement."
+    },
+    {
+     "id": "m10-ch11-s5-03",
+     "q": "Angle of sector with area 1/6 of circle:",
+     "options": [
+      "60°",
+      "30°",
+      "90°",
+      "45°"
+     ],
+     "answer": 0,
+     "explanation": "360/6."
+    },
+    {
+     "id": "m10-ch11-s5-04",
+     "q": "Distance covered by tip of 7 cm minute hand in 1 hour (π = 22/7):",
+     "options": [
+      "44 cm",
+      "22 cm",
+      "154 cm",
+      "14 cm"
+     ],
+     "answer": 0,
+     "explanation": "2πr."
+    },
+    {
+     "id": "m10-ch11-s5-05",
+     "q": "Area swept by a 7 cm minute hand in 15 min (π = 22/7):",
+     "options": [
+      "38.5 cm²",
+      "154 cm²",
+      "77 cm²",
+      "11 cm²"
+     ],
+     "answer": 0,
+     "explanation": "Quarter."
+    },
+    {
+     "id": "m10-ch11-s5-06",
+     "q": "Ratio of areas of circles with radii 2 and 3:",
+     "options": [
+      "4 : 9",
+      "2 : 3",
+      "8 : 27",
+      "3 : 2"
+     ],
+     "answer": 0,
+     "explanation": "r²."
+    }
+   ]
   }
  ],
  "papers": [

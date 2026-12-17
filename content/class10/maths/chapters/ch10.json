@@ -156,6 +156,237 @@
      "explanation": "Congruent right triangles show it."
     }
    ]
+  },
+  {
+   "id": "m10-ch10-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch10-s3-01",
+     "q": "Tangent to a circle is ___ to radius at point of contact.",
+     "options": [
+      "Perpendicular",
+      "Parallel",
+      "Equal",
+      "At 45°"
+     ],
+     "answer": 0,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m10-ch10-s3-02",
+     "q": "Number of tangents from an external point:",
+     "options": [
+      "2",
+      "1",
+      "0",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "Two."
+    },
+    {
+     "id": "m10-ch10-s3-03",
+     "q": "Tangents from an external point are:",
+     "options": [
+      "Equal in length",
+      "Unequal",
+      "Parallel",
+      "Perpendicular always"
+     ],
+     "answer": 0,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m10-ch10-s3-04",
+     "q": "Tangents at ends of a diameter are:",
+     "options": [
+      "Parallel",
+      "Perpendicular",
+      "Intersecting",
+      "Equal to diameter"
+     ],
+     "answer": 0,
+     "explanation": "Both ⟂ diameter."
+    },
+    {
+     "id": "m10-ch10-s3-05",
+     "q": "Number of tangents from a point inside a circle:",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "None."
+    },
+    {
+     "id": "m10-ch10-s3-06",
+     "q": "A line meeting circle at two points:",
+     "options": [
+      "Secant",
+      "Tangent",
+      "Radius",
+      "Diameter"
+     ],
+     "answer": 0,
+     "explanation": "Secant."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch10-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch10-s4-01",
+     "q": "Tangent length from point 13 cm from centre, radius 5:",
+     "options": [
+      "12 cm",
+      "8 cm",
+      "18 cm",
+      "10 cm"
+     ],
+     "answer": 0,
+     "explanation": "√(169 − 25)."
+    },
+    {
+     "id": "m10-ch10-s4-02",
+     "q": "Number of tangents parallel to a given tangent:",
+     "options": [
+      "1",
+      "2",
+      "0",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "Opposite end."
+    },
+    {
+     "id": "m10-ch10-s4-03",
+     "q": "Angle between tangents from external point and angle at centre are:",
+     "options": [
+      "Supplementary",
+      "Equal",
+      "Complementary",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Quadrilateral."
+    },
+    {
+     "id": "m10-ch10-s4-04",
+     "q": "If angle between two tangents is 70°, angle at centre:",
+     "options": [
+      "110°",
+      "70°",
+      "20°",
+      "140°"
+     ],
+     "answer": 0,
+     "explanation": "180 − 70."
+    },
+    {
+     "id": "m10-ch10-s4-05",
+     "q": "Quadrilateral circumscribing a circle: AB + CD =",
+     "options": [
+      "AD + BC",
+      "AC + BD",
+      "2AB",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "Equal tangents."
+    },
+    {
+     "id": "m10-ch10-s4-06",
+     "q": "Point of contact is where:",
+     "options": [
+      "Tangent touches circle",
+      "Secant enters",
+      "Diameter ends",
+      "Centre"
+     ],
+     "answer": 0,
+     "explanation": "Contact."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch10-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch10-s5-01",
+     "q": "Radius 3 cm, tangent from point 5 cm away: length:",
+     "options": [
+      "4 cm",
+      "2 cm",
+      "8 cm",
+      "√34 cm"
+     ],
+     "answer": 0,
+     "explanation": "3-4-5."
+    },
+    {
+     "id": "m10-ch10-s5-02",
+     "q": "Parallelogram circumscribing a circle is a:",
+     "options": [
+      "Rhombus",
+      "Rectangle",
+      "Trapezium",
+      "Kite"
+     ],
+     "answer": 0,
+     "explanation": "Equal sides."
+    },
+    {
+     "id": "m10-ch10-s5-03",
+     "q": "Chord of larger circle tangent to smaller concentric circle is ___ at contact point.",
+     "options": [
+      "Bisected",
+      "Trisected",
+      "Doubled",
+      "Not divided"
+     ],
+     "answer": 0,
+     "explanation": "Perpendicular from centre."
+    },
+    {
+     "id": "m10-ch10-s5-04",
+     "q": "Concentric circles radii 5 and 3: chord of larger touching smaller:",
+     "options": [
+      "8 cm",
+      "4 cm",
+      "6 cm",
+      "10 cm"
+     ],
+     "answer": 0,
+     "explanation": "2 × 4."
+    },
+    {
+     "id": "m10-ch10-s5-05",
+     "q": "Maximum tangents a circle can have:",
+     "options": [
+      "Infinitely many",
+      "2",
+      "4",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Each point."
+    },
+    {
+     "id": "m10-ch10-s5-06",
+     "q": "Angle between tangent and radius at contact:",
+     "options": [
+      "90°",
+      "0°",
+      "45°",
+      "180°"
+     ],
+     "answer": 0,
+     "explanation": "Perpendicular."
+    }
+   ]
   }
  ],
  "papers": [

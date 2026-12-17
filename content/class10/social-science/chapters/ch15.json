@@ -156,6 +156,237 @@
      "explanation": "India has no official religion."
     }
    ]
+  },
+  {
+   "id": "ss10-ch15-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch15-s3-01",
+     "q": "Sexual division of labour means:",
+     "options": [
+      "Work assigned by gender",
+      "Equal sharing",
+      "No work",
+      "Machine work"
+     ],
+     "answer": 0,
+     "explanation": "Household."
+    },
+    {
+     "id": "ss10-ch15-s3-02",
+     "q": "Feminist movements demand:",
+     "options": [
+      "Equal rights and opportunities for women",
+      "Male dominance",
+      "Separate countries",
+      "No education"
+     ],
+     "answer": 0,
+     "explanation": "Equality."
+    },
+    {
+     "id": "ss10-ch15-s3-03",
+     "q": "Women's share in Lok Sabha has historically been:",
+     "options": [
+      "Low (well under a third)",
+      "Over half",
+      "Equal",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Under-representation."
+    },
+    {
+     "id": "ss10-ch15-s3-04",
+     "q": "Women's reservation in Parliament was passed in:",
+     "options": [
+      "2023",
+      "1992",
+      "1950",
+      "2010"
+     ],
+     "answer": 0,
+     "explanation": "Nari Shakti Vandan."
+    },
+    {
+     "id": "ss10-ch15-s3-05",
+     "q": "Child sex ratio in India is:",
+     "options": [
+      "Below the natural level",
+      "Exactly equal",
+      "Above males",
+      "Not measured"
+     ],
+     "answer": 0,
+     "explanation": "Gender bias."
+    },
+    {
+     "id": "ss10-ch15-s3-06",
+     "q": "Patriarchy means:",
+     "options": [
+      "Social system valuing men more",
+      "Rule by mothers",
+      "Equality",
+      "Democracy"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch15-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch15-s4-01",
+     "q": "Communalism is:",
+     "options": [
+      "Using religion to divide and seek power",
+      "Respecting all religions",
+      "Secular law",
+      "Equal treatment"
+     ],
+     "answer": 0,
+     "explanation": "Ideology."
+    },
+    {
+     "id": "ss10-ch15-s4-02",
+     "q": "India is a secular state because:",
+     "options": [
+      "No official religion",
+      "Hindu religion is official",
+      "Religion banned",
+      "Only one faith allowed"
+     ],
+     "answer": 0,
+     "explanation": "Constitution."
+    },
+    {
+     "id": "ss10-ch15-s4-03",
+     "q": "Gandhiji believed religion should be:",
+     "options": [
+      "The guide of ethics in politics",
+      "Kept out entirely",
+      "Used for violence",
+      "Imposed"
+     ],
+     "answer": 0,
+     "explanation": "Ethics."
+    },
+    {
+     "id": "ss10-ch15-s4-04",
+     "q": "Casteism leads to:",
+     "options": [
+      "Discrimination based on caste",
+      "Equality",
+      "Unity",
+      "Secularism"
+     ],
+     "answer": 0,
+     "explanation": "Harm."
+    },
+    {
+     "id": "ss10-ch15-s4-05",
+     "q": "Reformers against caste included:",
+     "options": [
+      "Jyotiba Phule and Ambedkar",
+      "Bismarck",
+      "Hitler",
+      "Mussolini"
+     ],
+     "answer": 0,
+     "explanation": "Reformers."
+    },
+    {
+     "id": "ss10-ch15-s4-06",
+     "q": "Caste in politics may lead to:",
+     "options": [
+      "Vote banks and divisions",
+      "No elections",
+      "Monarchy",
+      "Free markets only"
+     ],
+     "answer": 0,
+     "explanation": "Effect."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch15-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch15-s5-01",
+     "q": "A positive role of caste in politics:",
+     "options": [
+      "Gave Dalits/OBCs a voice",
+      "Increased untouchability",
+      "Ended elections",
+      "Removed rights"
+     ],
+     "answer": 0,
+     "explanation": "Empowerment."
+    },
+    {
+     "id": "ss10-ch15-s5-02",
+     "q": "Freedom of religion is a:",
+     "options": [
+      "Fundamental Right",
+      "Duty only",
+      "Directive",
+      "Privilege"
+     ],
+     "answer": 0,
+     "explanation": "Article 25."
+    },
+    {
+     "id": "ss10-ch15-s5-03",
+     "q": "Domestic violence laws protect mainly:",
+     "options": [
+      "Women",
+      "Companies",
+      "Parties",
+      "Kings"
+     ],
+     "answer": 0,
+     "explanation": "2005 Act."
+    },
+    {
+     "id": "ss10-ch15-s5-04",
+     "q": "Equal Remuneration Act ensures:",
+     "options": [
+      "Equal wages for equal work",
+      "Higher wages for men",
+      "No wages",
+      "Lower wages for women"
+     ],
+     "answer": 0,
+     "explanation": "1976."
+    },
+    {
+     "id": "ss10-ch15-s5-05",
+     "q": "Communal violence example in history:",
+     "options": [
+      "Partition riots",
+      "Green Revolution",
+      "Space mission",
+      "IT boom"
+     ],
+     "answer": 0,
+     "explanation": "1947."
+    },
+    {
+     "id": "ss10-ch15-s5-06",
+     "q": "Most elections are fought on:",
+     "options": [
+      "Many issues, not caste alone",
+      "Caste alone",
+      "Religion only",
+      "Gender only"
+     ],
+     "answer": 0,
+     "explanation": "Reality."
+    }
+   ]
   }
  ],
  "papers": [

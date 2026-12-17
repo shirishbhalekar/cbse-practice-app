@@ -156,6 +156,237 @@
      "explanation": "Human activities."
     }
    ]
+  },
+  {
+   "id": "ss10-ch07-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch07-s3-01",
+     "q": "Project Tiger was launched in:",
+     "options": [
+      "1973",
+      "1947",
+      "1990",
+      "2000"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "ss10-ch07-s3-02",
+     "q": "Indian Wildlife Protection Act:",
+     "options": [
+      "1972",
+      "1986",
+      "1992",
+      "1960"
+     ],
+     "answer": 0,
+     "explanation": "Protected habitats."
+    },
+    {
+     "id": "ss10-ch07-s3-03",
+     "q": "Chipko Movement started in:",
+     "options": [
+      "Himalayas (Uttarakhand)",
+      "Kerala",
+      "Rajasthan",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Hug trees."
+    },
+    {
+     "id": "ss10-ch07-s3-04",
+     "q": "Bishnois are known for protecting:",
+     "options": [
+      "Blackbuck and trees",
+      "Tigers only",
+      "Rivers",
+      "Coral"
+     ],
+     "answer": 0,
+     "explanation": "Rajasthan."
+    },
+    {
+     "id": "ss10-ch07-s3-05",
+     "q": "Forests for timber and other produce are:",
+     "options": [
+      "Reserved/protected/unclassed classes",
+      "Only national parks",
+      "Deserts",
+      "Cities"
+     ],
+     "answer": 0,
+     "explanation": "Classification."
+    },
+    {
+     "id": "ss10-ch07-s3-06",
+     "q": "Sacred groves are:",
+     "options": [
+      "Forests protected by communities for religious reasons",
+      "Plantations",
+      "Urban parks",
+      "Zoos"
+     ],
+     "answer": 0,
+     "explanation": "Tradition."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch07-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch07-s4-01",
+     "q": "An endangered species in India:",
+     "options": [
+      "Lion-tailed macaque",
+      "Crow",
+      "Sparrow",
+      "Rat"
+     ],
+     "answer": 0,
+     "explanation": "Endangered."
+    },
+    {
+     "id": "ss10-ch07-s4-02",
+     "q": "Extinct species in India:",
+     "options": [
+      "Asiatic cheetah",
+      "Tiger",
+      "Elephant",
+      "Peacock"
+     ],
+     "answer": 0,
+     "explanation": "Extinct by 1952."
+    },
+    {
+     "id": "ss10-ch07-s4-03",
+     "q": "Joint Forest Management began in Odisha in:",
+     "options": [
+      "1988",
+      "1972",
+      "2000",
+      "1960"
+     ],
+     "answer": 0,
+     "explanation": "Community role."
+    },
+    {
+     "id": "ss10-ch07-s4-04",
+     "q": "Beej Bachao Andolan promotes:",
+     "options": [
+      "Traditional seeds and diverse crops",
+      "Chemical farming",
+      "Mining",
+      "Logging"
+     ],
+     "answer": 0,
+     "explanation": "Tehri."
+    },
+    {
+     "id": "ss10-ch07-s4-05",
+     "q": "Reserved forests make up about:",
+     "options": [
+      "More than half of total forest land",
+      "5%",
+      "100%",
+      "1%"
+     ],
+     "answer": 0,
+     "explanation": "Most valuable."
+    },
+    {
+     "id": "ss10-ch07-s4-06",
+     "q": "Sariska is a:",
+     "options": [
+      "Tiger reserve",
+      "Bird sanctuary only",
+      "Coral reef",
+      "Desert park"
+     ],
+     "answer": 0,
+     "explanation": "Rajasthan."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch07-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch07-s5-01",
+     "q": "Main cause of forest loss in colonial times:",
+     "options": [
+      "Railways, agriculture and commercial forestry",
+      "Tourism",
+      "IT",
+      "Space"
+     ],
+     "answer": 0,
+     "explanation": "Expansion."
+    },
+    {
+     "id": "ss10-ch07-s5-02",
+     "q": "Vulnerable species may become endangered if:",
+     "options": [
+      "Negative factors continue",
+      "Protected well",
+      "Population grows",
+      "Habitat improves"
+     ],
+     "answer": 0,
+     "explanation": "Risk."
+    },
+    {
+     "id": "ss10-ch07-s5-03",
+     "q": "Species found only in a particular area:",
+     "options": [
+      "Endemic",
+      "Normal",
+      "Rare",
+      "Extinct"
+     ],
+     "answer": 0,
+     "explanation": "e.g. Andaman teal."
+    },
+    {
+     "id": "ss10-ch07-s5-04",
+     "q": "Mining hurts wildlife by:",
+     "options": [
+      "Destroying habitats",
+      "Creating forests",
+      "Cleaning rivers",
+      "Adding species"
+     ],
+     "answer": 0,
+     "explanation": "Habitat loss."
+    },
+    {
+     "id": "ss10-ch07-s5-05",
+     "q": "Buxa Tiger Reserve is threatened by:",
+     "options": [
+      "Dolomite mining",
+      "Tourism only",
+      "Floods",
+      "Fishing"
+     ],
+     "answer": 0,
+     "explanation": "West Bengal."
+    },
+    {
+     "id": "ss10-ch07-s5-06",
+     "q": "Biodiversity is important because:",
+     "options": [
+      "All species are interdependent",
+      "Only humans matter",
+      "It's useless",
+      "It's costly"
+     ],
+     "answer": 0,
+     "explanation": "Web of life."
+    }
+   ]
   }
  ],
  "papers": [

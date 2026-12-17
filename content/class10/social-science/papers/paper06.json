@@ -1,0 +1,68 @@
+{
+ "id": "ss10-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Geography: Manufacturing Industries) and Chapter 12 (Geography: Lifelines of National Economy).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Why is the iron and steel industry called a basic industry?",
+     "answer": "Other industries depend on it for machinery and raw material.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the two corridors of the national highway network.",
+     "answer": "North–South (Srinagar–Kanyakumari) and East–West (Silchar–Porbandar).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Suggest three measures to control industrial pollution.",
+     "answer": "Treatment of effluents, electrostatic precipitators, energy saving, minimise water use.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Explain the importance of railways in India.",
+     "answer": "Carry bulk goods and people over long distances; integrate economy; cheap.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how industries and transport are complementary and give two features of Indian sea ports.",
+     "answer": "Industries need raw materials moved in and goods out; transport earns from industry. Ports: Kandla tidal, Mumbai largest natural, Vizag deepest landlocked.",
+     "scheme": [
+      "3 marks linkage",
+      "2 marks ports"
+     ]
+    }
+   ]
+  }
+ ]
+}

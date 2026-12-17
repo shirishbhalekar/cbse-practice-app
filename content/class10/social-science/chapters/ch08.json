@@ -156,6 +156,237 @@
      "explanation": "Purest form of water."
     }
    ]
+  },
+  {
+   "id": "ss10-ch08-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch08-s3-01",
+     "q": "About how much of Earth's water is fresh?",
+     "options": [
+      "2.5%",
+      "50%",
+      "25%",
+      "97%"
+     ],
+     "answer": 0,
+     "explanation": "Rest salty."
+    },
+    {
+     "id": "ss10-ch08-s3-02",
+     "q": "Multipurpose projects were called by Nehru:",
+     "options": [
+      "Temples of modern India",
+      "Old relics",
+      "Forts",
+      "Market places"
+     ],
+     "answer": 0,
+     "explanation": "Dams."
+    },
+    {
+     "id": "ss10-ch08-s3-03",
+     "q": "Bhakra Nangal dam is on the:",
+     "options": [
+      "Sutlej",
+      "Narmada",
+      "Krishna",
+      "Mahanadi"
+     ],
+     "answer": 0,
+     "explanation": "Punjab/HP."
+    },
+    {
+     "id": "ss10-ch08-s3-04",
+     "q": "Hirakud dam is on the:",
+     "options": [
+      "Mahanadi",
+      "Godavari",
+      "Ganga",
+      "Kaveri"
+     ],
+     "answer": 0,
+     "explanation": "Odisha."
+    },
+    {
+     "id": "ss10-ch08-s3-05",
+     "q": "Narmada Bachao Andolan opposed:",
+     "options": [
+      "Sardar Sarovar Dam",
+      "Bhakra dam",
+      "Tehri only",
+      "Hirakud"
+     ],
+     "answer": 0,
+     "explanation": "Displacement."
+    },
+    {
+     "id": "ss10-ch08-s3-06",
+     "q": "Rooftop rainwater harvesting is common in:",
+     "options": [
+      "Shillong and Rajasthan",
+      "Only Delhi",
+      "Antarctica",
+      "Sahara"
+     ],
+     "answer": 0,
+     "explanation": "Traditional."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch08-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch08-s4-01",
+     "q": "Water scarcity can be caused by:",
+     "options": [
+      "Overuse and unequal access",
+      "Only rain",
+      "Snow",
+      "Clouds"
+     ],
+     "answer": 0,
+     "explanation": "Human factors."
+    },
+    {
+     "id": "ss10-ch08-s4-02",
+     "q": "Guls or kuls are diversion channels in:",
+     "options": [
+      "Western Himalayas",
+      "Rajasthan",
+      "Kerala",
+      "Bengal"
+     ],
+     "answer": 0,
+     "explanation": "Hills."
+    },
+    {
+     "id": "ss10-ch08-s4-03",
+     "q": "Tankas are underground tanks in:",
+     "options": [
+      "Rajasthan",
+      "Assam",
+      "Goa",
+      "Punjab"
+     ],
+     "answer": 0,
+     "explanation": "Bikaner, Phalodi."
+    },
+    {
+     "id": "ss10-ch08-s4-04",
+     "q": "Bamboo drip irrigation is found in:",
+     "options": [
+      "Meghalaya",
+      "Gujarat",
+      "Punjab",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "200 years."
+    },
+    {
+     "id": "ss10-ch08-s4-05",
+     "q": "Inundation channels were used in:",
+     "options": [
+      "Bengal",
+      "Ladakh",
+      "Rajasthan",
+      "Tamil Nadu"
+     ],
+     "answer": 0,
+     "explanation": "Flood water."
+    },
+    {
+     "id": "ss10-ch08-s4-06",
+     "q": "Tamil Nadu has made rooftop harvesting:",
+     "options": [
+      "Compulsory for houses",
+      "Illegal",
+      "Optional only",
+      "Unknown"
+     ],
+     "answer": 0,
+     "explanation": "State law."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch08-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch08-s5-01",
+     "q": "A disadvantage of big dams:",
+     "options": [
+      "Displacement of local people",
+      "More fish",
+      "Free flowing rivers",
+      "No silt"
+     ],
+     "answer": 0,
+     "explanation": "Social cost."
+    },
+    {
+     "id": "ss10-ch08-s5-02",
+     "q": "Dams can cause floods if:",
+     "options": [
+      "Sediment builds and releases are poorly managed",
+      "Never",
+      "Always helpful",
+      "Only deserts"
+     ],
+     "answer": 0,
+     "explanation": "Siltation."
+    },
+    {
+     "id": "ss10-ch08-s5-03",
+     "q": "Water from palar pani refers to:",
+     "options": [
+      "Rainwater",
+      "Groundwater",
+      "Sea water",
+      "Sewage"
+     ],
+     "answer": 0,
+     "explanation": "Rajasthan."
+    },
+    {
+     "id": "ss10-ch08-s5-04",
+     "q": "Groundwater over-exploitation is high in:",
+     "options": [
+      "Punjab and Haryana",
+      "Mizoram",
+      "Sikkim",
+      "Andaman"
+     ],
+     "answer": 0,
+     "explanation": "Tube wells."
+    },
+    {
+     "id": "ss10-ch08-s5-05",
+     "q": "Industries add pressure on water by:",
+     "options": [
+      "Use and pollution",
+      "Cleaning rivers",
+      "Saving water always",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Demand."
+    },
+    {
+     "id": "ss10-ch08-s5-06",
+     "q": "Gendathur village (Karnataka) is known for:",
+     "options": [
+      "Rooftop rainwater harvesting",
+      "Mining",
+      "Big dam",
+      "Desert"
+     ],
+     "answer": 0,
+     "explanation": "Example."
+    }
+   ]
   }
  ],
  "papers": [

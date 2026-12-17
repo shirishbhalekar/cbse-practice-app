@@ -156,6 +156,237 @@
      "explanation": "Increased productivity."
     }
    ]
+  },
+  {
+   "id": "ss10-ch04-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch04-s3-01",
+     "q": "Proto-industrialisation means:",
+     "options": [
+      "Large-scale home production for international markets before factories",
+      "Factory boom",
+      "Agriculture only",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Pre-factory."
+    },
+    {
+     "id": "ss10-ch04-s3-02",
+     "q": "Earliest factories in England were in:",
+     "options": [
+      "Cotton spinning",
+      "Steel",
+      "Cars",
+      "Electronics"
+     ],
+     "answer": 0,
+     "explanation": "1730s on."
+    },
+    {
+     "id": "ss10-ch04-s3-03",
+     "q": "Spinning Jenny was invented by:",
+     "options": [
+      "James Hargreaves",
+      "James Watt",
+      "Arkwright",
+      "Edison"
+     ],
+     "answer": 0,
+     "explanation": "1764."
+    },
+    {
+     "id": "ss10-ch04-s3-04",
+     "q": "James Watt improved the:",
+     "options": [
+      "Steam engine",
+      "Telephone",
+      "Bulb",
+      "Loom"
+     ],
+     "answer": 0,
+     "explanation": "Newcomen's engine."
+    },
+    {
+     "id": "ss10-ch04-s3-05",
+     "q": "In Victorian Britain, upper classes preferred:",
+     "options": [
+      "Handmade goods",
+      "Machine goods",
+      "Plastic",
+      "Imports only"
+     ],
+     "answer": 0,
+     "explanation": "Refinement."
+    },
+    {
+     "id": "ss10-ch04-s3-06",
+     "q": "Gomasthas were:",
+     "options": [
+      "Paid servants supervising weavers",
+      "Kings",
+      "Merchants of China",
+      "Factory owners"
+     ],
+     "answer": 0,
+     "explanation": "East India Company."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch04-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch04-s4-01",
+     "q": "First cotton mill in Bombay came up in:",
+     "options": [
+      "1854",
+      "1900",
+      "1757",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Bombay."
+    },
+    {
+     "id": "ss10-ch04-s4-02",
+     "q": "Dwarkanath Tagore invested in:",
+     "options": [
+      "Industries in Bengal",
+      "Railways in England",
+      "Spices",
+      "Shipping in China only"
+     ],
+     "answer": 0,
+     "explanation": "Six companies."
+    },
+    {
+     "id": "ss10-ch04-s4-03",
+     "q": "Jamsetjee Jeejeebhoy made a fortune in:",
+     "options": [
+      "China trade",
+      "Steel only",
+      "Cars",
+      "IT"
+     ],
+     "answer": 0,
+     "explanation": "Parsi merchant."
+    },
+    {
+     "id": "ss10-ch04-s4-04",
+     "q": "Jobbers in Indian mills:",
+     "options": [
+      "Recruited workers",
+      "Owned mills",
+      "Were British officers",
+      "Made laws"
+     ],
+     "answer": 0,
+     "explanation": "Recruiters."
+    },
+    {
+     "id": "ss10-ch04-s4-05",
+     "q": "Fly shuttle helped weavers to:",
+     "options": [
+      "Weave wider cloth faster",
+      "Spin yarn",
+      "Dye cloth",
+      "Print"
+     ],
+     "answer": 0,
+     "explanation": "Handloom."
+    },
+    {
+     "id": "ss10-ch04-s4-06",
+     "q": "Swadeshi movement boosted:",
+     "options": [
+      "Indian industry",
+      "British imports",
+      "Indigo",
+      "Opium"
+     ],
+     "answer": 0,
+     "explanation": "Boycott."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch04-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch04-s5-01",
+     "q": "Manchester goods hurt Indian weavers because they were:",
+     "options": [
+      "Cheap machine-made",
+      "Costly",
+      "Handmade",
+      "Coarse only"
+     ],
+     "answer": 0,
+     "explanation": "Competition."
+    },
+    {
+     "id": "ss10-ch04-s5-02",
+     "q": "Calendars carried advertisements because they were:",
+     "options": [
+      "Used daily even by the illiterate",
+      "Expensive",
+      "Rare",
+      "Secret"
+     ],
+     "answer": 0,
+     "explanation": "Visibility."
+    },
+    {
+     "id": "ss10-ch04-s5-03",
+     "q": "Labels on Manchester cloth said:",
+     "options": [
+      "'Made in Manchester'",
+      "'Made in India'",
+      "'Swadeshi'",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Quality mark."
+    },
+    {
+     "id": "ss10-ch04-s5-04",
+     "q": "World War I helped Indian industry because:",
+     "options": [
+      "British imports declined and war demand rose",
+      "Factories closed",
+      "Exports stopped",
+      "Workers left"
+     ],
+     "answer": 0,
+     "explanation": "Opportunity."
+    },
+    {
+     "id": "ss10-ch04-s5-05",
+     "q": "Seasonal labour in Victorian Britain meant:",
+     "options": [
+      "Work only in certain seasons",
+      "Year-round jobs",
+      "No jobs",
+      "Child labour only"
+     ],
+     "answer": 0,
+     "explanation": "Gas works, ports."
+    },
+    {
+     "id": "ss10-ch04-s5-06",
+     "q": "Steam engines were slow to spread because:",
+     "options": [
+      "They were costly and repairs were hard",
+      "Banned",
+      "Unknown",
+      "Too small"
+     ],
+     "answer": 0,
+     "explanation": "Expensive."
+    }
+   ]
   }
  ],
  "papers": [

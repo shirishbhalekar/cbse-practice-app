@@ -156,6 +156,237 @@
      "explanation": "Oersted's observation."
     }
    ]
+  },
+  {
+   "id": "s10-ch12-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch12-s3-01",
+     "q": "Magnetic field lines emerge from:",
+     "options": [
+      "North pole",
+      "South pole",
+      "Centre",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "N to S outside."
+    },
+    {
+     "id": "s10-ch12-s3-02",
+     "q": "Field lines never:",
+     "options": [
+      "Intersect",
+      "Curve",
+      "Close",
+      "Exist"
+     ],
+     "answer": 0,
+     "explanation": "Unique direction."
+    },
+    {
+     "id": "s10-ch12-s3-03",
+     "q": "Field around a straight current wire is:",
+     "options": [
+      "Concentric circles",
+      "Straight lines",
+      "Absent",
+      "Radial"
+     ],
+     "answer": 0,
+     "explanation": "Oersted."
+    },
+    {
+     "id": "s10-ch12-s3-04",
+     "q": "Direction of field around a wire given by:",
+     "options": [
+      "Right-hand thumb rule",
+      "Fleming's left-hand rule",
+      "Ohm's law",
+      "Snell's law"
+     ],
+     "answer": 0,
+     "explanation": "Thumb rule."
+    },
+    {
+     "id": "s10-ch12-s3-05",
+     "q": "A solenoid's field inside is:",
+     "options": [
+      "Uniform",
+      "Zero",
+      "Circular",
+      "Random"
+     ],
+     "answer": 0,
+     "explanation": "Like a bar magnet."
+    },
+    {
+     "id": "s10-ch12-s3-06",
+     "q": "Soft iron core in a solenoid makes an:",
+     "options": [
+      "Electromagnet",
+      "Permanent magnet",
+      "Insulator",
+      "Fuse"
+     ],
+     "answer": 0,
+     "explanation": "Electromagnet."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch12-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch12-s4-01",
+     "q": "Force on a current-carrying conductor in a field: rule:",
+     "options": [
+      "Fleming's left-hand rule",
+      "Right-hand thumb rule",
+      "Fleming's right-hand rule",
+      "Lenz only"
+     ],
+     "answer": 0,
+     "explanation": "Motor."
+    },
+    {
+     "id": "s10-ch12-s4-02",
+     "q": "Electric motor converts:",
+     "options": [
+      "Electrical energy to mechanical",
+      "Mechanical to electrical",
+      "Heat to light",
+      "Light to heat"
+     ],
+     "answer": 0,
+     "explanation": "Motor."
+    },
+    {
+     "id": "s10-ch12-s4-03",
+     "q": "Split rings in a DC motor act as a:",
+     "options": [
+      "Commutator",
+      "Fuse",
+      "Brush",
+      "Magnet"
+     ],
+     "answer": 0,
+     "explanation": "Reverse current."
+    },
+    {
+     "id": "s10-ch12-s4-04",
+     "q": "Electromagnetic induction discovered by:",
+     "options": [
+      "Faraday",
+      "Ohm",
+      "Newton",
+      "Oersted"
+     ],
+     "answer": 0,
+     "explanation": "Faraday."
+    },
+    {
+     "id": "s10-ch12-s4-05",
+     "q": "Galvanometer detects:",
+     "options": [
+      "Current",
+      "Mass",
+      "Light",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "Small currents."
+    },
+    {
+     "id": "s10-ch12-s4-06",
+     "q": "Induced current direction is given by:",
+     "options": [
+      "Fleming's right-hand rule",
+      "Left-hand rule",
+      "Thumb rule",
+      "Ohm's law"
+     ],
+     "answer": 0,
+     "explanation": "Generator."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch12-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch12-s5-01",
+     "q": "Frequency of AC in India:",
+     "options": [
+      "50 Hz",
+      "60 Hz",
+      "100 Hz",
+      "220 Hz"
+     ],
+     "answer": 0,
+     "explanation": "India."
+    },
+    {
+     "id": "s10-ch12-s5-02",
+     "q": "Live wire insulation colour (old convention):",
+     "options": [
+      "Red",
+      "Green",
+      "Black",
+      "Blue"
+     ],
+     "answer": 0,
+     "explanation": "Live."
+    },
+    {
+     "id": "s10-ch12-s5-03",
+     "q": "Earth wire insulation colour:",
+     "options": [
+      "Green",
+      "Red",
+      "Black",
+      "Yellow"
+     ],
+     "answer": 0,
+     "explanation": "Earth."
+    },
+    {
+     "id": "s10-ch12-s5-04",
+     "q": "Earthing protects against:",
+     "options": [
+      "Electric shock from leakage",
+      "Overloading only",
+      "Low voltage",
+      "Magnetism"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "s10-ch12-s5-05",
+     "q": "Short circuit occurs when:",
+     "options": [
+      "Live and neutral touch",
+      "Fuse is fine",
+      "Switch is off",
+      "Bulb glows"
+     ],
+     "answer": 0,
+     "explanation": "Huge current."
+    },
+    {
+     "id": "s10-ch12-s5-06",
+     "q": "Overloading means:",
+     "options": [
+      "Too many appliances on one socket",
+      "No appliances",
+      "Low current",
+      "Earthing"
+     ],
+     "answer": 0,
+     "explanation": "Excess current."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,67 @@
+{
+ "id": "ss10-paper11",
+ "title": "Practice Paper 11: Chapters 20 and 21",
+ "chapters": [
+  20,
+  21
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 20 (Economics: Money and Credit) and Chapter 21 (Economics: Globalisation and the Indian Economy).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Why do banks keep only a part of deposits as cash?",
+     "answer": "Only a fraction is withdrawn on any day; rest lent to earn interest.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give two examples of MNCs in India.",
+     "answer": "Ford, Nokia / Cargill.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain three ways in which MNCs set up production.",
+     "answer": "Joint ventures, buying local companies, placing orders with small producers.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How has globalisation affected small producers?",
+     "answer": "Competition from cheap imports, units closed, job loss, some gained as suppliers.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how money solves the double coincidence of wants and the role of WTO in globalisation.",
+     "answer": "Money is accepted intermediate, removing need for matched wants. WTO sets trade rules, aims to liberalise trade, but developed countries keep barriers.",
+     "scheme": [
+      "2.5 marks each"
+     ]
+    }
+   ]
+  }
+ ]
+}

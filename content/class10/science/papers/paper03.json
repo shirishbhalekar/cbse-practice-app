@@ -1,0 +1,68 @@
+{
+ "id": "s10-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Life Processes) and Chapter 6 (Control and Coordination).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write the balanced equation of photosynthesis.",
+     "answer": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in sunlight, chlorophyll).",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the plant hormone for (a) phototropism (b) fruit ripening.",
+     "answer": "(a) auxin (b) ethylene.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Describe the pathway of glucose breakdown in three ways.",
+     "answer": "Glucose → pyruvate (cytoplasm); pyruvate → ethanol + CO₂ (yeast); → lactic acid (muscles); → CO₂ + H₂O + energy (mitochondria, O₂).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Explain a reflex arc with an example.",
+     "answer": "Stimulus → receptor → sensory neuron → spinal cord (relay) → motor neuron → effector; e.g. withdrawing hand from hot object.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Describe the structure and function of a nephron and how the body coordinates blood sugar using a hormone.",
+     "answer": "Glomerulus, Bowman's capsule, tubule, collecting duct; filtration, reabsorption, urine. Insulin from pancreas lowers blood sugar; feedback.",
+     "scheme": [
+      "3 marks nephron",
+      "2 marks insulin"
+     ]
+    }
+   ]
+  }
+ ]
+}

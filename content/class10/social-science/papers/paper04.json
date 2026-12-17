@@ -1,0 +1,68 @@
+{
+ "id": "ss10-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Geography: Forest and Wildlife Resources) and Chapter 8 (Geography: Water Resources).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What is Project Tiger?",
+     "answer": "1973 scheme to protect tigers and their habitats.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two traditional rainwater harvesting methods.",
+     "answer": "Tankas (Rajasthan), bamboo drip irrigation (Meghalaya).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Describe three ways communities have conserved forests.",
+     "answer": "Chipko movement, sacred groves, Joint Forest Management, Bishnois.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why are multipurpose projects opposed?",
+     "answer": "Displacement, loss of forests, siltation, floods, conflicts over water.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the classification of species by IUCN categories with examples, and how water scarcity may occur even with plenty of water.",
+     "answer": "Normal (cattle), endangered (tiger), vulnerable (Asiatic elephant), rare (Himalayan brown bear), endemic (Andaman teal), extinct (cheetah). Overuse, pollution, unequal access, large population.",
+     "scheme": [
+      "3 marks species",
+      "2 marks scarcity"
+     ]
+    }
+   ]
+  }
+ ]
+}

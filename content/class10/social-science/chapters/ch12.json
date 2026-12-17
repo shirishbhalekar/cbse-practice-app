@@ -156,6 +156,237 @@
      "explanation": "Reaches large audiences."
     }
    ]
+  },
+  {
+   "id": "ss10-ch12-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch12-s3-01",
+     "q": "Longest national highway is:",
+     "options": [
+      "NH-44",
+      "NH-1",
+      "NH-8",
+      "NH-2"
+     ],
+     "answer": 0,
+     "explanation": "Srinagar–Kanyakumari."
+    },
+    {
+     "id": "ss10-ch12-s3-02",
+     "q": "Golden Quadrilateral connects:",
+     "options": [
+      "Delhi, Kolkata, Chennai, Mumbai",
+      "Only Delhi–Mumbai",
+      "Northeast states",
+      "Islands"
+     ],
+     "answer": 0,
+     "explanation": "Four metros."
+    },
+    {
+     "id": "ss10-ch12-s3-03",
+     "q": "North–South corridor links:",
+     "options": [
+      "Srinagar and Kanyakumari",
+      "Silchar and Porbandar",
+      "Delhi and Kolkata",
+      "Mumbai and Goa"
+     ],
+     "answer": 0,
+     "explanation": "Corridor."
+    },
+    {
+     "id": "ss10-ch12-s3-04",
+     "q": "East–West corridor links:",
+     "options": [
+      "Silchar and Porbandar",
+      "Srinagar and Kanyakumari",
+      "Chennai and Delhi",
+      "Kochi and Kolkata"
+     ],
+     "answer": 0,
+     "explanation": "Corridor."
+    },
+    {
+     "id": "ss10-ch12-s3-05",
+     "q": "Border roads are built by:",
+     "options": [
+      "Border Roads Organisation",
+      "State PWD",
+      "NHAI only",
+      "Municipalities"
+     ],
+     "answer": 0,
+     "explanation": "BRO, 1960."
+    },
+    {
+     "id": "ss10-ch12-s3-06",
+     "q": "Railways in India are grouped into:",
+     "options": [
+      "Zones",
+      "States only",
+      "Districts",
+      "Villages"
+     ],
+     "answer": 0,
+     "explanation": "Zones."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch12-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch12-s4-01",
+     "q": "National Waterway 1 is on the:",
+     "options": [
+      "Ganga (Haldia–Prayagraj)",
+      "Brahmaputra",
+      "Godavari",
+      "Narmada"
+     ],
+     "answer": 0,
+     "explanation": "Ganga."
+    },
+    {
+     "id": "ss10-ch12-s4-02",
+     "q": "Deepest landlocked port:",
+     "options": [
+      "Visakhapatnam",
+      "Kandla",
+      "Kolkata",
+      "Mumbai"
+     ],
+     "answer": 0,
+     "explanation": "Andhra."
+    },
+    {
+     "id": "ss10-ch12-s4-03",
+     "q": "Kandla port was developed after Partition to replace:",
+     "options": [
+      "Karachi",
+      "Mumbai",
+      "Chennai",
+      "Kolkata"
+     ],
+     "answer": 0,
+     "explanation": "Gujarat."
+    },
+    {
+     "id": "ss10-ch12-s4-04",
+     "q": "Kolkata port is a:",
+     "options": [
+      "Riverine port",
+      "Deep-sea port only",
+      "Air port",
+      "Dry port"
+     ],
+     "answer": 0,
+     "explanation": "Hugli."
+    },
+    {
+     "id": "ss10-ch12-s4-05",
+     "q": "Pipelines transport:",
+     "options": [
+      "Oil and gas",
+      "Coal blocks",
+      "People",
+      "Grain"
+     ],
+     "answer": 0,
+     "explanation": "HVJ pipeline."
+    },
+    {
+     "id": "ss10-ch12-s4-06",
+     "q": "Pawan Hans provides:",
+     "options": [
+      "Helicopter services",
+      "Shipping",
+      "Railways",
+      "Buses"
+     ],
+     "answer": 0,
+     "explanation": "Difficult areas."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch12-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch12-s5-01",
+     "q": "India's largest export earner category in recent years includes:",
+     "options": [
+      "Petroleum products, gems, engineering goods",
+      "Only tea",
+      "Only jute",
+      "Only rice"
+     ],
+     "answer": 0,
+     "explanation": "Exports."
+    },
+    {
+     "id": "ss10-ch12-s5-02",
+     "q": "Trade between countries is:",
+     "options": [
+      "International trade",
+      "Local trade",
+      "Barter only",
+      "State trade"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss10-ch12-s5-03",
+     "q": "Tourism helps by:",
+     "options": [
+      "Earning foreign exchange and jobs",
+      "Reducing jobs",
+      "Closing hotels",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Economy."
+    },
+    {
+     "id": "ss10-ch12-s5-04",
+     "q": "Mass communication includes:",
+     "options": [
+      "Radio, TV, newspapers",
+      "Letters only",
+      "Telephone only",
+      "Telegram only"
+     ],
+     "answer": 0,
+     "explanation": "Media."
+    },
+    {
+     "id": "ss10-ch12-s5-05",
+     "q": "India Post first-class mail includes:",
+     "options": [
+      "Cards and envelopes (airlifted)",
+      "Books",
+      "Parcels only",
+      "Newspapers"
+     ],
+     "answer": 0,
+     "explanation": "Postal."
+    },
+    {
+     "id": "ss10-ch12-s5-06",
+     "q": "Favourable balance of trade means:",
+     "options": [
+      "Exports exceed imports",
+      "Imports exceed exports",
+      "No trade",
+      "Equal always"
+     ],
+     "answer": 0,
+     "explanation": "Surplus."
+    }
+   ]
   }
  ],
  "papers": [

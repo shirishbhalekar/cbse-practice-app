@@ -1,0 +1,68 @@
+{
+ "id": "m10-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (Statistics) and Chapter 14 (Probability).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the mode of the data: 0–10: 5, 10–20: 8, 20–30: 12, 30–40: 7, 40–50: 3.",
+     "answer": "l = 20, f₁ = 12, f₀ = 8, f₂ = 7, h = 10: 20 + 4/9 × 10 ≈ 24.4.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Two dice are thrown. Find P(sum is 8).",
+     "answer": "5/36.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Find the mean of: x: 10, 20, 30, 40; f: 3, 5, 8, 4.",
+     "answer": "Σfx = 30 + 100 + 240 + 160 = 530; Σf = 20; mean 26.5.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A box has 90 discs numbered 1 to 90. Find P(two-digit number), P(perfect square), P(divisible by 5).",
+     "answer": "81/90 = 9/10; 9/90 = 1/10; 18/90 = 1/5.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Marks of 50 students: 0–20: 4, 20–40: 10, 40–60: 18, 60–80: 12, 80–100: 6. Find the median. If a student is picked at random, find the probability that the student scored 60 or more.",
+     "answer": "n/2 = 25; cf: 4, 14, 32; median class 40–60: 40 + (25 − 14)/18 × 20 ≈ 52.2. P = 18/50 = 9/25.",
+     "scheme": [
+      "3 marks median",
+      "2 marks probability"
+     ]
+    }
+   ]
+  }
+ ]
+}

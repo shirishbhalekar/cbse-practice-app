@@ -156,6 +156,237 @@
      "explanation": "6 doublets of 36."
     }
    ]
+  },
+  {
+   "id": "m10-ch14-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch14-s3-01",
+     "q": "P(E) + P(not E) =",
+     "options": [
+      "1",
+      "0",
+      "2",
+      "−1"
+     ],
+     "answer": 0,
+     "explanation": "Complement."
+    },
+    {
+     "id": "m10-ch14-s3-02",
+     "q": "Probability of sure event:",
+     "options": [
+      "1",
+      "0",
+      "0.5",
+      "Undefined"
+     ],
+     "answer": 0,
+     "explanation": "Certain."
+    },
+    {
+     "id": "m10-ch14-s3-03",
+     "q": "P(red king) from 52 cards:",
+     "options": [
+      "1/26",
+      "1/13",
+      "1/52",
+      "2/13"
+     ],
+     "answer": 0,
+     "explanation": "2/52."
+    },
+    {
+     "id": "m10-ch14-s3-04",
+     "q": "Two dice: total outcomes:",
+     "options": [
+      "36",
+      "12",
+      "6",
+      "18"
+     ],
+     "answer": 0,
+     "explanation": "6 × 6."
+    },
+    {
+     "id": "m10-ch14-s3-05",
+     "q": "P(sum 7) with two dice:",
+     "options": [
+      "1/6",
+      "1/12",
+      "7/36",
+      "1/36"
+     ],
+     "answer": 0,
+     "explanation": "6/36."
+    },
+    {
+     "id": "m10-ch14-s3-06",
+     "q": "P(leap year has 53 Sundays):",
+     "options": [
+      "2/7",
+      "1/7",
+      "3/7",
+      "53/366"
+     ],
+     "answer": 0,
+     "explanation": "2 extra days."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch14-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch14-s4-01",
+     "q": "P(getting at most one head in two tosses):",
+     "options": [
+      "3/4",
+      "1/4",
+      "1/2",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "TT, HT, TH."
+    },
+    {
+     "id": "m10-ch14-s4-02",
+     "q": "P(face card) from 52:",
+     "options": [
+      "3/13",
+      "1/13",
+      "4/13",
+      "12/13"
+     ],
+     "answer": 0,
+     "explanation": "12/52."
+    },
+    {
+     "id": "m10-ch14-s4-03",
+     "q": "Bag: 5 red, 8 white. P(not red):",
+     "options": [
+      "8/13",
+      "5/13",
+      "5/8",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "8/13."
+    },
+    {
+     "id": "m10-ch14-s4-04",
+     "q": "P(doublet) with two dice:",
+     "options": [
+      "1/6",
+      "1/36",
+      "1/12",
+      "1/3"
+     ],
+     "answer": 0,
+     "explanation": "6/36."
+    },
+    {
+     "id": "m10-ch14-s4-05",
+     "q": "Probability can never be:",
+     "options": [
+      "Negative",
+      "0",
+      "1",
+      "1/2"
+     ],
+     "answer": 0,
+     "explanation": "0 ≤ P ≤ 1."
+    },
+    {
+     "id": "m10-ch14-s4-06",
+     "q": "P(a number from 1–100 is a perfect square):",
+     "options": [
+      "1/10",
+      "1/100",
+      "1/5",
+      "1/4"
+     ],
+     "answer": 0,
+     "explanation": "10 squares."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch14-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch14-s5-01",
+     "q": "P(drawing an ace or a king) from 52:",
+     "options": [
+      "2/13",
+      "1/13",
+      "4/13",
+      "1/26"
+     ],
+     "answer": 0,
+     "explanation": "8/52."
+    },
+    {
+     "id": "m10-ch14-s5-02",
+     "q": "Three coins tossed; P(exactly two heads):",
+     "options": [
+      "3/8",
+      "1/8",
+      "1/2",
+      "1/4"
+     ],
+     "answer": 0,
+     "explanation": "HHT, HTH, THH."
+    },
+    {
+     "id": "m10-ch14-s5-03",
+     "q": "Number of outcomes when 3 coins are tossed:",
+     "options": [
+      "8",
+      "6",
+      "3",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "2³."
+    },
+    {
+     "id": "m10-ch14-s5-04",
+     "q": "P(sum is 13) with two dice:",
+     "options": [
+      "0",
+      "1/36",
+      "1/13",
+      "1/6"
+     ],
+     "answer": 0,
+     "explanation": "Impossible."
+    },
+    {
+     "id": "m10-ch14-s5-05",
+     "q": "If P(E) = 0.05, P(not E) =",
+     "options": [
+      "0.95",
+      "0.05",
+      "0.5",
+      "1.05"
+     ],
+     "answer": 0,
+     "explanation": "Complement."
+    },
+    {
+     "id": "m10-ch14-s5-06",
+     "q": "Elementary event means:",
+     "options": [
+      "Single outcome",
+      "All outcomes",
+      "Impossible",
+      "Sure"
+     ],
+     "answer": 0,
+     "explanation": "Simple."
+    }
+   ]
   }
  ],
  "papers": [

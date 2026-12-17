@@ -156,6 +156,237 @@
      "explanation": "Four C–H bonds."
     }
    ]
+  },
+  {
+   "id": "s10-ch04-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch04-s3-01",
+     "q": "Carbon forms bonds by:",
+     "options": [
+      "Sharing electrons",
+      "Losing 4 electrons",
+      "Gaining 4 electrons",
+      "Transferring protons"
+     ],
+     "answer": 0,
+     "explanation": "Covalent."
+    },
+    {
+     "id": "s10-ch04-s3-02",
+     "q": "Valency of carbon:",
+     "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "Tetravalent."
+    },
+    {
+     "id": "s10-ch04-s3-03",
+     "q": "Property of carbon to form long chains:",
+     "options": [
+      "Catenation",
+      "Allotropy",
+      "Isomerism",
+      "Oxidation"
+     ],
+     "answer": 0,
+     "explanation": "Self-linking."
+    },
+    {
+     "id": "s10-ch04-s3-04",
+     "q": "Number of covalent bonds in methane:",
+     "options": [
+      "4",
+      "2",
+      "1",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "CH₄."
+    },
+    {
+     "id": "s10-ch04-s3-05",
+     "q": "Diamond and graphite are:",
+     "options": [
+      "Allotropes of carbon",
+      "Isomers",
+      "Compounds",
+      "Alloys"
+     ],
+     "answer": 0,
+     "explanation": "Same element."
+    },
+    {
+     "id": "s10-ch04-s3-06",
+     "q": "Fullerene C-60 is shaped like a:",
+     "options": [
+      "Football",
+      "Cube",
+      "Chain",
+      "Sheet"
+     ],
+     "answer": 0,
+     "explanation": "Buckyball."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch04-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch04-s4-01",
+     "q": "General formula of alkanes:",
+     "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+     ],
+     "answer": 0,
+     "explanation": "Saturated."
+    },
+    {
+     "id": "s10-ch04-s4-02",
+     "q": "Ethene has a:",
+     "options": [
+      "Double bond",
+      "Triple bond",
+      "Single bonds only",
+      "Ring"
+     ],
+     "answer": 0,
+     "explanation": "Alkene."
+    },
+    {
+     "id": "s10-ch04-s4-03",
+     "q": "Functional group –OH is:",
+     "options": [
+      "Alcohol",
+      "Aldehyde",
+      "Ketone",
+      "Carboxylic acid"
+     ],
+     "answer": 0,
+     "explanation": "Alcohol."
+    },
+    {
+     "id": "s10-ch04-s4-04",
+     "q": "–COOH is the group of:",
+     "options": [
+      "Carboxylic acids",
+      "Alcohols",
+      "Ketones",
+      "Halides"
+     ],
+     "answer": 0,
+     "explanation": "Acid."
+    },
+    {
+     "id": "s10-ch04-s4-05",
+     "q": "Members of a homologous series differ by:",
+     "options": [
+      "–CH₂–",
+      "–CH₃",
+      "–OH",
+      "–C₂H₄–"
+     ],
+     "answer": 0,
+     "explanation": "14 u."
+    },
+    {
+     "id": "s10-ch04-s4-06",
+     "q": "Butane and isobutane are:",
+     "options": [
+      "Structural isomers",
+      "Allotropes",
+      "Same structure",
+      "Alkenes"
+     ],
+     "answer": 0,
+     "explanation": "C₄H₁₀."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch04-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch04-s5-01",
+     "q": "Saturated hydrocarbons burn with a:",
+     "options": [
+      "Clean blue flame",
+      "Sooty yellow flame",
+      "Green flame",
+      "No flame"
+     ],
+     "answer": 0,
+     "explanation": "Complete combustion."
+    },
+    {
+     "id": "s10-ch04-s5-02",
+     "q": "Addition of hydrogen to vegetable oils uses catalyst:",
+     "options": [
+      "Nickel",
+      "Iron",
+      "Platinum only",
+      "Copper"
+     ],
+     "answer": 0,
+     "explanation": "Hydrogenation."
+    },
+    {
+     "id": "s10-ch04-s5-03",
+     "q": "Ethanol + ethanoic acid (acid catalyst) gives:",
+     "options": [
+      "An ester",
+      "An alkane",
+      "Soap",
+      "Water only"
+     ],
+     "answer": 0,
+     "explanation": "Esterification."
+    },
+    {
+     "id": "s10-ch04-s5-04",
+     "q": "Saponification produces:",
+     "options": [
+      "Soap",
+      "Ester",
+      "Alcohol only",
+      "Acid"
+     ],
+     "answer": 0,
+     "explanation": "Ester + NaOH."
+    },
+    {
+     "id": "s10-ch04-s5-05",
+     "q": "Soaps form scum with:",
+     "options": [
+      "Hard water",
+      "Soft water",
+      "Distilled water",
+      "Alcohol"
+     ],
+     "answer": 0,
+     "explanation": "Ca²⁺, Mg²⁺."
+    },
+    {
+     "id": "s10-ch04-s5-06",
+     "q": "Micelles form because soap molecules have:",
+     "options": [
+      "Hydrophilic heads and hydrophobic tails",
+      "Only ionic ends",
+      "No charge",
+      "Metal atoms"
+     ],
+     "answer": 0,
+     "explanation": "Cleaning action."
+    }
+   ]
   }
  ],
  "papers": [

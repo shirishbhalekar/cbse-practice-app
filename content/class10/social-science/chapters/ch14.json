@@ -156,6 +156,237 @@
      "explanation": "Judiciary as umpire."
     }
    ]
+  },
+  {
+   "id": "ss10-ch14-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch14-s3-01",
+     "q": "Federalism means power divided between:",
+     "options": [
+      "Central and constituent units",
+      "Only judges",
+      "Only President",
+      "Parties"
+     ],
+     "answer": 0,
+     "explanation": "Two or more levels."
+    },
+    {
+     "id": "ss10-ch14-s3-02",
+     "q": "'Coming together' federation example:",
+     "options": [
+      "USA",
+      "India",
+      "Belgium",
+      "Spain"
+     ],
+     "answer": 0,
+     "explanation": "Independent states join."
+    },
+    {
+     "id": "ss10-ch14-s3-03",
+     "q": "'Holding together' federation example:",
+     "options": [
+      "India",
+      "USA",
+      "Switzerland",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "Large country divides power."
+    },
+    {
+     "id": "ss10-ch14-s3-04",
+     "q": "Defence is in the:",
+     "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "Residuary"
+     ],
+     "answer": 0,
+     "explanation": "Union."
+    },
+    {
+     "id": "ss10-ch14-s3-05",
+     "q": "Police is in the:",
+     "options": [
+      "State List",
+      "Union List",
+      "Concurrent List",
+      "Residuary"
+     ],
+     "answer": 0,
+     "explanation": "State."
+    },
+    {
+     "id": "ss10-ch14-s3-06",
+     "q": "Education is in the:",
+     "options": [
+      "Concurrent List",
+      "Union List",
+      "State List",
+      "Residuary"
+     ],
+     "answer": 0,
+     "explanation": "Both."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch14-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch14-s4-01",
+     "q": "Subjects not in any list are:",
+     "options": [
+      "Residuary – with the Union",
+      "With states",
+      "With courts",
+      "Ignored"
+     ],
+     "answer": 0,
+     "explanation": "e.g. software."
+    },
+    {
+     "id": "ss10-ch14-s4-02",
+     "q": "Linguistic states were formed from:",
+     "options": [
+      "1956",
+      "1947",
+      "1990",
+      "1975"
+     ],
+     "answer": 0,
+     "explanation": "Reorganisation."
+    },
+    {
+     "id": "ss10-ch14-s4-03",
+     "q": "Number of scheduled languages:",
+     "options": [
+      "22",
+      "18",
+      "14",
+      "28"
+     ],
+     "answer": 0,
+     "explanation": "Eighth Schedule."
+    },
+    {
+     "id": "ss10-ch14-s4-04",
+     "q": "Decentralisation reform of 1992 gave constitutional status to:",
+     "options": [
+      "Local self-government",
+      "Army",
+      "Parties",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "73rd/74th."
+    },
+    {
+     "id": "ss10-ch14-s4-05",
+     "q": "Gram Sabha includes:",
+     "options": [
+      "All voters of a village",
+      "Only sarpanch",
+      "MLAs",
+      "Officers"
+     ],
+     "answer": 0,
+     "explanation": "Village assembly."
+    },
+    {
+     "id": "ss10-ch14-s4-06",
+     "q": "Seats reserved for women in local bodies:",
+     "options": [
+      "At least one-third",
+      "Half always",
+      "None",
+      "10%"
+     ],
+     "answer": 0,
+     "explanation": "Reservation."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch14-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch14-s5-01",
+     "q": "Union Territories are run by:",
+     "options": [
+      "The Union government",
+      "States",
+      "Panchayats",
+      "Courts only"
+     ],
+     "answer": 0,
+     "explanation": "e.g. Chandigarh."
+    },
+    {
+     "id": "ss10-ch14-s5-02",
+     "q": "Fundamental provisions of federalism can be changed:",
+     "options": [
+      "Only with consent of both levels",
+      "By Centre alone",
+      "By states alone",
+      "Never discussed"
+     ],
+     "answer": 0,
+     "explanation": "Rigid."
+    },
+    {
+     "id": "ss10-ch14-s5-03",
+     "q": "Disputes between Centre and states are settled by:",
+     "options": [
+      "Supreme Court/High Courts",
+      "Police",
+      "Army",
+      "Parties"
+     ],
+     "answer": 0,
+     "explanation": "Judiciary."
+    },
+    {
+     "id": "ss10-ch14-s5-04",
+     "q": "Zila Parishad works at the:",
+     "options": [
+      "District level",
+      "Village level",
+      "State level",
+      "National level"
+     ],
+     "answer": 0,
+     "explanation": "Third tier."
+    },
+    {
+     "id": "ss10-ch14-s5-05",
+     "q": "Mayor heads a:",
+     "options": [
+      "Municipal corporation",
+      "Gram panchayat",
+      "Zila parishad",
+      "Lok Sabha"
+     ],
+     "answer": 0,
+     "explanation": "Urban."
+    },
+    {
+     "id": "ss10-ch14-s5-06",
+     "q": "Language policy: Hindi was not imposed on:",
+     "options": [
+      "Non-Hindi speaking states",
+      "All states",
+      "Delhi",
+      "UP"
+     ],
+     "answer": 0,
+     "explanation": "Accommodation."
+    }
+   ]
   }
  ],
  "papers": [

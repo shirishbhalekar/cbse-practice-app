@@ -156,6 +156,237 @@
      "explanation": "Mostly red reaches us."
     }
    ]
+  },
+  {
+   "id": "s10-ch10-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch10-s3-01",
+     "q": "Ability of the eye to adjust focal length:",
+     "options": [
+      "Accommodation",
+      "Persistence",
+      "Dispersion",
+      "Refraction"
+     ],
+     "answer": 0,
+     "explanation": "Ciliary muscles."
+    },
+    {
+     "id": "s10-ch10-s3-02",
+     "q": "Near point of a normal eye:",
+     "options": [
+      "25 cm",
+      "1 m",
+      "Infinity",
+      "5 cm"
+     ],
+     "answer": 0,
+     "explanation": "Least distance."
+    },
+    {
+     "id": "s10-ch10-s3-03",
+     "q": "Myopia is corrected by:",
+     "options": [
+      "Concave lens",
+      "Convex lens",
+      "Bifocal only",
+      "Prism"
+     ],
+     "answer": 0,
+     "explanation": "Diverging."
+    },
+    {
+     "id": "s10-ch10-s3-04",
+     "q": "Hypermetropia is corrected by:",
+     "options": [
+      "Convex lens",
+      "Concave lens",
+      "Plane glass",
+      "Prism"
+     ],
+     "answer": 0,
+     "explanation": "Converging."
+    },
+    {
+     "id": "s10-ch10-s3-05",
+     "q": "Presbyopia is due to:",
+     "options": [
+      "Weakening ciliary muscles with age",
+      "Long eyeball",
+      "Dust",
+      "Colour"
+     ],
+     "answer": 0,
+     "explanation": "Age."
+    },
+    {
+     "id": "s10-ch10-s3-06",
+     "q": "Image is formed on the:",
+     "options": [
+      "Retina",
+      "Cornea",
+      "Iris",
+      "Pupil"
+     ],
+     "answer": 0,
+     "explanation": "Retina."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch10-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch10-s4-01",
+     "q": "Splitting of white light into colours:",
+     "options": [
+      "Dispersion",
+      "Reflection",
+      "Scattering",
+      "Diffraction"
+     ],
+     "answer": 0,
+     "explanation": "Prism."
+    },
+    {
+     "id": "s10-ch10-s4-02",
+     "q": "Colour deviated most by a prism:",
+     "options": [
+      "Violet",
+      "Red",
+      "Green",
+      "Yellow"
+     ],
+     "answer": 0,
+     "explanation": "Shortest wavelength."
+    },
+    {
+     "id": "s10-ch10-s4-03",
+     "q": "Rainbow forms due to:",
+     "options": [
+      "Dispersion, refraction and internal reflection in droplets",
+      "Only reflection",
+      "Scattering",
+      "Absorption"
+     ],
+     "answer": 0,
+     "explanation": "Droplets."
+    },
+    {
+     "id": "s10-ch10-s4-04",
+     "q": "Stars twinkle due to:",
+     "options": [
+      "Atmospheric refraction",
+      "Reflection",
+      "Dispersion only",
+      "Their motion"
+     ],
+     "answer": 0,
+     "explanation": "Varying density."
+    },
+    {
+     "id": "s10-ch10-s4-05",
+     "q": "Sky appears blue due to:",
+     "options": [
+      "Scattering of light",
+      "Reflection by sea",
+      "Dispersion",
+      "Absorption"
+     ],
+     "answer": 0,
+     "explanation": "Tyndall/Rayleigh."
+    },
+    {
+     "id": "s10-ch10-s4-06",
+     "q": "Danger signals are red because red light:",
+     "options": [
+      "Is least scattered",
+      "Is most scattered",
+      "Is brightest always",
+      "Is cheap"
+     ],
+     "answer": 0,
+     "explanation": "Long wavelength."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch10-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch10-s5-01",
+     "q": "Advanced sunrise is due to:",
+     "options": [
+      "Atmospheric refraction",
+      "Scattering",
+      "Reflection",
+      "Dispersion"
+     ],
+     "answer": 0,
+     "explanation": "About 2 minutes."
+    },
+    {
+     "id": "s10-ch10-s5-02",
+     "q": "Sun appears reddish at sunrise because:",
+     "options": [
+      "Blue is scattered away over long path",
+      "Sun is red",
+      "Clouds",
+      "Reflection"
+     ],
+     "answer": 0,
+     "explanation": "Long path."
+    },
+    {
+     "id": "s10-ch10-s5-03",
+     "q": "Planets don't twinkle because they are:",
+     "options": [
+      "Extended sources",
+      "Point sources",
+      "Too bright",
+      "Hot"
+     ],
+     "answer": 0,
+     "explanation": "Average out."
+    },
+    {
+     "id": "s10-ch10-s5-04",
+     "q": "Cataract makes the lens:",
+     "options": [
+      "Cloudy",
+      "Longer",
+      "Shorter",
+      "Coloured"
+     ],
+     "answer": 0,
+     "explanation": "Surgery."
+    },
+    {
+     "id": "s10-ch10-s5-05",
+     "q": "Recombination of spectrum can be done with:",
+     "options": [
+      "An inverted second prism",
+      "A mirror only",
+      "A lens of glass removed",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Newton."
+    },
+    {
+     "id": "s10-ch10-s5-06",
+     "q": "Iris controls the size of the:",
+     "options": [
+      "Pupil",
+      "Retina",
+      "Lens",
+      "Cornea"
+     ],
+     "answer": 0,
+     "explanation": "Light amount."
+    }
+   ]
   }
  ],
  "papers": [

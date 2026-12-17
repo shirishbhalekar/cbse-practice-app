@@ -156,6 +156,237 @@
      "explanation": "AA criterion."
     }
    ]
+  },
+  {
+   "id": "m10-ch06-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch06-s3-01",
+     "q": "Similar triangles have:",
+     "options": [
+      "Equal angles, proportional sides",
+      "Equal sides only",
+      "Same area always",
+      "No relation"
+     ],
+     "answer": 0,
+     "explanation": "Similarity."
+    },
+    {
+     "id": "m10-ch06-s3-02",
+     "q": "Basic Proportionality Theorem is also called:",
+     "options": [
+      "Thales theorem",
+      "Pythagoras",
+      "Euclid",
+      "Apollonius"
+     ],
+     "answer": 0,
+     "explanation": "BPT."
+    },
+    {
+     "id": "m10-ch06-s3-03",
+     "q": "AAA similarity means:",
+     "options": [
+      "Corresponding angles equal",
+      "Sides equal",
+      "Areas equal",
+      "Perimeters equal"
+     ],
+     "answer": 0,
+     "explanation": "Criterion."
+    },
+    {
+     "id": "m10-ch06-s3-04",
+     "q": "All circles are:",
+     "options": [
+      "Similar",
+      "Congruent",
+      "Unrelated",
+      "Equal"
+     ],
+     "answer": 0,
+     "explanation": "Shape same."
+    },
+    {
+     "id": "m10-ch06-s3-05",
+     "q": "All squares are:",
+     "options": [
+      "Similar",
+      "Congruent",
+      "Not similar",
+      "Equal"
+     ],
+     "answer": 0,
+     "explanation": "Similar."
+    },
+    {
+     "id": "m10-ch06-s3-06",
+     "q": "If DE ∥ BC in △ABC, AD/DB =",
+     "options": [
+      "AE/EC",
+      "DE/BC",
+      "AB/AC",
+      "EC/AE"
+     ],
+     "answer": 0,
+     "explanation": "BPT."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch06-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch06-s4-01",
+     "q": "In △ABC, DE ∥ BC, AD = 2, DB = 3, AE = 4; EC =",
+     "options": [
+      "6",
+      "5",
+      "8",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "2/3 = 4/EC."
+    },
+    {
+     "id": "m10-ch06-s4-02",
+     "q": "SSS similarity: sides in ratio 3 : 4 : 5 and 6 : 8 : 10 are:",
+     "options": [
+      "Similar",
+      "Not similar",
+      "Congruent",
+      "Right only"
+     ],
+     "answer": 0,
+     "explanation": "Proportional."
+    },
+    {
+     "id": "m10-ch06-s4-03",
+     "q": "Ratio of areas of similar triangles = ratio of squares of:",
+     "options": [
+      "Corresponding sides",
+      "Angles",
+      "Perimeters",
+      "Heights cubed"
+     ],
+     "answer": 0,
+     "explanation": "Area theorem."
+    },
+    {
+     "id": "m10-ch06-s4-04",
+     "q": "A 6 m pole casts 4 m shadow; a tower casts 28 m shadow. Height:",
+     "options": [
+      "42 m",
+      "18.7 m",
+      "24 m",
+      "36 m"
+     ],
+     "answer": 0,
+     "explanation": "Similar."
+    },
+    {
+     "id": "m10-ch06-s4-05",
+     "q": "Two triangles with sides 2, 3, 4 and 4, 6, 8: scale factor:",
+     "options": [
+      "2",
+      "1/2",
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "Double."
+    },
+    {
+     "id": "m10-ch06-s4-06",
+     "q": "SAS similarity needs:",
+     "options": [
+      "One equal angle and including sides proportional",
+      "Three equal sides",
+      "Two angles only",
+      "Equal areas"
+     ],
+     "answer": 0,
+     "explanation": "Criterion."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch06-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch06-s5-01",
+     "q": "Converse of BPT: if a line divides two sides proportionally, it is:",
+     "options": [
+      "Parallel to the third side",
+      "Perpendicular",
+      "Equal to third side",
+      "A median"
+     ],
+     "answer": 0,
+     "explanation": "Converse."
+    },
+    {
+     "id": "m10-ch06-s5-02",
+     "q": "If △ABC ~ △PQR and AB/PQ = 1/3, area ratio:",
+     "options": [
+      "1 : 9",
+      "1 : 3",
+      "3 : 1",
+      "1 : 6"
+     ],
+     "answer": 0,
+     "explanation": "Square."
+    },
+    {
+     "id": "m10-ch06-s5-03",
+     "q": "Congruent figures are also:",
+     "options": [
+      "Similar",
+      "Not similar",
+      "Unrelated",
+      "Opposite"
+     ],
+     "answer": 0,
+     "explanation": "Scale 1."
+    },
+    {
+     "id": "m10-ch06-s5-04",
+     "q": "Two isosceles triangles with equal vertex angles are:",
+     "options": [
+      "Similar",
+      "Congruent always",
+      "Not similar",
+      "Right"
+     ],
+     "answer": 0,
+     "explanation": "AA."
+    },
+    {
+     "id": "m10-ch06-s5-05",
+     "q": "A map scale 1 : 50000; 4 cm on map is:",
+     "options": [
+      "2 km",
+      "20 km",
+      "200 m",
+      "0.2 km"
+     ],
+     "answer": 0,
+     "explanation": "200000 cm."
+    },
+    {
+     "id": "m10-ch06-s5-06",
+     "q": "Perimeters of similar triangles are in ratio of:",
+     "options": [
+      "Corresponding sides",
+      "Squares of sides",
+      "Cubes",
+      "Areas"
+     ],
+     "answer": 0,
+     "explanation": "Linear."
+    }
+   ]
   }
  ],
  "papers": [

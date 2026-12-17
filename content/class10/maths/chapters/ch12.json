@@ -156,6 +156,237 @@
      "explanation": "8×4×4 cuboid: 2(32 + 16 + 32)."
     }
    ]
+  },
+  {
+   "id": "m10-ch12-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch12-s3-01",
+     "q": "Volume of cylinder:",
+     "options": [
+      "πr²h",
+      "2πrh",
+      "⅓πr²h",
+      "4/3πr³"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m10-ch12-s3-02",
+     "q": "Volume of cone:",
+     "options": [
+      "⅓πr²h",
+      "πr²h",
+      "πrl",
+      "2πr²"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m10-ch12-s3-03",
+     "q": "TSA of hemisphere:",
+     "options": [
+      "3πr²",
+      "2πr²",
+      "4πr²",
+      "πr²"
+     ],
+     "answer": 0,
+     "explanation": "Curved 2πr² + base πr²."
+    },
+    {
+     "id": "m10-ch12-s3-04",
+     "q": "Volume of sphere radius 3 (π = 3.14):",
+     "options": [
+      "113.04",
+      "37.68",
+      "28.26",
+      "339.12"
+     ],
+     "answer": 0,
+     "explanation": "4/3 × 3.14 × 27."
+    },
+    {
+     "id": "m10-ch12-s3-05",
+     "q": "Slant height l =",
+     "options": [
+      "√(r² + h²)",
+      "r + h",
+      "r − h",
+      "rh"
+     ],
+     "answer": 0,
+     "explanation": "Pythagoras."
+    },
+    {
+     "id": "m10-ch12-s3-06",
+     "q": "Solid made of cone on hemisphere: volume =",
+     "options": [
+      "Sum of volumes",
+      "Difference",
+      "Product",
+      "Only cone"
+     ],
+     "answer": 0,
+     "explanation": "Combination."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch12-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch12-s4-01",
+     "q": "A cylinder melted into a cone of same radius: cone height is:",
+     "options": [
+      "3 times",
+      "Same",
+      "Half",
+      "One-third"
+     ],
+     "answer": 0,
+     "explanation": "Volume equal."
+    },
+    {
+     "id": "m10-ch12-s4-02",
+     "q": "CSA of cylinder r = 7, h = 10 (π = 22/7):",
+     "options": [
+      "440",
+      "1540",
+      "154",
+      "220"
+     ],
+     "answer": 0,
+     "explanation": "2πrh."
+    },
+    {
+     "id": "m10-ch12-s4-03",
+     "q": "Number of 1 cm cubes in a 4 cm cube:",
+     "options": [
+      "64",
+      "16",
+      "12",
+      "48"
+     ],
+     "answer": 0,
+     "explanation": "4³."
+    },
+    {
+     "id": "m10-ch12-s4-04",
+     "q": "Volume of hemisphere r = 21 (π = 22/7):",
+     "options": [
+      "19404",
+      "38808",
+      "1386",
+      "9702"
+     ],
+     "answer": 0,
+     "explanation": "⅔πr³."
+    },
+    {
+     "id": "m10-ch12-s4-05",
+     "q": "Capsule (cylinder + two hemispheres) total length 14, r = 3.5: cylinder length:",
+     "options": [
+      "7",
+      "14",
+      "10.5",
+      "3.5"
+     ],
+     "answer": 0,
+     "explanation": "14 − 7."
+    },
+    {
+     "id": "m10-ch12-s4-06",
+     "q": "When a solid is melted and recast, ___ stays same.",
+     "options": [
+      "Volume",
+      "Surface area",
+      "Shape",
+      "Height"
+     ],
+     "answer": 0,
+     "explanation": "Volume."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch12-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch12-s5-01",
+     "q": "TSA of cube of volume 27 cm³:",
+     "options": [
+      "54 cm²",
+      "27 cm²",
+      "36 cm²",
+      "9 cm²"
+     ],
+     "answer": 0,
+     "explanation": "Side 3."
+    },
+    {
+     "id": "m10-ch12-s5-02",
+     "q": "Two cubes of side 4 joined end to end: TSA of cuboid:",
+     "options": [
+      "160 cm²",
+      "192 cm²",
+      "128 cm²",
+      "96 cm²"
+     ],
+     "answer": 0,
+     "explanation": "2(32 + 16 + 32)."
+    },
+    {
+     "id": "m10-ch12-s5-03",
+     "q": "Volume of cone r = 6, h = 7 (π = 22/7):",
+     "options": [
+      "264",
+      "792",
+      "132",
+      "88"
+     ],
+     "answer": 0,
+     "explanation": "⅓ × 22/7 × 36 × 7."
+    },
+    {
+     "id": "m10-ch12-s5-04",
+     "q": "Sphere radius 6 melted into cylinder radius 4: height:",
+     "options": [
+      "18",
+      "9",
+      "12",
+      "24"
+     ],
+     "answer": 0,
+     "explanation": "288π = 16πh."
+    },
+    {
+     "id": "m10-ch12-s5-05",
+     "q": "Ratio of volumes of cone, hemisphere, cylinder (same r, h = r):",
+     "options": [
+      "1 : 2 : 3",
+      "1 : 1 : 1",
+      "3 : 2 : 1",
+      "1 : 3 : 2"
+     ],
+     "answer": 0,
+     "explanation": "⅓ : ⅔ : 1."
+    },
+    {
+     "id": "m10-ch12-s5-06",
+     "q": "Litres in 1 m³:",
+     "options": [
+      "1000",
+      "100",
+      "10",
+      "10000"
+     ],
+     "answer": 0,
+     "explanation": "Kilolitre."
+    }
+   ]
   }
  ],
  "papers": [

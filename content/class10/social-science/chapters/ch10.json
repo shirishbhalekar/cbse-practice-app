@@ -156,6 +156,237 @@
      "explanation": "Experimental projects."
     }
    ]
+  },
+  {
+   "id": "ss10-ch10-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch10-s3-01",
+     "q": "Haematite is an ore of:",
+     "options": [
+      "Iron",
+      "Copper",
+      "Aluminium",
+      "Manganese"
+     ],
+     "answer": 0,
+     "explanation": "Fe."
+    },
+    {
+     "id": "ss10-ch10-s3-02",
+     "q": "Magnetite iron content is up to:",
+     "options": [
+      "70%",
+      "10%",
+      "30%",
+      "100%"
+     ],
+     "answer": 0,
+     "explanation": "Best ore."
+    },
+    {
+     "id": "ss10-ch10-s3-03",
+     "q": "Kudremukh mines are in:",
+     "options": [
+      "Karnataka",
+      "Odisha",
+      "Jharkhand",
+      "Goa"
+     ],
+     "answer": 0,
+     "explanation": "Export."
+    },
+    {
+     "id": "ss10-ch10-s3-04",
+     "q": "Largest producer of mica among these:",
+     "options": [
+      "Jharkhand-Bihar belt (Koderma)",
+      "Punjab",
+      "Kerala",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Koderma."
+    },
+    {
+     "id": "ss10-ch10-s3-05",
+     "q": "Bauxite is used to make:",
+     "options": [
+      "Aluminium",
+      "Iron",
+      "Copper",
+      "Steel only"
+     ],
+     "answer": 0,
+     "explanation": "Al."
+    },
+    {
+     "id": "ss10-ch10-s3-06",
+     "q": "Limestone is used mainly in:",
+     "options": [
+      "Cement industry",
+      "Textiles",
+      "Tea",
+      "Jute"
+     ],
+     "answer": 0,
+     "explanation": "Cement."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch10-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch10-s4-01",
+     "q": "Highest quality coal:",
+     "options": [
+      "Anthracite",
+      "Lignite",
+      "Peat",
+      "Bituminous"
+     ],
+     "answer": 0,
+     "explanation": "Carbon-rich."
+    },
+    {
+     "id": "ss10-ch10-s4-02",
+     "q": "Lignite deposits at:",
+     "options": [
+      "Neyveli, Tamil Nadu",
+      "Jharia",
+      "Raniganj",
+      "Bokaro"
+     ],
+     "answer": 0,
+     "explanation": "Brown coal."
+    },
+    {
+     "id": "ss10-ch10-s4-03",
+     "q": "Mumbai High is known for:",
+     "options": [
+      "Petroleum",
+      "Coal",
+      "Iron",
+      "Gold"
+     ],
+     "answer": 0,
+     "explanation": "Offshore oil."
+    },
+    {
+     "id": "ss10-ch10-s4-04",
+     "q": "Digboi is an oil field in:",
+     "options": [
+      "Assam",
+      "Gujarat",
+      "Bihar",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Oldest."
+    },
+    {
+     "id": "ss10-ch10-s4-05",
+     "q": "Kalpakkam is a:",
+     "options": [
+      "Nuclear power plant",
+      "Coal mine",
+      "Dam",
+      "Wind farm"
+     ],
+     "answer": 0,
+     "explanation": "Tamil Nadu."
+    },
+    {
+     "id": "ss10-ch10-s4-06",
+     "q": "Largest wind farm cluster in India is in:",
+     "options": [
+      "Tamil Nadu (Nagercoil–Madurai)",
+      "Punjab",
+      "Bihar",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Wind."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch10-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch10-s5-01",
+     "q": "Rat-hole mining is found in:",
+     "options": [
+      "Meghalaya",
+      "Punjab",
+      "Goa",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Jowai, Cherrapunjee."
+    },
+    {
+     "id": "ss10-ch10-s5-02",
+     "q": "Geothermal energy project at:",
+     "options": [
+      "Manikaran (HP) and Puga Valley (Ladakh)",
+      "Delhi",
+      "Chennai",
+      "Kolkata"
+     ],
+     "answer": 0,
+     "explanation": "Hot springs."
+    },
+    {
+     "id": "ss10-ch10-s5-03",
+     "q": "Tidal energy potential is high in:",
+     "options": [
+      "Gulf of Kutch",
+      "Thar",
+      "Punjab",
+      "Assam"
+     ],
+     "answer": 0,
+     "explanation": "Gujarat."
+    },
+    {
+     "id": "ss10-ch10-s5-04",
+     "q": "Bio-gas is produced from:",
+     "options": [
+      "Organic waste and dung",
+      "Coal",
+      "Uranium",
+      "Petrol"
+     ],
+     "answer": 0,
+     "explanation": "Rural energy."
+    },
+    {
+     "id": "ss10-ch10-s5-05",
+     "q": "Conventional energy source:",
+     "options": [
+      "Coal",
+      "Solar",
+      "Wind",
+      "Tidal"
+     ],
+     "answer": 0,
+     "explanation": "Traditional."
+    },
+    {
+     "id": "ss10-ch10-s5-06",
+     "q": "Mineral conservation needs:",
+     "options": [
+      "Recycling and substitutes",
+      "More waste",
+      "Export all",
+      "Ignore"
+     ],
+     "answer": 0,
+     "explanation": "Finite."
+    }
+   ]
   }
  ],
  "papers": [

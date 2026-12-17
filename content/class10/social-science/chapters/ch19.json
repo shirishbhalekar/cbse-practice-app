@@ -156,6 +156,237 @@
      "explanation": "Reasons for service growth."
     }
    ]
+  },
+  {
+   "id": "ss10-ch19-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch19-s3-01",
+     "q": "Primary sector includes:",
+     "options": [
+      "Agriculture, mining, fishing",
+      "Banking",
+      "Factories",
+      "Teaching"
+     ],
+     "answer": 0,
+     "explanation": "Natural products."
+    },
+    {
+     "id": "ss10-ch19-s3-02",
+     "q": "Secondary sector includes:",
+     "options": [
+      "Manufacturing",
+      "Farming",
+      "Transport",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Industrial."
+    },
+    {
+     "id": "ss10-ch19-s3-03",
+     "q": "Tertiary sector is also called:",
+     "options": [
+      "Service sector",
+      "Industrial sector",
+      "Agricultural sector",
+      "Private sector"
+     ],
+     "answer": 0,
+     "explanation": "Services."
+    },
+    {
+     "id": "ss10-ch19-s3-04",
+     "q": "GDP counts the value of:",
+     "options": [
+      "Final goods and services",
+      "All intermediate goods",
+      "Only exports",
+      "Only imports"
+     ],
+     "answer": 0,
+     "explanation": "Avoid double counting."
+    },
+    {
+     "id": "ss10-ch19-s3-05",
+     "q": "Largest share of GDP in India now:",
+     "options": [
+      "Tertiary sector",
+      "Primary",
+      "Secondary",
+      "Equal"
+     ],
+     "answer": 0,
+     "explanation": "Services."
+    },
+    {
+     "id": "ss10-ch19-s3-06",
+     "q": "Largest employer in India:",
+     "options": [
+      "Primary sector",
+      "Tertiary",
+      "Secondary",
+      "Public sector only"
+     ],
+     "answer": 0,
+     "explanation": "Agriculture."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch19-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch19-s4-01",
+     "q": "Disguised unemployment means:",
+     "options": [
+      "More people working than needed",
+      "No people",
+      "Seasonal jobs",
+      "Full employment"
+     ],
+     "answer": 0,
+     "explanation": "Hidden."
+    },
+    {
+     "id": "ss10-ch19-s4-02",
+     "q": "MGNREGA guarantees:",
+     "options": [
+      "100 days of work",
+      "365 days",
+      "50 days",
+      "Free food"
+     ],
+     "answer": 0,
+     "explanation": "2005."
+    },
+    {
+     "id": "ss10-ch19-s4-03",
+     "q": "Organised sector jobs have:",
+     "options": [
+      "Regular terms and benefits",
+      "No rules",
+      "No salary",
+      "No contracts"
+     ],
+     "answer": 0,
+     "explanation": "Registered."
+    },
+    {
+     "id": "ss10-ch19-s4-04",
+     "q": "Unorganised sector workers often lack:",
+     "options": [
+      "Job security",
+      "Work",
+      "Hands",
+      "Skills only"
+     ],
+     "answer": 0,
+     "explanation": "Exploitation."
+    },
+    {
+     "id": "ss10-ch19-s4-05",
+     "q": "Public sector is owned by:",
+     "options": [
+      "Government",
+      "Individuals",
+      "Foreign firms",
+      "Families"
+     ],
+     "answer": 0,
+     "explanation": "e.g. Railways."
+    },
+    {
+     "id": "ss10-ch19-s4-06",
+     "q": "Private sector is driven by:",
+     "options": [
+      "Profit",
+      "Welfare only",
+      "Charity",
+      "Government orders"
+     ],
+     "answer": 0,
+     "explanation": "Motive."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch19-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch19-s5-01",
+     "q": "Intermediate goods are:",
+     "options": [
+      "Used to make final goods",
+      "Sold to consumers",
+      "Exports only",
+      "Services"
+     ],
+     "answer": 0,
+     "explanation": "Excluded from GDP."
+    },
+    {
+     "id": "ss10-ch19-s5-02",
+     "q": "Seasonal unemployment is common in:",
+     "options": [
+      "Agriculture",
+      "IT",
+      "Banking",
+      "Railways"
+     ],
+     "answer": 0,
+     "explanation": "Off-season."
+    },
+    {
+     "id": "ss10-ch19-s5-03",
+     "q": "Small-scale industries in rural areas can:",
+     "options": [
+      "Create jobs",
+      "Reduce jobs",
+      "Stop farming",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Employment."
+    },
+    {
+     "id": "ss10-ch19-s5-04",
+     "q": "Government provides public goods like:",
+     "options": [
+      "Roads and education",
+      "Luxury cars",
+      "Jewellery",
+      "Private yachts"
+     ],
+     "answer": 0,
+     "explanation": "Welfare."
+    },
+    {
+     "id": "ss10-ch19-s5-05",
+     "q": "A tertiary activity:",
+     "options": [
+      "Banking",
+      "Mining",
+      "Weaving",
+      "Fishing"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss10-ch19-s5-06",
+     "q": "Sectors are interdependent because:",
+     "options": [
+      "One sector's output feeds another",
+      "They are separate",
+      "Only one exists",
+      "No trade"
+     ],
+     "answer": 0,
+     "explanation": "Linkages."
+    }
+   ]
   }
  ],
  "papers": [

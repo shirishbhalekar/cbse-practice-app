@@ -156,6 +156,237 @@
      "explanation": "Central outcome."
     }
    ]
+  },
+  {
+   "id": "ss10-ch17-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch17-s3-01",
+     "q": "Democracy is better because it:",
+     "options": [
+      "Is accountable, responsive and legitimate",
+      "Is always fastest",
+      "Has no elections",
+      "Has one ruler"
+     ],
+     "answer": 0,
+     "explanation": "Outcomes."
+    },
+    {
+     "id": "ss10-ch17-s3-02",
+     "q": "Decision-making in democracy can be:",
+     "options": [
+      "Slower due to deliberation",
+      "Instant always",
+      "Secret always",
+      "Random"
+     ],
+     "answer": 0,
+     "explanation": "Deliberation."
+    },
+    {
+     "id": "ss10-ch17-s3-03",
+     "q": "Transparency means citizens can:",
+     "options": [
+      "Examine the process of decisions",
+      "Hide information",
+      "Avoid voting",
+      "Ignore laws"
+     ],
+     "answer": 0,
+     "explanation": "Right to info."
+    },
+    {
+     "id": "ss10-ch17-s3-04",
+     "q": "Right to Information Act was passed in:",
+     "options": [
+      "2005",
+      "1950",
+      "1992",
+      "2015"
+     ],
+     "answer": 0,
+     "explanation": "RTI."
+    },
+    {
+     "id": "ss10-ch17-s3-05",
+     "q": "Democracies may not always:",
+     "options": [
+      "Reduce economic inequality fast",
+      "Hold elections",
+      "Allow debate",
+      "Allow parties"
+     ],
+     "answer": 0,
+     "explanation": "Limitation."
+    },
+    {
+     "id": "ss10-ch17-s3-06",
+     "q": "Dignity of women and Dalits is promoted by:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Monarchy",
+      "Colonialism"
+     ],
+     "answer": 0,
+     "explanation": "Equal status."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch17-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch17-s4-01",
+     "q": "Legitimate government means:",
+     "options": [
+      "People's own government",
+      "Imposed rule",
+      "Foreign rule",
+      "Army rule"
+     ],
+     "answer": 0,
+     "explanation": "Legitimacy."
+    },
+    {
+     "id": "ss10-ch17-s4-02",
+     "q": "Economic growth depends on:",
+     "options": [
+      "Many factors, not just regime type",
+      "Only democracy",
+      "Only dictatorship",
+      "Weather only"
+     ],
+     "answer": 0,
+     "explanation": "Data."
+    },
+    {
+     "id": "ss10-ch17-s4-03",
+     "q": "Democracy accommodates social diversity when:",
+     "options": [
+      "Majority works with minority",
+      "Majority rules alone",
+      "Minorities banned",
+      "No elections"
+     ],
+     "answer": 0,
+     "explanation": "Condition."
+    },
+    {
+     "id": "ss10-ch17-s4-04",
+     "q": "Free and fair elections mean:",
+     "options": [
+      "Voters choose without fear",
+      "Rigging",
+      "One candidate",
+      "No vote"
+     ],
+     "answer": 0,
+     "explanation": "Basic feature."
+    },
+    {
+     "id": "ss10-ch17-s4-05",
+     "q": "Citizens' expectations from democracy:",
+     "options": [
+      "Keep rising",
+      "Fall",
+      "Disappear",
+      "Stay zero"
+     ],
+     "answer": 0,
+     "explanation": "Sign of success."
+    },
+    {
+     "id": "ss10-ch17-s4-06",
+     "q": "Public debate in democracy helps:",
+     "options": [
+      "Better decisions",
+      "Confusion only",
+      "Violence",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Deliberation."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch17-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch17-s5-01",
+     "q": "Dictatorships often hide:",
+     "options": [
+      "Corruption and failures",
+      "Nothing",
+      "Elections",
+      "Debates"
+     ],
+     "answer": 0,
+     "explanation": "No transparency."
+    },
+    {
+     "id": "ss10-ch17-s5-02",
+     "q": "Democracy gives citizens the right to:",
+     "options": [
+      "Choose and change rulers",
+      "Never vote",
+      "Ignore laws",
+      "Own the army"
+     ],
+     "answer": 0,
+     "explanation": "Elections."
+    },
+    {
+     "id": "ss10-ch17-s5-03",
+     "q": "A democratic govt is responsive when it:",
+     "options": [
+      "Attends to needs of people",
+      "Ignores complaints",
+      "Bans media",
+      "Delays forever"
+     ],
+     "answer": 0,
+     "explanation": "Responsive."
+    },
+    {
+     "id": "ss10-ch17-s5-04",
+     "q": "Freedom of the individual is best protected in a:",
+     "options": [
+      "Democracy",
+      "Monarchy",
+      "Dictatorship",
+      "Military rule"
+     ],
+     "answer": 0,
+     "explanation": "Rights."
+    },
+    {
+     "id": "ss10-ch17-s5-05",
+     "q": "Poverty and inequality in democracies:",
+     "options": [
+      "Still remain a challenge",
+      "Have vanished",
+      "Don't exist",
+      "Are illegal"
+     ],
+     "answer": 0,
+     "explanation": "Reality."
+    },
+    {
+     "id": "ss10-ch17-s5-06",
+     "q": "Complaints in democracy are a sign of:",
+     "options": [
+      "Its success (citizens are aware)",
+      "Failure only",
+      "Dictatorship",
+      "Chaos only"
+     ],
+     "answer": 0,
+     "explanation": "Expectations."
+    }
+   ]
   }
  ],
  "papers": [

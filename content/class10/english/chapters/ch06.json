@@ -156,6 +156,237 @@
      "explanation": "Big fall."
     }
    ]
+  },
+  {
+   "id": "e10-ch06-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch06-s3-01",
+     "q": "An analytical paragraph describes:",
+     "options": [
+      "Data from a chart/graph/table",
+      "A personal story",
+      "A poem",
+      "A diary"
+     ],
+     "answer": 0,
+     "explanation": "Data-based."
+    },
+    {
+     "id": "e10-ch06-s3-02",
+     "q": "It should begin with:",
+     "options": [
+      "An introduction of what the data shows",
+      "A conclusion",
+      "A joke",
+      "A question only"
+     ],
+     "answer": 0,
+     "explanation": "Overview."
+    },
+    {
+     "id": "e10-ch06-s3-03",
+     "q": "Best verb for rise in data:",
+     "options": [
+      "increased",
+      "jumped happily",
+      "felt",
+      "thought"
+     ],
+     "answer": 0,
+     "explanation": "Objective."
+    },
+    {
+     "id": "e10-ch06-s3-04",
+     "q": "'Plummeted' means:",
+     "options": [
+      "Fell sharply",
+      "Rose sharply",
+      "Stayed same",
+      "Fluctuated"
+     ],
+     "answer": 0,
+     "explanation": "Vocabulary."
+    },
+    {
+     "id": "e10-ch06-s3-05",
+     "q": "Tone should be:",
+     "options": [
+      "Objective and factual",
+      "Emotional",
+      "Humorous",
+      "Personal"
+     ],
+     "answer": 0,
+     "explanation": "Analysis."
+    },
+    {
+     "id": "e10-ch06-s3-06",
+     "q": "Word limit is about:",
+     "options": [
+      "120 words",
+      "20 words",
+      "400 words",
+      "1000 words"
+     ],
+     "answer": 0,
+     "explanation": "CBSE."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch06-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch06-s4-01",
+     "q": "'Fluctuated' means:",
+     "options": [
+      "Went up and down",
+      "Steadily rose",
+      "Steadily fell",
+      "Stopped"
+     ],
+     "answer": 0,
+     "explanation": "Vocabulary."
+    },
+    {
+     "id": "e10-ch06-s4-02",
+     "q": "Comparing two years, use:",
+     "options": [
+      "Comparatives like 'higher than'",
+      "Only adjectives",
+      "Exclamations",
+      "Questions"
+     ],
+     "answer": 0,
+     "explanation": "Comparison."
+    },
+    {
+     "id": "e10-ch06-s4-03",
+     "q": "A pie chart shows:",
+     "options": [
+      "Proportions of a whole",
+      "Time trends only",
+      "Maps",
+      "Pictures"
+     ],
+     "answer": 0,
+     "explanation": "Parts."
+    },
+    {
+     "id": "e10-ch06-s4-04",
+     "q": "A line graph best shows:",
+     "options": [
+      "Change over time",
+      "Proportions",
+      "Maps",
+      "Opinions"
+     ],
+     "answer": 0,
+     "explanation": "Trend."
+    },
+    {
+     "id": "e10-ch06-s4-05",
+     "q": "The conclusion should:",
+     "options": [
+      "Sum up the main trend",
+      "Introduce new data",
+      "Ask readers",
+      "Repeat every number"
+     ],
+     "answer": 0,
+     "explanation": "Summary."
+    },
+    {
+     "id": "e10-ch06-s4-06",
+     "q": "Which phrase introduces data well?",
+     "options": [
+      "The bar graph illustrates…",
+      "Once upon a time…",
+      "Dear Sir…",
+      "I feel…"
+     ],
+     "answer": 0,
+     "explanation": "Opening."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch06-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch06-s5-01",
+     "q": "'Peaked' means:",
+     "options": [
+      "Reached the highest point",
+      "Lowest point",
+      "Equal",
+      "Doubled"
+     ],
+     "answer": 0,
+     "explanation": "Vocabulary."
+    },
+    {
+     "id": "e10-ch06-s5-02",
+     "q": "'Remained stable' means:",
+     "options": [
+      "Stayed the same",
+      "Fell",
+      "Rose",
+      "Fluctuated"
+     ],
+     "answer": 0,
+     "explanation": "Vocabulary."
+    },
+    {
+     "id": "e10-ch06-s5-03",
+     "q": "Use of percentages helps:",
+     "options": [
+      "Precision",
+      "Confusion",
+      "Emotion",
+      "Length"
+     ],
+     "answer": 0,
+     "explanation": "Data."
+    },
+    {
+     "id": "e10-ch06-s5-04",
+     "q": "Avoid in analytical paragraph:",
+     "options": [
+      "Personal opinions without data",
+      "Comparisons",
+      "Figures",
+      "Trends"
+     ],
+     "answer": 0,
+     "explanation": "Objectivity."
+    },
+    {
+     "id": "e10-ch06-s5-05",
+     "q": "'A marginal increase' means:",
+     "options": [
+      "A small rise",
+      "A huge rise",
+      "A fall",
+      "No change"
+     ],
+     "answer": 0,
+     "explanation": "Degree."
+    },
+    {
+     "id": "e10-ch06-s5-06",
+     "q": "Linking words for contrast:",
+     "options": [
+      "whereas, however",
+      "and, also",
+      "because, so",
+      "first, then"
+     ],
+     "answer": 0,
+     "explanation": "Cohesion."
+    }
+   ]
   }
  ],
  "papers": [

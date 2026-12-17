@@ -156,6 +156,237 @@
      "explanation": "Marathi newspaper."
     }
    ]
+  },
+  {
+   "id": "ss10-ch05-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch05-s3-01",
+     "q": "Earliest print technology developed in:",
+     "options": [
+      "China, Japan and Korea",
+      "India",
+      "Europe",
+      "America"
+     ],
+     "answer": 0,
+     "explanation": "Woodblock."
+    },
+    {
+     "id": "ss10-ch05-s3-02",
+     "q": "Oldest Japanese printed book:",
+     "options": [
+      "Diamond Sutra (868 CE)",
+      "Bible",
+      "Ramayana",
+      "Quran"
+     ],
+     "answer": 0,
+     "explanation": "Buddhist."
+    },
+    {
+     "id": "ss10-ch05-s3-03",
+     "q": "Gutenberg's first printed book:",
+     "options": [
+      "The Bible",
+      "Shakespeare",
+      "Diamond Sutra",
+      "Newspaper"
+     ],
+     "answer": 0,
+     "explanation": "1450s."
+    },
+    {
+     "id": "ss10-ch05-s3-04",
+     "q": "Gutenberg developed the press around:",
+     "options": [
+      "1430s–1450s",
+      "1700",
+      "1800",
+      "1200"
+     ],
+     "answer": 0,
+     "explanation": "Germany."
+    },
+    {
+     "id": "ss10-ch05-s3-05",
+     "q": "Martin Luther's 95 Theses led to:",
+     "options": [
+      "Protestant Reformation",
+      "Printing ban",
+      "French Revolution",
+      "Industrial Revolution"
+     ],
+     "answer": 0,
+     "explanation": "1517."
+    },
+    {
+     "id": "ss10-ch05-s3-06",
+     "q": "Index of Prohibited Books was kept by the:",
+     "options": [
+      "Roman Catholic Church",
+      "Mughals",
+      "British",
+      "Chinese emperor"
+     ],
+     "answer": 0,
+     "explanation": "1558."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch05-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch05-s4-01",
+     "q": "Print popularised Enlightenment thinkers like:",
+     "options": [
+      "Voltaire and Rousseau",
+      "Gandhi",
+      "Tagore",
+      "Marx only"
+     ],
+     "answer": 0,
+     "explanation": "Ideas."
+    },
+    {
+     "id": "ss10-ch05-s4-02",
+     "q": "Penny magazines were for:",
+     "options": [
+      "Women and workers",
+      "Kings",
+      "Priests only",
+      "Scientists"
+     ],
+     "answer": 0,
+     "explanation": "Cheap."
+    },
+    {
+     "id": "ss10-ch05-s4-03",
+     "q": "First printing press in India came with:",
+     "options": [
+      "Portuguese missionaries (Goa)",
+      "Mughals",
+      "British in 1900",
+      "Marathas"
+     ],
+     "answer": 0,
+     "explanation": "1550s."
+    },
+    {
+     "id": "ss10-ch05-s4-04",
+     "q": "Bengal Gazette was started by:",
+     "options": [
+      "James Augustus Hickey",
+      "Raja Ram Mohan Roy",
+      "Tilak",
+      "Gandhi"
+     ],
+     "answer": 0,
+     "explanation": "1780."
+    },
+    {
+     "id": "ss10-ch05-s4-05",
+     "q": "Sambad Kaumudi was published by:",
+     "options": [
+      "Raja Ram Mohan Roy",
+      "Tilak",
+      "Gandhi",
+      "Bankim"
+     ],
+     "answer": 0,
+     "explanation": "1821."
+    },
+    {
+     "id": "ss10-ch05-s4-06",
+     "q": "Kesari was edited by:",
+     "options": [
+      "Bal Gangadhar Tilak",
+      "Gandhi",
+      "Nehru",
+      "Gokhale"
+     ],
+     "answer": 0,
+     "explanation": "Marathi."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch05-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch05-s5-01",
+     "q": "Vernacular Press Act was passed in:",
+     "options": [
+      "1878",
+      "1919",
+      "1857",
+      "1905"
+     ],
+     "answer": 0,
+     "explanation": "Lytton."
+    },
+    {
+     "id": "ss10-ch05-s5-02",
+     "q": "'Gulamgiri' (1871) was written by:",
+     "options": [
+      "Jyotiba Phule",
+      "Ambedkar",
+      "Periyar",
+      "Tilak"
+     ],
+     "answer": 0,
+     "explanation": "Caste."
+    },
+    {
+     "id": "ss10-ch05-s5-03",
+     "q": "Rashsundari Debi wrote:",
+     "options": [
+      "Amar Jiban",
+      "Gitanjali",
+      "Kesari",
+      "Anandamath"
+     ],
+     "answer": 0,
+     "explanation": "Autobiography."
+    },
+    {
+     "id": "ss10-ch05-s5-04",
+     "q": "Deoband Seminary issued:",
+     "options": [
+      "Fatwas",
+      "Newspapers only",
+      "Novels",
+      "Laws"
+     ],
+     "answer": 0,
+     "explanation": "Rulings."
+    },
+    {
+     "id": "ss10-ch05-s5-05",
+     "q": "Ramcharitmanas printed edition came from:",
+     "options": [
+      "Calcutta (1810)",
+      "Goa",
+      "Madras",
+      "Delhi"
+     ],
+     "answer": 0,
+     "explanation": "Tulsidas."
+    },
+    {
+     "id": "ss10-ch05-s5-06",
+     "q": "Print helped spread ideas because it:",
+     "options": [
+      "Reached many people cheaply",
+      "Was secret",
+      "Was costly",
+      "Only reached kings"
+     ],
+     "answer": 0,
+     "explanation": "Mass reach."
+    }
+   ]
   }
  ],
  "papers": [

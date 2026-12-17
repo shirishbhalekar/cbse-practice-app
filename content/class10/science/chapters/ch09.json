@@ -156,6 +156,237 @@
      "explanation": "c/n."
     }
    ]
+  },
+  {
+   "id": "s10-ch09-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch09-s3-01",
+     "q": "Angle of incidence equals angle of reflection is the:",
+     "options": [
+      "Law of reflection",
+      "Snell's law",
+      "Ohm's law",
+      "Newton's law"
+     ],
+     "answer": 0,
+     "explanation": "Reflection."
+    },
+    {
+     "id": "s10-ch09-s3-02",
+     "q": "Image in a plane mirror is:",
+     "options": [
+      "Virtual and erect",
+      "Real and inverted",
+      "Magnified",
+      "Diminished"
+     ],
+     "answer": 0,
+     "explanation": "Plane mirror."
+    },
+    {
+     "id": "s10-ch09-s3-03",
+     "q": "Concave mirror used in:",
+     "options": [
+      "Shaving mirrors",
+      "Rear-view mirrors",
+      "Windows",
+      "Prisms"
+     ],
+     "answer": 0,
+     "explanation": "Magnified erect."
+    },
+    {
+     "id": "s10-ch09-s3-04",
+     "q": "Convex mirror used as:",
+     "options": [
+      "Rear-view mirror",
+      "Shaving mirror",
+      "Torch reflector",
+      "Solar cooker"
+     ],
+     "answer": 0,
+     "explanation": "Wide view."
+    },
+    {
+     "id": "s10-ch09-s3-05",
+     "q": "Focal length relation with radius:",
+     "options": [
+      "f = R/2",
+      "f = 2R",
+      "f = R",
+      "f = R²"
+     ],
+     "answer": 0,
+     "explanation": "Spherical mirrors."
+    },
+    {
+     "id": "s10-ch09-s3-06",
+     "q": "Mirror formula:",
+     "options": [
+      "1/v + 1/u = 1/f",
+      "1/v − 1/u = 1/f",
+      "v + u = f",
+      "v/u = f"
+     ],
+     "answer": 0,
+     "explanation": "Mirror."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch09-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch09-s4-01",
+     "q": "Lens formula:",
+     "options": [
+      "1/v − 1/u = 1/f",
+      "1/v + 1/u = 1/f",
+      "v − u = f",
+      "uv = f"
+     ],
+     "answer": 0,
+     "explanation": "Lens."
+    },
+    {
+     "id": "s10-ch09-s4-02",
+     "q": "Power of a lens of focal length 0.5 m:",
+     "options": [
+      "+2 D (convex)",
+      "+0.5 D",
+      "−2 D",
+      "+5 D"
+     ],
+     "answer": 0,
+     "explanation": "P = 1/f."
+    },
+    {
+     "id": "s10-ch09-s4-03",
+     "q": "SI unit of power of lens:",
+     "options": [
+      "Dioptre",
+      "Watt",
+      "Metre",
+      "Joule"
+     ],
+     "answer": 0,
+     "explanation": "D."
+    },
+    {
+     "id": "s10-ch09-s4-04",
+     "q": "Refractive index of medium:",
+     "options": [
+      "c/v",
+      "v/c",
+      "c × v",
+      "c + v"
+     ],
+     "answer": 0,
+     "explanation": "Speed ratio."
+    },
+    {
+     "id": "s10-ch09-s4-05",
+     "q": "Light bends towards normal when going into:",
+     "options": [
+      "A denser medium",
+      "A rarer medium",
+      "Vacuum",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Slows."
+    },
+    {
+     "id": "s10-ch09-s4-06",
+     "q": "Concave lens always forms an image that is:",
+     "options": [
+      "Virtual, erect, diminished",
+      "Real, inverted",
+      "Magnified",
+      "At infinity"
+     ],
+     "answer": 0,
+     "explanation": "Diverging."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch09-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch09-s5-01",
+     "q": "Object at 2F of convex lens: image at:",
+     "options": [
+      "2F, same size, inverted",
+      "F, diminished",
+      "Infinity",
+      "Same side"
+     ],
+     "answer": 0,
+     "explanation": "Ray diagram."
+    },
+    {
+     "id": "s10-ch09-s5-02",
+     "q": "Magnification m = h'/h = ?",
+     "options": [
+      "v/u (lens)",
+      "u/v",
+      "f/u",
+      "uv"
+     ],
+     "answer": 0,
+     "explanation": "Lens magnification."
+    },
+    {
+     "id": "s10-ch09-s5-03",
+     "q": "Negative magnification means image is:",
+     "options": [
+      "Real and inverted",
+      "Virtual and erect",
+      "Same size",
+      "Absent"
+     ],
+     "answer": 0,
+     "explanation": "Sign."
+    },
+    {
+     "id": "s10-ch09-s5-04",
+     "q": "Pencil in water appears bent due to:",
+     "options": [
+      "Refraction",
+      "Reflection",
+      "Dispersion",
+      "Scattering"
+     ],
+     "answer": 0,
+     "explanation": "Refraction."
+    },
+    {
+     "id": "s10-ch09-s5-05",
+     "q": "Convex mirror image is always:",
+     "options": [
+      "Virtual, erect, diminished",
+      "Real",
+      "Inverted",
+      "Magnified"
+     ],
+     "answer": 0,
+     "explanation": "Convex."
+    },
+    {
+     "id": "s10-ch09-s5-06",
+     "q": "A convex lens of power +4 D has focal length:",
+     "options": [
+      "25 cm",
+      "4 cm",
+      "40 cm",
+      "2.5 cm"
+     ],
+     "answer": 0,
+     "explanation": "1/4 m."
+    }
+   ]
   }
  ],
  "papers": [

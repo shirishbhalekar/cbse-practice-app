@@ -1,0 +1,68 @@
+{
+ "id": "s10-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Chemical Reactions and Equations) and Chapter 2 (Acids, Bases and Salts).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Balance: Fe + H₂O → Fe₃O₄ + H₂.",
+     "answer": "3Fe + 4H₂O → Fe₃O₄ + 4H₂.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give the chemical names of baking soda and washing soda.",
+     "answer": "Sodium hydrogencarbonate (NaHCO₃); sodium carbonate decahydrate (Na₂CO₃·10H₂O).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Identify the type of reaction with reason: (a) 2KClO₃ → 2KCl + 3O₂ (b) Zn + CuSO₄ → ZnSO₄ + Cu (c) NaOH + HCl → NaCl + H₂O.",
+     "answer": "(a) decomposition (b) displacement (c) double displacement / neutralisation.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why should curd and sour substances not be kept in brass or copper vessels? What is the pH of a neutral solution?",
+     "answer": "Acids react with copper/zinc forming toxic salts; pH 7.",
+     "scheme": [
+      "2 marks reason",
+      "1 mark pH"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A white powder X on heating gives CO₂ and is used in baking. Identify X, write its heating equation, explain how it makes cake soft, name the product when X reacts with HCl, and give one other use.",
+     "answer": "X = NaHCO₃; 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂; CO₂ makes dough rise; NaCl + H₂O + CO₂; antacid.",
+     "scheme": [
+      "1 mark each"
+     ]
+    }
+   ]
+  }
+ ]
+}

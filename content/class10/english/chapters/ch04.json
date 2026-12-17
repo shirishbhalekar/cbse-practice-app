@@ -156,6 +156,237 @@
      "explanation": "Superlative."
     }
    ]
+  },
+  {
+   "id": "e10-ch04-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch04-s3-01",
+     "q": "Fill: 'She is good ___ maths.'",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "Preposition."
+    },
+    {
+     "id": "e10-ch04-s3-02",
+     "q": "Fill: 'He prevented me ___ going.'",
+     "options": [
+      "from",
+      "to",
+      "of",
+      "with"
+     ],
+     "answer": 0,
+     "explanation": "Prevent from."
+    },
+    {
+     "id": "e10-ch04-s3-03",
+     "q": "Fill: 'I am fond ___ music.'",
+     "options": [
+      "of",
+      "to",
+      "with",
+      "in"
+     ],
+     "answer": 0,
+     "explanation": "Fond of."
+    },
+    {
+     "id": "e10-ch04-s3-04",
+     "q": "Fill: 'She has been ill ___ Monday.'",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Point of time."
+    },
+    {
+     "id": "e10-ch04-s3-05",
+     "q": "Fill: 'He was angry ___ me.'",
+     "options": [
+      "with",
+      "on",
+      "to",
+      "at me with"
+     ],
+     "answer": 0,
+     "explanation": "Angry with a person."
+    },
+    {
+     "id": "e10-ch04-s3-06",
+     "q": "Fill: 'We should abide ___ the rules.'",
+     "options": [
+      "by",
+      "with",
+      "to",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "Abide by."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch04-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch04-s4-01",
+     "q": "Edit: 'He go to school daily.'",
+     "options": [
+      "go → goes",
+      "He → His",
+      "school → schools",
+      "daily → day"
+     ],
+     "answer": 0,
+     "explanation": "S-V agreement."
+    },
+    {
+     "id": "e10-ch04-s4-02",
+     "q": "Edit: 'She is more taller than me.'",
+     "options": [
+      "more taller → taller",
+      "She → Her",
+      "than → then",
+      "me → I"
+     ],
+     "answer": 0,
+     "explanation": "Double comparative."
+    },
+    {
+     "id": "e10-ch04-s4-03",
+     "q": "Edit: 'I has a pen.'",
+     "options": [
+      "has → have",
+      "I → me",
+      "a → an",
+      "pen → pens"
+     ],
+     "answer": 0,
+     "explanation": "Agreement."
+    },
+    {
+     "id": "e10-ch04-s4-04",
+     "q": "Edit: 'He did not went.'",
+     "options": [
+      "went → go",
+      "did → does",
+      "not → no",
+      "He → Him"
+     ],
+     "answer": 0,
+     "explanation": "Did + base."
+    },
+    {
+     "id": "e10-ch04-s4-05",
+     "q": "Edit: 'One of my friend is a doctor.'",
+     "options": [
+      "friend → friends",
+      "is → are",
+      "my → mine",
+      "a → an"
+     ],
+     "answer": 0,
+     "explanation": "One of + plural."
+    },
+    {
+     "id": "e10-ch04-s4-06",
+     "q": "Edit: 'He is senior than me.'",
+     "options": [
+      "than → to",
+      "senior → seniorer",
+      "me → I",
+      "is → are"
+     ],
+     "answer": 0,
+     "explanation": "Senior to."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch04-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch04-s5-01",
+     "q": "Omission: 'She is best student in class.' Insert:",
+     "options": [
+      "the before best",
+      "a before student",
+      "an before class",
+      "of before in"
+     ],
+     "answer": 0,
+     "explanation": "Superlative takes 'the'."
+    },
+    {
+     "id": "e10-ch04-s5-02",
+     "q": "Fill: 'Despite ___ hard, he failed.'",
+     "options": [
+      "working",
+      "work",
+      "worked",
+      "to work"
+     ],
+     "answer": 0,
+     "explanation": "Despite + -ing."
+    },
+    {
+     "id": "e10-ch04-s5-03",
+     "q": "Fill: 'He insisted ___ paying the bill.'",
+     "options": [
+      "on",
+      "to",
+      "for",
+      "at"
+     ],
+     "answer": 0,
+     "explanation": "Insist on."
+    },
+    {
+     "id": "e10-ch04-s5-04",
+     "q": "Fill: 'The thief was caught ___ the police.'",
+     "options": [
+      "by",
+      "with",
+      "from",
+      "of"
+     ],
+     "answer": 0,
+     "explanation": "Passive agent."
+    },
+    {
+     "id": "e10-ch04-s5-05",
+     "q": "Edit: 'Neither of them were there.'",
+     "options": [
+      "were → was",
+      "Neither → Either",
+      "them → they",
+      "there → their"
+     ],
+     "answer": 0,
+     "explanation": "Neither = singular."
+    },
+    {
+     "id": "e10-ch04-s5-06",
+     "q": "Fill: 'I look forward ___ meeting you.'",
+     "options": [
+      "to",
+      "for",
+      "at",
+      "with"
+     ],
+     "answer": 0,
+     "explanation": "Look forward to + -ing."
+    }
+   ]
   }
  ],
  "papers": [

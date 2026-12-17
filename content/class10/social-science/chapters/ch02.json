@@ -156,6 +156,237 @@
      "explanation": "With the Salt March."
     }
    ]
+  },
+  {
+   "id": "ss10-ch02-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch02-s3-01",
+     "q": "Gandhiji returned to India in:",
+     "options": [
+      "1915",
+      "1919",
+      "1920",
+      "1930"
+     ],
+     "answer": 0,
+     "explanation": "From South Africa."
+    },
+    {
+     "id": "ss10-ch02-s3-02",
+     "q": "Champaran Satyagraha (1917) was for:",
+     "options": [
+      "Indigo farmers",
+      "Mill workers",
+      "Salt",
+      "Students"
+     ],
+     "answer": 0,
+     "explanation": "Bihar."
+    },
+    {
+     "id": "ss10-ch02-s3-03",
+     "q": "Rowlatt Act allowed:",
+     "options": [
+      "Detention without trial",
+      "Free press",
+      "Elections",
+      "Land reform"
+     ],
+     "answer": 0,
+     "explanation": "1919."
+    },
+    {
+     "id": "ss10-ch02-s3-04",
+     "q": "Jallianwala Bagh massacre happened on:",
+     "options": [
+      "13 April 1919",
+      "15 August 1947",
+      "26 January 1930",
+      "1 August 1920"
+     ],
+     "answer": 0,
+     "explanation": "Amritsar."
+    },
+    {
+     "id": "ss10-ch02-s3-05",
+     "q": "Non-Cooperation Movement began in:",
+     "options": [
+      "1920",
+      "1930",
+      "1942",
+      "1919"
+     ],
+     "answer": 0,
+     "explanation": "With Khilafat."
+    },
+    {
+     "id": "ss10-ch02-s3-06",
+     "q": "Non-Cooperation was withdrawn after:",
+     "options": [
+      "Chauri Chaura (1922)",
+      "Dandi March",
+      "Quit India",
+      "Simon Commission"
+     ],
+     "answer": 0,
+     "explanation": "Violence."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch02-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch02-s4-01",
+     "q": "Simon Commission was opposed because:",
+     "options": [
+      "It had no Indian member",
+      "It was led by Gandhi",
+      "It gave freedom",
+      "It was in India only"
+     ],
+     "answer": 0,
+     "explanation": "All-white."
+    },
+    {
+     "id": "ss10-ch02-s4-02",
+     "q": "'Purna Swaraj' was demanded at Lahore session in:",
+     "options": [
+      "1929",
+      "1919",
+      "1935",
+      "1942"
+     ],
+     "answer": 0,
+     "explanation": "Nehru presided."
+    },
+    {
+     "id": "ss10-ch02-s4-03",
+     "q": "Dandi March began on:",
+     "options": [
+      "12 March 1930",
+      "26 January 1930",
+      "6 April 1931",
+      "8 August 1942"
+     ],
+     "answer": 0,
+     "explanation": "Salt law."
+    },
+    {
+     "id": "ss10-ch02-s4-04",
+     "q": "Gandhi–Irwin Pact was signed in:",
+     "options": [
+      "1931",
+      "1930",
+      "1935",
+      "1922"
+     ],
+     "answer": 0,
+     "explanation": "Second RTC."
+    },
+    {
+     "id": "ss10-ch02-s4-05",
+     "q": "Poona Pact (1932) was between Gandhi and:",
+     "options": [
+      "Dr B.R. Ambedkar",
+      "Jinnah",
+      "Nehru",
+      "Irwin"
+     ],
+     "answer": 0,
+     "explanation": "Reserved seats."
+    },
+    {
+     "id": "ss10-ch02-s4-06",
+     "q": "Alluri Sitarama Raju led a rebellion in:",
+     "options": [
+      "Gudem Hills, Andhra",
+      "Punjab",
+      "Bengal",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "Tribal."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch02-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch02-s5-01",
+     "q": "Bharat Mata image was first painted by:",
+     "options": [
+      "Abanindranath Tagore",
+      "Raja Ravi Varma",
+      "Nandalal Bose",
+      "Gandhi"
+     ],
+     "answer": 0,
+     "explanation": "Artist."
+    },
+    {
+     "id": "ss10-ch02-s5-02",
+     "q": "'Vande Mataram' was written by:",
+     "options": [
+      "Bankim Chandra Chattopadhyay",
+      "Tagore",
+      "Iqbal",
+      "Tilak"
+     ],
+     "answer": 0,
+     "explanation": "Anandamath."
+    },
+    {
+     "id": "ss10-ch02-s5-03",
+     "q": "Swaraj in Oudh peasant movement was led by:",
+     "options": [
+      "Baba Ramchandra",
+      "Gandhi",
+      "Patel",
+      "Bose"
+     ],
+     "answer": 0,
+     "explanation": "Sanyasi."
+    },
+    {
+     "id": "ss10-ch02-s5-04",
+     "q": "Plantation workers in Assam were bound by:",
+     "options": [
+      "Inland Emigration Act 1859",
+      "Rowlatt Act",
+      "Salt Act",
+      "Arms Act"
+     ],
+     "answer": 0,
+     "explanation": "Couldn't leave."
+    },
+    {
+     "id": "ss10-ch02-s5-05",
+     "q": "Industrialists who supported CDM included:",
+     "options": [
+      "G.D. Birla",
+      "Lord Irwin",
+      "Jinnah",
+      "Ambedkar"
+     ],
+     "answer": 0,
+     "explanation": "Business."
+    },
+    {
+     "id": "ss10-ch02-s5-06",
+     "q": "Khilafat leaders were:",
+     "options": [
+      "Muhammad Ali and Shaukat Ali",
+      "Nehru and Patel",
+      "Tilak and Gokhale",
+      "Bose brothers"
+     ],
+     "answer": 0,
+     "explanation": "Ali brothers."
+    }
+   ]
   }
  ],
  "papers": [

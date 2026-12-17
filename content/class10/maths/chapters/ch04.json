@@ -156,6 +156,237 @@
      "explanation": "x(x + 1) = 30."
     }
    ]
+  },
+  {
+   "id": "m10-ch04-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch04-s3-01",
+     "q": "Standard form of quadratic equation:",
+     "options": [
+      "ax² + bx + c = 0, a ≠ 0",
+      "ax + b = 0",
+      "ax³ + bx = 0",
+      "a/x = b"
+     ],
+     "answer": 0,
+     "explanation": "Form."
+    },
+    {
+     "id": "m10-ch04-s3-02",
+     "q": "Discriminant D =",
+     "options": [
+      "b² − 4ac",
+      "b² + 4ac",
+      "4ac − b²",
+      "√(b² − 4ac)"
+     ],
+     "answer": 0,
+     "explanation": "D."
+    },
+    {
+     "id": "m10-ch04-s3-03",
+     "q": "If D > 0, roots are:",
+     "options": [
+      "Real and distinct",
+      "Equal",
+      "Not real",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Two real."
+    },
+    {
+     "id": "m10-ch04-s3-04",
+     "q": "If D = 0, roots are:",
+     "options": [
+      "Real and equal",
+      "Distinct",
+      "Not real",
+      "Negative"
+     ],
+     "answer": 0,
+     "explanation": "Repeated."
+    },
+    {
+     "id": "m10-ch04-s3-05",
+     "q": "Roots of x² − 7x + 12 = 0:",
+     "options": [
+      "3 and 4",
+      "−3 and −4",
+      "2 and 6",
+      "1 and 12"
+     ],
+     "answer": 0,
+     "explanation": "Factorise."
+    },
+    {
+     "id": "m10-ch04-s3-06",
+     "q": "Quadratic formula:",
+     "options": [
+      "x = (−b ± √D)/2a",
+      "x = −b/a",
+      "x = b ± √D",
+      "x = c/a"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch04-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch04-s4-01",
+     "q": "Nature of roots of 2x² − 4x + 3 = 0:",
+     "options": [
+      "No real roots",
+      "Real distinct",
+      "Real equal",
+      "One root"
+     ],
+     "answer": 0,
+     "explanation": "D = 16 − 24 < 0."
+    },
+    {
+     "id": "m10-ch04-s4-02",
+     "q": "Value of k for equal roots of x² + kx + 9 = 0:",
+     "options": [
+      "±6",
+      "±3",
+      "9",
+      "±9"
+     ],
+     "answer": 0,
+     "explanation": "k² = 36."
+    },
+    {
+     "id": "m10-ch04-s4-03",
+     "q": "Roots of x² − 2x − 8 = 0:",
+     "options": [
+      "4, −2",
+      "−4, 2",
+      "8, −1",
+      "2, 4"
+     ],
+     "answer": 0,
+     "explanation": "(x − 4)(x + 2)."
+    },
+    {
+     "id": "m10-ch04-s4-04",
+     "q": "Product of two consecutive positive integers is 132; smaller:",
+     "options": [
+      "11",
+      "12",
+      "10",
+      "13"
+     ],
+     "answer": 0,
+     "explanation": "n(n + 1) = 132."
+    },
+    {
+     "id": "m10-ch04-s4-05",
+     "q": "Is x(x + 1) + 8 = (x + 2)(x − 2) quadratic?",
+     "options": [
+      "No (x² cancels)",
+      "Yes",
+      "Cubic",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "Linear."
+    },
+    {
+     "id": "m10-ch04-s4-06",
+     "q": "Sum of roots of 3x² − 5x + 2 = 0:",
+     "options": [
+      "5/3",
+      "2/3",
+      "−5/3",
+      "3/5"
+     ],
+     "answer": 0,
+     "explanation": "−b/a."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch04-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch04-s5-01",
+     "q": "Roots of 2x² + x − 6 = 0:",
+     "options": [
+      "3/2, −2",
+      "−3/2, 2",
+      "2, 3",
+      "1, −6"
+     ],
+     "answer": 0,
+     "explanation": "(2x − 3)(x + 2)."
+    },
+    {
+     "id": "m10-ch04-s5-02",
+     "q": "Rectangle area 528 m², length = 1 + 2 × breadth; breadth:",
+     "options": [
+      "16 m",
+      "33 m",
+      "22 m",
+      "12 m"
+     ],
+     "answer": 0,
+     "explanation": "b(2b + 1) = 528."
+    },
+    {
+     "id": "m10-ch04-s5-03",
+     "q": "D of x² + x + 1:",
+     "options": [
+      "−3",
+      "3",
+      "5",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "1 − 4."
+    },
+    {
+     "id": "m10-ch04-s5-04",
+     "q": "Completing the square for x² + 6x: add",
+     "options": [
+      "9",
+      "6",
+      "36",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "(6/2)²."
+    },
+    {
+     "id": "m10-ch04-s5-05",
+     "q": "Speed problem leading to quadratic uses:",
+     "options": [
+      "time = distance/speed",
+      "area formula",
+      "Pythagoras only",
+      "AP"
+     ],
+     "answer": 0,
+     "explanation": "Modelling."
+    },
+    {
+     "id": "m10-ch04-s5-06",
+     "q": "Roots of x² = 49:",
+     "options": [
+      "±7",
+      "7 only",
+      "49",
+      "±49"
+     ],
+     "answer": 0,
+     "explanation": "Square root."
+    }
+   ]
   }
  ],
  "papers": [

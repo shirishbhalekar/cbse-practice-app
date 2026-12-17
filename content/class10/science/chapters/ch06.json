@@ -156,6 +156,237 @@
      "explanation": "Stress hormone."
     }
    ]
+  },
+  {
+   "id": "s10-ch06-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch06-s3-01",
+     "q": "Structural and functional unit of the nervous system:",
+     "options": [
+      "Neuron",
+      "Nephron",
+      "Axon only",
+      "Synapse"
+     ],
+     "answer": 0,
+     "explanation": "Neuron."
+    },
+    {
+     "id": "s10-ch06-s3-02",
+     "q": "Gap between two neurons:",
+     "options": [
+      "Synapse",
+      "Dendrite",
+      "Axon",
+      "Myelin"
+     ],
+     "answer": 0,
+     "explanation": "Synapse."
+    },
+    {
+     "id": "s10-ch06-s3-03",
+     "q": "Reflex arc connects at the:",
+     "options": [
+      "Spinal cord",
+      "Cerebrum",
+      "Heart",
+      "Kidney"
+     ],
+     "answer": 0,
+     "explanation": "Quick response."
+    },
+    {
+     "id": "s10-ch06-s3-04",
+     "q": "Balance of the body is controlled by:",
+     "options": [
+      "Cerebellum",
+      "Cerebrum",
+      "Medulla",
+      "Pituitary"
+     ],
+     "answer": 0,
+     "explanation": "Hindbrain."
+    },
+    {
+     "id": "s10-ch06-s3-05",
+     "q": "Thinking and memory are functions of the:",
+     "options": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla",
+      "Spinal cord"
+     ],
+     "answer": 0,
+     "explanation": "Forebrain."
+    },
+    {
+     "id": "s10-ch06-s3-06",
+     "q": "Involuntary actions like heartbeat are controlled by:",
+     "options": [
+      "Medulla",
+      "Cerebrum",
+      "Cerebellum",
+      "Skin"
+     ],
+     "answer": 0,
+     "explanation": "Hindbrain."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch06-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch06-s4-01",
+     "q": "Plant hormone that promotes cell division:",
+     "options": [
+      "Cytokinin",
+      "Abscisic acid",
+      "Auxin only",
+      "Ethylene"
+     ],
+     "answer": 0,
+     "explanation": "Cytokinin."
+    },
+    {
+     "id": "s10-ch06-s4-02",
+     "q": "Hormone that inhibits growth and closes stomata:",
+     "options": [
+      "Abscisic acid",
+      "Gibberellin",
+      "Auxin",
+      "Cytokinin"
+     ],
+     "answer": 0,
+     "explanation": "Stress hormone."
+    },
+    {
+     "id": "s10-ch06-s4-03",
+     "q": "Shoot bending towards light is:",
+     "options": [
+      "Phototropism",
+      "Geotropism",
+      "Hydrotropism",
+      "Chemotropism"
+     ],
+     "answer": 0,
+     "explanation": "Light."
+    },
+    {
+     "id": "s10-ch06-s4-04",
+     "q": "Roots growing downward show:",
+     "options": [
+      "Positive geotropism",
+      "Negative geotropism",
+      "Phototropism",
+      "Thigmotropism"
+     ],
+     "answer": 0,
+     "explanation": "Gravity."
+    },
+    {
+     "id": "s10-ch06-s4-05",
+     "q": "Touch-me-not leaves fold due to:",
+     "options": [
+      "Change in water in cells",
+      "Growth",
+      "Hormone only",
+      "Muscles"
+     ],
+     "answer": 0,
+     "explanation": "Nastic."
+    },
+    {
+     "id": "s10-ch06-s4-06",
+     "q": "Pollen tube growth towards ovule is:",
+     "options": [
+      "Chemotropism",
+      "Phototropism",
+      "Geotropism",
+      "Hydrotropism"
+     ],
+     "answer": 0,
+     "explanation": "Chemical."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch06-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch06-s5-01",
+     "q": "Hormone regulating blood sugar:",
+     "options": [
+      "Insulin",
+      "Thyroxine",
+      "Adrenaline",
+      "Growth hormone"
+     ],
+     "answer": 0,
+     "explanation": "Pancreas."
+    },
+    {
+     "id": "s10-ch06-s5-02",
+     "q": "Iodine is needed to make:",
+     "options": [
+      "Thyroxine",
+      "Insulin",
+      "Adrenaline",
+      "Testosterone"
+     ],
+     "answer": 0,
+     "explanation": "Goitre."
+    },
+    {
+     "id": "s10-ch06-s5-03",
+     "q": "'Fight or flight' hormone:",
+     "options": [
+      "Adrenaline",
+      "Insulin",
+      "Oestrogen",
+      "Thyroxine"
+     ],
+     "answer": 0,
+     "explanation": "Adrenal."
+    },
+    {
+     "id": "s10-ch06-s5-04",
+     "q": "Master gland:",
+     "options": [
+      "Pituitary",
+      "Thyroid",
+      "Adrenal",
+      "Pancreas"
+     ],
+     "answer": 0,
+     "explanation": "Controls others."
+    },
+    {
+     "id": "s10-ch06-s5-05",
+     "q": "Hormone secretion is regulated by:",
+     "options": [
+      "Feedback mechanism",
+      "Random release",
+      "Food colour",
+      "Sleep only"
+     ],
+     "answer": 0,
+     "explanation": "Feedback."
+    },
+    {
+     "id": "s10-ch06-s5-06",
+     "q": "Dwarfism results from deficiency of:",
+     "options": [
+      "Growth hormone",
+      "Insulin",
+      "Adrenaline",
+      "Iodine only"
+     ],
+     "answer": 0,
+     "explanation": "Pituitary."
+    }
+   ]
   }
  ],
  "papers": [

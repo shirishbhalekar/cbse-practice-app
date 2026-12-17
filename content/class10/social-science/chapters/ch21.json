@@ -156,6 +156,237 @@
      "explanation": "New Economic Policy."
     }
    ]
+  },
+  {
+   "id": "ss10-ch21-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch21-s3-01",
+     "q": "MNC is a company that:",
+     "options": [
+      "Owns or controls production in more than one country",
+      "Works in one village",
+      "Is government owned only",
+      "Is an NGO"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss10-ch21-s3-02",
+     "q": "Foreign investment means:",
+     "options": [
+      "Investment by MNCs",
+      "Domestic savings",
+      "Govt spending",
+      "Charity"
+     ],
+     "answer": 0,
+     "explanation": "FDI."
+    },
+    {
+     "id": "ss10-ch21-s3-03",
+     "q": "Globalisation means:",
+     "options": [
+      "Integrating countries through trade and investment",
+      "Isolation",
+      "Ban on trade",
+      "Only local trade"
+     ],
+     "answer": 0,
+     "explanation": "Integration."
+    },
+    {
+     "id": "ss10-ch21-s3-04",
+     "q": "Trade barrier example:",
+     "options": [
+      "Tax on imports",
+      "Free trade",
+      "No taxes",
+      "Open borders"
+     ],
+     "answer": 0,
+     "explanation": "Tariff."
+    },
+    {
+     "id": "ss10-ch21-s3-05",
+     "q": "India liberalised its economy in:",
+     "options": [
+      "1991",
+      "1947",
+      "1975",
+      "2001"
+     ],
+     "answer": 0,
+     "explanation": "Reforms."
+    },
+    {
+     "id": "ss10-ch21-s3-06",
+     "q": "WTO aims to:",
+     "options": [
+      "Liberalise international trade",
+      "Restrict trade",
+      "Make wars",
+      "Print currency"
+     ],
+     "answer": 0,
+     "explanation": "Trade rules."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch21-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch21-s4-01",
+     "q": "Cargill Foods bought:",
+     "options": [
+      "Parakh Foods",
+      "Tata Steel",
+      "Infosys",
+      "Amul"
+     ],
+     "answer": 0,
+     "explanation": "Example."
+    },
+    {
+     "id": "ss10-ch21-s4-02",
+     "q": "Ford Motors set up a plant near:",
+     "options": [
+      "Chennai",
+      "Delhi",
+      "Kolkata",
+      "Patna"
+     ],
+     "answer": 0,
+     "explanation": "1995."
+    },
+    {
+     "id": "ss10-ch21-s4-03",
+     "q": "Technology that boosted globalisation:",
+     "options": [
+      "IT and telecommunications",
+      "Bullock carts",
+      "Steam ships only",
+      "Pigeons"
+     ],
+     "answer": 0,
+     "explanation": "Fast."
+    },
+    {
+     "id": "ss10-ch21-s4-04",
+     "q": "Special Economic Zones offer:",
+     "options": [
+      "World-class facilities and tax breaks",
+      "No facilities",
+      "High taxes",
+      "Bans"
+     ],
+     "answer": 0,
+     "explanation": "Attract investment."
+    },
+    {
+     "id": "ss10-ch21-s4-05",
+     "q": "Fair globalisation needs:",
+     "options": [
+      "Opportunities for all and fair labour laws",
+      "Only profits",
+      "Ban on trade",
+      "No rules"
+     ],
+     "answer": 0,
+     "explanation": "Equity."
+    },
+    {
+     "id": "ss10-ch21-s4-06",
+     "q": "Indian MNC example:",
+     "options": [
+      "Tata Motors / Infosys",
+      "Ford",
+      "Nokia",
+      "Coca-Cola"
+     ],
+     "answer": 0,
+     "explanation": "Indian."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch21-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch21-s5-01",
+     "q": "Globalisation benefited:",
+     "options": [
+      "Well-off consumers and skilled workers",
+      "All equally",
+      "No one",
+      "Only farmers"
+     ],
+     "answer": 0,
+     "explanation": "Uneven."
+    },
+    {
+     "id": "ss10-ch21-s5-02",
+     "q": "Small producers were hurt by:",
+     "options": [
+      "Competition from imports",
+      "More protection",
+      "Tax breaks",
+      "Subsidies"
+     ],
+     "answer": 0,
+     "explanation": "e.g. toys."
+    },
+    {
+     "id": "ss10-ch21-s5-03",
+     "q": "Flexible labour laws let companies:",
+     "options": [
+      "Hire workers temporarily",
+      "Pay more",
+      "Give permanence",
+      "Ban work"
+     ],
+     "answer": 0,
+     "explanation": "Insecurity."
+    },
+    {
+     "id": "ss10-ch21-s5-04",
+     "q": "Chinese toys flooded Indian markets due to:",
+     "options": [
+      "Lower prices",
+      "Higher quality only",
+      "Ban",
+      "Taxes"
+     ],
+     "answer": 0,
+     "explanation": "Competition."
+    },
+    {
+     "id": "ss10-ch21-s5-05",
+     "q": "Liberalisation means:",
+     "options": [
+      "Removing government restrictions",
+      "More barriers",
+      "Nationalising",
+      "Closing borders"
+     ],
+     "answer": 0,
+     "explanation": "Reform."
+    },
+    {
+     "id": "ss10-ch21-s5-06",
+     "q": "Developed countries in WTO often:",
+     "options": [
+      "Retain trade barriers unfairly",
+      "Remove all barriers",
+      "Leave WTO",
+      "Help only poor"
+     ],
+     "answer": 0,
+     "explanation": "Criticism."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "√(a² + a²)."
     }
    ]
+  },
+  {
+   "id": "m10-ch07-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch07-s3-01",
+     "q": "Distance between (0, 0) and (3, 4):",
+     "options": [
+      "5",
+      "7",
+      "1",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "√25."
+    },
+    {
+     "id": "m10-ch07-s3-02",
+     "q": "Midpoint of (2, 3) and (4, 7):",
+     "options": [
+      "(3, 5)",
+      "(6, 10)",
+      "(1, 2)",
+      "(2, 4)"
+     ],
+     "answer": 0,
+     "explanation": "Average."
+    },
+    {
+     "id": "m10-ch07-s3-03",
+     "q": "Section formula (internal, m:n) x =",
+     "options": [
+      "(mx₂ + nx₁)/(m + n)",
+      "(x₁ + x₂)/2",
+      "(mx₁ + nx₂)/(m + n)",
+      "mx₂ − nx₁"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m10-ch07-s3-04",
+     "q": "Distance of (−6, 8) from origin:",
+     "options": [
+      "10",
+      "14",
+      "2",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "√100."
+    },
+    {
+     "id": "m10-ch07-s3-05",
+     "q": "Point on y-axis has:",
+     "options": [
+      "x = 0",
+      "y = 0",
+      "x = y",
+      "x = 1"
+     ],
+     "answer": 0,
+     "explanation": "y-axis."
+    },
+    {
+     "id": "m10-ch07-s3-06",
+     "q": "Distance between (2, 3) and (2, 9):",
+     "options": [
+      "6",
+      "12",
+      "4",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "Vertical."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch07-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch07-s4-01",
+     "q": "Point dividing (1, 2) and (4, 8) in 1 : 2:",
+     "options": [
+      "(2, 4)",
+      "(3, 6)",
+      "(2.5, 5)",
+      "(1, 2)"
+     ],
+     "answer": 0,
+     "explanation": "Section formula."
+    },
+    {
+     "id": "m10-ch07-s4-02",
+     "q": "Are (1, 1), (2, 2), (3, 3) collinear?",
+     "options": [
+      "Yes",
+      "No",
+      "Only two",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "y = x."
+    },
+    {
+     "id": "m10-ch07-s4-03",
+     "q": "If midpoint of (x, 4) and (6, 2) is (4, 3), x =",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "(x + 6)/2 = 4."
+    },
+    {
+     "id": "m10-ch07-s4-04",
+     "q": "Distance between (a, 0) and (0, a):",
+     "options": [
+      "a√2",
+      "2a",
+      "a",
+      "a²"
+     ],
+     "answer": 0,
+     "explanation": "√(2a²)."
+    },
+    {
+     "id": "m10-ch07-s4-05",
+     "q": "Point equidistant from (3, 0) and (−3, 0) lies on:",
+     "options": [
+      "y-axis",
+      "x-axis",
+      "y = x",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Perpendicular bisector."
+    },
+    {
+     "id": "m10-ch07-s4-06",
+     "q": "Centroid of (0,0), (6,0), (0,9):",
+     "options": [
+      "(2, 3)",
+      "(3, 4.5)",
+      "(6, 9)",
+      "(1, 1)"
+     ],
+     "answer": 0,
+     "explanation": "Average of vertices."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch07-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch07-s5-01",
+     "q": "Ratio in which x-axis divides (2, −3) and (5, 6):",
+     "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 1",
+      "3 : 6"
+     ],
+     "answer": 0,
+     "explanation": "y-coordinates: 3 : 6."
+    },
+    {
+     "id": "m10-ch07-s5-02",
+     "q": "Trisection points of (0,0) and (9,0):",
+     "options": [
+      "(3, 0), (6, 0)",
+      "(4.5, 0)",
+      "(2, 0), (7, 0)",
+      "(3, 3)"
+     ],
+     "answer": 0,
+     "explanation": "Thirds."
+    },
+    {
+     "id": "m10-ch07-s5-03",
+     "q": "Type of triangle with vertices (0,0), (4,0), (0,3):",
+     "options": [
+      "Right triangle",
+      "Equilateral",
+      "Isosceles",
+      "Not a triangle"
+     ],
+     "answer": 0,
+     "explanation": "Axes."
+    },
+    {
+     "id": "m10-ch07-s5-04",
+     "q": "Distance (−1, −1) to (2, 3):",
+     "options": [
+      "5",
+      "7",
+      "4",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "√(9 + 16)."
+    },
+    {
+     "id": "m10-ch07-s5-05",
+     "q": "Fourth vertex of parallelogram (1,2), (4,3), (6,6), D:",
+     "options": [
+      "(3, 5)",
+      "(9, 7)",
+      "(−1, −1)",
+      "(2, 4)"
+     ],
+     "answer": 0,
+     "explanation": "Diagonals bisect."
+    },
+    {
+     "id": "m10-ch07-s5-06",
+     "q": "Quadrant of midpoint of (−4, 2) and (2, −6):",
+     "options": [
+      "III",
+      "I",
+      "II",
+      "IV"
+     ],
+     "answer": 0,
+     "explanation": "(−1, −2)."
+    }
+   ]
   }
  ],
  "papers": [

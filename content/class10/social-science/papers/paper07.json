@@ -1,0 +1,68 @@
+{
+ "id": "ss10-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (Political Science: Power Sharing) and Chapter 14 (Political Science: Federalism).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What is majoritarianism?",
+     "answer": "Belief that majority community should rule as it wishes, disregarding minorities.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "What is the third tier of government in India?",
+     "answer": "Local self-government (panchayats, municipalities).",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain three forms of power sharing.",
+     "answer": "Horizontal among organs; vertical among levels; among social groups; among parties/pressure groups.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Explain the three lists in the Indian Constitution.",
+     "answer": "Union (defence), State (police), Concurrent (education).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Compare power sharing in Belgium and Sri Lanka, and explain the 1992 decentralisation reforms.",
+     "answer": "Belgium accommodated communities (equal ministers, community govt); Sri Lanka adopted majoritarian measures causing conflict. 1992: regular local elections, reserved seats for SC/ST/OBC and one-third women, state election commissions, funds sharing.",
+     "scheme": [
+      "3 marks comparison",
+      "2 marks reforms"
+     ]
+    }
+   ]
+  }
+ ]
+}

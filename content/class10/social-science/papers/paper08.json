@@ -1,0 +1,67 @@
+{
+ "id": "ss10-paper08",
+ "title": "Practice Paper 8: Chapters 15 and 16",
+ "chapters": [
+  15,
+  16
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 15 (Political Science: Gender, Religion and Caste) and Chapter 16 (Political Science: Political Parties).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What is a secular state?",
+     "answer": "A state with no official religion that treats all religions equally.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "State two functions of political parties.",
+     "answer": "Contest elections, form policies, form government/opposition.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain three ways in which women face discrimination in India.",
+     "answer": "Low literacy, unequal wages, low political representation, sex ratio.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Describe three challenges to political parties.",
+     "answer": "Lack of internal democracy, dynastic succession, money and muscle power, no meaningful choice.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how communalism can take various forms in politics and suggest reforms to strengthen political parties.",
+     "answer": "Religious prejudice, majoritarian dominance, political mobilisation on religion, communal violence. Reforms: anti-defection law, affidavits, internal elections, women candidates, state funding.",
+     "scheme": [
+      "2.5 marks each"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "ss10-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (History: The Making of a Global World) and Chapter 4 (History: The Age of Industrialisation).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What were the Corn Laws?",
+     "answer": "British laws restricting import of corn; abolished under pressure from industrialists and urban people.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Who were gomasthas?",
+     "answer": "Paid servants of East India Company who supervised weavers and collected supplies.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain three effects of the Great Depression on India.",
+     "answer": "Exports/imports halved; agricultural prices fell; peasants' debts rose, sold gold; urban rich gained.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why did some industrialists in 19th-century Europe prefer hand labour over machines?",
+     "answer": "Labour cheap and plenty; seasonal demand; machines costly; handmade goods preferred by elites.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how the First World War helped Indian industries and describe the role of indentured labour in the 19th-century world economy.",
+     "answer": "Imports from Britain declined; war supplies demand; new factories. Indentured labourers from India went to Caribbean, Fiji, Mauritius on contracts; harsh conditions; new cultural forms (Hosay, chutney music).",
+     "scheme": [
+      "2.5 marks each"
+     ]
+    }
+   ]
+  }
+ ]
+}

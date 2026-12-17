@@ -1,0 +1,69 @@
+{
+ "id": "m10-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Areas Related to Circles) and Chapter 12 (Surface Areas and Volumes).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the area of a sector of radius 21 cm and angle 120° (π = 22/7).",
+     "answer": "462 cm².",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the volume of a cone with radius 7 cm, height 24 cm (π = 22/7).",
+     "answer": "1232 cm³.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "A chord of a circle of radius 14 cm subtends 90° at the centre. Find the area of the minor segment.",
+     "answer": "Sector 154; triangle 98; segment 56 cm².",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A solid is a cone of radius 3.5 cm on a hemisphere of same radius. Total height 15.5 cm. Find volume (π = 22/7).",
+     "answer": "Cone h = 12: 154; hemisphere 89.83; total ≈ 243.83 cm³.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A circular park of radius 35 m has a conical tent of radius 7 m and height 24 m at its centre. (a) Find the park area outside the tent base. (b) Find canvas area of the tent. (c) If canvas is 2 m wide, find its length (π = 22/7).",
+     "answer": "(a) 3850 − 154 = 3696 m². (b) l = 25; πrl = 550 m². (c) 275 m.",
+     "scheme": [
+      "2 marks",
+      "2 marks",
+      "1 mark"
+     ]
+    }
+   ]
+  }
+ ]
+}

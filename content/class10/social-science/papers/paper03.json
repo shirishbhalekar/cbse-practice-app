@@ -1,0 +1,68 @@
+{
+ "id": "ss10-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (History: Print Culture and the Modern World) and Chapter 6 (Geography: Resources and Development).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Who was Martin Luther and how did print help him?",
+     "answer": "Religious reformer; 95 Theses printed and widely read, leading to the Protestant Reformation.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two types of soil and one feature each.",
+     "answer": "Alluvial: fertile, river deposits. Black: moisture-retentive, cotton.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How did print culture help the growth of nationalism in India?",
+     "answer": "Newspapers spread ideas, criticised British rule; vernacular press; reformers debated.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Suggest three methods of soil conservation.",
+     "answer": "Contour ploughing, terrace farming, shelter belts, strip cropping.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the Vernacular Press Act and give two reasons why resource planning is essential in India.",
+     "answer": "1878 Act let govt censor reports and seize presses of vernacular papers. Resources unevenly distributed; avoid wastage; sustainable development.",
+     "scheme": [
+      "3 marks Act",
+      "2 marks planning"
+     ]
+    }
+   ]
+  }
+ ]
+}

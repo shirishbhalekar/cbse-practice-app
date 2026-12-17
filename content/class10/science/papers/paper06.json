@@ -1,0 +1,68 @@
+{
+ "id": "s10-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Electricity) and Chapter 12 (Magnetic Effects of Electric Current).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the equivalent resistance of 4 Ω and 12 Ω in parallel.",
+     "answer": "3 Ω.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "State Fleming's left-hand rule.",
+     "answer": "Forefinger field, middle finger current, thumb force on conductor; mutually perpendicular.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "A 1000 W heater runs 2 hours daily for 30 days. Find units and cost at ₹5 per unit.",
+     "answer": "1 × 2 × 30 = 60 kWh; ₹300.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Draw (describe) the field pattern of a current-carrying solenoid and state how to make a strong electromagnet.",
+     "answer": "Like bar magnet, uniform inside; use soft iron core, more turns, larger current.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the working of an electric motor with the role of commutator, and list two safety devices in domestic circuits.",
+     "answer": "Coil in magnetic field experiences force (left-hand rule), rotates; split ring reverses current each half turn to keep rotation. Fuse/MCB and earthing.",
+     "scheme": [
+      "3 marks motor",
+      "2 marks safety"
+     ]
+    }
+   ]
+  }
+ ]
+}

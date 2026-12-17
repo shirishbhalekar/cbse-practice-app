@@ -156,6 +156,237 @@
      "explanation": "tan = opposite/adjacent."
     }
    ]
+  },
+  {
+   "id": "m10-ch09-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch09-s3-01",
+     "q": "Angle of elevation is measured:",
+     "options": [
+      "Above the horizontal",
+      "Below the horizontal",
+      "From vertical",
+      "Randomly"
+     ],
+     "answer": 0,
+     "explanation": "Looking up."
+    },
+    {
+     "id": "m10-ch09-s3-02",
+     "q": "Angle of depression is measured:",
+     "options": [
+      "Below the horizontal",
+      "Above",
+      "From ground",
+      "From vertical"
+     ],
+     "answer": 0,
+     "explanation": "Looking down."
+    },
+    {
+     "id": "m10-ch09-s3-03",
+     "q": "Tower 10√3 m, elevation from point 30 m away:",
+     "options": [
+      "30°",
+      "60°",
+      "45°",
+      "90°"
+     ],
+     "answer": 0,
+     "explanation": "tan θ = 1/√3."
+    },
+    {
+     "id": "m10-ch09-s3-04",
+     "q": "Ladder makes 60° with ground, foot 2 m from wall; length:",
+     "options": [
+      "4 m",
+      "2 m",
+      "2√3 m",
+      "√3 m"
+     ],
+     "answer": 0,
+     "explanation": "cos 60° = 2/L."
+    },
+    {
+     "id": "m10-ch09-s3-05",
+     "q": "If elevation is 45°, height equals:",
+     "options": [
+      "Distance from base",
+      "Twice distance",
+      "Half",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "tan 45° = 1."
+    },
+    {
+     "id": "m10-ch09-s3-06",
+     "q": "Angle of elevation = angle of depression because of:",
+     "options": [
+      "Alternate angles",
+      "Vertical angles",
+      "Supplementary",
+      "Co-interior"
+     ],
+     "answer": 0,
+     "explanation": "Parallel horizontals."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch09-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch09-s4-01",
+     "q": "Kite string 60 m, elevation 60°; height:",
+     "options": [
+      "30√3 m",
+      "30 m",
+      "60 m",
+      "20√3 m"
+     ],
+     "answer": 0,
+     "explanation": "60 sin 60°."
+    },
+    {
+     "id": "m10-ch09-s4-02",
+     "q": "Shadow of a pole equals its height when Sun's elevation is:",
+     "options": [
+      "45°",
+      "30°",
+      "60°",
+      "90°"
+     ],
+     "answer": 0,
+     "explanation": "tan 45°."
+    },
+    {
+     "id": "m10-ch09-s4-03",
+     "q": "Pole 6 m, shadow 2√3 m; Sun's elevation:",
+     "options": [
+      "60°",
+      "30°",
+      "45°",
+      "90°"
+     ],
+     "answer": 0,
+     "explanation": "tan θ = √3."
+    },
+    {
+     "id": "m10-ch09-s4-04",
+     "q": "As one walks towards a tower, elevation angle:",
+     "options": [
+      "Increases",
+      "Decreases",
+      "Stays same",
+      "Becomes zero"
+     ],
+     "answer": 0,
+     "explanation": "Closer."
+    },
+    {
+     "id": "m10-ch09-s4-05",
+     "q": "From a 75 m lighthouse, depression to a ship is 30°; distance:",
+     "options": [
+      "75√3 m",
+      "75 m",
+      "25√3 m",
+      "150 m"
+     ],
+     "answer": 0,
+     "explanation": "tan 30° = 75/d."
+    },
+    {
+     "id": "m10-ch09-s4-06",
+     "q": "Instrument to measure angles of elevation:",
+     "options": [
+      "Clinometer/theodolite",
+      "Barometer",
+      "Thermometer",
+      "Odometer"
+     ],
+     "answer": 0,
+     "explanation": "Surveying."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch09-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch09-s5-01",
+     "q": "Two points on opposite sides of a 30 m tree at elevations 30° and 60°: distances:",
+     "options": [
+      "30√3 and 10√3",
+      "30 and 10",
+      "60 and 20",
+      "15 and 45"
+     ],
+     "answer": 0,
+     "explanation": "tan values."
+    },
+    {
+     "id": "m10-ch09-s5-02",
+     "q": "A 1.5 m tall boy sees a 30 m building top at 45°; distance:",
+     "options": [
+      "28.5 m",
+      "30 m",
+      "31.5 m",
+      "15 m"
+     ],
+     "answer": 0,
+     "explanation": "Height diff 28.5."
+    },
+    {
+     "id": "m10-ch09-s5-03",
+     "q": "Line of sight is:",
+     "options": [
+      "Line from eye to object",
+      "Horizontal line",
+      "Ground line",
+      "Vertical line"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "m10-ch09-s5-04",
+     "q": "If tan θ = h/d, then h =",
+     "options": [
+      "d tan θ",
+      "d/tan θ",
+      "d sin θ",
+      "d cos θ"
+     ],
+     "answer": 0,
+     "explanation": "Rearrange."
+    },
+    {
+     "id": "m10-ch09-s5-05",
+     "q": "Height of tower with elevation 30° from 100 m away:",
+     "options": [
+      "100/√3 m",
+      "100√3 m",
+      "50 m",
+      "200 m"
+     ],
+     "answer": 0,
+     "explanation": "tan 30°."
+    },
+    {
+     "id": "m10-ch09-s5-06",
+     "q": "Trigonometry helps measure:",
+     "options": [
+      "Heights and distances without climbing",
+      "Weight",
+      "Temperature",
+      "Time"
+     ],
+     "answer": 0,
+     "explanation": "Application."
+    }
+   ]
   }
  ],
  "papers": [

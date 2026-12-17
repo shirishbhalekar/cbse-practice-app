@@ -156,6 +156,237 @@
      "explanation": "Independent operation."
     }
    ]
+  },
+  {
+   "id": "s10-ch11-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch11-s3-01",
+     "q": "SI unit of current:",
+     "options": [
+      "Ampere",
+      "Volt",
+      "Ohm",
+      "Coulomb"
+     ],
+     "answer": 0,
+     "explanation": "A."
+    },
+    {
+     "id": "s10-ch11-s3-02",
+     "q": "1 ampere =",
+     "options": [
+      "1 coulomb per second",
+      "1 volt per ohm only",
+      "1 joule per second",
+      "1 watt"
+     ],
+     "answer": 0,
+     "explanation": "I = Q/t."
+    },
+    {
+     "id": "s10-ch11-s3-03",
+     "q": "Potential difference measured by:",
+     "options": [
+      "Voltmeter in parallel",
+      "Ammeter in series",
+      "Voltmeter in series",
+      "Galvanometer only"
+     ],
+     "answer": 0,
+     "explanation": "Parallel."
+    },
+    {
+     "id": "s10-ch11-s3-04",
+     "q": "Ohm's law:",
+     "options": [
+      "V = IR",
+      "V = I/R",
+      "P = VI",
+      "R = VI"
+     ],
+     "answer": 0,
+     "explanation": "Ohm."
+    },
+    {
+     "id": "s10-ch11-s3-05",
+     "q": "Resistance depends on:",
+     "options": [
+      "Length, area and material",
+      "Colour",
+      "Current only",
+      "Voltage only"
+     ],
+     "answer": 0,
+     "explanation": "R = ρl/A."
+    },
+    {
+     "id": "s10-ch11-s3-06",
+     "q": "Doubling length of a wire makes resistance:",
+     "options": [
+      "Double",
+      "Half",
+      "Same",
+      "Four times"
+     ],
+     "answer": 0,
+     "explanation": "R ∝ l."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch11-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch11-s4-01",
+     "q": "Resistors 2 Ω and 3 Ω in series:",
+     "options": [
+      "5 Ω",
+      "1.2 Ω",
+      "6 Ω",
+      "1 Ω"
+     ],
+     "answer": 0,
+     "explanation": "Add."
+    },
+    {
+     "id": "s10-ch11-s4-02",
+     "q": "Two 6 Ω in parallel:",
+     "options": [
+      "3 Ω",
+      "12 Ω",
+      "6 Ω",
+      "36 Ω"
+     ],
+     "answer": 0,
+     "explanation": "R/2."
+    },
+    {
+     "id": "s10-ch11-s4-03",
+     "q": "Household appliances are connected in:",
+     "options": [
+      "Parallel",
+      "Series",
+      "Mixed randomly",
+      "Single wire"
+     ],
+     "answer": 0,
+     "explanation": "Same voltage."
+    },
+    {
+     "id": "s10-ch11-s4-04",
+     "q": "Heating effect: H =",
+     "options": [
+      "I²Rt",
+      "IRt",
+      "VI",
+      "I/Rt"
+     ],
+     "answer": 0,
+     "explanation": "Joule's law."
+    },
+    {
+     "id": "s10-ch11-s4-05",
+     "q": "Electric power P =",
+     "options": [
+      "VI",
+      "V/I",
+      "IR",
+      "I/V"
+     ],
+     "answer": 0,
+     "explanation": "Watts."
+    },
+    {
+     "id": "s10-ch11-s4-06",
+     "q": "1 kWh =",
+     "options": [
+      "3.6 × 10⁶ J",
+      "1000 J",
+      "3600 J",
+      "36 J"
+     ],
+     "answer": 0,
+     "explanation": "Energy unit."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch11-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch11-s5-01",
+     "q": "Fuse wire has:",
+     "options": [
+      "Low melting point",
+      "High melting point",
+      "Zero resistance",
+      "Infinite resistance"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "s10-ch11-s5-02",
+     "q": "Filament of bulbs is made of:",
+     "options": [
+      "Tungsten",
+      "Copper",
+      "Aluminium",
+      "Iron"
+     ],
+     "answer": 0,
+     "explanation": "High melting point."
+    },
+    {
+     "id": "s10-ch11-s5-03",
+     "q": "Resistivity depends on:",
+     "options": [
+      "Material and temperature",
+      "Length",
+      "Area",
+      "Shape"
+     ],
+     "answer": 0,
+     "explanation": "ρ."
+    },
+    {
+     "id": "s10-ch11-s5-04",
+     "q": "Current through 10 Ω with 5 V:",
+     "options": [
+      "0.5 A",
+      "2 A",
+      "50 A",
+      "15 A"
+     ],
+     "answer": 0,
+     "explanation": "I = V/R."
+    },
+    {
+     "id": "s10-ch11-s5-05",
+     "q": "Power of a 220 V, 5 A heater:",
+     "options": [
+      "1100 W",
+      "44 W",
+      "225 W",
+      "550 W"
+     ],
+     "answer": 0,
+     "explanation": "P = VI."
+    },
+    {
+     "id": "s10-ch11-s5-06",
+     "q": "Alloys like nichrome are used in heaters because they:",
+     "options": [
+      "Have high resistivity and don't oxidise easily",
+      "Conduct well",
+      "Are cheap only",
+      "Are magnetic"
+     ],
+     "answer": 0,
+     "explanation": "Heating."
+    }
+   ]
   }
  ],
  "papers": [

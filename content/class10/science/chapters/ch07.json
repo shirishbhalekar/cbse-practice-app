@@ -156,6 +156,237 @@
      "explanation": "Same flower/plant."
     }
    ]
+  },
+  {
+   "id": "s10-ch07-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch07-s3-01",
+     "q": "Reproduction producing offspring from one parent:",
+     "options": [
+      "Asexual",
+      "Sexual",
+      "Pollination",
+      "Fertilisation"
+     ],
+     "answer": 0,
+     "explanation": "Asexual."
+    },
+    {
+     "id": "s10-ch07-s3-02",
+     "q": "Amoeba reproduces by:",
+     "options": [
+      "Binary fission",
+      "Budding",
+      "Spores",
+      "Fragmentation"
+     ],
+     "answer": 0,
+     "explanation": "Two cells."
+    },
+    {
+     "id": "s10-ch07-s3-03",
+     "q": "Plasmodium reproduces by:",
+     "options": [
+      "Multiple fission",
+      "Budding",
+      "Binary fission",
+      "Grafting"
+     ],
+     "answer": 0,
+     "explanation": "Many cells."
+    },
+    {
+     "id": "s10-ch07-s3-04",
+     "q": "Hydra reproduces by:",
+     "options": [
+      "Budding",
+      "Spores",
+      "Seeds",
+      "Pollen"
+     ],
+     "answer": 0,
+     "explanation": "Bud."
+    },
+    {
+     "id": "s10-ch07-s3-05",
+     "q": "Spirogyra reproduces by:",
+     "options": [
+      "Fragmentation",
+      "Budding",
+      "Seeds",
+      "Binary fission"
+     ],
+     "answer": 0,
+     "explanation": "Filament breaks."
+    },
+    {
+     "id": "s10-ch07-s3-06",
+     "q": "Planaria shows:",
+     "options": [
+      "Regeneration",
+      "Spore formation",
+      "Seed formation",
+      "Budding only"
+     ],
+     "answer": 0,
+     "explanation": "Regrows."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch07-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch07-s4-01",
+     "q": "Rhizopus reproduces by:",
+     "options": [
+      "Spores",
+      "Budding",
+      "Fission",
+      "Seeds"
+     ],
+     "answer": 0,
+     "explanation": "Sporangia."
+    },
+    {
+     "id": "s10-ch07-s4-02",
+     "q": "Bryophyllum reproduces vegetatively through:",
+     "options": [
+      "Leaf buds",
+      "Seeds only",
+      "Spores",
+      "Pollen"
+     ],
+     "answer": 0,
+     "explanation": "Leaf margin."
+    },
+    {
+     "id": "s10-ch07-s4-03",
+     "q": "DNA copying variation is important for:",
+     "options": [
+      "Survival of species",
+      "Killing species",
+      "Nothing",
+      "Colour only"
+     ],
+     "answer": 0,
+     "explanation": "Variation."
+    },
+    {
+     "id": "s10-ch07-s4-04",
+     "q": "Male reproductive part of a flower:",
+     "options": [
+      "Stamen",
+      "Pistil",
+      "Sepal",
+      "Petal"
+     ],
+     "answer": 0,
+     "explanation": "Anther + filament."
+    },
+    {
+     "id": "s10-ch07-s4-05",
+     "q": "Fertilised ovule develops into:",
+     "options": [
+      "Seed",
+      "Fruit",
+      "Flower",
+      "Leaf"
+     ],
+     "answer": 0,
+     "explanation": "Seed."
+    },
+    {
+     "id": "s10-ch07-s4-06",
+     "q": "Ovary develops into:",
+     "options": [
+      "Fruit",
+      "Seed",
+      "Root",
+      "Stem"
+     ],
+     "answer": 0,
+     "explanation": "Fruit."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch07-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch07-s5-01",
+     "q": "Male gametes in humans are produced in the:",
+     "options": [
+      "Testes",
+      "Ovary",
+      "Uterus",
+      "Kidney"
+     ],
+     "answer": 0,
+     "explanation": "Testes."
+    },
+    {
+     "id": "s10-ch07-s5-02",
+     "q": "Fertilisation in humans occurs in the:",
+     "options": [
+      "Fallopian tube",
+      "Uterus",
+      "Vagina",
+      "Ovary"
+     ],
+     "answer": 0,
+     "explanation": "Oviduct."
+    },
+    {
+     "id": "s10-ch07-s5-03",
+     "q": "Embryo gets nutrition through the:",
+     "options": [
+      "Placenta",
+      "Ovary",
+      "Cervix",
+      "Testis"
+     ],
+     "answer": 0,
+     "explanation": "Placenta."
+    },
+    {
+     "id": "s10-ch07-s5-04",
+     "q": "Testosterone is produced by the:",
+     "options": [
+      "Testes",
+      "Ovary",
+      "Pituitary only",
+      "Thyroid"
+     ],
+     "answer": 0,
+     "explanation": "Male hormone."
+    },
+    {
+     "id": "s10-ch07-s5-05",
+     "q": "A barrier method of contraception:",
+     "options": [
+      "Condom",
+      "Oral pill",
+      "Copper-T",
+      "Surgery"
+     ],
+     "answer": 0,
+     "explanation": "Also prevents STDs."
+    },
+    {
+     "id": "s10-ch07-s5-06",
+     "q": "A sexually transmitted disease:",
+     "options": [
+      "HIV-AIDS",
+      "Malaria",
+      "Typhoid",
+      "Goitre"
+     ],
+     "answer": 0,
+     "explanation": "STD."
+    }
+   ]
   }
  ],
  "papers": [

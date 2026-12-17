@@ -156,6 +156,237 @@
      "explanation": "Better absorption."
     }
    ]
+  },
+  {
+   "id": "s10-ch05-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch05-s3-01",
+     "q": "Autotrophic nutrition needs:",
+     "options": [
+      "CO₂, water, sunlight, chlorophyll",
+      "Only food",
+      "Oxygen only",
+      "Soil only"
+     ],
+     "answer": 0,
+     "explanation": "Photosynthesis."
+    },
+    {
+     "id": "s10-ch05-s3-02",
+     "q": "Stomata open and close due to:",
+     "options": [
+      "Guard cells",
+      "Root hairs",
+      "Xylem",
+      "Phloem"
+     ],
+     "answer": 0,
+     "explanation": "Turgor."
+    },
+    {
+     "id": "s10-ch05-s3-03",
+     "q": "Bile is secreted by the:",
+     "options": [
+      "Liver",
+      "Pancreas",
+      "Stomach",
+      "Kidney"
+     ],
+     "answer": 0,
+     "explanation": "Emulsifies fats."
+    },
+    {
+     "id": "s10-ch05-s3-04",
+     "q": "Villi in the small intestine help:",
+     "options": [
+      "Absorption",
+      "Chewing",
+      "Breathing",
+      "Excretion"
+     ],
+     "answer": 0,
+     "explanation": "Surface area."
+    },
+    {
+     "id": "s10-ch05-s3-05",
+     "q": "HCl in the stomach:",
+     "options": [
+      "Makes medium acidic for pepsin",
+      "Digests fats",
+      "Absorbs water",
+      "Makes bile"
+     ],
+     "answer": 0,
+     "explanation": "Acidic."
+    },
+    {
+     "id": "s10-ch05-s3-06",
+     "q": "Amoeba captures food using:",
+     "options": [
+      "Pseudopodia",
+      "Cilia",
+      "Teeth",
+      "Flagella only"
+     ],
+     "answer": 0,
+     "explanation": "Holozoic."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch05-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch05-s4-01",
+     "q": "Anaerobic respiration in yeast gives:",
+     "options": [
+      "Ethanol + CO₂",
+      "Lactic acid",
+      "Water only",
+      "Oxygen"
+     ],
+     "answer": 0,
+     "explanation": "Fermentation."
+    },
+    {
+     "id": "s10-ch05-s4-02",
+     "q": "Cramps after running are due to:",
+     "options": [
+      "Lactic acid",
+      "Ethanol",
+      "Glucose",
+      "Oxygen excess"
+     ],
+     "answer": 0,
+     "explanation": "Muscle."
+    },
+    {
+     "id": "s10-ch05-s4-03",
+     "q": "Energy currency of the cell:",
+     "options": [
+      "ATP",
+      "DNA",
+      "RNA",
+      "Glucose"
+     ],
+     "answer": 0,
+     "explanation": "ATP."
+    },
+    {
+     "id": "s10-ch05-s4-04",
+     "q": "Gas exchange in lungs occurs in:",
+     "options": [
+      "Alveoli",
+      "Trachea",
+      "Bronchi",
+      "Larynx"
+     ],
+     "answer": 0,
+     "explanation": "Alveoli."
+    },
+    {
+     "id": "s10-ch05-s4-05",
+     "q": "Haemoglobin carries:",
+     "options": [
+      "Oxygen",
+      "Glucose",
+      "Urea",
+      "Hormones only"
+     ],
+     "answer": 0,
+     "explanation": "RBCs."
+    },
+    {
+     "id": "s10-ch05-s4-06",
+     "q": "Double circulation means blood passes the heart:",
+     "options": [
+      "Twice per cycle",
+      "Once",
+      "Thrice",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Pulmonary + systemic."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch05-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch05-s5-01",
+     "q": "Water in plants is transported by:",
+     "options": [
+      "Xylem",
+      "Phloem",
+      "Cambium",
+      "Cortex"
+     ],
+     "answer": 0,
+     "explanation": "Xylem."
+    },
+    {
+     "id": "s10-ch05-s5-02",
+     "q": "Translocation of food occurs through:",
+     "options": [
+      "Phloem",
+      "Xylem",
+      "Stomata",
+      "Root hair"
+     ],
+     "answer": 0,
+     "explanation": "Phloem."
+    },
+    {
+     "id": "s10-ch05-s5-03",
+     "q": "Transpiration helps in:",
+     "options": [
+      "Upward pull of water",
+      "Making food",
+      "Storing starch",
+      "Reproduction"
+     ],
+     "answer": 0,
+     "explanation": "Suction."
+    },
+    {
+     "id": "s10-ch05-s5-04",
+     "q": "Functional unit of the kidney:",
+     "options": [
+      "Nephron",
+      "Neuron",
+      "Alveolus",
+      "Villus"
+     ],
+     "answer": 0,
+     "explanation": "Nephron."
+    },
+    {
+     "id": "s10-ch05-s5-05",
+     "q": "Blood platelets help in:",
+     "options": [
+      "Clotting",
+      "Carrying O₂",
+      "Fighting germs only",
+      "Digestion"
+     ],
+     "answer": 0,
+     "explanation": "Clotting."
+    },
+    {
+     "id": "s10-ch05-s5-06",
+     "q": "Artificial kidney works by:",
+     "options": [
+      "Dialysis",
+      "Transpiration",
+      "Osmosis in leaves",
+      "Respiration"
+     ],
+     "answer": 0,
+     "explanation": "Haemodialysis."
+    }
+   ]
   }
  ],
  "papers": [

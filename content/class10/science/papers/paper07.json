@@ -1,0 +1,70 @@
+{
+ "id": "s10-paper07",
+ "title": "Practice Paper 7: Chapters 12 and 13",
+ "chapters": [
+  12,
+  13
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 12 (Magnetic Effects of Electric Current) and Chapter 13 (Our Environment).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Why is earthing important?",
+     "answer": "Leakage current goes to earth, preventing shock.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give two examples each of biodegradable and non-biodegradable waste.",
+     "answer": "Peels, paper; plastic, glass.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain electromagnetic induction with an experiment.",
+     "answer": "Moving magnet into coil connected to galvanometer deflects needle; changing field induces current.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What is ozone depletion? Name its cause and one effect.",
+     "answer": "Thinning of ozone layer; CFCs; more UV → skin cancer.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain the 10% law with a food chain and calculate energy at the third trophic level if producers have 10,000 J. Why are food chains short? What is biological magnification?",
+     "answer": "Grass 10,000 J → deer 1,000 J → lion 100 J; energy lost as heat at each level; harmful chemicals accumulate at higher levels.",
+     "scheme": [
+      "2 marks law",
+      "1 mark calculation",
+      "1 mark short chains",
+      "1 mark magnification"
+     ]
+    }
+   ]
+  }
+ ]
+}

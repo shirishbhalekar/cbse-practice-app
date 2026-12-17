@@ -156,6 +156,237 @@
      "explanation": "Powder keg of Europe."
     }
    ]
+  },
+  {
+   "id": "ss10-ch01-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch01-s3-01",
+     "q": "Frédéric Sorrieu's prints (1848) showed a dream of:",
+     "options": [
+      "Democratic and social republics",
+      "Absolute monarchy",
+      "Colonial empire",
+      "Feudal order"
+     ],
+     "answer": 0,
+     "explanation": "Utopian vision."
+    },
+    {
+     "id": "ss10-ch01-s3-02",
+     "q": "The French Revolution transferred sovereignty to:",
+     "options": [
+      "The people (citizens)",
+      "The king",
+      "The Church",
+      "The army"
+     ],
+     "answer": 0,
+     "explanation": "La patrie."
+    },
+    {
+     "id": "ss10-ch01-s3-03",
+     "q": "Napoleonic Code of 1804 abolished:",
+     "options": [
+      "Privileges based on birth",
+      "Property rights",
+      "Trade",
+      "Uniform laws"
+     ],
+     "answer": 0,
+     "explanation": "Civil Code."
+    },
+    {
+     "id": "ss10-ch01-s3-04",
+     "q": "The Treaty of Vienna (1815) aimed to:",
+     "options": [
+      "Restore conservative monarchies",
+      "Spread democracy",
+      "Unify Germany",
+      "Abolish kings"
+     ],
+     "answer": 0,
+     "explanation": "Conservatism."
+    },
+    {
+     "id": "ss10-ch01-s3-05",
+     "q": "Giuseppe Mazzini founded:",
+     "options": [
+      "Young Italy",
+      "Red Shirts",
+      "Zollverein",
+      "Frankfurt Parliament"
+     ],
+     "answer": 0,
+     "explanation": "Secret society."
+    },
+    {
+     "id": "ss10-ch01-s3-06",
+     "q": "Zollverein (1834) was a:",
+     "options": [
+      "Customs union in German states",
+      "Army",
+      "Parliament",
+      "Church"
+     ],
+     "answer": 0,
+     "explanation": "Economic unity."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch01-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch01-s4-01",
+     "q": "Greek war of independence began in:",
+     "options": [
+      "1821",
+      "1848",
+      "1871",
+      "1815"
+     ],
+     "answer": 0,
+     "explanation": "Against Ottomans."
+    },
+    {
+     "id": "ss10-ch01-s4-02",
+     "q": "Frankfurt Parliament met in:",
+     "options": [
+      "1848",
+      "1821",
+      "1871",
+      "1830"
+     ],
+     "answer": 0,
+     "explanation": "St Paul's Church."
+    },
+    {
+     "id": "ss10-ch01-s4-03",
+     "q": "Germany was unified under the leadership of:",
+     "options": [
+      "Otto von Bismarck",
+      "Mazzini",
+      "Garibaldi",
+      "Napoleon"
+     ],
+     "answer": 0,
+     "explanation": "Prussia, 1871."
+    },
+    {
+     "id": "ss10-ch01-s4-04",
+     "q": "Garibaldi's volunteers were called:",
+     "options": [
+      "Red Shirts",
+      "Black Shirts",
+      "Young Italy",
+      "Jacobins"
+     ],
+     "answer": 0,
+     "explanation": "Italy."
+    },
+    {
+     "id": "ss10-ch01-s4-05",
+     "q": "First king of united Italy:",
+     "options": [
+      "Victor Emmanuel II",
+      "Cavour",
+      "Garibaldi",
+      "Wilhelm I"
+     ],
+     "answer": 0,
+     "explanation": "1861."
+    },
+    {
+     "id": "ss10-ch01-s4-06",
+     "q": "The Act of Union 1707 united England and:",
+     "options": [
+      "Scotland",
+      "Ireland",
+      "France",
+      "Wales only"
+     ],
+     "answer": 0,
+     "explanation": "Great Britain."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch01-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch01-s5-01",
+     "q": "Marianne was the allegory of:",
+     "options": [
+      "France",
+      "Germany",
+      "Italy",
+      "Britain"
+     ],
+     "answer": 0,
+     "explanation": "Female figure."
+    },
+    {
+     "id": "ss10-ch01-s5-02",
+     "q": "Germania was the allegory of:",
+     "options": [
+      "Germany",
+      "France",
+      "Italy",
+      "Greece"
+     ],
+     "answer": 0,
+     "explanation": "Oak crown."
+    },
+    {
+     "id": "ss10-ch01-s5-03",
+     "q": "The Balkans was an area of tension due to:",
+     "options": [
+      "Rival nationalisms and big-power rivalry",
+      "Peace",
+      "Single empire rule",
+      "No people"
+     ],
+     "answer": 0,
+     "explanation": "Pre-WWI."
+    },
+    {
+     "id": "ss10-ch01-s5-04",
+     "q": "Romanticism promoted nationalism through:",
+     "options": [
+      "Folk culture, language and music",
+      "Only wars",
+      "Trade only",
+      "Science"
+     ],
+     "answer": 0,
+     "explanation": "Herder, Grimm."
+    },
+    {
+     "id": "ss10-ch01-s5-05",
+     "q": "Liberalism stood for:",
+     "options": [
+      "Individual freedom and equality before law",
+      "Absolute monarchy",
+      "Censorship",
+      "Serfdom"
+     ],
+     "answer": 0,
+     "explanation": "Liberty."
+    },
+    {
+     "id": "ss10-ch01-s5-06",
+     "q": "The 1830s in Europe were years of:",
+     "options": [
+      "Economic hardship",
+      "Great prosperity",
+      "No change",
+      "Total peace"
+     ],
+     "answer": 0,
+     "explanation": "Unemployment, famine."
+    }
+   ]
   }
  ],
  "papers": [

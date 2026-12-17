@@ -1,0 +1,67 @@
+{
+ "id": "e10-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Grammar: Reported Speech in Dialogues) and Chapter 4 (Grammar: Gap Filling and Editing).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Report: He said, 'I am going to Mumbai tomorrow.'",
+     "answer": "He said that he was going to Mumbai the next day.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Fill with prepositions: 'She is afraid ___ dogs. He is good ___ chess.'",
+     "answer": "of; at.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Report the dialogue: Teacher: 'Why are you late?' Rahul: 'I missed the bus.'",
+     "answer": "The teacher asked Rahul why he was late. Rahul replied that he had missed the bus.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Edit the passage: 'Yesterday I go to the market. I buyed some vegetable. The shopkeeper were kind.'",
+     "answer": "went; bought; vegetables; was.",
+     "scheme": [
+      "Any three, 1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Convert a 5-line dialogue between a customer and a shopkeeper into reported speech (customer asks the price of a bag, shopkeeper says it is ₹500, customer asks for a discount, shopkeeper refuses, customer leaves).",
+     "answer": "Correct reporting verbs (asked, replied, requested, refused), tense backshift and pronoun changes.",
+     "scheme": [
+      "1 mark per line"
+     ]
+    }
+   ]
+  }
+ ]
+}

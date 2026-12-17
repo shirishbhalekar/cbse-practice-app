@@ -156,6 +156,237 @@
      "explanation": "Institutional reform."
     }
    ]
+  },
+  {
+   "id": "ss10-ch09-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch09-s3-01",
+     "q": "Primitive subsistence farming is also called:",
+     "options": [
+      "Slash and burn",
+      "Plantation",
+      "Commercial farming",
+      "Intensive"
+     ],
+     "answer": 0,
+     "explanation": "Jhumming."
+    },
+    {
+     "id": "ss10-ch09-s3-02",
+     "q": "Kharif crops are sown with:",
+     "options": [
+      "Onset of monsoon",
+      "Winter",
+      "Summer only",
+      "Spring"
+     ],
+     "answer": 0,
+     "explanation": "June–July."
+    },
+    {
+     "id": "ss10-ch09-s3-03",
+     "q": "Rabi crops are harvested in:",
+     "options": [
+      "April–June",
+      "September",
+      "December",
+      "July"
+     ],
+     "answer": 0,
+     "explanation": "Winter crops."
+    },
+    {
+     "id": "ss10-ch09-s3-04",
+     "q": "Zaid crops grow:",
+     "options": [
+      "Between rabi and kharif",
+      "Only winter",
+      "Only monsoon",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Watermelon."
+    },
+    {
+     "id": "ss10-ch09-s3-05",
+     "q": "Major food crop of India:",
+     "options": [
+      "Rice",
+      "Tea",
+      "Coffee",
+      "Jute"
+     ],
+     "answer": 0,
+     "explanation": "Staple."
+    },
+    {
+     "id": "ss10-ch09-s3-06",
+     "q": "Wheat needs:",
+     "options": [
+      "Cool growing season and bright sunshine at ripening",
+      "Heavy rain",
+      "Swamps",
+      "Desert"
+     ],
+     "answer": 0,
+     "explanation": "Rabi."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch09-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch09-s4-01",
+     "q": "Leading producer of tea in India:",
+     "options": [
+      "Assam",
+      "Punjab",
+      "Rajasthan",
+      "Gujarat"
+     ],
+     "answer": 0,
+     "explanation": "Plantation."
+    },
+    {
+     "id": "ss10-ch09-s4-02",
+     "q": "Coffee grown mainly in:",
+     "options": [
+      "Karnataka",
+      "Punjab",
+      "Bihar",
+      "Haryana"
+     ],
+     "answer": 0,
+     "explanation": "Nilgiris region."
+    },
+    {
+     "id": "ss10-ch09-s4-03",
+     "q": "Golden fibre is:",
+     "options": [
+      "Jute",
+      "Cotton",
+      "Silk",
+      "Wool"
+     ],
+     "answer": 0,
+     "explanation": "Bengal."
+    },
+    {
+     "id": "ss10-ch09-s4-04",
+     "q": "Cotton grows best in:",
+     "options": [
+      "Black soil of Deccan",
+      "Sandy desert",
+      "Snow",
+      "Laterite only"
+     ],
+     "answer": 0,
+     "explanation": "Regur."
+    },
+    {
+     "id": "ss10-ch09-s4-05",
+     "q": "Millets include:",
+     "options": [
+      "Jowar, bajra, ragi",
+      "Rice, wheat",
+      "Tea, coffee",
+      "Jute"
+     ],
+     "answer": 0,
+     "explanation": "Coarse grains."
+    },
+    {
+     "id": "ss10-ch09-s4-06",
+     "q": "Ragi is rich in:",
+     "options": [
+      "Iron, calcium",
+      "Only fat",
+      "Only sugar",
+      "Only water"
+     ],
+     "answer": 0,
+     "explanation": "Nutritious."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch09-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch09-s5-01",
+     "q": "Green Revolution boosted mainly:",
+     "options": [
+      "Wheat and rice",
+      "Tea",
+      "Jute",
+      "Rubber"
+     ],
+     "answer": 0,
+     "explanation": "HYV seeds."
+    },
+    {
+     "id": "ss10-ch09-s5-02",
+     "q": "White Revolution relates to:",
+     "options": [
+      "Milk (Operation Flood)",
+      "Cotton",
+      "Eggs",
+      "Fish"
+     ],
+     "answer": 0,
+     "explanation": "Dairy."
+    },
+    {
+     "id": "ss10-ch09-s5-03",
+     "q": "Bhoodan–Gramdan movement was led by:",
+     "options": [
+      "Vinoba Bhave",
+      "Gandhi",
+      "Nehru",
+      "Patel"
+     ],
+     "answer": 0,
+     "explanation": "Land gifts."
+    },
+    {
+     "id": "ss10-ch09-s5-04",
+     "q": "Kisan Credit Card provides:",
+     "options": [
+      "Easy credit to farmers",
+      "Free land",
+      "Jobs abroad",
+      "Pensions only"
+     ],
+     "answer": 0,
+     "explanation": "Reform."
+    },
+    {
+     "id": "ss10-ch09-s5-05",
+     "q": "Rubber is grown in:",
+     "options": [
+      "Kerala",
+      "Rajasthan",
+      "Punjab",
+      "Ladakh"
+     ],
+     "answer": 0,
+     "explanation": "Equatorial-like."
+    },
+    {
+     "id": "ss10-ch09-s5-06",
+     "q": "Sericulture is rearing of:",
+     "options": [
+      "Silkworms",
+      "Bees",
+      "Fish",
+      "Cattle"
+     ],
+     "answer": 0,
+     "explanation": "Silk."
+    }
+   ]
   }
  ],
  "papers": [

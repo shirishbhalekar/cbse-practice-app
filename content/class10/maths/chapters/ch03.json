@@ -156,6 +156,237 @@
      "explanation": "Same line."
     }
    ]
+  },
+  {
+   "id": "m10-ch03-s3",
+   "mcqs": [
+    {
+     "id": "m10-ch03-s3-01",
+     "q": "Pair a₁/a₂ ≠ b₁/b₂ has:",
+     "options": [
+      "Unique solution",
+      "No solution",
+      "Infinite solutions",
+      "Two solutions"
+     ],
+     "answer": 0,
+     "explanation": "Intersecting."
+    },
+    {
+     "id": "m10-ch03-s3-02",
+     "q": "a₁/a₂ = b₁/b₂ ≠ c₁/c₂ gives:",
+     "options": [
+      "No solution",
+      "Unique",
+      "Infinite",
+      "Two"
+     ],
+     "answer": 0,
+     "explanation": "Parallel."
+    },
+    {
+     "id": "m10-ch03-s3-03",
+     "q": "a₁/a₂ = b₁/b₂ = c₁/c₂ gives:",
+     "options": [
+      "Infinitely many",
+      "None",
+      "Unique",
+      "Two"
+     ],
+     "answer": 0,
+     "explanation": "Coincident."
+    },
+    {
+     "id": "m10-ch03-s3-04",
+     "q": "Solve x + y = 5, x − y = 1:",
+     "options": [
+      "(3, 2)",
+      "(2, 3)",
+      "(4, 1)",
+      "(1, 4)"
+     ],
+     "answer": 0,
+     "explanation": "Add."
+    },
+    {
+     "id": "m10-ch03-s3-05",
+     "q": "Consistent pair has:",
+     "options": [
+      "At least one solution",
+      "No solution",
+      "Only two",
+      "Negative solutions"
+     ],
+     "answer": 0,
+     "explanation": "Consistent."
+    },
+    {
+     "id": "m10-ch03-s3-06",
+     "q": "Substitution method first:",
+     "options": [
+      "Expresses one variable in terms of the other",
+      "Adds equations",
+      "Graphs lines",
+      "Multiplies both"
+     ],
+     "answer": 0,
+     "explanation": "Method."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch03-s4",
+   "mcqs": [
+    {
+     "id": "m10-ch03-s4-01",
+     "q": "Solve 2x + 3y = 13, x = 2:",
+     "options": [
+      "y = 3",
+      "y = 2",
+      "y = 4",
+      "y = 1"
+     ],
+     "answer": 0,
+     "explanation": "4 + 3y = 13."
+    },
+    {
+     "id": "m10-ch03-s4-02",
+     "q": "For no solution of 2x + 3y = 5 and 4x + ky = 7, k =",
+     "options": [
+      "6",
+      "3",
+      "−6",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "2/4 = 3/k."
+    },
+    {
+     "id": "m10-ch03-s4-03",
+     "q": "5 pencils and 7 pens cost ₹ 50; 7 pencils and 5 pens ₹ 46. Pencil cost:",
+     "options": [
+      "₹ 3",
+      "₹ 5",
+      "₹ 4",
+      "₹ 2"
+     ],
+     "answer": 0,
+     "explanation": "Solve: pencil 3, pen 5."
+    },
+    {
+     "id": "m10-ch03-s4-04",
+     "q": "Sum of two numbers 20, difference 4; larger:",
+     "options": [
+      "12",
+      "8",
+      "16",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "(20 + 4)/2."
+    },
+    {
+     "id": "m10-ch03-s4-05",
+     "q": "x − 2y = 0 and 3x + 4y = 20: x =",
+     "options": [
+      "4",
+      "2",
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "x = 2y; 10y = 20."
+    },
+    {
+     "id": "m10-ch03-s4-06",
+     "q": "Elimination method makes coefficients of one variable:",
+     "options": [
+      "Equal (then subtract/add)",
+      "Zero always",
+      "Different",
+      "Fractions"
+     ],
+     "answer": 0,
+     "explanation": "Eliminate."
+    }
+   ]
+  },
+  {
+   "id": "m10-ch03-s5",
+   "mcqs": [
+    {
+     "id": "m10-ch03-s5-01",
+     "q": "Father's age is 3 times son's; after 10 years twice. Son now:",
+     "options": [
+      "10",
+      "20",
+      "15",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "3s + 10 = 2(s + 10)."
+    },
+    {
+     "id": "m10-ch03-s5-02",
+     "q": "Solve 2x + y = 8, x + 2y = 7:",
+     "options": [
+      "x = 3, y = 2",
+      "x = 2, y = 3",
+      "x = 4, y = 0",
+      "x = 1, y = 6"
+     ],
+     "answer": 0,
+     "explanation": "Elimination."
+    },
+    {
+     "id": "m10-ch03-s5-03",
+     "q": "Infinitely many solutions for kx + 3y = k − 3, 12x + ky = k: k =",
+     "options": [
+      "6",
+      "−6",
+      "3",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "k/12 = 3/k → k² = 36; check: k = 6."
+    },
+    {
+     "id": "m10-ch03-s5-04",
+     "q": "Graphically, inconsistent pair shows:",
+     "options": [
+      "Parallel lines",
+      "Intersecting lines",
+      "Same line",
+      "Perpendicular lines"
+     ],
+     "answer": 0,
+     "explanation": "No meet."
+    },
+    {
+     "id": "m10-ch03-s5-05",
+     "q": "Solve 3x − y = 7, x + y = 5:",
+     "options": [
+      "(3, 2)",
+      "(2, 3)",
+      "(4, 1)",
+      "(1, 4)"
+     ],
+     "answer": 0,
+     "explanation": "4x = 12."
+    },
+    {
+     "id": "m10-ch03-s5-06",
+     "q": "Boat speed in still water u, stream v; downstream speed:",
+     "options": [
+      "u + v",
+      "u − v",
+      "uv",
+      "u/v"
+     ],
+     "answer": 0,
+     "explanation": "With stream."
+    }
+   ]
   }
  ],
  "papers": [

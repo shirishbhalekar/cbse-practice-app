@@ -1,0 +1,68 @@
+{
+ "id": "m10-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Arithmetic Progressions) and Chapter 6 (Triangles).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the 25th term of 2, 6, 10, ….",
+     "answer": "2 + 24 × 4 = 98.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "In △ABC, DE ∥ BC, AD = 3 cm, DB = 6 cm, AE = 2 cm. Find EC.",
+     "answer": "4 cm.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How many terms of 9, 17, 25, … must be taken to give sum 636?",
+     "answer": "n/2[18 + 8(n − 1)] = 636 → 4n² + 5n − 636 = 0 → n = 12.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A girl 90 cm tall walks away from a lamp 3.6 m high at 1.2 m/s. Find her shadow length after 4 s.",
+     "answer": "Distance 4.8 m; similar triangles: s/(s + 4.8) = 0.9/3.6 → s = 1.6 m.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "State and prove the Basic Proportionality Theorem.",
+     "answer": "If a line is parallel to one side of a triangle and meets the other two sides, it divides them proportionally. Proof using areas: ar(ADE)/ar(BDE) = AD/DB, ar(ADE)/ar(DEC) = AE/EC, ar(BDE) = ar(DEC).",
+     "scheme": [
+      "1 mark statement",
+      "4 marks proof"
+     ]
+    }
+   ]
+  }
+ ]
+}

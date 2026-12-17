@@ -1,0 +1,69 @@
+{
+ "id": "s10-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Metals and Non-metals) and Chapter 4 (Carbon and its Compounds).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Why is sodium kept in kerosene?",
+     "answer": "It reacts vigorously with air and water; kerosene prevents contact.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Draw the electron-dot structure of methane (describe in words).",
+     "answer": "C in centre sharing one electron pair with each of 4 H atoms.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Write the steps of extracting zinc from zinc carbonate ore.",
+     "answer": "Calcination ZnCO₃ → ZnO + CO₂; reduction ZnO + C → Zn + CO; refining.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Explain the cleansing action of soap.",
+     "answer": "Soap forms micelles; hydrophobic tails trap oil, hydrophilic heads face water; rinsing removes dirt.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain ionic bond formation in MgCl₂, give two properties of ionic compounds, and compare with one property of covalent carbon compounds.",
+     "answer": "Mg loses 2 e⁻ to two Cl atoms → Mg²⁺, 2Cl⁻. High melting point; conduct when molten/aqueous. Carbon compounds: low melting points, poor conductors.",
+     "scheme": [
+      "2 marks formation",
+      "2 marks properties",
+      "1 mark comparison"
+     ]
+    }
+   ]
+  }
+ ]
+}

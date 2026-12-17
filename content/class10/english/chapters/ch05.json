@@ -156,6 +156,237 @@
      "explanation": "Avoid informal elements."
     }
    ]
+  },
+  {
+   "id": "e10-ch05-s3",
+   "mcqs": [
+    {
+     "id": "e10-ch05-s3-01",
+     "q": "A formal letter begins with the sender's:",
+     "options": [
+      "Address",
+      "Signature",
+      "Subject",
+      "Complimentary close"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    },
+    {
+     "id": "e10-ch05-s3-02",
+     "q": "The subject line should be:",
+     "options": [
+      "Brief and specific",
+      "Very long",
+      "Absent",
+      "In capitals entirely"
+     ],
+     "answer": 0,
+     "explanation": "Clarity."
+    },
+    {
+     "id": "e10-ch05-s3-03",
+     "q": "Correct salutation for an editor:",
+     "options": [
+      "Sir/Madam",
+      "Dear friend",
+      "Hi editor",
+      "My dear"
+     ],
+     "answer": 0,
+     "explanation": "Formal."
+    },
+    {
+     "id": "e10-ch05-s3-04",
+     "q": "Suitable closing:",
+     "options": [
+      "Yours faithfully",
+      "Lots of love",
+      "Bye",
+      "Cheers"
+     ],
+     "answer": 0,
+     "explanation": "Formal close."
+    },
+    {
+     "id": "e10-ch05-s3-05",
+     "q": "A complaint letter should be:",
+     "options": [
+      "Polite but firm",
+      "Rude",
+      "Casual",
+      "Very long story"
+     ],
+     "answer": 0,
+     "explanation": "Tone."
+    },
+    {
+     "id": "e10-ch05-s3-06",
+     "q": "An enquiry letter asks for:",
+     "options": [
+      "Information",
+      "Refund only",
+      "Apology",
+      "Payment"
+     ],
+     "answer": 0,
+     "explanation": "Purpose."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch05-s4",
+   "mcqs": [
+    {
+     "id": "e10-ch05-s4-01",
+     "q": "An order letter must mention:",
+     "options": [
+      "Items, quantity and delivery terms",
+      "Personal feelings",
+      "Jokes",
+      "School results"
+     ],
+     "answer": 0,
+     "explanation": "Details."
+    },
+    {
+     "id": "e10-ch05-s4-02",
+     "q": "Letter to the editor aims to:",
+     "options": [
+      "Raise a public issue",
+      "Order books",
+      "Apply for leave",
+      "Invite friends"
+     ],
+     "answer": 0,
+     "explanation": "Public concern."
+    },
+    {
+     "id": "e10-ch05-s4-03",
+     "q": "Date in a formal letter goes:",
+     "options": [
+      "After the sender's address",
+      "At the end",
+      "In the subject",
+      "In the body only"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    },
+    {
+     "id": "e10-ch05-s4-04",
+     "q": "Body of a complaint letter should include:",
+     "options": [
+      "Problem, details and action expected",
+      "Only greetings",
+      "Gossip",
+      "Poems"
+     ],
+     "answer": 0,
+     "explanation": "Structure."
+    },
+    {
+     "id": "e10-ch05-s4-05",
+     "q": "Which is NOT suitable in a formal letter?",
+     "options": [
+      "Slang words",
+      "Clear facts",
+      "Polite tone",
+      "Paragraphs"
+     ],
+     "answer": 0,
+     "explanation": "Avoid slang."
+    },
+    {
+     "id": "e10-ch05-s4-06",
+     "q": "'Through proper channel' is used when writing via:",
+     "options": [
+      "A superior/officer",
+      "A friend",
+      "Post office only",
+      "Newspaper"
+     ],
+     "answer": 0,
+     "explanation": "Applications."
+    }
+   ]
+  },
+  {
+   "id": "e10-ch05-s5",
+   "mcqs": [
+    {
+     "id": "e10-ch05-s5-01",
+     "q": "Letter to a shopkeeper about a defective mixer is a:",
+     "options": [
+      "Complaint letter",
+      "Order letter",
+      "Leave letter",
+      "Invitation"
+     ],
+     "answer": 0,
+     "explanation": "Type."
+    },
+    {
+     "id": "e10-ch05-s5-02",
+     "q": "Enquiring about a summer course is an:",
+     "options": [
+      "Enquiry letter",
+      "Order letter",
+      "Complaint letter",
+      "Editor letter"
+     ],
+     "answer": 0,
+     "explanation": "Type."
+    },
+    {
+     "id": "e10-ch05-s5-03",
+     "q": "Word limit for a CBSE letter is about:",
+     "options": [
+      "120 words",
+      "20 words",
+      "500 words",
+      "1000 words"
+     ],
+     "answer": 0,
+     "explanation": "Guidelines."
+    },
+    {
+     "id": "e10-ch05-s5-04",
+     "q": "Receiver's address comes:",
+     "options": [
+      "After the date",
+      "Before sender's address",
+      "At the end",
+      "In subject"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    },
+    {
+     "id": "e10-ch05-s5-05",
+     "q": "A good conclusion in a complaint letter:",
+     "options": [
+      "Hope for prompt action",
+      "Threat",
+      "No ending",
+      "A joke"
+     ],
+     "answer": 0,
+     "explanation": "Courtesy."
+    },
+    {
+     "id": "e10-ch05-s5-06",
+     "q": "Writer's name and designation go:",
+     "options": [
+      "Below the complimentary close",
+      "In the subject",
+      "Above the date",
+      "In the salutation"
+     ],
+     "answer": 0,
+     "explanation": "Format."
+    }
+   ]
   }
  ],
  "papers": [

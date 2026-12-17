@@ -156,6 +156,237 @@
      "explanation": "Education indicator."
     }
    ]
+  },
+  {
+   "id": "ss10-ch18-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch18-s3-01",
+     "q": "Different people have:",
+     "options": [
+      "Different development goals",
+      "Same goals always",
+      "No goals",
+      "Only money goals"
+     ],
+     "answer": 0,
+     "explanation": "Notions."
+    },
+    {
+     "id": "ss10-ch18-s3-02",
+     "q": "National income divided by population gives:",
+     "options": [
+      "Per capita income",
+      "GDP",
+      "HDI",
+      "Literacy"
+     ],
+     "answer": 0,
+     "explanation": "Average."
+    },
+    {
+     "id": "ss10-ch18-s3-03",
+     "q": "World Bank classifies countries using:",
+     "options": [
+      "Per capita income",
+      "Area",
+      "Population only",
+      "Rainfall"
+     ],
+     "answer": 0,
+     "explanation": "Income."
+    },
+    {
+     "id": "ss10-ch18-s3-04",
+     "q": "HDI is published by:",
+     "options": [
+      "UNDP",
+      "World Bank",
+      "IMF",
+      "WTO"
+     ],
+     "answer": 0,
+     "explanation": "Human Development Report."
+    },
+    {
+     "id": "ss10-ch18-s3-05",
+     "q": "HDI uses:",
+     "options": [
+      "Health, education, income",
+      "Only income",
+      "Only area",
+      "Only army"
+     ],
+     "answer": 0,
+     "explanation": "Three dimensions."
+    },
+    {
+     "id": "ss10-ch18-s3-06",
+     "q": "Infant Mortality Rate counts deaths before age:",
+     "options": [
+      "One year",
+      "Five years",
+      "Ten years",
+      "One month"
+     ],
+     "answer": 0,
+     "explanation": "Per 1000 live births."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch18-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch18-s4-01",
+     "q": "Kerala has low IMR because of:",
+     "options": [
+      "Good health and education facilities",
+      "High income only",
+      "Low population",
+      "Cold climate"
+     ],
+     "answer": 0,
+     "explanation": "Public services."
+    },
+    {
+     "id": "ss10-ch18-s4-02",
+     "q": "Literacy rate measures literate population aged:",
+     "options": [
+      "7 years and above",
+      "All ages",
+      "18+",
+      "15–20 only"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss10-ch18-s4-03",
+     "q": "Net attendance ratio is about children aged:",
+     "options": [
+      "14–15 attending school",
+      "1–2",
+      "60+",
+      "30–40"
+     ],
+     "answer": 0,
+     "explanation": "Education."
+    },
+    {
+     "id": "ss10-ch18-s4-04",
+     "q": "Public Distribution System helps:",
+     "options": [
+      "Food security",
+      "Export",
+      "Military",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Ration shops."
+    },
+    {
+     "id": "ss10-ch18-s4-05",
+     "q": "Sustainable development means meeting needs:",
+     "options": [
+      "Without harming future generations",
+      "Only today",
+      "Only rich",
+      "Only future"
+     ],
+     "answer": 0,
+     "explanation": "Brundtland."
+    },
+    {
+     "id": "ss10-ch18-s4-06",
+     "q": "Groundwater overuse threatens:",
+     "options": [
+      "Sustainability",
+      "Growth only",
+      "Nothing",
+      "Exports"
+     ],
+     "answer": 0,
+     "explanation": "Depletion."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch18-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch18-s5-01",
+     "q": "Average income may hide:",
+     "options": [
+      "Inequality",
+      "Total income",
+      "Population",
+      "Area"
+     ],
+     "answer": 0,
+     "explanation": "Disparity."
+    },
+    {
+     "id": "ss10-ch18-s5-02",
+     "q": "Crude oil reserves will:",
+     "options": [
+      "Run out at current use",
+      "Last forever",
+      "Increase",
+      "Not matter"
+     ],
+     "answer": 0,
+     "explanation": "Non-renewable."
+    },
+    {
+     "id": "ss10-ch18-s5-03",
+     "q": "Besides income, development also includes:",
+     "options": [
+      "Equal treatment, freedom, security and respect",
+      "Only more money",
+      "Only bigger cities",
+      "Only more cars"
+     ],
+     "answer": 0,
+     "explanation": "Non-material goals."
+    },
+    {
+     "id": "ss10-ch18-s5-04",
+     "q": "Money cannot buy:",
+     "options": [
+      "Pollution-free environment easily",
+      "Food",
+      "Clothes",
+      "Books"
+     ],
+     "answer": 0,
+     "explanation": "Public goods."
+    },
+    {
+     "id": "ss10-ch18-s5-05",
+     "q": "Body Mass Index helps assess:",
+     "options": [
+      "Nutrition status",
+      "Income",
+      "Literacy",
+      "Height only"
+     ],
+     "answer": 0,
+     "explanation": "Health."
+    },
+    {
+     "id": "ss10-ch18-s5-06",
+     "q": "Collective goods are best provided by:",
+     "options": [
+      "Government/community",
+      "Individuals alone",
+      "Foreign firms only",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explanation": "Public provision."
+    }
+   ]
   }
  ],
  "papers": [

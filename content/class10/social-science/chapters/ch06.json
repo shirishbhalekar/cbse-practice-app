@@ -156,6 +156,237 @@
      "explanation": "Common in deserts."
     }
    ]
+  },
+  {
+   "id": "ss10-ch06-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch06-s3-01",
+     "q": "Resources classified by origin:",
+     "options": [
+      "Biotic and abiotic",
+      "Renewable only",
+      "National",
+      "Potential"
+     ],
+     "answer": 0,
+     "explanation": "Origin."
+    },
+    {
+     "id": "ss10-ch06-s3-02",
+     "q": "Resources not yet used but known:",
+     "options": [
+      "Potential resources",
+      "Developed",
+      "Stock",
+      "Reserve"
+     ],
+     "answer": 0,
+     "explanation": "Potential."
+    },
+    {
+     "id": "ss10-ch06-s3-03",
+     "q": "Agenda 21 came from the:",
+     "options": [
+      "Rio Earth Summit, 1992",
+      "Kyoto Protocol",
+      "Paris 2015",
+      "Stockholm 1972"
+     ],
+     "answer": 0,
+     "explanation": "Sustainable."
+    },
+    {
+     "id": "ss10-ch06-s3-04",
+     "q": "Most widespread soil in India:",
+     "options": [
+      "Alluvial",
+      "Black",
+      "Red",
+      "Laterite"
+     ],
+     "answer": 0,
+     "explanation": "Northern plains."
+    },
+    {
+     "id": "ss10-ch06-s3-05",
+     "q": "Black soil is also called:",
+     "options": [
+      "Regur",
+      "Bhangar",
+      "Khadar",
+      "Laterite"
+     ],
+     "answer": 0,
+     "explanation": "Cotton soil."
+    },
+    {
+     "id": "ss10-ch06-s3-06",
+     "q": "Laterite soil develops due to:",
+     "options": [
+      "Heavy rainfall and leaching",
+      "Desert heat",
+      "Glaciers",
+      "River silt"
+     ],
+     "answer": 0,
+     "explanation": "Leached."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch06-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch06-s4-01",
+     "q": "Old alluvium is called:",
+     "options": [
+      "Bhangar",
+      "Khadar",
+      "Regur",
+      "Kankar"
+     ],
+     "answer": 0,
+     "explanation": "Higher ground."
+    },
+    {
+     "id": "ss10-ch06-s4-02",
+     "q": "Red soil gets its colour from:",
+     "options": [
+      "Iron",
+      "Copper",
+      "Humus",
+      "Calcium"
+     ],
+     "answer": 0,
+     "explanation": "Diffused iron."
+    },
+    {
+     "id": "ss10-ch06-s4-03",
+     "q": "Gullies make land unfit for cultivation, called:",
+     "options": [
+      "Bad land",
+      "Fallow land",
+      "Forest land",
+      "Grazing land"
+     ],
+     "answer": 0,
+     "explanation": "Ravines."
+    },
+    {
+     "id": "ss10-ch06-s4-04",
+     "q": "Contour ploughing helps to:",
+     "options": [
+      "Reduce soil erosion on slopes",
+      "Increase erosion",
+      "Drain rivers",
+      "Mine"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "ss10-ch06-s4-05",
+     "q": "Shelter belts check erosion by:",
+     "options": [
+      "Wind",
+      "Water",
+      "Ice",
+      "Animals"
+     ],
+     "answer": 0,
+     "explanation": "Rows of trees."
+    },
+    {
+     "id": "ss10-ch06-s4-06",
+     "q": "Land degradation in Punjab and Haryana is mainly due to:",
+     "options": [
+      "Over-irrigation",
+      "Mining",
+      "Deforestation only",
+      "Floods"
+     ],
+     "answer": 0,
+     "explanation": "Waterlogging, salinity."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch06-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch06-s5-01",
+     "q": "Resource planning first requires:",
+     "options": [
+      "Identifying and inventorying resources",
+      "Selling them",
+      "Exporting",
+      "Ignoring"
+     ],
+     "answer": 0,
+     "explanation": "Step 1."
+    },
+    {
+     "id": "ss10-ch06-s5-02",
+     "q": "Net sown area in India is about:",
+     "options": [
+      "Around half of total land",
+      "5%",
+      "90%",
+      "10%"
+     ],
+     "answer": 0,
+     "explanation": "Agriculture."
+    },
+    {
+     "id": "ss10-ch06-s5-03",
+     "q": "Fallow land is:",
+     "options": [
+      "Land left uncultivated for some time",
+      "Forest",
+      "Desert",
+      "Urban"
+     ],
+     "answer": 0,
+     "explanation": "Restores fertility."
+    },
+    {
+     "id": "ss10-ch06-s5-04",
+     "q": "Arid soil is found mainly in:",
+     "options": [
+      "Rajasthan",
+      "Kerala",
+      "Assam",
+      "Bengal"
+     ],
+     "answer": 0,
+     "explanation": "Dry."
+    },
+    {
+     "id": "ss10-ch06-s5-05",
+     "q": "Strip cropping means:",
+     "options": [
+      "Grass strips between crops",
+      "One crop only",
+      "Burning",
+      "Terracing"
+     ],
+     "answer": 0,
+     "explanation": "Breaks wind."
+    },
+    {
+     "id": "ss10-ch06-s5-06",
+     "q": "Gandhi: 'There is enough for everybody's need, not for anybody's:'",
+     "options": [
+      "Greed",
+      "Food",
+      "Land",
+      "Work"
+     ],
+     "answer": 0,
+     "explanation": "Sustainability."
+    }
+   ]
   }
  ],
  "papers": [

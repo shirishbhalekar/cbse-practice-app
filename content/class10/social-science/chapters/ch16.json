@@ -156,6 +156,237 @@
      "explanation": "Mobilise people."
     }
    ]
+  },
+  {
+   "id": "ss10-ch16-s3",
+   "mcqs": [
+    {
+     "id": "ss10-ch16-s3-01",
+     "q": "A political party is:",
+     "options": [
+      "A group seeking to contest elections and hold power",
+      "A pressure group",
+      "A court",
+      "An NGO only"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss10-ch16-s3-02",
+     "q": "Partisan means:",
+     "options": [
+      "Inclined to one side",
+      "Neutral",
+      "Absent",
+      "Foreign"
+     ],
+     "answer": 0,
+     "explanation": "Bias."
+    },
+    {
+     "id": "ss10-ch16-s3-03",
+     "q": "A function of parties:",
+     "options": [
+      "Contest elections",
+      "Judge cases",
+      "Print money",
+      "Command army"
+     ],
+     "answer": 0,
+     "explanation": "Function."
+    },
+    {
+     "id": "ss10-ch16-s3-04",
+     "q": "India has which party system?",
+     "options": [
+      "Multi-party",
+      "One-party",
+      "Two-party",
+      "No-party"
+     ],
+     "answer": 0,
+     "explanation": "Many parties."
+    },
+    {
+     "id": "ss10-ch16-s3-05",
+     "q": "USA largely has a:",
+     "options": [
+      "Two-party system",
+      "Multi-party system",
+      "One-party",
+      "No parties"
+     ],
+     "answer": 0,
+     "explanation": "Democrats, Republicans."
+    },
+    {
+     "id": "ss10-ch16-s3-06",
+     "q": "China has a:",
+     "options": [
+      "One-party system",
+      "Two-party",
+      "Multi-party",
+      "No-party"
+     ],
+     "answer": 0,
+     "explanation": "CPC."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch16-s4",
+   "mcqs": [
+    {
+     "id": "ss10-ch16-s4-01",
+     "q": "Parties are registered by the:",
+     "options": [
+      "Election Commission",
+      "Supreme Court",
+      "President",
+      "Parliament"
+     ],
+     "answer": 0,
+     "explanation": "ECI."
+    },
+    {
+     "id": "ss10-ch16-s4-02",
+     "q": "A national party must be recognised in at least:",
+     "options": [
+      "Four states (one criterion)",
+      "One state",
+      "Ten states",
+      "All states"
+     ],
+     "answer": 0,
+     "explanation": "Criteria."
+    },
+    {
+     "id": "ss10-ch16-s4-03",
+     "q": "Opposition party's role:",
+     "options": [
+      "Criticise and check govt",
+      "Make all laws",
+      "Judge",
+      "Print notes"
+     ],
+     "answer": 0,
+     "explanation": "Accountability."
+    },
+    {
+     "id": "ss10-ch16-s4-04",
+     "q": "Alliance or front means:",
+     "options": [
+      "Parties join to contest elections",
+      "Single party",
+      "Court bench",
+      "Army unit"
+     ],
+     "answer": 0,
+     "explanation": "Coalition."
+    },
+    {
+     "id": "ss10-ch16-s4-05",
+     "q": "Challenge to parties: dynastic succession means:",
+     "options": [
+      "Top posts held by one family",
+      "Internal elections",
+      "Transparency",
+      "New leaders"
+     ],
+     "answer": 0,
+     "explanation": "Challenge."
+    },
+    {
+     "id": "ss10-ch16-s4-06",
+     "q": "Money and muscle power in politics is a:",
+     "options": [
+      "Challenge to parties",
+      "Reform",
+      "Duty",
+      "Right"
+     ],
+     "answer": 0,
+     "explanation": "Problem."
+    }
+   ]
+  },
+  {
+   "id": "ss10-ch16-s5",
+   "mcqs": [
+    {
+     "id": "ss10-ch16-s5-01",
+     "q": "A reform: candidates must file affidavits on:",
+     "options": [
+      "Criminal cases and assets",
+      "Favourite food",
+      "Hobbies",
+      "Religion"
+     ],
+     "answer": 0,
+     "explanation": "Transparency."
+    },
+    {
+     "id": "ss10-ch16-s5-02",
+     "q": "Anti-defection law prevents:",
+     "options": [
+      "Elected members changing parties for gain",
+      "Elections",
+      "Campaigns",
+      "Voting"
+     ],
+     "answer": 0,
+     "explanation": "Tenth Schedule."
+    },
+    {
+     "id": "ss10-ch16-s5-03",
+     "q": "Parties shape public opinion by:",
+     "options": [
+      "Raising and highlighting issues",
+      "Stopping debate",
+      "Censoring",
+      "Hiding facts"
+     ],
+     "answer": 0,
+     "explanation": "Function."
+    },
+    {
+     "id": "ss10-ch16-s5-04",
+     "q": "A regional (state) party example:",
+     "options": [
+      "Shiromani Akali Dal",
+      "BJP",
+      "INC",
+      "CPI(M) as national"
+     ],
+     "answer": 0,
+     "explanation": "State party."
+    },
+    {
+     "id": "ss10-ch16-s5-05",
+     "q": "Parties provide access to:",
+     "options": [
+      "Government machinery and welfare schemes",
+      "Courts only",
+      "Army",
+      "Banks only"
+     ],
+     "answer": 0,
+     "explanation": "Function."
+    },
+    {
+     "id": "ss10-ch16-s5-06",
+     "q": "Lack of internal democracy means:",
+     "options": [
+      "Power concentrated with a few leaders",
+      "Regular elections",
+      "Open membership",
+      "Transparency"
+     ],
+     "answer": 0,
+     "explanation": "Challenge."
+    }
+   ]
   }
  ],
  "papers": [

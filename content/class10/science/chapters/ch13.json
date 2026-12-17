@@ -156,6 +156,237 @@
      "explanation": "e.g. plastics."
     }
    ]
+  },
+  {
+   "id": "s10-ch13-s3",
+   "mcqs": [
+    {
+     "id": "s10-ch13-s3-01",
+     "q": "An ecosystem has:",
+     "options": [
+      "Biotic and abiotic components",
+      "Only plants",
+      "Only animals",
+      "Only soil"
+     ],
+     "answer": 0,
+     "explanation": "Components."
+    },
+    {
+     "id": "s10-ch13-s3-02",
+     "q": "Producers are:",
+     "options": [
+      "Green plants",
+      "Herbivores",
+      "Decomposers",
+      "Carnivores"
+     ],
+     "answer": 0,
+     "explanation": "Make food."
+    },
+    {
+     "id": "s10-ch13-s3-03",
+     "q": "Decomposers include:",
+     "options": [
+      "Bacteria and fungi",
+      "Lions",
+      "Grass",
+      "Rabbits"
+     ],
+     "answer": 0,
+     "explanation": "Break down."
+    },
+    {
+     "id": "s10-ch13-s3-04",
+     "q": "Grass → deer → lion is a:",
+     "options": [
+      "Food chain",
+      "Food web",
+      "Ecosystem only",
+      "Habitat"
+     ],
+     "answer": 0,
+     "explanation": "Linear."
+    },
+    {
+     "id": "s10-ch13-s3-05",
+     "q": "Interconnected food chains form a:",
+     "options": [
+      "Food web",
+      "Trophic level",
+      "Pyramid only",
+      "Biome"
+     ],
+     "answer": 0,
+     "explanation": "Web."
+    },
+    {
+     "id": "s10-ch13-s3-06",
+     "q": "Each step of a food chain is a:",
+     "options": [
+      "Trophic level",
+      "Habitat",
+      "Niche only",
+      "Biome"
+     ],
+     "answer": 0,
+     "explanation": "Level."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch13-s4",
+   "mcqs": [
+    {
+     "id": "s10-ch13-s4-01",
+     "q": "Energy transferred to the next trophic level:",
+     "options": [
+      "About 10%",
+      "100%",
+      "50%",
+      "90%"
+     ],
+     "answer": 0,
+     "explanation": "10% law."
+    },
+    {
+     "id": "s10-ch13-s4-02",
+     "q": "Flow of energy in an ecosystem is:",
+     "options": [
+      "Unidirectional",
+      "Cyclic",
+      "Random",
+      "Reversed"
+     ],
+     "answer": 0,
+     "explanation": "One way."
+    },
+    {
+     "id": "s10-ch13-s4-03",
+     "q": "Accumulation of harmful chemicals up the food chain:",
+     "options": [
+      "Biological magnification",
+      "Decomposition",
+      "Photosynthesis",
+      "Nitrogen fixation"
+     ],
+     "answer": 0,
+     "explanation": "Biomagnification."
+    },
+    {
+     "id": "s10-ch13-s4-04",
+     "q": "Highest pesticide concentration is found in:",
+     "options": [
+      "Top carnivores",
+      "Producers",
+      "Herbivores",
+      "Soil"
+     ],
+     "answer": 0,
+     "explanation": "Magnified."
+    },
+    {
+     "id": "s10-ch13-s4-05",
+     "q": "Ozone layer protects from:",
+     "options": [
+      "UV radiation",
+      "Visible light",
+      "Heat only",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "UV."
+    },
+    {
+     "id": "s10-ch13-s4-06",
+     "q": "Ozone depletion is mainly caused by:",
+     "options": [
+      "CFCs",
+      "Oxygen",
+      "Nitrogen",
+      "Water vapour"
+     ],
+     "answer": 0,
+     "explanation": "Chlorofluorocarbons."
+    }
+   ]
+  },
+  {
+   "id": "s10-ch13-s5",
+   "mcqs": [
+    {
+     "id": "s10-ch13-s5-01",
+     "q": "Ozone (O₃) is formed from O₂ by:",
+     "options": [
+      "UV radiation",
+      "Rain",
+      "Wind",
+      "Plants at night"
+     ],
+     "answer": 0,
+     "explanation": "Upper atmosphere."
+    },
+    {
+     "id": "s10-ch13-s5-02",
+     "q": "A biodegradable waste:",
+     "options": [
+      "Vegetable peels",
+      "Plastic bag",
+      "Glass",
+      "Aluminium can"
+     ],
+     "answer": 0,
+     "explanation": "Breaks down."
+    },
+    {
+     "id": "s10-ch13-s5-03",
+     "q": "Non-biodegradable waste:",
+     "options": [
+      "Polythene",
+      "Paper",
+      "Leaves",
+      "Cotton"
+     ],
+     "answer": 0,
+     "explanation": "Persists."
+    },
+    {
+     "id": "s10-ch13-s5-04",
+     "q": "Kulhads were replaced partly because they:",
+     "options": [
+      "Used fertile topsoil",
+      "Were too cheap",
+      "Broke never",
+      "Were plastic"
+     ],
+     "answer": 0,
+     "explanation": "Soil loss."
+    },
+    {
+     "id": "s10-ch13-s5-05",
+     "q": "Ecosystems that are human-made:",
+     "options": [
+      "Gardens and crop fields",
+      "Forests",
+      "Oceans",
+      "Lakes"
+     ],
+     "answer": 0,
+     "explanation": "Artificial."
+    },
+    {
+     "id": "s10-ch13-s5-06",
+     "q": "Segregating waste helps:",
+     "options": [
+      "Recycling and composting",
+      "Burning more",
+      "Landfill growth",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Management."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,68 @@
+{
+ "id": "ss10-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (Geography: Agriculture) and Chapter 10 (Geography: Minerals and Energy Resources).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Differentiate between rabi and kharif crops.",
+     "answer": "Rabi: sown in winter, harvested in summer (wheat). Kharif: sown with monsoon (rice).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two non-conventional energy sources.",
+     "answer": "Solar, wind.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Describe the climatic conditions needed for rice.",
+     "answer": "High temperature (above 25°C), high humidity, rainfall above 100 cm; irrigation where less.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why is it necessary to conserve mineral resources?",
+     "answer": "Finite; take long to form; rapid use; need for recycling and substitutes.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain technological and institutional reforms in Indian agriculture and why non-conventional energy is important for India.",
+     "answer": "Green and White Revolutions, KCC, insurance, land reform. Limited fossil fuels, pollution, abundant sun and wind.",
+     "scheme": [
+      "3 marks reforms",
+      "2 marks energy"
+     ]
+    }
+   ]
+  }
+ ]
+}
