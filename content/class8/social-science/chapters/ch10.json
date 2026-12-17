@@ -1,0 +1,217 @@
+{
+ "id": "ss8-ch10",
+ "number": 10,
+ "name": "A Journey Through Indian Architecture",
+ "sets": [
+  {
+   "id": "ss8-ch10-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch10-s1-01",
+     "q": "The Great Stupa at Sanchi is associated with:",
+     "options": [
+      "Jainism",
+      "Buddhism",
+      "Sikhism",
+      "Islam"
+     ],
+     "answer": 1,
+     "explanation": "Stupas hold relics of the Buddha."
+    },
+    {
+     "id": "ss8-ch10-s1-02",
+     "q": "The Kailasa temple at Ellora is carved out of:",
+     "options": [
+      "Bricks",
+      "A single rock",
+      "Wood",
+      "Marble pieces"
+     ],
+     "answer": 1,
+     "explanation": "It is a rock-cut monolithic temple."
+    },
+    {
+     "id": "ss8-ch10-s1-03",
+     "q": "The Taj Mahal was built by:",
+     "options": [
+      "Akbar",
+      "Shah Jahan",
+      "Humayun",
+      "Babur"
+     ],
+     "answer": 1,
+     "explanation": "Shah Jahan built it in memory of Mumtaz Mahal."
+    },
+    {
+     "id": "ss8-ch10-s1-04",
+     "q": "The Qutub Minar is located in:",
+     "options": [
+      "Agra",
+      "Delhi",
+      "Jaipur",
+      "Hyderabad"
+     ],
+     "answer": 1,
+     "explanation": "It was begun by Qutb-ud-din Aibak."
+    },
+    {
+     "id": "ss8-ch10-s1-05",
+     "q": "Dravida style temples have tall gateways called:",
+     "options": [
+      "Shikhara",
+      "Gopurams",
+      "Domes",
+      "Minarets"
+     ],
+     "answer": 1,
+     "explanation": "Gopurams are typical of south Indian temples."
+    },
+    {
+     "id": "ss8-ch10-s1-06",
+     "q": "The Brihadeeswara temple at Thanjavur was built by the:",
+     "options": [
+      "Mughals",
+      "Cholas",
+      "Mauryas",
+      "Marathas"
+     ],
+     "answer": 1,
+     "explanation": "Rajaraja Chola I built it around 1010 CE."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch10-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch10-s2-01",
+     "q": "Nagara style temples are mostly found in:",
+     "options": [
+      "North India",
+      "South India only",
+      "Sri Lanka",
+      "Andaman Islands"
+     ],
+     "answer": 0,
+     "explanation": "They have curved shikharas."
+    },
+    {
+     "id": "ss8-ch10-s2-02",
+     "q": "The arch and dome became common in India with:",
+     "options": [
+      "The Harappans",
+      "Indo-Islamic architecture",
+      "The Vedic people",
+      "The Cholas"
+     ],
+     "answer": 1,
+     "explanation": "Sultanate and Mughal buildings used true arches and domes."
+    },
+    {
+     "id": "ss8-ch10-s2-03",
+     "q": "The Ajanta caves are famous for:",
+     "options": [
+      "Iron pillars",
+      "Buddhist paintings",
+      "Forts",
+      "Stepwells only"
+     ],
+     "answer": 1,
+     "explanation": "Ajanta has beautiful murals."
+    },
+    {
+     "id": "ss8-ch10-s2-04",
+     "q": "Rani ki Vav at Patan, Gujarat, is a:",
+     "options": [
+      "Fort",
+      "Stepwell",
+      "Mosque",
+      "Palace"
+     ],
+     "answer": 1,
+     "explanation": "It is an ornate stepwell, a World Heritage Site."
+    },
+    {
+     "id": "ss8-ch10-s2-05",
+     "q": "The Konark Sun Temple is designed in the shape of a:",
+     "options": [
+      "Lotus",
+      "Chariot",
+      "Boat",
+      "Mountain"
+     ],
+     "answer": 1,
+     "explanation": "It has 24 carved wheels pulled by horses."
+    },
+    {
+     "id": "ss8-ch10-s2-06",
+     "q": "The Iron Pillar at Delhi is famous because it:",
+     "options": [
+      "Is made of gold",
+      "Has not rusted for centuries",
+      "Is the tallest pillar",
+      "Was built by the British"
+     ],
+     "answer": 1,
+     "explanation": "It shows ancient metallurgical skill."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch10-p1",
+   "title": "Chapter 10: A Journey Through Indian Architecture — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between Nagara and Dravida temple styles.",
+       "answer": "Nagara: north India, curved tower (shikhara) over sanctum. Dravida: south India, pyramid-like vimana and tall gateways (gopurams).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two features of Mughal architecture.",
+       "answer": "Large domes, arches, minarets, charbagh gardens, use of red sandstone and white marble, pietra dura inlay work.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why are monuments like Ellora's Kailasa temple considered engineering marvels?",
+       "answer": "It was carved from top to bottom out of one rock; builders had to plan everything in advance because nothing could be added later; it has many storeys, pillars and sculptures.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why should we protect our historical monuments? Give three reasons.",
+       "answer": "They show our history and culture; they are a source of pride and identity; they attract tourists and bring income; they teach us about ancient science and art.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

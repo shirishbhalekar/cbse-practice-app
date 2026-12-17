@@ -1,0 +1,217 @@
+{
+ "id": "e8-ch03",
+ "number": 3,
+ "name": "Grammar: Reported Speech — Questions and Commands",
+ "sets": [
+  {
+   "id": "e8-ch03-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch03-s1-01",
+     "q": "He said to me, \"Where do you live?\" → He asked me where ____.",
+     "options": [
+      "do I live",
+      "I lived",
+      "I live",
+      "did I live"
+     ],
+     "answer": 1,
+     "explanation": "Reported questions use statement order and backshift."
+    },
+    {
+     "id": "e8-ch03-s1-02",
+     "q": "The teacher said, \"Open your books.\" → The teacher ____ us to open our books.",
+     "options": [
+      "said",
+      "told",
+      "asked that",
+      "says"
+     ],
+     "answer": 1,
+     "explanation": "Commands use told/ordered + to-infinitive."
+    },
+    {
+     "id": "e8-ch03-s1-03",
+     "q": "She said, \"Are you hungry?\" → She asked ____ I was hungry.",
+     "options": [
+      "that",
+      "if",
+      "what",
+      "where"
+     ],
+     "answer": 1,
+     "explanation": "Yes/no questions use if/whether."
+    },
+    {
+     "id": "e8-ch03-s1-04",
+     "q": "Mother said, \"Don't touch the stove.\" → Mother told me ____ the stove.",
+     "options": [
+      "don't touch",
+      "not to touch",
+      "to not touching",
+      "not touch"
+     ],
+     "answer": 1,
+     "explanation": "Negative commands: not to + verb."
+    },
+    {
+     "id": "e8-ch03-s1-05",
+     "q": "He said, \"Please help me.\" → He ____ me to help him.",
+     "options": [
+      "requested",
+      "ordered",
+      "said",
+      "told that"
+     ],
+     "answer": 0,
+     "explanation": "'Please' shows a request."
+    },
+    {
+     "id": "e8-ch03-s1-06",
+     "q": "\"What are you doing?\" she asked. → She asked what I ____.",
+     "options": [
+      "am doing",
+      "was doing",
+      "do",
+      "did doing"
+     ],
+     "answer": 1,
+     "explanation": "Present continuous → past continuous."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch03-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch03-s2-01",
+     "q": "He said, \"I will come tomorrow.\" → He said that he would come ____.",
+     "options": [
+      "tomorrow",
+      "the next day",
+      "yesterday",
+      "today"
+     ],
+     "answer": 1,
+     "explanation": "Tomorrow → the next day."
+    },
+    {
+     "id": "e8-ch03-s2-02",
+     "q": "Ravi said, \"Let's go for a walk.\" → Ravi ____ that we should go for a walk.",
+     "options": [
+      "ordered",
+      "suggested",
+      "asked if",
+      "told to"
+     ],
+     "answer": 1,
+     "explanation": "'Let's' becomes a suggestion."
+    },
+    {
+     "id": "e8-ch03-s2-03",
+     "q": "\"Did you see the match?\" he asked me. → He asked me if I ____ the match.",
+     "options": [
+      "saw",
+      "had seen",
+      "have seen",
+      "see"
+     ],
+     "answer": 1,
+     "explanation": "Simple past → past perfect."
+    },
+    {
+     "id": "e8-ch03-s2-04",
+     "q": "The captain said to the soldiers, \"March forward.\" → The captain ____ the soldiers to march forward.",
+     "options": [
+      "requested",
+      "ordered",
+      "begged",
+      "asked if"
+     ],
+     "answer": 1,
+     "explanation": "A military command → ordered."
+    },
+    {
+     "id": "e8-ch03-s2-05",
+     "q": "She said, \"I am reading this book.\" → She said she was reading ____ book.",
+     "options": [
+      "this",
+      "that",
+      "these",
+      "those"
+     ],
+     "answer": 1,
+     "explanation": "This → that."
+    },
+    {
+     "id": "e8-ch03-s2-06",
+     "q": "\"Can you swim?\" asked Meena. → Meena asked if I ____ swim.",
+     "options": [
+      "can",
+      "could",
+      "will",
+      "may"
+     ],
+     "answer": 1,
+     "explanation": "Can → could."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch03-p1",
+   "title": "Chapter 3: Grammar: Reported Speech — Questions and Commands — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Change into reported speech: (a) He said to me, \"Why are you late?\" (b) She said, \"Close the door.\"",
+       "answer": "(a) He asked me why I was late. (b) She told (me) to close the door.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Change into reported speech: (a) The old man said, \"Please give me some water.\" (b) Riya said, \"Will you come to my party?\"",
+       "answer": "(a) The old man requested (me) to give him some water. (b) Riya asked (me) if I would come to her party.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Report this dialogue: Doctor: \"How are you feeling?\" Patient: \"I am feeling better.\" Doctor: \"Take this medicine twice a day.\"",
+       "answer": "The doctor asked the patient how he/she was feeling. The patient replied that he/she was feeling better. The doctor advised him/her to take that medicine twice a day.",
+       "scheme": [
+        "1 mark each line"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "List three changes we make when reporting a question.",
+       "answer": "Use a reporting verb like asked/enquired; change question order to statement order; drop the question mark; use if/whether for yes/no questions; change tense, pronouns and time words.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

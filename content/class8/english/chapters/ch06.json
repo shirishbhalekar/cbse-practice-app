@@ -1,0 +1,222 @@
+{
+ "id": "e8-ch06",
+ "number": 6,
+ "name": "Writing: Formal Letter, Report and Diary Entry",
+ "sets": [
+  {
+   "id": "e8-ch06-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch06-s1-01",
+     "q": "A formal letter to a newspaper editor ends with:",
+     "options": [
+      "Your loving friend",
+      "Yours faithfully",
+      "Lots of love",
+      "Bye"
+     ],
+     "answer": 1,
+     "explanation": "Formal letters to officials use 'Yours faithfully'."
+    },
+    {
+     "id": "e8-ch06-s1-02",
+     "q": "The subject line in a formal letter:",
+     "options": [
+      "Is optional and long",
+      "States the purpose briefly",
+      "Contains the address",
+      "Is written at the end"
+     ],
+     "answer": 1,
+     "explanation": "It gives the topic in a few words."
+    },
+    {
+     "id": "e8-ch06-s1-03",
+     "q": "A report for a school magazine usually has:",
+     "options": [
+      "A heading and the writer's name",
+      "A greeting 'Dear Sir'",
+      "A complimentary close",
+      "Only pictures"
+     ],
+     "answer": 0,
+     "explanation": "Reports carry a title and byline."
+    },
+    {
+     "id": "e8-ch06-s1-04",
+     "q": "A diary entry is usually written in the:",
+     "options": [
+      "Third person, formal tone",
+      "First person, personal tone",
+      "Passive voice only",
+      "Future tense only"
+     ],
+     "answer": 1,
+     "explanation": "Diaries record personal thoughts."
+    },
+    {
+     "id": "e8-ch06-s1-05",
+     "q": "Reports of past events are written mostly in the:",
+     "options": [
+      "Past tense",
+      "Future tense",
+      "Imperative",
+      "Present continuous"
+     ],
+     "answer": 0,
+     "explanation": "They describe what happened."
+    },
+    {
+     "id": "e8-ch06-s1-06",
+     "q": "Which detail is essential in a diary entry?",
+     "options": [
+      "Date (and day/time)",
+      "Subject line",
+      "Receiver's address",
+      "Signature with designation"
+     ],
+     "answer": 0,
+     "explanation": "Diaries begin with the date."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch06-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch06-s2-01",
+     "q": "Which is NOT part of a formal letter?",
+     "options": [
+      "Sender's address",
+      "Date",
+      "Salutation",
+      "Emojis"
+     ],
+     "answer": 3,
+     "explanation": "Formal letters avoid informal symbols."
+    },
+    {
+     "id": "e8-ch06-s2-02",
+     "q": "A letter of complaint should be:",
+     "options": [
+      "Rude",
+      "Polite, clear and to the point",
+      "Very long",
+      "Without facts"
+     ],
+     "answer": 1,
+     "explanation": "Be firm yet polite."
+    },
+    {
+     "id": "e8-ch06-s2-03",
+     "q": "A report on a sports day should answer:",
+     "options": [
+      "Who, what, when, where, how",
+      "Only who",
+      "Only how",
+      "None of these"
+     ],
+     "answer": 0,
+     "explanation": "The 5 Ws give complete information."
+    },
+    {
+     "id": "e8-ch06-s2-04",
+     "q": "The salutation for a letter to the Principal is:",
+     "options": [
+      "Dear Friend",
+      "Respected Sir/Madam",
+      "Hi Principal",
+      "My dearest"
+     ],
+     "answer": 1,
+     "explanation": "Formal and respectful."
+    },
+    {
+     "id": "e8-ch06-s2-05",
+     "q": "Diary entries usually begin with:",
+     "options": [
+      "Dear Diary (optional) after the date",
+      "Yours faithfully",
+      "Subject:",
+      "Report by"
+     ],
+     "answer": 0,
+     "explanation": "A personal opening follows the date."
+    },
+    {
+     "id": "e8-ch06-s2-06",
+     "q": "The ideal length of a school notice is about:",
+     "options": [
+      "200 words",
+      "50 words",
+      "500 words",
+      "5 words"
+     ],
+     "answer": 1,
+     "explanation": "Notices are short — about 50 words."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch06-p1",
+   "title": "Chapter 6: Writing: Formal Letter, Report and Diary Entry — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the format (parts in order) of a formal letter.",
+       "answer": "Sender's address, date, receiver's address, subject, salutation, body, complimentary close, signature/name.",
+       "scheme": [
+        "2 marks for correct order"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write a diary entry (40–50 words) about your first day in Class 8.",
+       "answer": "Should include date, personal feelings, first person, past tense, events of the day.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content and language"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write a letter to the Municipal Commissioner complaining about garbage near your school (about 80 words).",
+       "answer": "Formal format; clear subject; describe the problem (garbage, smell, health risk); request action; polite close with 'Yours faithfully'.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content",
+        "1 mark language"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write a short report (about 80 words) on a tree plantation drive held in your school.",
+       "answer": "Heading, byline; when and where; who organised and took part; number of saplings; chief guest/message; conclusion.",
+       "scheme": [
+        "1 mark format",
+        "1 mark content",
+        "1 mark language"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

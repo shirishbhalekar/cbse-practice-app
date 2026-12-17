@@ -1,0 +1,219 @@
+{
+ "id": "s8-ch07",
+ "number": 7,
+ "name": "Particulate Nature of Matter",
+ "sets": [
+  {
+   "id": "s8-ch07-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch07-s1-01",
+     "q": "Matter is made up of tiny:",
+     "options": [
+      "Cells",
+      "Particles",
+      "Waves",
+      "Rays"
+     ],
+     "answer": 1,
+     "explanation": "All matter is made of very small particles."
+    },
+    {
+     "id": "s8-ch07-s1-02",
+     "q": "In which state are particles closest together?",
+     "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "All equal"
+     ],
+     "answer": 0,
+     "explanation": "Particles in solids are tightly packed."
+    },
+    {
+     "id": "s8-ch07-s1-03",
+     "q": "Mixing of particles of one substance with another on their own is called:",
+     "options": [
+      "Condensation",
+      "Diffusion",
+      "Evaporation",
+      "Melting"
+     ],
+     "answer": 1,
+     "explanation": "Diffusion is the spreading of particles."
+    },
+    {
+     "id": "s8-ch07-s1-04",
+     "q": "Which state has a definite volume but no definite shape?",
+     "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "None"
+     ],
+     "answer": 1,
+     "explanation": "Liquids take the shape of the container but keep their volume."
+    },
+    {
+     "id": "s8-ch07-s1-05",
+     "q": "When a solid is heated, its particles:",
+     "options": [
+      "Stop moving",
+      "Vibrate faster",
+      "Disappear",
+      "Become heavier"
+     ],
+     "answer": 1,
+     "explanation": "Heat gives particles more energy."
+    },
+    {
+     "id": "s8-ch07-s1-06",
+     "q": "The change of a liquid into a gas at its surface is:",
+     "options": [
+      "Freezing",
+      "Evaporation",
+      "Melting",
+      "Sublimation"
+     ],
+     "answer": 1,
+     "explanation": "Evaporation happens at the surface at any temperature."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch07-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch07-s2-01",
+     "q": "Gases can be compressed easily because:",
+     "options": [
+      "Particles are very large",
+      "There are large spaces between particles",
+      "Particles do not move",
+      "They have a fixed shape"
+     ],
+     "answer": 1,
+     "explanation": "Large gaps allow particles to be pushed closer."
+    },
+    {
+     "id": "s8-ch07-s2-02",
+     "q": "Smell of perfume spreads across a room due to:",
+     "options": [
+      "Condensation",
+      "Diffusion",
+      "Melting",
+      "Freezing"
+     ],
+     "answer": 1,
+     "explanation": "Perfume particles mix with air particles."
+    },
+    {
+     "id": "s8-ch07-s2-03",
+     "q": "Diffusion is fastest in:",
+     "options": [
+      "Solids",
+      "Liquids",
+      "Gases",
+      "It is the same in all"
+     ],
+     "answer": 2,
+     "explanation": "Gas particles move fastest and have the most space."
+    },
+    {
+     "id": "s8-ch07-s2-04",
+     "q": "Interparticle attraction is strongest in:",
+     "options": [
+      "Solids",
+      "Liquids",
+      "Gases",
+      "Vacuum"
+     ],
+     "answer": 0,
+     "explanation": "Strong attraction keeps solids rigid."
+    },
+    {
+     "id": "s8-ch07-s2-05",
+     "q": "Sugar dissolves in water without increasing volume much because:",
+     "options": [
+      "Sugar disappears",
+      "Sugar particles fit into the spaces between water particles",
+      "Water evaporates",
+      "Sugar is a gas"
+     ],
+     "answer": 1,
+     "explanation": "There are gaps between water particles."
+    },
+    {
+     "id": "s8-ch07-s2-06",
+     "q": "Melting point of ice is:",
+     "options": [
+      "0 °C",
+      "100 °C",
+      "−10 °C",
+      "37 °C"
+     ],
+     "answer": 0,
+     "explanation": "Ice melts at 0 °C at normal pressure."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch07-p1",
+   "title": "Chapter 7: Particulate Nature of Matter — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two pieces of evidence that matter is made of particles.",
+       "answer": "Dissolving sugar/salt in water without visible trace; diffusion of smell; potassium permanganate colouring a lot of water.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does a drop of ink spread faster in hot water than in cold water?",
+       "answer": "In hot water, particles have more energy and move faster, so diffusion is faster.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Compare solids, liquids and gases on (a) shape (b) volume (c) spacing of particles.",
+       "answer": "Solid: fixed shape, fixed volume, closely packed. Liquid: no fixed shape, fixed volume, slightly more spaces. Gas: no fixed shape or volume, very large spaces.",
+       "scheme": [
+        "1 mark each state"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain melting in terms of particles.",
+       "answer": "When a solid is heated, particles gain energy and vibrate more. At the melting point they overcome the strong attraction holding them in fixed positions and start moving about, so the solid turns into a liquid.",
+       "scheme": [
+        "1 mark energy",
+        "1 mark overcoming attraction",
+        "1 mark liquid formed"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

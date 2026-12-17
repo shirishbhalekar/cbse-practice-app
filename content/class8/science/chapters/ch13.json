@@ -1,0 +1,219 @@
+{
+ "id": "s8-ch13",
+ "number": 13,
+ "name": "Our Home: Earth, a Unique Life-Sustaining Planet",
+ "sets": [
+  {
+   "id": "s8-ch13-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch13-s1-01",
+     "q": "Earth is called a unique planet because it:",
+     "options": [
+      "Is the largest planet",
+      "Supports life",
+      "Has rings",
+      "Is closest to the Sun"
+     ],
+     "answer": 1,
+     "explanation": "As far as we know, only Earth supports life."
+    },
+    {
+     "id": "s8-ch13-s1-02",
+     "q": "The layer of gases around the Earth is the:",
+     "options": [
+      "Lithosphere",
+      "Atmosphere",
+      "Hydrosphere",
+      "Biosphere"
+     ],
+     "answer": 1,
+     "explanation": "The atmosphere is the blanket of air."
+    },
+    {
+     "id": "s8-ch13-s1-03",
+     "q": "The ozone layer protects us from:",
+     "options": [
+      "Rain",
+      "Harmful ultraviolet rays",
+      "Wind",
+      "Meteors only"
+     ],
+     "answer": 1,
+     "explanation": "Ozone absorbs most of the Sun's UV radiation."
+    },
+    {
+     "id": "s8-ch13-s1-04",
+     "q": "About how much of Earth's surface is covered by water?",
+     "options": [
+      "30%",
+      "50%",
+      "71%",
+      "90%"
+     ],
+     "answer": 2,
+     "explanation": "Roughly 71% is covered by oceans and other water."
+    },
+    {
+     "id": "s8-ch13-s1-05",
+     "q": "The zone where life exists on Earth is the:",
+     "options": [
+      "Biosphere",
+      "Core",
+      "Mantle",
+      "Exosphere"
+     ],
+     "answer": 0,
+     "explanation": "The biosphere includes land, water and air that support life."
+    },
+    {
+     "id": "s8-ch13-s1-06",
+     "q": "Which gas makes up most of the air?",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Argon"
+     ],
+     "answer": 1,
+     "explanation": "Nitrogen is about 78% of air."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch13-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch13-s2-01",
+     "q": "Earth's distance from the Sun helps life because it:",
+     "options": [
+      "Makes Earth very hot",
+      "Keeps temperature suitable for liquid water",
+      "Freezes water",
+      "Has no effect"
+     ],
+     "answer": 1,
+     "explanation": "Earth is in the 'habitable zone'."
+    },
+    {
+     "id": "s8-ch13-s2-02",
+     "q": "The greenhouse effect is:",
+     "options": [
+      "Always harmful",
+      "Natural trapping of heat that keeps Earth warm",
+      "Growing plants in glass houses only",
+      "Cooling of Earth"
+     ],
+     "answer": 1,
+     "explanation": "Without it, Earth would be too cold; too much causes global warming."
+    },
+    {
+     "id": "s8-ch13-s2-03",
+     "q": "Which human activity increases carbon dioxide in air?",
+     "options": [
+      "Planting trees",
+      "Burning fossil fuels",
+      "Using solar energy",
+      "Walking"
+     ],
+     "answer": 1,
+     "explanation": "Burning coal, petrol and diesel releases CO₂."
+    },
+    {
+     "id": "s8-ch13-s2-04",
+     "q": "Only a small part of Earth's water is fresh water available to use. Most water is:",
+     "options": [
+      "In rivers",
+      "In oceans (salty)",
+      "In clouds",
+      "Underground only"
+     ],
+     "answer": 1,
+     "explanation": "About 97% is salty ocean water."
+    },
+    {
+     "id": "s8-ch13-s2-05",
+     "q": "Earth's magnetic field helps life by:",
+     "options": [
+      "Causing rain",
+      "Shielding us from harmful charged particles from the Sun",
+      "Making plants grow",
+      "Creating volcanoes"
+     ],
+     "answer": 1,
+     "explanation": "It deflects the solar wind."
+    },
+    {
+     "id": "s8-ch13-s2-06",
+     "q": "Which is a way to conserve Earth's resources?",
+     "options": [
+      "Wasting water",
+      "Reduce, reuse, recycle",
+      "Burning plastic",
+      "Cutting trees"
+     ],
+     "answer": 1,
+     "explanation": "The 3 Rs reduce waste and resource use."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch13-p1",
+   "title": "Chapter 13: Our Home: Earth, a Unique Life-Sustaining Planet — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two features that make Earth suitable for life.",
+       "answer": "Presence of liquid water; atmosphere with oxygen; suitable temperature; ozone layer; magnetic field.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is the ozone layer and why is it important?",
+       "answer": "A layer of ozone gas in the upper atmosphere that absorbs harmful ultraviolet radiation from the Sun, protecting living beings from skin cancer and other damage.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain the greenhouse effect and why increasing it is a problem.",
+       "answer": "Gases like CO₂ and water vapour trap some of the heat radiated by Earth, keeping it warm. Burning fuels and cutting forests increase these gases, trapping more heat, causing global warming, melting ice and changes in climate.",
+       "scheme": [
+        "1 mark natural effect",
+        "1 mark causes of increase",
+        "1 mark consequences"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Suggest three things a student can do to protect the Earth.",
+       "answer": "Save water and electricity; plant trees; avoid single-use plastic; use public transport/cycle; reduce, reuse, recycle.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

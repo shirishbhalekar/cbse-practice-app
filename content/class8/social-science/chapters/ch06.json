@@ -1,0 +1,217 @@
+{
+ "id": "ss8-ch06",
+ "number": 6,
+ "name": "The Parliamentary System: Legislature and Executive",
+ "sets": [
+  {
+   "id": "ss8-ch06-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch06-s1-01",
+     "q": "The Parliament of India consists of the President and:",
+     "options": [
+      "Lok Sabha only",
+      "Lok Sabha and Rajya Sabha",
+      "Supreme Court",
+      "State Assemblies"
+     ],
+     "answer": 1,
+     "explanation": "Parliament = President + two Houses."
+    },
+    {
+     "id": "ss8-ch06-s1-02",
+     "q": "Members of the Lok Sabha are:",
+     "options": [
+      "Nominated by the President",
+      "Directly elected by the people",
+      "Chosen by the Supreme Court",
+      "Appointed by the Prime Minister"
+     ],
+     "answer": 1,
+     "explanation": "Lok Sabha members are elected by voters."
+    },
+    {
+     "id": "ss8-ch06-s1-03",
+     "q": "The real executive head of the Union government is the:",
+     "options": [
+      "President",
+      "Prime Minister",
+      "Chief Justice",
+      "Speaker"
+     ],
+     "answer": 1,
+     "explanation": "The Prime Minister leads the Council of Ministers."
+    },
+    {
+     "id": "ss8-ch06-s1-04",
+     "q": "The Rajya Sabha is also called the:",
+     "options": [
+      "House of the People",
+      "Council of States",
+      "Lower House",
+      "Assembly"
+     ],
+     "answer": 1,
+     "explanation": "It represents the states."
+    },
+    {
+     "id": "ss8-ch06-s1-05",
+     "q": "A bill becomes a law after it is passed by both Houses and:",
+     "options": [
+      "Signed by the President",
+      "Approved by the Supreme Court",
+      "Signed by the Speaker only",
+      "Voted on by citizens"
+     ],
+     "answer": 0,
+     "explanation": "The President's assent is needed."
+    },
+    {
+     "id": "ss8-ch06-s1-06",
+     "q": "The presiding officer of the Lok Sabha is the:",
+     "options": [
+      "Vice-President",
+      "Speaker",
+      "Prime Minister",
+      "Chief Justice"
+     ],
+     "answer": 1,
+     "explanation": "The Speaker conducts Lok Sabha proceedings."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch06-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch06-s2-01",
+     "q": "The Council of Ministers is collectively responsible to the:",
+     "options": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "President",
+      "Supreme Court"
+     ],
+     "answer": 1,
+     "explanation": "It must keep the confidence of the Lok Sabha."
+    },
+    {
+     "id": "ss8-ch06-s2-02",
+     "q": "Question Hour in Parliament helps to:",
+     "options": [
+      "Pass budgets",
+      "Keep the government accountable",
+      "Elect the President",
+      "Appoint judges"
+     ],
+     "answer": 1,
+     "explanation": "MPs question ministers about their work."
+    },
+    {
+     "id": "ss8-ch06-s2-03",
+     "q": "The Chairman of the Rajya Sabha is the:",
+     "options": [
+      "Vice-President of India",
+      "Speaker",
+      "Prime Minister",
+      "President"
+     ],
+     "answer": 0,
+     "explanation": "The Vice-President presides over the Rajya Sabha."
+    },
+    {
+     "id": "ss8-ch06-s2-04",
+     "q": "The Rajya Sabha is a permanent body; one-third of its members retire every:",
+     "options": [
+      "1 year",
+      "2 years",
+      "5 years",
+      "6 years"
+     ],
+     "answer": 1,
+     "explanation": "Members serve six-year terms; one-third retire every two years."
+    },
+    {
+     "id": "ss8-ch06-s2-05",
+     "q": "The party or group that does not form the government is called the:",
+     "options": [
+      "Ruling party",
+      "Opposition",
+      "Cabinet",
+      "Judiciary"
+     ],
+     "answer": 1,
+     "explanation": "The opposition questions and checks the government."
+    },
+    {
+     "id": "ss8-ch06-s2-06",
+     "q": "The executive's main job is to:",
+     "options": [
+      "Make laws",
+      "Implement laws and run the government",
+      "Interpret laws",
+      "Conduct elections"
+     ],
+     "answer": 1,
+     "explanation": "The legislature makes laws; the executive carries them out."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch06-p1",
+   "title": "Chapter 6: The Parliamentary System: Legislature and Executive — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between the Lok Sabha and the Rajya Sabha (any two points).",
+       "answer": "Lok Sabha: directly elected, 5-year term, can be dissolved, presided by the Speaker. Rajya Sabha: elected by state legislators, permanent body, 6-year terms, presided by the Vice-President.",
+       "scheme": [
+        "1 mark each point"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Who is the real head of the executive and why?",
+       "answer": "The Prime Minister, because the President acts on the advice of the Council of Ministers led by the PM, who is the leader of the majority in the Lok Sabha.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe how a bill becomes a law.",
+       "answer": "A bill is introduced in either House, debated and passed; then sent to the other House to be passed; finally the President gives assent and it becomes an Act.",
+       "scheme": [
+        "1 mark each step"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How does Parliament keep the executive accountable?",
+       "answer": "Question Hour; debates and discussions; approving the budget; no-confidence motion; committees examining government work.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

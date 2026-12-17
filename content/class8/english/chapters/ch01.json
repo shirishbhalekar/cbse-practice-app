@@ -1,0 +1,218 @@
+{
+ "id": "e8-ch01",
+ "number": 1,
+ "name": "Grammar: Perfect and Perfect Continuous Tenses",
+ "sets": [
+  {
+   "id": "e8-ch01-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch01-s1-01",
+     "q": "She ____ in this school since 2020.",
+     "options": [
+      "studies",
+      "has been studying",
+      "studied",
+      "is study"
+     ],
+     "answer": 1,
+     "explanation": "'Since' with an ongoing action → present perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s1-02",
+     "q": "By the time we arrived, the train ____.",
+     "options": [
+      "left",
+      "has left",
+      "had left",
+      "leaves"
+     ],
+     "answer": 2,
+     "explanation": "An earlier past action → past perfect."
+    },
+    {
+     "id": "e8-ch01-s1-03",
+     "q": "I ____ my homework. Can I go out now?",
+     "options": [
+      "have finished",
+      "had finished",
+      "finish",
+      "will finish"
+     ],
+     "answer": 0,
+     "explanation": "Completed action with present result → present perfect."
+    },
+    {
+     "id": "e8-ch01-s1-04",
+     "q": "They ____ for two hours when the rain stopped.",
+     "options": [
+      "had been playing",
+      "have been playing",
+      "are playing",
+      "play"
+     ],
+     "answer": 0,
+     "explanation": "Ongoing action up to a past point → past perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s1-05",
+     "q": "By next June, he ____ his course.",
+     "options": [
+      "completes",
+      "will have completed",
+      "has completed",
+      "completed"
+     ],
+     "answer": 1,
+     "explanation": "Completed before a future time → future perfect."
+    },
+    {
+     "id": "e8-ch01-s1-06",
+     "q": "Which sentence is correct?",
+     "options": [
+      "I have seen him yesterday.",
+      "I saw him yesterday.",
+      "I had see him yesterday.",
+      "I have saw him yesterday."
+     ],
+     "answer": 1,
+     "explanation": "A finished past time (yesterday) takes simple past."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch01-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch01-s2-01",
+     "q": "How long ____ you ____ for the bus?",
+     "options": [
+      "have / been waiting",
+      "did / waited",
+      "are / wait",
+      "had / wait"
+     ],
+     "answer": 0,
+     "explanation": "Duration up to now → present perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s2-02",
+     "q": "She was tired because she ____ all day.",
+     "options": [
+      "has worked",
+      "had been working",
+      "works",
+      "will work"
+     ],
+     "answer": 1,
+     "explanation": "Cause of a past state → past perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s2-03",
+     "q": "We ____ never ____ snow before our trip to Shimla.",
+     "options": [
+      "have / saw",
+      "had / seen",
+      "has / see",
+      "did / seen"
+     ],
+     "answer": 1,
+     "explanation": "Before a past event → past perfect."
+    },
+    {
+     "id": "e8-ch01-s2-04",
+     "q": "He ____ just ____ the room.",
+     "options": [
+      "has / left",
+      "have / left",
+      "had / leave",
+      "is / left"
+     ],
+     "answer": 0,
+     "explanation": "'Just' with present perfect; he → has."
+    },
+    {
+     "id": "e8-ch01-s2-05",
+     "q": "By 8 pm, I ____ for five hours.",
+     "options": [
+      "will have been studying",
+      "have studied",
+      "studied",
+      "am studying"
+     ],
+     "answer": 0,
+     "explanation": "Duration up to a future point → future perfect continuous."
+    },
+    {
+     "id": "e8-ch01-s2-06",
+     "q": "Choose the correct form: 'It ____ since morning.'",
+     "options": [
+      "rains",
+      "has been raining",
+      "is rain",
+      "had rain"
+     ],
+     "answer": 1,
+     "explanation": "Since + continuing action."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch01-p1",
+   "title": "Chapter 1: Grammar: Perfect and Perfect Continuous Tenses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in the blanks with the correct form of the verb: (a) I ____ (know) her for five years. (b) The patient ____ (die) before the doctor came.",
+       "answer": "(a) have known (b) had died",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Correct the errors: (a) She has went home. (b) They are living here since 2015.",
+       "answer": "(a) She has gone home. (b) They have been living here since 2015.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three sentences about your morning using the present perfect tense.",
+       "answer": "e.g. I have brushed my teeth. I have eaten breakfast. I have packed my school bag.",
+       "scheme": [
+        "1 mark each correct sentence"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain the difference between 'I have lived here for ten years' and 'I lived here for ten years'.",
+       "answer": "The first (present perfect) means I still live here; the action continues to now. The second (simple past) means I lived here in the past but no longer do.",
+       "scheme": [
+        "1 mark each meaning",
+        "1 mark key difference"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

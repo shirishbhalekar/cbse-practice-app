@@ -1,0 +1,220 @@
+{
+ "id": "s8-ch04",
+ "number": 4,
+ "name": "Electricity: Magnetic and Heating Effects",
+ "sets": [
+  {
+   "id": "s8-ch04-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch04-s1-01",
+     "q": "When current flows through a wire, the wire becomes warm. This is the:",
+     "options": [
+      "Magnetic effect",
+      "Heating effect",
+      "Chemical effect",
+      "Lighting effect only"
+     ],
+     "answer": 1,
+     "explanation": "Electric current produces heat in a wire."
+    },
+    {
+     "id": "s8-ch04-s1-02",
+     "q": "A wire carrying current deflects a compass needle. This shows the:",
+     "options": [
+      "Heating effect",
+      "Magnetic effect",
+      "Chemical effect",
+      "Sound effect"
+     ],
+     "answer": 1,
+     "explanation": "A current-carrying wire produces a magnetic field."
+    },
+    {
+     "id": "s8-ch04-s1-03",
+     "q": "An electromagnet loses its magnetism when:",
+     "options": [
+      "Current is switched off",
+      "More turns are added",
+      "Current is increased",
+      "An iron core is used"
+     ],
+     "answer": 0,
+     "explanation": "An electromagnet works only while current flows."
+    },
+    {
+     "id": "s8-ch04-s1-04",
+     "q": "Which device uses the heating effect of current?",
+     "options": [
+      "Electric bell",
+      "Electric iron",
+      "Electric crane magnet",
+      "Compass"
+     ],
+     "answer": 1,
+     "explanation": "The iron's element heats up when current flows."
+    },
+    {
+     "id": "s8-ch04-s1-05",
+     "q": "An electric fuse works on the:",
+     "options": [
+      "Magnetic effect",
+      "Heating effect",
+      "Chemical effect",
+      "Lighting effect"
+     ],
+     "answer": 1,
+     "explanation": "The fuse wire melts when too much current heats it."
+    },
+    {
+     "id": "s8-ch04-s1-06",
+     "q": "The strength of an electromagnet can be increased by:",
+     "options": [
+      "Reducing the number of turns",
+      "Increasing the number of turns",
+      "Removing the iron core",
+      "Using a plastic core"
+     ],
+     "answer": 1,
+     "explanation": "More turns and more current make a stronger electromagnet."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch04-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch04-s2-01",
+     "q": "Which material is used for the element of an electric heater?",
+     "options": [
+      "Copper",
+      "Nichrome",
+      "Plastic",
+      "Glass"
+     ],
+     "answer": 1,
+     "explanation": "Nichrome has high resistance and does not melt easily."
+    },
+    {
+     "id": "s8-ch04-s2-02",
+     "q": "The core of an electromagnet is usually made of:",
+     "options": [
+      "Wood",
+      "Soft iron",
+      "Aluminium",
+      "Plastic"
+     ],
+     "answer": 1,
+     "explanation": "Soft iron gets magnetised and demagnetised easily."
+    },
+    {
+     "id": "s8-ch04-s2-03",
+     "q": "An electric bell works on the:",
+     "options": [
+      "Heating effect",
+      "Magnetic effect",
+      "Chemical effect",
+      "Light effect"
+     ],
+     "answer": 1,
+     "explanation": "An electromagnet pulls the hammer to strike the gong."
+    },
+    {
+     "id": "s8-ch04-s2-04",
+     "q": "Why should we use ISI-marked appliances?",
+     "options": [
+      "They are cheaper",
+      "They meet safety standards",
+      "They use more power",
+      "They are heavier"
+     ],
+     "answer": 1,
+     "explanation": "ISI marking shows the product meets safety standards."
+    },
+    {
+     "id": "s8-ch04-s2-05",
+     "q": "A miniature circuit breaker (MCB):",
+     "options": [
+      "Increases current",
+      "Switches off the circuit when current is too high",
+      "Stores electricity",
+      "Generates electricity"
+     ],
+     "answer": 1,
+     "explanation": "MCBs are reusable safety switches."
+    },
+    {
+     "id": "s8-ch04-s2-06",
+     "q": "Which is NOT a use of electromagnets?",
+     "options": [
+      "Cranes lifting scrap iron",
+      "Electric bells",
+      "Loudspeakers",
+      "Toasting bread"
+     ],
+     "answer": 3,
+     "explanation": "Toasters use the heating effect."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch04-p1",
+   "title": "Chapter 4: Electricity: Magnetic and Heating Effects — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is an electromagnet? Give two uses.",
+       "answer": "A coil of wire wound on a soft-iron core that becomes a magnet when current flows. Uses: cranes lifting scrap iron, electric bells, loudspeakers, MRI machines.",
+       "scheme": [
+        "1 mark definition",
+        "1 mark uses"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is a fuse wire made of a material with a low melting point?",
+       "answer": "So that it melts quickly when excess current flows, breaking the circuit and protecting appliances and wiring.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe an activity to show that a current-carrying wire produces a magnetic effect.",
+       "answer": "Place a compass near a wire. Pass current through the wire using a cell and switch. The compass needle deflects; when current stops, the needle returns. This shows a magnetic effect.",
+       "scheme": [
+        "1 mark setup",
+        "1 mark observation",
+        "1 mark conclusion"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three ways to make an electromagnet stronger.",
+       "answer": "Increase the number of turns of the coil; increase the current (more cells); use a soft-iron core.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch15",
+ "number": 15,
+ "name": "Cultural Currents: 13th to 17th Centuries",
+ "sets": [
+  {
+   "id": "ss8-ch15-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch15-s1-01",
+     "q": "The Bhakti movement emphasised:",
+     "options": [
+      "Complex rituals",
+      "Personal devotion to God",
+      "War",
+      "Trade"
+     ],
+     "answer": 1,
+     "explanation": "Bhakti saints taught loving devotion."
+    },
+    {
+     "id": "ss8-ch15-s1-02",
+     "q": "Kabir was a famous saint of the:",
+     "options": [
+      "Bhakti movement",
+      "Maratha army",
+      "Mughal court",
+      "Vijayanagara navy"
+     ],
+     "answer": 0,
+     "explanation": "His dohas criticised blind rituals."
+    },
+    {
+     "id": "ss8-ch15-s1-03",
+     "q": "The founder of Sikhism was:",
+     "options": [
+      "Guru Gobind Singh",
+      "Guru Nanak",
+      "Kabir",
+      "Tulsidas"
+     ],
+     "answer": 1,
+     "explanation": "Guru Nanak lived 1469–1539."
+    },
+    {
+     "id": "ss8-ch15-s1-04",
+     "q": "Sufi saints spread a message of:",
+     "options": [
+      "Hatred",
+      "Love and devotion to God",
+      "War",
+      "Caste division"
+     ],
+     "answer": 1,
+     "explanation": "Sufism emphasised love and service."
+    },
+    {
+     "id": "ss8-ch15-s1-05",
+     "q": "Ramcharitmanas was written by:",
+     "options": [
+      "Surdas",
+      "Tulsidas",
+      "Mirabai",
+      "Kabir"
+     ],
+     "answer": 1,
+     "explanation": "Tulsidas wrote it in Awadhi."
+    },
+    {
+     "id": "ss8-ch15-s1-06",
+     "q": "Mirabai was a devotee of:",
+     "options": [
+      "Shiva",
+      "Krishna",
+      "Buddha",
+      "Rama"
+     ],
+     "answer": 1,
+     "explanation": "She composed songs to Krishna."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch15-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch15-s2-01",
+     "q": "The Dargah of Khwaja Moinuddin Chishti is at:",
+     "options": [
+      "Ajmer",
+      "Delhi",
+      "Agra",
+      "Lahore"
+     ],
+     "answer": 0,
+     "explanation": "He was a leading Sufi saint."
+    },
+    {
+     "id": "ss8-ch15-s2-02",
+     "q": "Which language became popular through Bhakti poetry instead of Sanskrit?",
+     "options": [
+      "Latin",
+      "Regional languages like Hindi, Marathi, Tamil",
+      "Greek",
+      "English"
+     ],
+     "answer": 1,
+     "explanation": "Saints used people's languages."
+    },
+    {
+     "id": "ss8-ch15-s2-03",
+     "q": "Sant Tukaram and Sant Dnyaneshwar were from:",
+     "options": [
+      "Bengal",
+      "Maharashtra",
+      "Kerala",
+      "Punjab"
+     ],
+     "answer": 1,
+     "explanation": "They led the Varkari tradition."
+    },
+    {
+     "id": "ss8-ch15-s2-04",
+     "q": "The Guru Granth Sahib is the holy book of the:",
+     "options": [
+      "Jains",
+      "Sikhs",
+      "Buddhists",
+      "Parsis"
+     ],
+     "answer": 1,
+     "explanation": "It contains writings of Sikh Gurus and other saints."
+    },
+    {
+     "id": "ss8-ch15-s2-05",
+     "q": "Miniature painting flourished under the:",
+     "options": [
+      "Mughals and Rajput courts",
+      "Harappans",
+      "Mauryas",
+      "British"
+     ],
+     "answer": 0,
+     "explanation": "Detailed small paintings were made in royal workshops."
+    },
+    {
+     "id": "ss8-ch15-s2-06",
+     "q": "Amir Khusrau is associated with:",
+     "options": [
+      "Music and poetry (qawwali)",
+      "Building forts",
+      "Shipbuilding",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "He contributed to Hindustani music and Hindavi poetry."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch15-p1",
+   "title": "Chapter 15: Cultural Currents: 13th to 17th Centuries — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two main teachings of the Bhakti saints.",
+       "answer": "God can be reached through personal devotion; all people are equal; rejection of caste discrimination and empty rituals; use of local languages.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Who was Guru Nanak? State one of his teachings.",
+       "answer": "Founder of Sikhism (1469–1539). Teachings: one God; equality of all; honest work (kirat karo), sharing (vand chhako), remembering God (naam japo); langar.",
+       "scheme": [
+        "1 mark who",
+        "1 mark teaching"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How did the Bhakti and Sufi movements bring people together?",
+       "answer": "Both taught love and devotion to one God, rejected caste and religious differences, used simple local languages and music, and welcomed people of all communities at their gatherings and shrines.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name any three Bhakti or Sufi saints and one contribution of each.",
+       "answer": "Kabir – dohas against rituals; Mirabai – devotional songs to Krishna; Tulsidas – Ramcharitmanas; Nizamuddin Auliya – Sufi khanqah in Delhi; Tukaram – abhangs in Marathi.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

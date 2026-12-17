@@ -1,0 +1,217 @@
+{
+ "id": "e8-ch04",
+ "number": 4,
+ "name": "Grammar: Active and Passive Voice — All Tenses",
+ "sets": [
+  {
+   "id": "e8-ch04-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch04-s1-01",
+     "q": "Passive of 'The cat chased the mouse':",
+     "options": [
+      "The mouse is chased by the cat.",
+      "The mouse was chased by the cat.",
+      "The mouse has been chased by the cat.",
+      "The cat was chased by the mouse."
+     ],
+     "answer": 1,
+     "explanation": "Simple past → was/were + past participle."
+    },
+    {
+     "id": "e8-ch04-s1-02",
+     "q": "Passive of 'They are building a bridge':",
+     "options": [
+      "A bridge is built by them.",
+      "A bridge is being built by them.",
+      "A bridge was being built by them.",
+      "A bridge has built by them."
+     ],
+     "answer": 1,
+     "explanation": "Present continuous → is/are being + V3."
+    },
+    {
+     "id": "e8-ch04-s1-03",
+     "q": "Passive of 'She has written a letter':",
+     "options": [
+      "A letter has been written by her.",
+      "A letter was written by her.",
+      "A letter had written by her.",
+      "A letter is written by her."
+     ],
+     "answer": 0,
+     "explanation": "Present perfect → has/have been + V3."
+    },
+    {
+     "id": "e8-ch04-s1-04",
+     "q": "Passive of 'Someone will clean the room':",
+     "options": [
+      "The room will be cleaned.",
+      "The room is cleaned.",
+      "The room will cleaned.",
+      "The room was cleaned."
+     ],
+     "answer": 0,
+     "explanation": "Future → will be + V3; 'someone' is dropped."
+    },
+    {
+     "id": "e8-ch04-s1-05",
+     "q": "'English is spoken all over the world' is in the:",
+     "options": [
+      "Active voice",
+      "Passive voice",
+      "Reported speech",
+      "Imperative mood"
+     ],
+     "answer": 1,
+     "explanation": "Subject receives the action."
+    },
+    {
+     "id": "e8-ch04-s1-06",
+     "q": "Passive of 'Who wrote this poem?':",
+     "options": [
+      "By whom was this poem written?",
+      "Who was written this poem?",
+      "By whom this poem is written?",
+      "Whom wrote this poem?"
+     ],
+     "answer": 0,
+     "explanation": "'Who' → 'By whom' in passive questions."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch04-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch04-s2-01",
+     "q": "Passive of 'Close the window':",
+     "options": [
+      "The window is closed.",
+      "Let the window be closed.",
+      "Window closed.",
+      "The window was closed."
+     ],
+     "answer": 1,
+     "explanation": "Imperatives → Let + object + be + V3."
+    },
+    {
+     "id": "e8-ch04-s2-02",
+     "q": "Passive of 'The police had caught the thief':",
+     "options": [
+      "The thief has been caught by the police.",
+      "The thief had been caught by the police.",
+      "The thief was caught by the police.",
+      "The thief is caught by the police."
+     ],
+     "answer": 1,
+     "explanation": "Past perfect → had been + V3."
+    },
+    {
+     "id": "e8-ch04-s2-03",
+     "q": "Passive of 'You must follow the rules':",
+     "options": [
+      "The rules must follow you.",
+      "The rules must be followed by you.",
+      "The rules must been followed.",
+      "The rules be followed must."
+     ],
+     "answer": 1,
+     "explanation": "Modal + be + V3."
+    },
+    {
+     "id": "e8-ch04-s2-04",
+     "q": "Passive of 'They were watching a film':",
+     "options": [
+      "A film was being watched by them.",
+      "A film is watched by them.",
+      "A film had watched.",
+      "A film was watched being."
+     ],
+     "answer": 0,
+     "explanation": "Past continuous → was/were being + V3."
+    },
+    {
+     "id": "e8-ch04-s2-05",
+     "q": "Active of 'The cake was eaten by the children':",
+     "options": [
+      "The children ate the cake.",
+      "The children eat the cake.",
+      "The children have eaten the cake.",
+      "The cake ate the children."
+     ],
+     "answer": 0,
+     "explanation": "Was eaten → ate."
+    },
+    {
+     "id": "e8-ch04-s2-06",
+     "q": "We use the passive voice when:",
+     "options": [
+      "The doer is more important",
+      "The action or receiver is more important or the doer is unknown",
+      "We give orders only",
+      "We ask questions only"
+     ],
+     "answer": 1,
+     "explanation": "Passive focuses on the action/receiver."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch04-p1",
+   "title": "Chapter 4: Grammar: Active and Passive Voice — All Tenses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Change into passive: (a) Rohan is painting the wall. (b) The farmers grow rice.",
+       "answer": "(a) The wall is being painted by Rohan. (b) Rice is grown by the farmers.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Change into active: (a) The match was won by our team. (b) The homework has been finished by me.",
+       "answer": "(a) Our team won the match. (b) I have finished the homework.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Rewrite the paragraph in the passive voice: 'First, we wash the rice. Then we soak it for twenty minutes. Finally, we cook it in a pressure cooker.'",
+       "answer": "First, the rice is washed. Then it is soaked for twenty minutes. Finally, it is cooked in a pressure cooker.",
+       "scheme": [
+        "1 mark each sentence"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Change into passive: (a) Did she send the parcel? (b) Don't waste food. (c) The workers will complete the work by Monday.",
+       "answer": "(a) Was the parcel sent by her? (b) Let food not be wasted. (c) The work will be completed by the workers by Monday.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "s8-ch10",
+ "number": 10,
+ "name": "Light: Mirrors and Lenses",
+ "sets": [
+  {
+   "id": "s8-ch10-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch10-s1-01",
+     "q": "The angle of incidence is equal to the angle of:",
+     "options": [
+      "Refraction",
+      "Reflection",
+      "Deviation",
+      "Dispersion"
+     ],
+     "answer": 1,
+     "explanation": "This is a law of reflection."
+    },
+    {
+     "id": "s8-ch10-s1-02",
+     "q": "The image in a plane mirror is:",
+     "options": [
+      "Real and inverted",
+      "Virtual and erect",
+      "Real and erect",
+      "Virtual and inverted"
+     ],
+     "answer": 1,
+     "explanation": "A plane mirror forms a virtual, erect image."
+    },
+    {
+     "id": "s8-ch10-s1-03",
+     "q": "A concave mirror is used in:",
+     "options": [
+      "Rear-view mirrors of vehicles",
+      "Torches and shaving mirrors",
+      "Kaleidoscopes only",
+      "Periscopes only"
+     ],
+     "answer": 1,
+     "explanation": "Concave mirrors focus light and magnify close objects."
+    },
+    {
+     "id": "s8-ch10-s1-04",
+     "q": "A convex lens is also called a:",
+     "options": [
+      "Diverging lens",
+      "Converging lens",
+      "Plane lens",
+      "Mirror"
+     ],
+     "answer": 1,
+     "explanation": "It brings parallel rays together."
+    },
+    {
+     "id": "s8-ch10-s1-05",
+     "q": "Rear-view mirrors in vehicles are:",
+     "options": [
+      "Concave",
+      "Convex",
+      "Plane",
+      "Cylindrical"
+     ],
+     "answer": 1,
+     "explanation": "Convex mirrors give a wider field of view."
+    },
+    {
+     "id": "s8-ch10-s1-06",
+     "q": "Lateral inversion means the image is:",
+     "options": [
+      "Upside down",
+      "Left-right reversed",
+      "Enlarged",
+      "Coloured"
+     ],
+     "answer": 1,
+     "explanation": "Right appears as left in a mirror."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch10-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch10-s2-01",
+     "q": "If the angle of incidence is 35°, the angle of reflection is:",
+     "options": [
+      "55°",
+      "35°",
+      "70°",
+      "90°"
+     ],
+     "answer": 1,
+     "explanation": "Both angles are equal."
+    },
+    {
+     "id": "s8-ch10-s2-02",
+     "q": "A magnifying glass is a:",
+     "options": [
+      "Concave lens",
+      "Convex lens",
+      "Plane mirror",
+      "Prism"
+     ],
+     "answer": 1,
+     "explanation": "A convex lens magnifies nearby objects."
+    },
+    {
+     "id": "s8-ch10-s2-03",
+     "q": "The image formed by a convex mirror is always:",
+     "options": [
+      "Real and enlarged",
+      "Virtual, erect and diminished",
+      "Real and inverted",
+      "Same size"
+     ],
+     "answer": 1,
+     "explanation": "Convex mirrors always give small upright images."
+    },
+    {
+     "id": "s8-ch10-s2-04",
+     "q": "The point where parallel rays meet after reflection from a concave mirror is the:",
+     "options": [
+      "Pole",
+      "Focus",
+      "Centre of curvature",
+      "Aperture"
+     ],
+     "answer": 1,
+     "explanation": "This is the principal focus."
+    },
+    {
+     "id": "s8-ch10-s2-05",
+     "q": "A concave lens:",
+     "options": [
+      "Converges light",
+      "Diverges light",
+      "Reflects light",
+      "Stops light"
+     ],
+     "answer": 1,
+     "explanation": "Concave lenses spread rays apart."
+    },
+    {
+     "id": "s8-ch10-s2-06",
+     "q": "Which of these forms a real image on a screen?",
+     "options": [
+      "Plane mirror",
+      "Convex mirror",
+      "Convex lens (object beyond focus)",
+      "Concave lens"
+     ],
+     "answer": 2,
+     "explanation": "Convex lenses can form real images."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch10-p1",
+   "title": "Chapter 10: Light: Mirrors and Lenses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "State the two laws of reflection.",
+       "answer": "(1) Angle of incidence equals angle of reflection. (2) Incident ray, reflected ray and the normal lie in the same plane.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are convex mirrors used as rear-view mirrors?",
+       "answer": "They always form erect, smaller images and give a wider view of traffic behind.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give one use each of a concave mirror, a convex mirror and a convex lens.",
+       "answer": "Concave mirror: torch reflector / dentist's mirror / shaving mirror. Convex mirror: rear-view mirror / road corners. Convex lens: magnifying glass / spectacles / camera.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write three properties of an image formed by a plane mirror.",
+       "answer": "Virtual, erect, same size as object, laterally inverted, as far behind the mirror as the object is in front.",
+       "scheme": [
+        "Any 3, 1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

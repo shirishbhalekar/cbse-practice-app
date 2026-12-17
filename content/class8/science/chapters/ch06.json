@@ -1,0 +1,221 @@
+{
+ "id": "s8-ch06",
+ "number": 6,
+ "name": "Pressure, Winds, Storms and Cyclones",
+ "sets": [
+  {
+   "id": "s8-ch06-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch06-s1-01",
+     "q": "Pressure is defined as:",
+     "options": [
+      "Force × area",
+      "Force ÷ area",
+      "Area ÷ force",
+      "Mass × speed"
+     ],
+     "answer": 1,
+     "explanation": "Pressure = force acting per unit area."
+    },
+    {
+     "id": "s8-ch06-s1-02",
+     "q": "The SI unit of pressure is:",
+     "options": [
+      "Newton",
+      "Pascal",
+      "Joule",
+      "Metre"
+     ],
+     "answer": 1,
+     "explanation": "1 pascal = 1 N/m²."
+    },
+    {
+     "id": "s8-ch06-s1-03",
+     "q": "Why are school bag straps made wide?",
+     "options": [
+      "To look nice",
+      "To reduce pressure on shoulders",
+      "To increase pressure",
+      "To make the bag heavy"
+     ],
+     "answer": 1,
+     "explanation": "A larger area means lower pressure."
+    },
+    {
+     "id": "s8-ch06-s1-04",
+     "q": "Wind blows from:",
+     "options": [
+      "Low pressure to high pressure",
+      "High pressure to low pressure",
+      "Cold to hot always",
+      "North to south always"
+     ],
+     "answer": 1,
+     "explanation": "Air moves from high-pressure to low-pressure regions."
+    },
+    {
+     "id": "s8-ch06-s1-05",
+     "q": "Warm air is ____ than cold air.",
+     "options": [
+      "Heavier",
+      "Lighter",
+      "The same weight",
+      "Wetter"
+     ],
+     "answer": 1,
+     "explanation": "Warm air expands, becomes less dense and rises."
+    },
+    {
+     "id": "s8-ch06-s1-06",
+     "q": "A cyclone's calm centre is called the:",
+     "options": [
+      "Wall",
+      "Eye",
+      "Tail",
+      "Core band"
+     ],
+     "answer": 1,
+     "explanation": "The eye is a calm, low-pressure region."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch06-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch06-s2-01",
+     "q": "Liquid pressure ____ with depth.",
+     "options": [
+      "Decreases",
+      "Increases",
+      "Stays the same",
+      "Becomes zero"
+     ],
+     "answer": 1,
+     "explanation": "Deeper water has more water above pushing down."
+    },
+    {
+     "id": "s8-ch06-s2-02",
+     "q": "A force of 100 N acts on 2 m². The pressure is:",
+     "options": [
+      "200 Pa",
+      "50 Pa",
+      "102 Pa",
+      "98 Pa"
+     ],
+     "answer": 1,
+     "explanation": "100 ÷ 2 = 50 Pa."
+    },
+    {
+     "id": "s8-ch06-s2-03",
+     "q": "Monsoon winds bring rain to India because they:",
+     "options": [
+      "Are dry",
+      "Carry moisture from the oceans",
+      "Come from deserts",
+      "Blow only at night"
+     ],
+     "answer": 1,
+     "explanation": "Monsoon winds pick up water vapour over the sea."
+    },
+    {
+     "id": "s8-ch06-s2-04",
+     "q": "Which instrument measures air pressure?",
+     "options": [
+      "Thermometer",
+      "Barometer",
+      "Anemometer",
+      "Rain gauge"
+     ],
+     "answer": 1,
+     "explanation": "A barometer measures atmospheric pressure."
+    },
+    {
+     "id": "s8-ch06-s2-05",
+     "q": "Which is a safety measure during a cyclone?",
+     "options": [
+      "Go to the beach",
+      "Stay indoors or in a cyclone shelter",
+      "Stand under trees",
+      "Go fishing"
+     ],
+     "answer": 1,
+     "explanation": "Shelters protect people from strong winds and flooding."
+    },
+    {
+     "id": "s8-ch06-s2-06",
+     "q": "Knives are sharpened so that:",
+     "options": [
+      "Area is larger",
+      "Pressure is greater for the same force",
+      "They become heavier",
+      "Friction increases"
+     ],
+     "answer": 1,
+     "explanation": "A thin edge has small area, giving high pressure."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch06-p1",
+   "title": "Chapter 6: Pressure, Winds, Storms and Cyclones — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why do camels walk easily on sand?",
+       "answer": "Camels have broad, flat feet that spread their weight over a larger area, reducing pressure, so they do not sink into sand.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does a water tank's tap at the bottom give a faster flow than one higher up?",
+       "answer": "Liquid pressure increases with depth, so water at the bottom is pushed out with greater pressure.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A brick weighing 30 N rests on a face of area 0.15 m². Calculate the pressure. How would the pressure change if it rested on a smaller face?",
+       "answer": "Pressure = 30 ÷ 0.15 = 200 Pa. On a smaller face, the area is smaller, so pressure is greater.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer",
+        "1 mark explanation"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain how a cyclone is formed.",
+       "answer": "Warm, moist air over the sea rises, creating low pressure. Surrounding air rushes in and also rises; water vapour condenses releasing heat, which makes air rise faster. This cycle repeats, forming a rotating low-pressure system with strong winds – a cyclone.",
+       "scheme": [
+        "1 mark warm moist air rising",
+        "1 mark low pressure + inflow",
+        "1 mark repeating cycle"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

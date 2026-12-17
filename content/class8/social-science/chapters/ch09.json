@@ -1,0 +1,219 @@
+{
+ "id": "ss8-ch09",
+ "number": 9,
+ "name": "India's Long Road to Independence",
+ "sets": [
+  {
+   "id": "ss8-ch09-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch09-s1-01",
+     "q": "The Indian National Congress was founded in:",
+     "options": [
+      "1857",
+      "1885",
+      "1905",
+      "1920"
+     ],
+     "answer": 1,
+     "explanation": "It was founded in Bombay in 1885."
+    },
+    {
+     "id": "ss8-ch09-s1-02",
+     "q": "The partition of Bengal took place in:",
+     "options": [
+      "1905",
+      "1919",
+      "1930",
+      "1942"
+     ],
+     "answer": 0,
+     "explanation": "Lord Curzon divided Bengal in 1905."
+    },
+    {
+     "id": "ss8-ch09-s1-03",
+     "q": "The Jallianwala Bagh massacre happened in:",
+     "options": [
+      "Delhi",
+      "Amritsar",
+      "Lahore",
+      "Kolkata"
+     ],
+     "answer": 1,
+     "explanation": "On 13 April 1919 in Amritsar."
+    },
+    {
+     "id": "ss8-ch09-s1-04",
+     "q": "The Salt March (Dandi March) was led by:",
+     "options": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "Bhagat Singh"
+     ],
+     "answer": 1,
+     "explanation": "Gandhi marched to Dandi in 1930."
+    },
+    {
+     "id": "ss8-ch09-s1-05",
+     "q": "The Quit India Movement was launched in:",
+     "options": [
+      "1920",
+      "1930",
+      "1942",
+      "1947"
+     ],
+     "answer": 2,
+     "explanation": "Gandhi gave the call 'Do or Die' in 1942."
+    },
+    {
+     "id": "ss8-ch09-s1-06",
+     "q": "India became independent on:",
+     "options": [
+      "26 January 1950",
+      "15 August 1947",
+      "2 October 1947",
+      "30 January 1948"
+     ],
+     "answer": 1,
+     "explanation": "Independence Day is 15 August."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch09-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch09-s2-01",
+     "q": "The Swadeshi movement encouraged people to:",
+     "options": [
+      "Buy British goods",
+      "Use Indian-made goods and boycott foreign goods",
+      "Leave India",
+      "Join the British army"
+     ],
+     "answer": 1,
+     "explanation": "It started after the partition of Bengal."
+    },
+    {
+     "id": "ss8-ch09-s2-02",
+     "q": "The Non-Cooperation Movement was withdrawn after the incident at:",
+     "options": [
+      "Chauri Chaura",
+      "Dandi",
+      "Champaran",
+      "Kheda"
+     ],
+     "answer": 0,
+     "explanation": "Violence at Chauri Chaura (1922) led Gandhi to stop it."
+    },
+    {
+     "id": "ss8-ch09-s2-03",
+     "q": "Subhas Chandra Bose led the:",
+     "options": [
+      "Indian National Army (Azad Hind Fauj)",
+      "Swaraj Party",
+      "Muslim League",
+      "Home Rule League"
+     ],
+     "answer": 0,
+     "explanation": "He gave the slogan 'Delhi Chalo'."
+    },
+    {
+     "id": "ss8-ch09-s2-04",
+     "q": "Gandhi's first satyagraha in India was at:",
+     "options": [
+      "Champaran",
+      "Dandi",
+      "Bardoli",
+      "Kheda"
+     ],
+     "answer": 0,
+     "explanation": "He supported indigo farmers in Champaran, 1917."
+    },
+    {
+     "id": "ss8-ch09-s2-05",
+     "q": "'Swaraj is my birthright and I shall have it' was said by:",
+     "options": [
+      "Bal Gangadhar Tilak",
+      "Gopal Krishna Gokhale",
+      "Lala Lajpat Rai",
+      "Dadabhai Naoroji"
+     ],
+     "answer": 0,
+     "explanation": "Tilak was a leader of the Extremists."
+    },
+    {
+     "id": "ss8-ch09-s2-06",
+     "q": "The Rowlatt Act (1919) allowed the government to:",
+     "options": [
+      "Give voting rights",
+      "Imprison people without trial",
+      "Reduce taxes",
+      "Build railways"
+     ],
+     "answer": 1,
+     "explanation": "It was widely opposed."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch09-p1",
+   "title": "Chapter 9: India's Long Road to Independence — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What was the Swadeshi movement?",
+       "answer": "A movement after the partition of Bengal (1905) asking people to boycott British goods and use Indian-made goods, encouraging Indian industries.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why did Gandhi choose salt for the Dandi March?",
+       "answer": "Salt was used by everyone, rich and poor; the British tax on salt hurt all Indians, so breaking the salt law united people across the country.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write a short note on the Jallianwala Bagh massacre.",
+       "answer": "On 13 April 1919, people gathered peacefully at Jallianwala Bagh, Amritsar, to protest the Rowlatt Act. General Dyer ordered troops to fire without warning on the trapped crowd, killing hundreds. It caused nationwide anger and strengthened the freedom struggle.",
+       "scheme": [
+        "1 mark date/place",
+        "1 mark event",
+        "1 mark impact"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three mass movements led by Gandhi with their years.",
+       "answer": "Non-Cooperation Movement (1920–22), Civil Disobedience/Salt March (1930), Quit India Movement (1942).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

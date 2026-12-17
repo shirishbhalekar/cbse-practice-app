@@ -1,0 +1,219 @@
+{
+ "id": "s8-ch03",
+ "number": 3,
+ "name": "Health: The Ultimate Treasure",
+ "sets": [
+  {
+   "id": "s8-ch03-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch03-s1-01",
+     "q": "According to WHO, health means:",
+     "options": [
+      "Only absence of disease",
+      "Physical, mental and social well-being",
+      "Being strong",
+      "Having money"
+     ],
+     "answer": 1,
+     "explanation": "Health includes physical, mental and social well-being."
+    },
+    {
+     "id": "s8-ch03-s1-02",
+     "q": "Which disease spreads through contaminated water?",
+     "options": [
+      "Tuberculosis",
+      "Cholera",
+      "Common cold",
+      "Chickenpox"
+     ],
+     "answer": 1,
+     "explanation": "Cholera spreads through water and food contaminated with bacteria."
+    },
+    {
+     "id": "s8-ch03-s1-03",
+     "q": "Which is a non-communicable disease?",
+     "options": [
+      "Diabetes",
+      "Measles",
+      "Typhoid",
+      "Malaria"
+     ],
+     "answer": 0,
+     "explanation": "Diabetes does not spread from person to person."
+    },
+    {
+     "id": "s8-ch03-s1-04",
+     "q": "A balanced diet contains:",
+     "options": [
+      "Only carbohydrates",
+      "All nutrients in the right amounts",
+      "Only proteins",
+      "Only fats"
+     ],
+     "answer": 1,
+     "explanation": "A balanced diet supplies every nutrient in proper amounts."
+    },
+    {
+     "id": "s8-ch03-s1-05",
+     "q": "Washing hands with soap mainly helps to:",
+     "options": [
+      "Improve eyesight",
+      "Remove germs",
+      "Build muscles",
+      "Increase height"
+     ],
+     "answer": 1,
+     "explanation": "Soap removes germs that could cause infection."
+    },
+    {
+     "id": "s8-ch03-s1-06",
+     "q": "Dengue is spread by:",
+     "options": [
+      "Houseflies",
+      "Aedes mosquitoes",
+      "Cockroaches",
+      "Rats"
+     ],
+     "answer": 1,
+     "explanation": "The Aedes mosquito carries the dengue virus."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch03-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch03-s2-01",
+     "q": "Which nutrient deficiency causes anaemia?",
+     "options": [
+      "Iron",
+      "Calcium",
+      "Iodine",
+      "Vitamin C"
+     ],
+     "answer": 0,
+     "explanation": "Iron is needed to make haemoglobin."
+    },
+    {
+     "id": "s8-ch03-s2-02",
+     "q": "Antibodies are produced by the body's:",
+     "options": [
+      "Digestive system",
+      "Immune system",
+      "Skeletal system",
+      "Nervous system"
+     ],
+     "answer": 1,
+     "explanation": "The immune system makes antibodies to fight germs."
+    },
+    {
+     "id": "s8-ch03-s2-03",
+     "q": "Which habit is good for mental health?",
+     "options": [
+      "Sleeping very little",
+      "Talking to friends and family",
+      "Skipping meals",
+      "Staying alone always"
+     ],
+     "answer": 1,
+     "explanation": "Social support helps mental well-being."
+    },
+    {
+     "id": "s8-ch03-s2-04",
+     "q": "Tuberculosis mainly spreads through:",
+     "options": [
+      "Air (coughing and sneezing)",
+      "Mosquito bites",
+      "Eating fruit",
+      "Touching plants"
+     ],
+     "answer": 0,
+     "explanation": "TB bacteria spread through droplets in the air."
+    },
+    {
+     "id": "s8-ch03-s2-05",
+     "q": "Regular exercise helps to:",
+     "options": [
+      "Weaken the heart",
+      "Keep the body fit and the heart healthy",
+      "Reduce immunity",
+      "Cause diseases"
+     ],
+     "answer": 1,
+     "explanation": "Exercise strengthens the heart, muscles and bones."
+    },
+    {
+     "id": "s8-ch03-s2-06",
+     "q": "Stagnant water near houses should be removed because it:",
+     "options": [
+      "Smells nice",
+      "Becomes a breeding place for mosquitoes",
+      "Cools the house",
+      "Is good for plants"
+     ],
+     "answer": 1,
+     "explanation": "Mosquitoes lay eggs in stagnant water."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch03-p1",
+   "title": "Chapter 3: Health: The Ultimate Treasure — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Distinguish between communicable and non-communicable diseases with one example each.",
+       "answer": "Communicable diseases spread from one person to another through germs (e.g. cholera). Non-communicable diseases do not spread (e.g. diabetes).",
+       "scheme": [
+        "1 mark difference",
+        "1 mark examples"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two ways to prevent mosquito-borne diseases.",
+       "answer": "Do not let water collect; use mosquito nets/repellents; spray insecticides; wear full-sleeved clothes.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What is a vaccine? How does vaccination protect us?",
+       "answer": "A vaccine contains weakened/dead germs or parts of them. It makes the immune system produce antibodies and memory, so when the real germ attacks later, the body fights it quickly.",
+       "scheme": [
+        "1 mark definition",
+        "2 marks working"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "List three habits that help keep a person healthy.",
+       "answer": "Eating a balanced diet; exercising regularly; sleeping enough; maintaining personal hygiene; drinking clean water; avoiding junk food.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

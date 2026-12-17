@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch14",
+ "number": 14,
+ "name": "India's Urban Landscape",
+ "sets": [
+  {
+   "id": "ss8-ch14-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch14-s1-01",
+     "q": "Urbanisation means:",
+     "options": [
+      "Growth of villages",
+      "Increase in the share of people living in towns and cities",
+      "Building dams",
+      "Farming more land"
+     ],
+     "answer": 1,
+     "explanation": "More people move to and live in urban areas."
+    },
+    {
+     "id": "ss8-ch14-s1-02",
+     "q": "Areas on the edge of cities with poor housing and services are often:",
+     "options": [
+      "Slums",
+      "Parks",
+      "Forts",
+      "Farms"
+     ],
+     "answer": 0,
+     "explanation": "Slums lack proper housing and sanitation."
+    },
+    {
+     "id": "ss8-ch14-s1-03",
+     "q": "Which is a common problem in big cities?",
+     "options": [
+      "Too little traffic",
+      "Traffic congestion and pollution",
+      "No people",
+      "No jobs at all"
+     ],
+     "answer": 1,
+     "explanation": "Cities face crowding and pollution."
+    },
+    {
+     "id": "ss8-ch14-s1-04",
+     "q": "The Smart Cities Mission aims to:",
+     "options": [
+      "Close cities",
+      "Improve infrastructure and services using technology",
+      "Stop urbanisation",
+      "Increase pollution"
+     ],
+     "answer": 1,
+     "explanation": "It focuses on better planning and services."
+    },
+    {
+     "id": "ss8-ch14-s1-05",
+     "q": "Local government in cities is run by a:",
+     "options": [
+      "Gram Panchayat",
+      "Municipal Corporation",
+      "Zila Parishad",
+      "Supreme Court"
+     ],
+     "answer": 1,
+     "explanation": "Municipal bodies run urban areas."
+    },
+    {
+     "id": "ss8-ch14-s1-06",
+     "q": "Which is a mega city in India?",
+     "options": [
+      "Shimla",
+      "Mumbai",
+      "Gangtok",
+      "Kohima"
+     ],
+     "answer": 1,
+     "explanation": "Mumbai has over 10 million people."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch14-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch14-s2-01",
+     "q": "Metro rail helps cities by:",
+     "options": [
+      "Increasing traffic",
+      "Providing fast mass transport and reducing road congestion",
+      "Polluting air",
+      "Closing roads"
+     ],
+     "answer": 1,
+     "explanation": "It carries many passengers quickly."
+    },
+    {
+     "id": "ss8-ch14-s2-02",
+     "q": "Most people migrate to cities for:",
+     "options": [
+      "Better job opportunities",
+      "Cold weather",
+      "Forests",
+      "Farming land"
+     ],
+     "answer": 0,
+     "explanation": "Jobs are the main pull factor."
+    },
+    {
+     "id": "ss8-ch14-s2-03",
+     "q": "Proper waste management in cities includes:",
+     "options": [
+      "Dumping in rivers",
+      "Segregating wet and dry waste",
+      "Burning plastic",
+      "Throwing waste on roads"
+     ],
+     "answer": 1,
+     "explanation": "Segregation helps recycling and composting."
+    },
+    {
+     "id": "ss8-ch14-s2-04",
+     "q": "Satellite towns are developed to:",
+     "options": [
+      "Reduce pressure on large cities",
+      "Launch satellites",
+      "Grow crops",
+      "Create forests"
+     ],
+     "answer": 0,
+     "explanation": "They house people and industries near big cities."
+    },
+    {
+     "id": "ss8-ch14-s2-05",
+     "q": "Which is NOT a feature of urban areas?",
+     "options": [
+      "High population density",
+      "Most people work in farming",
+      "Industries and services",
+      "Better facilities"
+     ],
+     "answer": 1,
+     "explanation": "In cities most people work in industry and services."
+    },
+    {
+     "id": "ss8-ch14-s2-06",
+     "q": "Heat islands in cities are caused by:",
+     "options": [
+      "More trees",
+      "Concrete, roads and fewer green spaces",
+      "Lakes",
+      "Rain"
+     ],
+     "answer": 1,
+     "explanation": "Concrete absorbs and holds heat."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch14-p1",
+   "title": "Chapter 14: India's Urban Landscape — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is urbanisation? Give one reason why it is increasing in India.",
+       "answer": "Increase in the proportion of people living in towns and cities. Reason: migration for jobs, education, better facilities.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark reason"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two problems faced by people living in slums.",
+       "answer": "Lack of clean water, poor sanitation, overcrowding, poor housing, health problems.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Suggest three ways to make cities better places to live.",
+       "answer": "Better public transport; more parks and green spaces; affordable housing; proper waste management; rainwater harvesting; reduce pollution.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain the role of a Municipal Corporation.",
+       "answer": "It provides water supply, sanitation, garbage collection, street lights, roads, hospitals and schools; collects property tax; issues birth/death certificates and building permits.",
+       "scheme": [
+        "3 marks for 3 functions"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "ss8-ch03",
+ "number": 3,
+ "name": "The Rise of the Marathas",
+ "sets": [
+  {
+   "id": "ss8-ch03-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch03-s1-01",
+     "q": "The Maratha kingdom was founded by:",
+     "options": [
+      "Shahji",
+      "Shivaji",
+      "Baji Rao I",
+      "Aurangzeb"
+     ],
+     "answer": 1,
+     "explanation": "Shivaji was crowned Chhatrapati in 1674."
+    },
+    {
+     "id": "ss8-ch03-s1-02",
+     "q": "Shivaji was crowned at:",
+     "options": [
+      "Pune",
+      "Raigad",
+      "Delhi",
+      "Surat"
+     ],
+     "answer": 1,
+     "explanation": "His coronation took place at Raigad fort."
+    },
+    {
+     "id": "ss8-ch03-s1-03",
+     "q": "Shivaji's council of eight ministers was called:",
+     "options": [
+      "Ashtapradhan",
+      "Navaratna",
+      "Panchayat",
+      "Diwan-i-Am"
+     ],
+     "answer": 0,
+     "explanation": "Ashta means eight."
+    },
+    {
+     "id": "ss8-ch03-s1-04",
+     "q": "The Maratha style of fighting in hills and forests was:",
+     "options": [
+      "Trench warfare",
+      "Guerrilla warfare",
+      "Naval warfare only",
+      "Elephant warfare"
+     ],
+     "answer": 1,
+     "explanation": "Quick surprise attacks suited the Western Ghats."
+    },
+    {
+     "id": "ss8-ch03-s1-05",
+     "q": "The Peshwa was the Maratha:",
+     "options": [
+      "Army chief",
+      "Prime minister",
+      "Treasurer",
+      "Priest"
+     ],
+     "answer": 1,
+     "explanation": "Later Peshwas became the real power."
+    },
+    {
+     "id": "ss8-ch03-s1-06",
+     "q": "Chauth was a tax equal to:",
+     "options": [
+      "One-fourth of land revenue",
+      "Half of produce",
+      "One-tenth",
+      "All produce"
+     ],
+     "answer": 0,
+     "explanation": "Chauth = 25% of land revenue."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch03-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch03-s2-01",
+     "q": "The Third Battle of Panipat (1761) was fought between the Marathas and:",
+     "options": [
+      "The British",
+      "Ahmad Shah Abdali",
+      "Babur",
+      "The Mughals under Akbar"
+     ],
+     "answer": 1,
+     "explanation": "The Marathas lost to Ahmad Shah Abdali."
+    },
+    {
+     "id": "ss8-ch03-s2-02",
+     "q": "Sardeshmukhi was an extra tax of:",
+     "options": [
+      "10%",
+      "25%",
+      "50%",
+      "5%"
+     ],
+     "answer": 0,
+     "explanation": "Sardeshmukhi was one-tenth."
+    },
+    {
+     "id": "ss8-ch03-s2-03",
+     "q": "Which Peshwa expanded Maratha power into North India?",
+     "options": [
+      "Baji Rao I",
+      "Shivaji",
+      "Sambhaji",
+      "Shahu"
+     ],
+     "answer": 0,
+     "explanation": "Baji Rao I led campaigns to Malwa and beyond."
+    },
+    {
+     "id": "ss8-ch03-s2-04",
+     "q": "Shivaji built a strong ____ to protect the Konkan coast.",
+     "options": [
+      "Air force",
+      "Navy",
+      "Railway",
+      "Canal network"
+     ],
+     "answer": 1,
+     "explanation": "He built forts like Sindhudurg and a navy."
+    },
+    {
+     "id": "ss8-ch03-s2-05",
+     "q": "The Maratha confederacy included families like:",
+     "options": [
+      "Holkars, Scindias, Gaekwads, Bhonsles",
+      "Lodis and Tughlaqs",
+      "Cholas and Pandyas",
+      "Ahoms and Nagas"
+     ],
+     "answer": 0,
+     "explanation": "These chiefs ruled regions under the Peshwa."
+    },
+    {
+     "id": "ss8-ch03-s2-06",
+     "q": "Shivaji escaped from Aurangzeb's custody at:",
+     "options": [
+      "Agra",
+      "Raigad",
+      "Pune",
+      "Delhi"
+     ],
+     "answer": 0,
+     "explanation": "He escaped from Agra in 1666."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch03-p1",
+   "title": "Chapter 3: The Rise of the Marathas — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What was the Ashtapradhan?",
+       "answer": "Shivaji's council of eight ministers who advised him on administration, finance, army, foreign affairs etc.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Explain chauth and sardeshmukhi.",
+       "answer": "Chauth: 25% of land revenue collected from areas outside direct Maratha rule. Sardeshmukhi: an additional 10% claimed as the head deshmukh.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why was Shivaji successful in building a kingdom?",
+       "answer": "Knowledge of hilly terrain and guerrilla tactics; strong network of forts; a loyal army and navy; good administration with Ashtapradhan; support of local people.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What were the results of the Third Battle of Panipat?",
+       "answer": "Marathas suffered heavy losses of leaders and soldiers; their expansion in the north stopped for some time; it weakened Indian powers and helped the British rise.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

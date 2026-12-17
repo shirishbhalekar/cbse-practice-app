@@ -1,0 +1,217 @@
+{
+ "id": "s8-ch08",
+ "number": 8,
+ "name": "Nature of Matter: Elements, Compounds and Mixtures",
+ "sets": [
+  {
+   "id": "s8-ch08-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch08-s1-01",
+     "q": "A substance made of only one kind of atom is a/an:",
+     "options": [
+      "Mixture",
+      "Element",
+      "Compound",
+      "Solution"
+     ],
+     "answer": 1,
+     "explanation": "Elements contain only one type of atom."
+    },
+    {
+     "id": "s8-ch08-s1-02",
+     "q": "Water (H₂O) is an example of a/an:",
+     "options": [
+      "Element",
+      "Compound",
+      "Mixture",
+      "Alloy"
+     ],
+     "answer": 1,
+     "explanation": "Water is formed by chemical combination of hydrogen and oxygen."
+    },
+    {
+     "id": "s8-ch08-s1-03",
+     "q": "Air is a:",
+     "options": [
+      "Compound",
+      "Element",
+      "Mixture",
+      "Pure substance"
+     ],
+     "answer": 2,
+     "explanation": "Air contains gases mixed in varying proportions."
+    },
+    {
+     "id": "s8-ch08-s1-04",
+     "q": "Which is a metal?",
+     "options": [
+      "Sulphur",
+      "Copper",
+      "Oxygen",
+      "Carbon"
+     ],
+     "answer": 1,
+     "explanation": "Copper is a shiny, conducting metal."
+    },
+    {
+     "id": "s8-ch08-s1-05",
+     "q": "The symbol for sodium is:",
+     "options": [
+      "S",
+      "So",
+      "Na",
+      "Sd"
+     ],
+     "answer": 2,
+     "explanation": "Na comes from its Latin name natrium."
+    },
+    {
+     "id": "s8-ch08-s1-06",
+     "q": "Components of a mixture can be separated by:",
+     "options": [
+      "Physical methods",
+      "Only chemical reactions",
+      "Cannot be separated",
+      "Only burning"
+     ],
+     "answer": 0,
+     "explanation": "Mixtures can be separated physically, e.g. filtration."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch08-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch08-s2-01",
+     "q": "In a compound, elements are combined in a:",
+     "options": [
+      "Variable ratio",
+      "Fixed ratio",
+      "Random way",
+      "Any ratio by choice"
+     ],
+     "answer": 1,
+     "explanation": "Compounds have a fixed composition."
+    },
+    {
+     "id": "s8-ch08-s2-02",
+     "q": "Which is a non-metal?",
+     "options": [
+      "Iron",
+      "Aluminium",
+      "Sulphur",
+      "Gold"
+     ],
+     "answer": 2,
+     "explanation": "Sulphur is a yellow non-metal."
+    },
+    {
+     "id": "s8-ch08-s2-03",
+     "q": "Salt and sand can be separated by:",
+     "options": [
+      "Magnet",
+      "Dissolving in water, filtering and evaporating",
+      "Sieving only",
+      "Freezing"
+     ],
+     "answer": 1,
+     "explanation": "Salt dissolves; sand does not."
+    },
+    {
+     "id": "s8-ch08-s2-04",
+     "q": "Iron filings can be separated from sulphur powder by:",
+     "options": [
+      "Filtration",
+      "A magnet",
+      "Evaporation",
+      "Decantation"
+     ],
+     "answer": 1,
+     "explanation": "Iron is attracted by a magnet."
+    },
+    {
+     "id": "s8-ch08-s2-05",
+     "q": "Properties of a compound are:",
+     "options": [
+      "The same as its elements",
+      "Different from its elements",
+      "Always like the metal in it",
+      "Always like the gas in it"
+     ],
+     "answer": 1,
+     "explanation": "Sodium and chlorine are dangerous; table salt is safe to eat."
+    },
+    {
+     "id": "s8-ch08-s2-06",
+     "q": "Which of these is a pure substance?",
+     "options": [
+      "Lemonade",
+      "Distilled water",
+      "Soil",
+      "Milk"
+     ],
+     "answer": 1,
+     "explanation": "Distilled water contains only water."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch08-p1",
+   "title": "Chapter 8: Nature of Matter: Elements, Compounds and Mixtures — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give two differences between a mixture and a compound.",
+       "answer": "Mixture: components in any ratio, keep their properties, separable physically. Compound: fixed ratio, new properties, separable only chemically.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write the symbols of: oxygen, iron, potassium, carbon.",
+       "answer": "O, Fe, K, C",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Classify as element, compound or mixture: carbon dioxide, gold, sea water, sugar, air, hydrogen.",
+       "answer": "Elements: gold, hydrogen. Compounds: carbon dioxide, sugar. Mixtures: sea water, air.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three differences between metals and non-metals.",
+       "answer": "Metals are lustrous, malleable and ductile, good conductors of heat and electricity, sonorous. Non-metals are dull, brittle, poor conductors (except graphite), not sonorous.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch07",
+ "number": 7,
+ "name": "Factors of Production",
+ "sets": [
+  {
+   "id": "ss8-ch07-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch07-s1-01",
+     "q": "The four factors of production are land, labour, capital and:",
+     "options": [
+      "Money",
+      "Entrepreneurship",
+      "Market",
+      "Tax"
+     ],
+     "answer": 1,
+     "explanation": "The entrepreneur combines the other factors."
+    },
+    {
+     "id": "ss8-ch07-s1-02",
+     "q": "Machines, tools and buildings used in production are:",
+     "options": [
+      "Land",
+      "Physical capital",
+      "Labour",
+      "Raw materials only"
+     ],
+     "answer": 1,
+     "explanation": "These are fixed (physical) capital."
+    },
+    {
+     "id": "ss8-ch07-s1-03",
+     "q": "Human effort used in production is called:",
+     "options": [
+      "Land",
+      "Labour",
+      "Capital",
+      "Rent"
+     ],
+     "answer": 1,
+     "explanation": "Labour includes physical and mental work."
+    },
+    {
+     "id": "ss8-ch07-s1-04",
+     "q": "Natural resources like soil, water and minerals come under:",
+     "options": [
+      "Land",
+      "Capital",
+      "Labour",
+      "Enterprise"
+     ],
+     "answer": 0,
+     "explanation": "Land means all natural resources."
+    },
+    {
+     "id": "ss8-ch07-s1-05",
+     "q": "The reward for labour is:",
+     "options": [
+      "Rent",
+      "Wages",
+      "Interest",
+      "Profit"
+     ],
+     "answer": 1,
+     "explanation": "Workers receive wages."
+    },
+    {
+     "id": "ss8-ch07-s1-06",
+     "q": "The reward for an entrepreneur is:",
+     "options": [
+      "Rent",
+      "Wages",
+      "Interest",
+      "Profit"
+     ],
+     "answer": 3,
+     "explanation": "Profit rewards risk-taking."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch07-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch07-s2-01",
+     "q": "Raw materials and money in hand are called:",
+     "options": [
+      "Fixed capital",
+      "Working capital",
+      "Land",
+      "Labour"
+     ],
+     "answer": 1,
+     "explanation": "They are used up in production."
+    },
+    {
+     "id": "ss8-ch07-s2-02",
+     "q": "Which is an example of an entrepreneur?",
+     "options": [
+      "A farm labourer",
+      "A person who starts a new business taking risk",
+      "A machine",
+      "A field"
+     ],
+     "answer": 1,
+     "explanation": "Entrepreneurs organise and take risks."
+    },
+    {
+     "id": "ss8-ch07-s2-03",
+     "q": "Investing in education and health improves:",
+     "options": [
+      "Physical capital",
+      "Human capital",
+      "Land",
+      "Rent"
+     ],
+     "answer": 1,
+     "explanation": "Skills and health make workers more productive."
+    },
+    {
+     "id": "ss8-ch07-s2-04",
+     "q": "The reward for land is:",
+     "options": [
+      "Interest",
+      "Rent",
+      "Profit",
+      "Wages"
+     ],
+     "answer": 1,
+     "explanation": "Rent is paid for using land."
+    },
+    {
+     "id": "ss8-ch07-s2-05",
+     "q": "Which is NOT a factor of production?",
+     "options": [
+      "Tractor",
+      "Farmer",
+      "Field",
+      "Weather forecast on TV"
+     ],
+     "answer": 3,
+     "explanation": "The others are capital, labour and land."
+    },
+    {
+     "id": "ss8-ch07-s2-06",
+     "q": "Division of labour increases:",
+     "options": [
+      "Errors",
+      "Efficiency and productivity",
+      "Costs always",
+      "Holidays"
+     ],
+     "answer": 1,
+     "explanation": "Specialisation makes workers faster and skilled."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch07-p1",
+   "title": "Chapter 7: Factors of Production — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the four factors of production and the reward for each.",
+       "answer": "Land – rent; labour – wages; capital – interest; entrepreneurship – profit.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Differentiate between fixed capital and working capital.",
+       "answer": "Fixed capital: used many times (machines, tools, buildings). Working capital: used up in one production cycle (raw materials, cash).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Identify the factors of production in a small bakery.",
+       "answer": "Land: shop space, water. Labour: bakers, helpers. Capital: oven, mixers, flour, money. Entrepreneur: owner who organises and takes risk.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What is human capital? How can a country improve it?",
+       "answer": "Human capital is the knowledge, skills and health of people that make them productive. It can be improved through education, training, healthcare and nutrition.",
+       "scheme": [
+        "1 mark meaning",
+        "2 marks ways"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

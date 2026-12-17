@@ -1,0 +1,220 @@
+{
+ "id": "s8-ch01",
+ "number": 1,
+ "name": "Exploring the Investigative World of Science",
+ "sets": [
+  {
+   "id": "s8-ch01-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch01-s1-01",
+     "q": "The first step of a scientific investigation is usually to:",
+     "options": [
+      "Write the conclusion",
+      "Ask a question based on an observation",
+      "Publish results",
+      "Ignore earlier data"
+     ],
+     "answer": 1,
+     "explanation": "Investigations begin with a question that comes from observing something."
+    },
+    {
+     "id": "s8-ch01-s1-02",
+     "q": "A testable prediction that answers a scientific question is called a:",
+     "options": [
+      "Law",
+      "Hypothesis",
+      "Fact",
+      "Theory of everything"
+     ],
+     "answer": 1,
+     "explanation": "A hypothesis is a possible explanation that can be tested by experiment."
+    },
+    {
+     "id": "s8-ch01-s1-03",
+     "q": "In a fair test, how many variables do we change at a time?",
+     "options": [
+      "None",
+      "One",
+      "Two",
+      "All of them"
+     ],
+     "answer": 1,
+     "explanation": "Only one variable is changed so its effect can be seen clearly."
+    },
+    {
+     "id": "s8-ch01-s1-04",
+     "q": "The variable that we measure in an experiment is the:",
+     "options": [
+      "Independent variable",
+      "Dependent variable",
+      "Control variable",
+      "Random variable"
+     ],
+     "answer": 1,
+     "explanation": "The dependent variable is the outcome we measure."
+    },
+    {
+     "id": "s8-ch01-s1-05",
+     "q": "Why do scientists repeat an experiment several times?",
+     "options": [
+      "To waste time",
+      "To make results more reliable",
+      "To change the hypothesis",
+      "To avoid writing a report"
+     ],
+     "answer": 1,
+     "explanation": "Repeating reduces the effect of chance errors."
+    },
+    {
+     "id": "s8-ch01-s1-06",
+     "q": "A setup kept without the change being tested, for comparison, is called the:",
+     "options": [
+      "Control",
+      "Variable",
+      "Result",
+      "Model"
+     ],
+     "answer": 0,
+     "explanation": "The control lets us compare and see the effect of the change."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch01-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch01-s2-01",
+     "q": "Which of these is an observation rather than an inference?",
+     "options": [
+      "The plant is unhealthy because of the soil",
+      "The leaves are yellow",
+      "The plant needs more sunlight",
+      "The plant will die soon"
+     ],
+     "answer": 1,
+     "explanation": "Yellow leaves is what we directly see; the rest are explanations or guesses."
+    },
+    {
+     "id": "s8-ch01-s2-02",
+     "q": "If the result does not support the hypothesis, a scientist should:",
+     "options": [
+      "Hide the result",
+      "Change the data",
+      "Revise the hypothesis and test again",
+      "Stop doing science"
+     ],
+     "answer": 2,
+     "explanation": "Science improves by revising ideas when evidence disagrees."
+    },
+    {
+     "id": "s8-ch01-s2-03",
+     "q": "Recording measurements in a table mainly helps to:",
+     "options": [
+      "Decorate the notebook",
+      "Organise data and spot patterns",
+      "Avoid measuring",
+      "Increase errors"
+     ],
+     "answer": 1,
+     "explanation": "Tables make it easier to compare values and see trends."
+    },
+    {
+     "id": "s8-ch01-s2-04",
+     "q": "Testing how temperature affects sugar dissolving, temperature is the:",
+     "options": [
+      "Dependent variable",
+      "Independent variable",
+      "Control",
+      "Conclusion"
+     ],
+     "answer": 1,
+     "explanation": "Temperature is what we deliberately change."
+    },
+    {
+     "id": "s8-ch01-s2-05",
+     "q": "Which is a safe laboratory practice?",
+     "options": [
+      "Tasting chemicals",
+      "Smelling gases directly",
+      "Wearing goggles while heating",
+      "Running in the lab"
+     ],
+     "answer": 2,
+     "explanation": "Goggles protect eyes while heating or handling chemicals."
+    },
+    {
+     "id": "s8-ch01-s2-06",
+     "q": "A good scientific conclusion is based on:",
+     "options": [
+      "Opinions",
+      "Evidence from the investigation",
+      "Popular belief",
+      "Guesswork only"
+     ],
+     "answer": 1,
+     "explanation": "Conclusions must follow from collected evidence."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch01-p1",
+   "title": "Chapter 1: Exploring the Investigative World of Science — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is the difference between an observation and an inference? Give one example of each.",
+       "answer": "Observation: what we notice with our senses or instruments (e.g. the milk smells sour). Inference: an explanation drawn from observations (e.g. the milk has gone bad).",
+       "scheme": [
+        "1 mark difference",
+        "1 mark examples"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is a fair test? Why is it important?",
+       "answer": "A test where only one variable is changed and all others are kept the same. It makes sure that any change in result is caused by that one variable.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark importance"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Riya wants to find out whether plants grow taller with more sunlight. Name the independent, dependent and one controlled variable.",
+       "answer": "Independent: amount of sunlight. Dependent: height of the plant. Controlled: same type of plant / same water / same soil / same pot size.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "List three steps of the scientific method in the correct order and explain any one.",
+       "answer": "Ask a question → form a hypothesis → test with an experiment → analyse results → conclude. E.g. hypothesis: a possible answer that can be tested.",
+       "scheme": [
+        "2 marks order of 3 steps",
+        "1 mark explanation"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

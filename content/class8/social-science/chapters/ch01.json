@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch01",
+ "number": 1,
+ "name": "Natural Resources and Their Use",
+ "sets": [
+  {
+   "id": "ss8-ch01-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch01-s1-01",
+     "q": "Resources that can be replenished naturally are called:",
+     "options": [
+      "Non-renewable",
+      "Renewable",
+      "Human-made",
+      "Fossil"
+     ],
+     "answer": 1,
+     "explanation": "Renewable resources like solar energy and forests can be renewed."
+    },
+    {
+     "id": "ss8-ch01-s1-02",
+     "q": "Which is a non-renewable resource?",
+     "options": [
+      "Sunlight",
+      "Wind",
+      "Coal",
+      "Water"
+     ],
+     "answer": 2,
+     "explanation": "Coal takes millions of years to form."
+    },
+    {
+     "id": "ss8-ch01-s1-03",
+     "q": "Using resources carefully so they last for future generations is:",
+     "options": [
+      "Exploitation",
+      "Sustainable development",
+      "Pollution",
+      "Migration"
+     ],
+     "answer": 1,
+     "explanation": "Sustainable development meets present needs without harming the future."
+    },
+    {
+     "id": "ss8-ch01-s1-04",
+     "q": "Which of these is a human resource?",
+     "options": [
+      "Forests",
+      "Skilled workers",
+      "Minerals",
+      "Rivers"
+     ],
+     "answer": 1,
+     "explanation": "People with skills and knowledge are human resources."
+    },
+    {
+     "id": "ss8-ch01-s1-05",
+     "q": "Soil erosion can be reduced by:",
+     "options": [
+      "Cutting trees",
+      "Planting trees and terrace farming",
+      "Overgrazing",
+      "Mining"
+     ],
+     "answer": 1,
+     "explanation": "Roots bind soil; terraces slow runoff."
+    },
+    {
+     "id": "ss8-ch01-s1-06",
+     "q": "Rainwater harvesting helps to:",
+     "options": [
+      "Waste water",
+      "Store and recharge groundwater",
+      "Cause floods",
+      "Pollute rivers"
+     ],
+     "answer": 1,
+     "explanation": "It collects rainwater for later use."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch01-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch01-s2-01",
+     "q": "Petroleum is called 'black gold' because it is:",
+     "options": [
+      "Black and very valuable",
+      "Found with gold",
+      "Used to make gold",
+      "Cheap"
+     ],
+     "answer": 0,
+     "explanation": "It is dark and economically very valuable."
+    },
+    {
+     "id": "ss8-ch01-s2-02",
+     "q": "Which renewable source is widely used in Rajasthan and Gujarat?",
+     "options": [
+      "Coal",
+      "Solar and wind energy",
+      "Nuclear only",
+      "Natural gas only"
+     ],
+     "answer": 1,
+     "explanation": "These states get abundant sun and wind."
+    },
+    {
+     "id": "ss8-ch01-s2-03",
+     "q": "Resources that exist but are not yet used are called:",
+     "options": [
+      "Actual resources",
+      "Potential resources",
+      "Waste",
+      "Human resources"
+     ],
+     "answer": 1,
+     "explanation": "Potential resources can be used in future with technology."
+    },
+    {
+     "id": "ss8-ch01-s2-04",
+     "q": "Which practice conserves forests?",
+     "options": [
+      "Shifting cultivation",
+      "Afforestation",
+      "Forest fires",
+      "Illegal logging"
+     ],
+     "answer": 1,
+     "explanation": "Afforestation means planting new trees."
+    },
+    {
+     "id": "ss8-ch01-s2-05",
+     "q": "Groundwater is overused mainly for:",
+     "options": [
+      "Irrigation",
+      "Swimming pools",
+      "Shipping",
+      "Fishing"
+     ],
+     "answer": 0,
+     "explanation": "Farming uses a large share of groundwater in India."
+    },
+    {
+     "id": "ss8-ch01-s2-06",
+     "q": "The 3 Rs of conservation are:",
+     "options": [
+      "Read, Write, Repeat",
+      "Reduce, Reuse, Recycle",
+      "Run, Rest, Return",
+      "Rain, River, Reservoir"
+     ],
+     "answer": 1,
+     "explanation": "They help save resources."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch01-p1",
+   "title": "Chapter 1: Natural Resources and Their Use — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between renewable and non-renewable resources with one example each.",
+       "answer": "Renewable: can be replenished naturally (solar energy, wind). Non-renewable: limited, take very long to form (coal, petroleum).",
+       "scheme": [
+        "1 mark difference",
+        "1 mark examples"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is sustainable development?",
+       "answer": "Using resources to meet present needs while making sure enough is left for future generations, without damaging the environment.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Suggest three ways to conserve water.",
+       "answer": "Rainwater harvesting; drip/sprinkler irrigation; fixing leaks; reusing water; avoiding pollution of water bodies.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why are human beings considered an important resource?",
+       "answer": "People use their knowledge, skills and technology to turn natural materials into useful resources. Education and health improve human resources and help a country develop.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

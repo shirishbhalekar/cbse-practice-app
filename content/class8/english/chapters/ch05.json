@@ -1,0 +1,217 @@
+{
+ "id": "e8-ch05",
+ "number": 5,
+ "name": "Grammar: Conditionals",
+ "sets": [
+  {
+   "id": "e8-ch05-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch05-s1-01",
+     "q": "If it rains, we ____ at home.",
+     "options": [
+      "stay",
+      "will stay",
+      "would stay",
+      "stayed"
+     ],
+     "answer": 1,
+     "explanation": "First conditional: if + present, will + verb."
+    },
+    {
+     "id": "e8-ch05-s1-02",
+     "q": "If I ____ a bird, I would fly.",
+     "options": [
+      "am",
+      "were",
+      "will be",
+      "have been"
+     ],
+     "answer": 1,
+     "explanation": "Second conditional uses 'were' for imagined situations."
+    },
+    {
+     "id": "e8-ch05-s1-03",
+     "q": "If you heat ice, it ____.",
+     "options": [
+      "melts",
+      "will melted",
+      "would melt",
+      "melted"
+     ],
+     "answer": 0,
+     "explanation": "Zero conditional for general truths: present + present."
+    },
+    {
+     "id": "e8-ch05-s1-04",
+     "q": "If she had studied, she ____ the exam.",
+     "options": [
+      "will pass",
+      "would pass",
+      "would have passed",
+      "passes"
+     ],
+     "answer": 2,
+     "explanation": "Third conditional: had + V3, would have + V3."
+    },
+    {
+     "id": "e8-ch05-s1-05",
+     "q": "Unless you hurry, you ____ the bus.",
+     "options": [
+      "miss",
+      "will miss",
+      "would have missed",
+      "missed"
+     ],
+     "answer": 1,
+     "explanation": "Unless = if not; first conditional."
+    },
+    {
+     "id": "e8-ch05-s1-06",
+     "q": "Which sentence is a second conditional?",
+     "options": [
+      "If you mix red and blue, you get purple.",
+      "If I had money, I would buy a bicycle.",
+      "If it rains, we will stay in.",
+      "If he had come, I would have met him."
+     ],
+     "answer": 1,
+     "explanation": "If + past simple, would + verb."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch05-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch05-s2-01",
+     "q": "If I ____ you, I would apologise.",
+     "options": [
+      "am",
+      "was being",
+      "were",
+      "will be"
+     ],
+     "answer": 2,
+     "explanation": "'If I were you' gives advice."
+    },
+    {
+     "id": "e8-ch05-s2-02",
+     "q": "If they ____ earlier, they would have caught the train.",
+     "options": [
+      "left",
+      "had left",
+      "leave",
+      "will leave"
+     ],
+     "answer": 1,
+     "explanation": "Third conditional."
+    },
+    {
+     "id": "e8-ch05-s2-03",
+     "q": "If you don't water plants, they ____.",
+     "options": [
+      "die",
+      "would have died",
+      "had died",
+      "dying"
+     ],
+     "answer": 0,
+     "explanation": "General truth → zero conditional."
+    },
+    {
+     "id": "e8-ch05-s2-04",
+     "q": "She would help you if she ____ time.",
+     "options": [
+      "has",
+      "had",
+      "will have",
+      "having"
+     ],
+     "answer": 1,
+     "explanation": "Second conditional."
+    },
+    {
+     "id": "e8-ch05-s2-05",
+     "q": "If we ____ trees, the air will be cleaner.",
+     "options": [
+      "plant",
+      "planted",
+      "had planted",
+      "would plant"
+     ],
+     "answer": 0,
+     "explanation": "First conditional: if + present."
+    },
+    {
+     "id": "e8-ch05-s2-06",
+     "q": "Third conditionals talk about:",
+     "options": [
+      "General facts",
+      "Likely future events",
+      "Imagined past situations that did not happen",
+      "Daily habits"
+     ],
+     "answer": 2,
+     "explanation": "They describe unreal past situations."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch05-p1",
+   "title": "Chapter 5: Grammar: Conditionals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Complete: (a) If you mix yellow and blue, ____. (b) If I win the prize, ____.",
+       "answer": "(a) you get green. (b) I will celebrate with my friends. (any correct clause)",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Combine using 'if': (a) Study hard. You will pass. (b) He did not take the medicine. He did not get well.",
+       "answer": "(a) If you study hard, you will pass. (b) If he had taken the medicine, he would have got well.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write one sentence each in the zero, first and second conditional.",
+       "answer": "Zero: If you heat water to 100 °C, it boils. First: If it is sunny tomorrow, we will go to the park. Second: If I were rich, I would build a school.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Rewrite using 'unless': (a) If you don't apologise, she will be angry. (b) If it doesn't rain, the crops will dry. (c) If you don't hurry, you will be late.",
+       "answer": "(a) Unless you apologise, she will be angry. (b) Unless it rains, the crops will dry. (c) Unless you hurry, you will be late.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

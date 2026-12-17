@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch11",
+ "number": 11,
+ "name": "The Role of the Judiciary in Our Society",
+ "sets": [
+  {
+   "id": "ss8-ch11-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch11-s1-01",
+     "q": "The highest court in India is the:",
+     "options": [
+      "High Court",
+      "Supreme Court",
+      "District Court",
+      "Lok Adalat"
+     ],
+     "answer": 1,
+     "explanation": "The Supreme Court is at the top."
+    },
+    {
+     "id": "ss8-ch11-s1-02",
+     "q": "The Supreme Court is located in:",
+     "options": [
+      "Mumbai",
+      "New Delhi",
+      "Kolkata",
+      "Chennai"
+     ],
+     "answer": 1,
+     "explanation": "It is in New Delhi."
+    },
+    {
+     "id": "ss8-ch11-s1-03",
+     "q": "An independent judiciary means:",
+     "options": [
+      "Judges are controlled by politicians",
+      "Judges decide cases without pressure from the government",
+      "There are no judges",
+      "Police decide cases"
+     ],
+     "answer": 1,
+     "explanation": "Independence ensures fair judgments."
+    },
+    {
+     "id": "ss8-ch11-s1-04",
+     "q": "Public Interest Litigation (PIL) allows:",
+     "options": [
+      "Only lawyers to file cases",
+      "Any person to approach the court on behalf of the public",
+      "Only the government to file cases",
+      "Nobody to file cases"
+     ],
+     "answer": 1,
+     "explanation": "PIL helps protect rights of disadvantaged people."
+    },
+    {
+     "id": "ss8-ch11-s1-05",
+     "q": "Each state (or group of states) has a:",
+     "options": [
+      "Supreme Court",
+      "High Court",
+      "Parliament",
+      "Election Commission"
+     ],
+     "answer": 1,
+     "explanation": "High Courts are at the state level."
+    },
+    {
+     "id": "ss8-ch11-s1-06",
+     "q": "Lok Adalats help by:",
+     "options": [
+      "Increasing cases",
+      "Settling disputes quickly and cheaply",
+      "Making laws",
+      "Arresting people"
+     ],
+     "answer": 1,
+     "explanation": "They give quick, low-cost justice."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch11-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch11-s2-01",
+     "q": "The judiciary protects:",
+     "options": [
+      "Only the rich",
+      "Fundamental Rights of citizens",
+      "Only government officers",
+      "Only businesses"
+     ],
+     "answer": 1,
+     "explanation": "Courts can enforce Fundamental Rights."
+    },
+    {
+     "id": "ss8-ch11-s2-02",
+     "q": "A court can declare a law invalid if it violates the Constitution. This is called:",
+     "options": [
+      "Judicial review",
+      "Impeachment",
+      "Election",
+      "Veto"
+     ],
+     "answer": 0,
+     "explanation": "Judicial review keeps laws within the Constitution."
+    },
+    {
+     "id": "ss8-ch11-s2-03",
+     "q": "Cases about disputes over property or money are:",
+     "options": [
+      "Criminal cases",
+      "Civil cases",
+      "Military cases",
+      "Election cases"
+     ],
+     "answer": 1,
+     "explanation": "Civil law deals with such disputes."
+    },
+    {
+     "id": "ss8-ch11-s2-04",
+     "q": "Theft and murder are dealt with under:",
+     "options": [
+      "Civil law",
+      "Criminal law",
+      "Family law only",
+      "Tax law"
+     ],
+     "answer": 1,
+     "explanation": "Criminal law deals with crimes."
+    },
+    {
+     "id": "ss8-ch11-s2-05",
+     "q": "If a person cannot afford a lawyer, the state provides:",
+     "options": [
+      "Nothing",
+      "Free legal aid",
+      "Extra fines",
+      "A jail term"
+     ],
+     "answer": 1,
+     "explanation": "Free legal aid ensures access to justice."
+    },
+    {
+     "id": "ss8-ch11-s2-06",
+     "q": "The order of courts from lowest to highest is:",
+     "options": [
+      "Supreme → High → District",
+      "District → High → Supreme",
+      "High → District → Supreme",
+      "District → Supreme → High"
+     ],
+     "answer": 1,
+     "explanation": "District courts are lowest, Supreme Court highest."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch11-p1",
+   "title": "Chapter 11: The Role of the Judiciary in Our Society — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Why is an independent judiciary important?",
+       "answer": "So judges can decide cases fairly without fear or pressure from the government or powerful people, protecting citizens' rights and the Constitution.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Differentiate between civil and criminal law with one example each.",
+       "answer": "Civil law deals with disputes between people (property, divorce, rent). Criminal law deals with crimes against society (theft, murder) and involves punishment.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe the structure of courts in India.",
+       "answer": "Supreme Court at the top (national level); High Courts in states; district and subordinate courts at district level. Appeals go from lower to higher courts.",
+       "scheme": [
+        "1 mark each level"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What is a PIL? Give one example of how it has helped people.",
+       "answer": "Public Interest Litigation lets any person or group approach a High Court or the Supreme Court to protect the rights of people who cannot do so themselves. Example: mid-day meal orders for schoolchildren / release of bonded labourers / cleaner air in Delhi.",
+       "scheme": [
+        "2 marks meaning",
+        "1 mark example"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

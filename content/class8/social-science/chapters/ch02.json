@@ -1,0 +1,219 @@
+{
+ "id": "ss8-ch02",
+ "number": 2,
+ "name": "Reshaping India's Political Map",
+ "sets": [
+  {
+   "id": "ss8-ch02-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch02-s1-01",
+     "q": "The Delhi Sultanate was founded in the late:",
+     "options": [
+      "10th century",
+      "12th century",
+      "15th century",
+      "17th century"
+     ],
+     "answer": 1,
+     "explanation": "It began after 1192/1206 CE."
+    },
+    {
+     "id": "ss8-ch02-s1-02",
+     "q": "Who was the first Sultan of the Slave (Mamluk) dynasty?",
+     "options": [
+      "Iltutmish",
+      "Qutb-ud-din Aibak",
+      "Balban",
+      "Alauddin Khalji"
+     ],
+     "answer": 1,
+     "explanation": "Qutb-ud-din Aibak founded the dynasty in 1206."
+    },
+    {
+     "id": "ss8-ch02-s1-03",
+     "q": "Who founded the Mughal Empire in India?",
+     "options": [
+      "Akbar",
+      "Babur",
+      "Humayun",
+      "Shah Jahan"
+     ],
+     "answer": 1,
+     "explanation": "Babur won the First Battle of Panipat in 1526."
+    },
+    {
+     "id": "ss8-ch02-s1-04",
+     "q": "The Vijayanagara Empire was in:",
+     "options": [
+      "North India",
+      "South India",
+      "Kashmir",
+      "Bengal"
+     ],
+     "answer": 1,
+     "explanation": "Its capital Hampi is in present-day Karnataka."
+    },
+    {
+     "id": "ss8-ch02-s1-05",
+     "q": "Which Mughal ruler introduced the mansabdari system?",
+     "options": [
+      "Babur",
+      "Akbar",
+      "Aurangzeb",
+      "Jahangir"
+     ],
+     "answer": 1,
+     "explanation": "Akbar ranked officials by mansabs."
+    },
+    {
+     "id": "ss8-ch02-s1-06",
+     "q": "Razia Sultan was the daughter of:",
+     "options": [
+      "Balban",
+      "Iltutmish",
+      "Babur",
+      "Aibak"
+     ],
+     "answer": 1,
+     "explanation": "She ruled the Delhi Sultanate 1236–1240."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch02-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch02-s2-01",
+     "q": "The First Battle of Panipat (1526) was fought between Babur and:",
+     "options": [
+      "Rana Sanga",
+      "Ibrahim Lodi",
+      "Hemu",
+      "Sher Shah"
+     ],
+     "answer": 1,
+     "explanation": "Babur defeated Ibrahim Lodi."
+    },
+    {
+     "id": "ss8-ch02-s2-02",
+     "q": "Who was the famous ruler of Vijayanagara known for patronage of art and literature?",
+     "options": [
+      "Krishnadevaraya",
+      "Shivaji",
+      "Akbar",
+      "Razia"
+     ],
+     "answer": 0,
+     "explanation": "Krishnadevaraya ruled in the early 16th century."
+    },
+    {
+     "id": "ss8-ch02-s2-03",
+     "q": "Sher Shah Suri is known for:",
+     "options": [
+      "Building the Taj Mahal",
+      "Road building and coinage (rupiya)",
+      "Founding Vijayanagara",
+      "The Battle of Plassey"
+     ],
+     "answer": 1,
+     "explanation": "He improved roads and introduced the silver rupiya."
+    },
+    {
+     "id": "ss8-ch02-s2-04",
+     "q": "The Ahom kingdom was located in:",
+     "options": [
+      "Assam",
+      "Punjab",
+      "Gujarat",
+      "Kerala"
+     ],
+     "answer": 0,
+     "explanation": "The Ahoms ruled the Brahmaputra valley."
+    },
+    {
+     "id": "ss8-ch02-s2-05",
+     "q": "Which Mughal emperor's long rule saw the empire reach its largest size?",
+     "options": [
+      "Babur",
+      "Humayun",
+      "Aurangzeb",
+      "Akbar"
+     ],
+     "answer": 2,
+     "explanation": "Under Aurangzeb the empire was the largest."
+    },
+    {
+     "id": "ss8-ch02-s2-06",
+     "q": "Alauddin Khalji is known for:",
+     "options": [
+      "Market control reforms",
+      "Building Hampi",
+      "Starting printing",
+      "The Mansabdari system"
+     ],
+     "answer": 0,
+     "explanation": "He fixed prices in Delhi's markets."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch02-p1",
+   "title": "Chapter 2: Reshaping India's Political Map — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name any two dynasties of the Delhi Sultanate.",
+       "answer": "Slave/Mamluk, Khalji, Tughlaq, Sayyid, Lodi (any two).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What was the mansabdari system?",
+       "answer": "A system started by Akbar in which officials (mansabdars) held ranks that fixed their salary and the number of soldiers they had to maintain.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write a short note on the Vijayanagara Empire.",
+       "answer": "Founded in 1336 by Harihara and Bukka; capital Hampi; famous ruler Krishnadevaraya; rich trade and temples; declined after the Battle of Talikota (1565).",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How did Babur establish Mughal rule in India?",
+       "answer": "Babur came from Central Asia, defeated Ibrahim Lodi at the First Battle of Panipat (1526) using cannons and cavalry tactics, then defeated Rana Sanga at Khanwa (1527), founding Mughal rule.",
+       "scheme": [
+        "1 mark Panipat",
+        "1 mark tactics",
+        "1 mark Khanwa"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

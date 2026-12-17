@@ -1,0 +1,221 @@
+{
+ "id": "s8-ch11",
+ "number": 11,
+ "name": "Keeping Time with the Skies",
+ "sets": [
+  {
+   "id": "s8-ch11-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch11-s1-01",
+     "q": "The time the Earth takes to rotate once on its axis is about:",
+     "options": [
+      "1 hour",
+      "24 hours",
+      "1 month",
+      "1 year"
+     ],
+     "answer": 1,
+     "explanation": "One rotation makes one day."
+    },
+    {
+     "id": "s8-ch11-s1-02",
+     "q": "One revolution of the Earth around the Sun takes about:",
+     "options": [
+      "365¼ days",
+      "30 days",
+      "24 hours",
+      "7 days"
+     ],
+     "answer": 0,
+     "explanation": "This is one year."
+    },
+    {
+     "id": "s8-ch11-s1-03",
+     "q": "The changing shapes of the Moon seen from Earth are called:",
+     "options": [
+      "Eclipses",
+      "Phases",
+      "Seasons",
+      "Orbits"
+     ],
+     "answer": 1,
+     "explanation": "Phases depend on how much of the lit half we see."
+    },
+    {
+     "id": "s8-ch11-s1-04",
+     "q": "The Moon takes about ____ to complete its cycle of phases.",
+     "options": [
+      "7 days",
+      "29.5 days",
+      "365 days",
+      "24 hours"
+     ],
+     "answer": 1,
+     "explanation": "One lunar month is about 29.5 days."
+    },
+    {
+     "id": "s8-ch11-s1-05",
+     "q": "The night with no visible Moon is:",
+     "options": [
+      "Full moon",
+      "New moon",
+      "Half moon",
+      "Gibbous"
+     ],
+     "answer": 1,
+     "explanation": "On new moon, the lit side faces away from us."
+    },
+    {
+     "id": "s8-ch11-s1-06",
+     "q": "A calendar based on the phases of the Moon is called a:",
+     "options": [
+      "Solar calendar",
+      "Lunar calendar",
+      "Star calendar",
+      "Weekly calendar"
+     ],
+     "answer": 1,
+     "explanation": "Lunar calendars follow the Moon's cycle."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch11-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch11-s2-01",
+     "q": "Why do we have a leap year every four years?",
+     "options": [
+      "To match Earth's 365¼-day revolution",
+      "Because the Moon slows down",
+      "Because the Sun moves",
+      "For festivals"
+     ],
+     "answer": 0,
+     "explanation": "Four extra quarter-days make one extra day."
+    },
+    {
+     "id": "s8-ch11-s2-02",
+     "q": "Sunrise happens in the east because the Earth rotates from:",
+     "options": [
+      "East to west",
+      "West to east",
+      "North to south",
+      "South to north"
+     ],
+     "answer": 1,
+     "explanation": "Rotation from west to east makes the Sun appear to rise in the east."
+    },
+    {
+     "id": "s8-ch11-s2-03",
+     "q": "Ancient people used the shadow of a stick to tell time. This device is a:",
+     "options": [
+      "Sundial",
+      "Compass",
+      "Barometer",
+      "Telescope"
+     ],
+     "answer": 0,
+     "explanation": "A sundial uses the Sun's shadow."
+    },
+    {
+     "id": "s8-ch11-s2-04",
+     "q": "Between new moon and full moon, the Moon is said to be:",
+     "options": [
+      "Waning",
+      "Waxing",
+      "Eclipsed",
+      "Stationary"
+     ],
+     "answer": 1,
+     "explanation": "Waxing means the lit part grows."
+    },
+    {
+     "id": "s8-ch11-s2-05",
+     "q": "Seasons on Earth are mainly caused by:",
+     "options": [
+      "Distance from the Moon",
+      "Tilt of Earth's axis as it revolves",
+      "Rotation speed",
+      "Clouds"
+     ],
+     "answer": 1,
+     "explanation": "The tilt changes how directly sunlight falls."
+    },
+    {
+     "id": "s8-ch11-s2-06",
+     "q": "The Indian national calendar (Saka) is a:",
+     "options": [
+      "Purely lunar calendar",
+      "Solar calendar",
+      "Weekly calendar",
+      "Star-only calendar"
+     ],
+     "answer": 1,
+     "explanation": "The Saka calendar is based on the solar year."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch11-p1",
+   "title": "Chapter 11: Keeping Time with the Skies — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is the difference between rotation and revolution of the Earth?",
+       "answer": "Rotation: spinning on its axis, takes ~24 h, causes day and night. Revolution: moving around the Sun, takes ~365¼ days, with tilt causes seasons/year.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why does the Moon show phases?",
+       "answer": "The Moon shines by reflected sunlight. As it revolves around Earth, we see different portions of its sunlit half, so its shape seems to change.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain why we need leap years.",
+       "answer": "Earth takes about 365¼ days to go round the Sun. A normal year has 365 days, so ¼ day is left each year. After four years this adds up to one day, which is added as 29 February in a leap year to keep the calendar in step with seasons.",
+       "scheme": [
+        "1 mark 365¼",
+        "1 mark accumulation",
+        "1 mark 29 Feb"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe how a simple sundial tells the time.",
+       "answer": "A stick (gnomon) is fixed upright. As the Sun moves across the sky, the stick's shadow changes direction and length. Marks for each hour around the stick let us read the time from the shadow's position.",
+       "scheme": [
+        "1 mark gnomon",
+        "1 mark shadow moves",
+        "1 mark marks/reading"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

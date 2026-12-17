@@ -1,0 +1,218 @@
+{
+ "id": "e8-ch07",
+ "number": 7,
+ "name": "Vocabulary: Phrasal Verbs and Commonly Confused Words",
+ "sets": [
+  {
+   "id": "e8-ch07-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch07-s1-01",
+     "q": "'Look after' means:",
+     "options": [
+      "Search",
+      "Take care of",
+      "Admire",
+      "Visit"
+     ],
+     "answer": 1,
+     "explanation": "We look after younger siblings."
+    },
+    {
+     "id": "e8-ch07-s1-02",
+     "q": "'Give up' means:",
+     "options": [
+      "Quit",
+      "Donate",
+      "Lift",
+      "Return"
+     ],
+     "answer": 0,
+     "explanation": "He gave up sugar."
+    },
+    {
+     "id": "e8-ch07-s1-03",
+     "q": "Choose the correct word: 'The ____ of the film was great.'",
+     "options": [
+      "affect",
+      "effect",
+      "afect",
+      "efect"
+     ],
+     "answer": 1,
+     "explanation": "'Effect' is a noun meaning result."
+    },
+    {
+     "id": "e8-ch07-s1-04",
+     "q": "'Put off' the meeting means to:",
+     "options": [
+      "Cancel forever",
+      "Postpone",
+      "Start",
+      "Attend"
+     ],
+     "answer": 1,
+     "explanation": "Put off = delay."
+    },
+    {
+     "id": "e8-ch07-s1-05",
+     "q": "Choose the correct word: 'I can't ____ your gift.'",
+     "options": [
+      "except",
+      "accept",
+      "expect",
+      "excess"
+     ],
+     "answer": 1,
+     "explanation": "Accept = receive."
+    },
+    {
+     "id": "e8-ch07-s1-06",
+     "q": "'Run out of' means:",
+     "options": [
+      "Have none left",
+      "Run fast",
+      "Leave a room",
+      "Find"
+     ],
+     "answer": 0,
+     "explanation": "We ran out of milk."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch07-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch07-s2-01",
+     "q": "'Turn down' an offer means:",
+     "options": [
+      "Accept",
+      "Reject",
+      "Lower the volume only",
+      "Improve"
+     ],
+     "answer": 1,
+     "explanation": "She turned down the invitation."
+    },
+    {
+     "id": "e8-ch07-s2-02",
+     "q": "Choose the correct word: 'The ____ is very hot today.'",
+     "options": [
+      "whether",
+      "weather",
+      "wether",
+      "whither"
+     ],
+     "answer": 1,
+     "explanation": "Weather = climate conditions."
+    },
+    {
+     "id": "e8-ch07-s2-03",
+     "q": "'Come across' means:",
+     "options": [
+      "Find by chance",
+      "Cross a road",
+      "Argue",
+      "Arrive late"
+     ],
+     "answer": 0,
+     "explanation": "I came across an old photo."
+    },
+    {
+     "id": "e8-ch07-s2-04",
+     "q": "Choose the correct word: 'Please be ____ in the library.'",
+     "options": [
+      "quite",
+      "quiet",
+      "quit",
+      "quiete"
+     ],
+     "answer": 1,
+     "explanation": "Quiet = silent."
+    },
+    {
+     "id": "e8-ch07-s2-05",
+     "q": "'Carry on' means:",
+     "options": [
+      "Stop",
+      "Continue",
+      "Lift",
+      "Forget"
+     ],
+     "answer": 1,
+     "explanation": "Carry on with your work."
+    },
+    {
+     "id": "e8-ch07-s2-06",
+     "q": "Choose the correct word: 'He ____ the ball over the wall.'",
+     "options": [
+      "through",
+      "threw",
+      "thorough",
+      "thru"
+     ],
+     "answer": 1,
+     "explanation": "Threw = past tense of throw."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch07-p1",
+   "title": "Chapter 7: Vocabulary: Phrasal Verbs and Commonly Confused Words — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Use these phrasal verbs in sentences: (a) look up (b) set off",
+       "answer": "(a) I looked up the word in a dictionary. (b) We set off for Goa at dawn.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Fill in with the correct word: (a) She is ____ (taller/more tall) than her sister. (b) Keep the ____ (stationary/stationery) in the drawer.",
+       "answer": "(a) taller (b) stationery",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain the difference and use each in a sentence: principal / principle.",
+       "answer": "Principal: head of a school (The principal addressed us). Principle: a rule or belief (Honesty is my principle).",
+       "scheme": [
+        "1 mark meanings",
+        "2 marks sentences"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Replace the words in brackets with a phrasal verb: (a) The fire brigade (extinguished) the fire. (b) We must (tolerate) the noise. (c) He (resembles) his father.",
+       "answer": "(a) put out (b) put up with (c) takes after",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

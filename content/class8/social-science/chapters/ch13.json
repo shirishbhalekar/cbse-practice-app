@@ -1,0 +1,220 @@
+{
+ "id": "ss8-ch13",
+ "number": 13,
+ "name": "Dynamics of Population",
+ "sets": [
+  {
+   "id": "ss8-ch13-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch13-s1-01",
+     "q": "The number of people living per square kilometre is called:",
+     "options": [
+      "Population growth",
+      "Population density",
+      "Birth rate",
+      "Migration"
+     ],
+     "answer": 1,
+     "explanation": "Density = people ÷ area."
+    },
+    {
+     "id": "ss8-ch13-s1-02",
+     "q": "Movement of people from one place to another is called:",
+     "options": [
+      "Migration",
+      "Census",
+      "Density",
+      "Literacy"
+     ],
+     "answer": 0,
+     "explanation": "Migration may be within or between countries."
+    },
+    {
+     "id": "ss8-ch13-s1-03",
+     "q": "In India, the census is held every:",
+     "options": [
+      "5 years",
+      "10 years",
+      "15 years",
+      "20 years"
+     ],
+     "answer": 1,
+     "explanation": "It is a decennial census."
+    },
+    {
+     "id": "ss8-ch13-s1-04",
+     "q": "The number of females per 1000 males is the:",
+     "options": [
+      "Literacy rate",
+      "Sex ratio",
+      "Birth rate",
+      "Death rate"
+     ],
+     "answer": 1,
+     "explanation": "Sex ratio measures gender balance."
+    },
+    {
+     "id": "ss8-ch13-s1-05",
+     "q": "Which factor attracts people to an area?",
+     "options": [
+      "Lack of water",
+      "Fertile land and jobs",
+      "Steep mountains",
+      "Harsh climate"
+     ],
+     "answer": 1,
+     "explanation": "Good resources and jobs attract population."
+    },
+    {
+     "id": "ss8-ch13-s1-06",
+     "q": "Population growth = birth rate minus:",
+     "options": [
+      "Literacy rate",
+      "Death rate",
+      "Density",
+      "Sex ratio"
+     ],
+     "answer": 1,
+     "explanation": "Natural growth = births − deaths."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch13-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch13-s2-01",
+     "q": "Which is a 'push' factor for migration?",
+     "options": [
+      "Better jobs",
+      "Unemployment and drought in the home area",
+      "Good schools",
+      "Hospitals"
+     ],
+     "answer": 1,
+     "explanation": "Push factors drive people away."
+    },
+    {
+     "id": "ss8-ch13-s2-02",
+     "q": "Areas with low population density in India include:",
+     "options": [
+      "Ganga plains",
+      "Thar desert and high Himalayas",
+      "Kerala coast",
+      "West Bengal"
+     ],
+     "answer": 1,
+     "explanation": "Harsh conditions limit settlement."
+    },
+    {
+     "id": "ss8-ch13-s2-03",
+     "q": "A population pyramid shows:",
+     "options": [
+      "Age and sex structure of a population",
+      "Height of buildings",
+      "Number of schools",
+      "Rainfall"
+     ],
+     "answer": 0,
+     "explanation": "It shows how many people are in each age group."
+    },
+    {
+     "id": "ss8-ch13-s2-04",
+     "q": "A large working-age population can be an asset if people are:",
+     "options": [
+      "Uneducated",
+      "Educated and skilled",
+      "Unemployed",
+      "Sick"
+     ],
+     "answer": 1,
+     "explanation": "Skilled people raise productivity."
+    },
+    {
+     "id": "ss8-ch13-s2-05",
+     "q": "Moving from villages to cities is:",
+     "options": [
+      "Rural-to-urban migration",
+      "International migration",
+      "Urban-to-rural migration",
+      "Emigration"
+     ],
+     "answer": 0,
+     "explanation": "It is common in India."
+    },
+    {
+     "id": "ss8-ch13-s2-06",
+     "q": "Which country has the largest population in the world (2023 onwards)?",
+     "options": [
+      "China",
+      "India",
+      "USA",
+      "Indonesia"
+     ],
+     "answer": 1,
+     "explanation": "India overtook China in 2023."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch13-p1",
+   "title": "Chapter 13: Dynamics of Population — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is population density? How is it calculated?",
+       "answer": "The number of people living in a unit area (usually per sq km). Density = total population ÷ total area.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark formula"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two push and two pull factors of migration.",
+       "answer": "Push: unemployment, poverty, drought/floods, conflict. Pull: jobs, better education, health care, better living conditions.",
+       "scheme": [
+        "1 mark each set"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain three geographical factors that affect the distribution of population.",
+       "answer": "Relief (plains attract more than mountains); climate (moderate climates attract people); soil (fertile soil supports farming); water availability; minerals.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A district has 9,00,000 people and an area of 3,000 sq km. Find its population density. Is it higher or lower than India's average of about 464?",
+       "answer": "Density = 9,00,000 ÷ 3,000 = 300 persons per sq km. It is lower than India's average.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark 300",
+        "1 mark comparison"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "s8-ch02",
+ "number": 2,
+ "name": "The Invisible Living World: Beyond Our Naked Eye",
+ "sets": [
+  {
+   "id": "s8-ch02-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch02-s1-01",
+     "q": "Organisms too small to be seen with the naked eye are called:",
+     "options": [
+      "Macro-organisms",
+      "Microorganisms",
+      "Mammals",
+      "Fungi only"
+     ],
+     "answer": 1,
+     "explanation": "Microorganisms need a microscope to be seen."
+    },
+    {
+     "id": "s8-ch02-s1-02",
+     "q": "Which microorganism is used to make curd from milk?",
+     "options": [
+      "Yeast",
+      "Lactobacillus",
+      "Plasmodium",
+      "Amoeba"
+     ],
+     "answer": 1,
+     "explanation": "Lactobacillus bacteria convert milk into curd."
+    },
+    {
+     "id": "s8-ch02-s1-03",
+     "q": "Yeast is used in making bread because it produces:",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Salt"
+     ],
+     "answer": 1,
+     "explanation": "CO₂ from yeast makes the dough rise."
+    },
+    {
+     "id": "s8-ch02-s1-04",
+     "q": "Malaria is caused by:",
+     "options": [
+      "A virus",
+      "A bacterium",
+      "A protozoan (Plasmodium)",
+      "A fungus"
+     ],
+     "answer": 2,
+     "explanation": "Plasmodium is spread by the female Anopheles mosquito."
+    },
+    {
+     "id": "s8-ch02-s1-05",
+     "q": "Which instrument is used to observe microorganisms?",
+     "options": [
+      "Telescope",
+      "Microscope",
+      "Periscope",
+      "Stethoscope"
+     ],
+     "answer": 1,
+     "explanation": "A microscope magnifies tiny objects."
+    },
+    {
+     "id": "s8-ch02-s1-06",
+     "q": "Rhizobium in root nodules of pulses helps to:",
+     "options": [
+      "Fix nitrogen",
+      "Make sugar",
+      "Cause disease",
+      "Absorb water only"
+     ],
+     "answer": 0,
+     "explanation": "Rhizobium fixes atmospheric nitrogen into compounds plants can use."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch02-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch02-s2-01",
+     "q": "Viruses can reproduce only:",
+     "options": [
+      "In soil",
+      "Inside living host cells",
+      "In water",
+      "In air"
+     ],
+     "answer": 1,
+     "explanation": "Viruses need a host cell to multiply."
+    },
+    {
+     "id": "s8-ch02-s2-02",
+     "q": "Which group of microorganisms includes moulds and yeast?",
+     "options": [
+      "Algae",
+      "Fungi",
+      "Protozoa",
+      "Bacteria"
+     ],
+     "answer": 1,
+     "explanation": "Moulds and yeast are fungi."
+    },
+    {
+     "id": "s8-ch02-s2-03",
+     "q": "Antibiotics are medicines that work mainly against:",
+     "options": [
+      "Viruses",
+      "Bacteria",
+      "Insects",
+      "Worms only"
+     ],
+     "answer": 1,
+     "explanation": "Antibiotics kill or stop the growth of bacteria; they do not work on viruses."
+    },
+    {
+     "id": "s8-ch02-s2-04",
+     "q": "Microorganisms that break down dead plants and animals are called:",
+     "options": [
+      "Producers",
+      "Decomposers",
+      "Parasites",
+      "Vectors"
+     ],
+     "answer": 1,
+     "explanation": "Decomposers recycle nutrients back to the soil."
+    },
+    {
+     "id": "s8-ch02-s2-05",
+     "q": "Which of these helps prevent food from spoiling?",
+     "options": [
+      "Keeping it warm and moist",
+      "Refrigeration",
+      "Leaving it open",
+      "Adding water"
+     ],
+     "answer": 1,
+     "explanation": "Low temperature slows the growth of microbes."
+    },
+    {
+     "id": "s8-ch02-s2-06",
+     "q": "A vaccine works by:",
+     "options": [
+      "Killing all bacteria in the body",
+      "Training the body to make antibodies",
+      "Replacing blood",
+      "Lowering body temperature"
+     ],
+     "answer": 1,
+     "explanation": "Vaccines prepare the immune system to fight a specific germ."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch02-p1",
+   "title": "Chapter 2: The Invisible Living World: Beyond Our Naked Eye — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two useful and two harmful roles of microorganisms.",
+       "answer": "Useful: making curd/bread, nitrogen fixation, decomposition, antibiotics. Harmful: cause diseases (e.g. cholera, malaria), spoil food.",
+       "scheme": [
+        "1 mark useful",
+        "1 mark harmful"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why do we put salt or sugar on pickles and jams?",
+       "answer": "Salt and sugar draw water out of microbes and reduce available moisture, so microorganisms cannot grow and food does not spoil.",
+       "scheme": [
+        "2 marks reason"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain how yeast makes bread dough rise.",
+       "answer": "Yeast respires using sugar in the dough and releases carbon dioxide gas. The gas forms bubbles that get trapped, making the dough rise and become soft.",
+       "scheme": [
+        "1 mark respiration of sugar",
+        "1 mark CO₂",
+        "1 mark bubbles/rise"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name the five main groups of microorganisms with one example each.",
+       "answer": "Bacteria – Lactobacillus; Fungi – yeast/mould; Protozoa – Amoeba/Plasmodium; Algae – Chlamydomonas/Spirogyra; Viruses – flu virus.",
+       "scheme": [
+        "Any 3 correct = 3 marks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

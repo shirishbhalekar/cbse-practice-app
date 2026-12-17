@@ -1,0 +1,219 @@
+{
+ "id": "s8-ch09",
+ "number": 9,
+ "name": "The Amazing World of Solutes, Solvents and Solutions",
+ "sets": [
+  {
+   "id": "s8-ch09-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch09-s1-01",
+     "q": "In salt solution, salt is the:",
+     "options": [
+      "Solvent",
+      "Solute",
+      "Solution",
+      "Mixture only"
+     ],
+     "answer": 1,
+     "explanation": "The substance that dissolves is the solute."
+    },
+    {
+     "id": "s8-ch09-s1-02",
+     "q": "Water is called the universal solvent because:",
+     "options": [
+      "It is cheap",
+      "It dissolves many substances",
+      "It is colourless",
+      "It is a gas"
+     ],
+     "answer": 1,
+     "explanation": "Water dissolves a very wide range of substances."
+    },
+    {
+     "id": "s8-ch09-s1-03",
+     "q": "A solution that cannot dissolve more solute at a given temperature is:",
+     "options": [
+      "Dilute",
+      "Saturated",
+      "Unsaturated",
+      "Colloid"
+     ],
+     "answer": 1,
+     "explanation": "Saturated solutions hold the maximum solute."
+    },
+    {
+     "id": "s8-ch09-s1-04",
+     "q": "Solubility of most solids in water ____ with temperature.",
+     "options": [
+      "Decreases",
+      "Increases",
+      "Does not change",
+      "Becomes zero"
+     ],
+     "answer": 1,
+     "explanation": "Hot water usually dissolves more solid."
+    },
+    {
+     "id": "s8-ch09-s1-05",
+     "q": "Which of these is insoluble in water?",
+     "options": [
+      "Sugar",
+      "Salt",
+      "Sand",
+      "Copper sulphate"
+     ],
+     "answer": 2,
+     "explanation": "Sand does not dissolve in water."
+    },
+    {
+     "id": "s8-ch09-s1-06",
+     "q": "Concentration of a solution tells us:",
+     "options": [
+      "Its colour",
+      "Amount of solute in a given amount of solution",
+      "Its temperature",
+      "Its smell"
+     ],
+     "answer": 1,
+     "explanation": "Concentration = solute ÷ solution."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch09-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch09-s2-01",
+     "q": "Stirring helps a solute to dissolve:",
+     "options": [
+      "Slower",
+      "Faster",
+      "Not at all",
+      "Only in cold water"
+     ],
+     "answer": 1,
+     "explanation": "Stirring brings fresh solvent in contact with solute."
+    },
+    {
+     "id": "s8-ch09-s2-02",
+     "q": "10 g of sugar is dissolved in 90 g of water. The mass of solution is:",
+     "options": [
+      "90 g",
+      "100 g",
+      "80 g",
+      "10 g"
+     ],
+     "answer": 1,
+     "explanation": "Solution = solute + solvent = 10 + 90."
+    },
+    {
+     "id": "s8-ch09-s2-03",
+     "q": "Fish survive in water because ____ is dissolved in it.",
+     "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon monoxide",
+      "Helium"
+     ],
+     "answer": 1,
+     "explanation": "Dissolved oxygen is used by fish."
+    },
+    {
+     "id": "s8-ch09-s2-04",
+     "q": "Solubility of gases in water ____ when water is heated.",
+     "options": [
+      "Increases",
+      "Decreases",
+      "Stays the same",
+      "Doubles"
+     ],
+     "answer": 1,
+     "explanation": "Warm water holds less dissolved gas."
+    },
+    {
+     "id": "s8-ch09-s2-05",
+     "q": "Soda water contains dissolved:",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "answer": 1,
+     "explanation": "CO₂ is dissolved under pressure."
+    },
+    {
+     "id": "s8-ch09-s2-06",
+     "q": "Powdered sugar dissolves faster than a sugar cube because:",
+     "options": [
+      "It is sweeter",
+      "It has more surface area",
+      "It is heavier",
+      "It is colder"
+     ],
+     "answer": 1,
+     "explanation": "Smaller particles expose more surface to the solvent."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch09-p1",
+   "title": "Chapter 9: The Amazing World of Solutes, Solvents and Solutions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Define solute, solvent and solution with an example.",
+       "answer": "Solute: substance that dissolves (salt). Solvent: substance in which it dissolves (water). Solution: uniform mixture of both (salt water).",
+       "scheme": [
+        "2 marks with example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "How can you turn an unsaturated solution into a saturated one?",
+       "answer": "Keep adding solute while stirring until no more dissolves; or cool the solution / evaporate some solvent.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "20 g of salt is dissolved in 180 g of water. Find the mass of the solution and its concentration in mass percentage.",
+       "answer": "Mass of solution = 200 g. Concentration = 20 ÷ 200 × 100 = 10%.",
+       "scheme": [
+        "1 mark solution mass",
+        "1 mark formula",
+        "1 mark 10%"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "List three factors that affect how fast a solid dissolves in water.",
+       "answer": "Temperature of water, stirring, size of solute particles (powdered vs lumps).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

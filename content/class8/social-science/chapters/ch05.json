@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch05",
+ "number": 5,
+ "name": "Universal Franchise and India's Electoral System",
+ "sets": [
+  {
+   "id": "ss8-ch05-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch05-s1-01",
+     "q": "Universal adult franchise means:",
+     "options": [
+      "Only rich people vote",
+      "All adult citizens can vote",
+      "Only men vote",
+      "Only educated people vote"
+     ],
+     "answer": 1,
+     "explanation": "Every citizen aged 18+ can vote."
+    },
+    {
+     "id": "ss8-ch05-s1-02",
+     "q": "The minimum voting age in India is:",
+     "options": [
+      "16 years",
+      "18 years",
+      "21 years",
+      "25 years"
+     ],
+     "answer": 1,
+     "explanation": "It was reduced from 21 to 18 in 1989."
+    },
+    {
+     "id": "ss8-ch05-s1-03",
+     "q": "Elections in India are conducted by the:",
+     "options": [
+      "Supreme Court",
+      "Election Commission of India",
+      "Prime Minister",
+      "Parliament"
+     ],
+     "answer": 1,
+     "explanation": "The Election Commission is an independent body."
+    },
+    {
+     "id": "ss8-ch05-s1-04",
+     "q": "An area from which representatives are elected is a:",
+     "options": [
+      "Constituency",
+      "District court",
+      "Ward office",
+      "Village panchayat only"
+     ],
+     "answer": 0,
+     "explanation": "Each constituency elects one representative."
+    },
+    {
+     "id": "ss8-ch05-s1-05",
+     "q": "The machine used for voting in India is the:",
+     "options": [
+      "ATM",
+      "EVM",
+      "GPS",
+      "CCTV"
+     ],
+     "answer": 1,
+     "explanation": "Electronic Voting Machine."
+    },
+    {
+     "id": "ss8-ch05-s1-06",
+     "q": "The set of rules parties and candidates must follow during elections is the:",
+     "options": [
+      "Model Code of Conduct",
+      "Penal Code",
+      "Civil Code",
+      "Traffic rules"
+     ],
+     "answer": 0,
+     "explanation": "It comes into force when elections are announced."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch05-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch05-s2-01",
+     "q": "NOTA on the EVM stands for:",
+     "options": [
+      "None Of The Above",
+      "New Option To All",
+      "No Official Tally Allowed",
+      "Not On The Agenda"
+     ],
+     "answer": 0,
+     "explanation": "Voters can reject all candidates."
+    },
+    {
+     "id": "ss8-ch05-s2-02",
+     "q": "Seats reserved for Scheduled Castes and Scheduled Tribes ensure:",
+     "options": [
+      "Fewer voters",
+      "Fair representation of these groups",
+      "No elections",
+      "Only one party wins"
+     ],
+     "answer": 1,
+     "explanation": "Reservation helps marginalised groups get representation."
+    },
+    {
+     "id": "ss8-ch05-s2-03",
+     "q": "VVPAT allows a voter to:",
+     "options": [
+      "Vote twice",
+      "See a paper slip confirming their vote",
+      "Change their vote later",
+      "Vote by phone"
+     ],
+     "answer": 1,
+     "explanation": "Voter Verifiable Paper Audit Trail."
+    },
+    {
+     "id": "ss8-ch05-s2-04",
+     "q": "Lok Sabha elections are normally held every:",
+     "options": [
+      "2 years",
+      "5 years",
+      "6 years",
+      "10 years"
+     ],
+     "answer": 1,
+     "explanation": "The term is five years."
+    },
+    {
+     "id": "ss8-ch05-s2-05",
+     "q": "A voter ID card is issued by the:",
+     "options": [
+      "Election Commission",
+      "RBI",
+      "Supreme Court",
+      "Police"
+     ],
+     "answer": 0,
+     "explanation": "It is the Elector's Photo Identity Card (EPIC)."
+    },
+    {
+     "id": "ss8-ch05-s2-06",
+     "q": "The first general elections of independent India were held in:",
+     "options": [
+      "1947",
+      "1951–52",
+      "1962",
+      "1975"
+     ],
+     "answer": 1,
+     "explanation": "They were held in 1951–52."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch05-p1",
+   "title": "Chapter 5: Universal Franchise and India's Electoral System — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is universal adult franchise? Why is it important?",
+       "answer": "The right of every adult citizen (18+) to vote, regardless of caste, religion, gender or wealth. It makes all citizens equal and lets everyone choose the government.",
+       "scheme": [
+        "1 mark meaning",
+        "1 mark importance"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two functions of the Election Commission.",
+       "answer": "Preparing voter lists; announcing election schedules; enforcing the Model Code of Conduct; conducting free and fair elections; recognising political parties.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why are free and fair elections important in a democracy?",
+       "answer": "They let people choose representatives freely; ensure the government reflects people's will; allow peaceful change of government; keep leaders accountable.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe three steps in the election process in India.",
+       "answer": "Delimitation of constituencies/voter list; filing nominations by candidates; campaigning; voting; counting and declaring results.",
+       "scheme": [
+        "Any 3, 1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

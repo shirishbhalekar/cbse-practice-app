@@ -1,0 +1,223 @@
+{
+ "id": "s8-ch05",
+ "number": 5,
+ "name": "Exploring Forces",
+ "sets": [
+  {
+   "id": "s8-ch05-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch05-s1-01",
+     "q": "A force can change an object's:",
+     "options": [
+      "Speed only",
+      "Direction only",
+      "Shape only",
+      "Speed, direction and shape"
+     ],
+     "answer": 3,
+     "explanation": "Force can change speed, direction or shape."
+    },
+    {
+     "id": "s8-ch05-s1-02",
+     "q": "The SI unit of force is:",
+     "options": [
+      "Joule",
+      "Newton",
+      "Pascal",
+      "Watt"
+     ],
+     "answer": 1,
+     "explanation": "Force is measured in newtons (N)."
+    },
+    {
+     "id": "s8-ch05-s1-03",
+     "q": "Friction always acts:",
+     "options": [
+      "In the direction of motion",
+      "Opposite to the direction of motion",
+      "Upwards",
+      "Downwards"
+     ],
+     "answer": 1,
+     "explanation": "Friction opposes relative motion."
+    },
+    {
+     "id": "s8-ch05-s1-04",
+     "q": "Which is a non-contact force?",
+     "options": [
+      "Muscular force",
+      "Friction",
+      "Magnetic force",
+      "Pushing a door"
+     ],
+     "answer": 2,
+     "explanation": "Magnetic force acts without touching."
+    },
+    {
+     "id": "s8-ch05-s1-05",
+     "q": "The force with which the earth pulls objects is:",
+     "options": [
+      "Friction",
+      "Gravity",
+      "Electrostatic force",
+      "Tension"
+     ],
+     "answer": 1,
+     "explanation": "Gravity pulls everything towards the earth."
+    },
+    {
+     "id": "s8-ch05-s1-06",
+     "q": "Weight of an object is measured with a:",
+     "options": [
+      "Spring balance",
+      "Thermometer",
+      "Ruler",
+      "Stopwatch"
+     ],
+     "answer": 0,
+     "explanation": "A spring balance measures force, including weight."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch05-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch05-s2-01",
+     "q": "Two forces of 5 N each act on a box in opposite directions. The net force is:",
+     "options": [
+      "10 N",
+      "5 N",
+      "0 N",
+      "25 N"
+     ],
+     "answer": 2,
+     "explanation": "Equal opposite forces cancel: 5 − 5 = 0."
+    },
+    {
+     "id": "s8-ch05-s2-02",
+     "q": "Ball bearings in machines are used to:",
+     "options": [
+      "Increase friction",
+      "Reduce friction",
+      "Increase weight",
+      "Stop motion"
+     ],
+     "answer": 1,
+     "explanation": "Rolling friction is less than sliding friction."
+    },
+    {
+     "id": "s8-ch05-s2-03",
+     "q": "A comb rubbed on dry hair attracts bits of paper due to:",
+     "options": [
+      "Magnetic force",
+      "Electrostatic force",
+      "Gravity",
+      "Muscular force"
+     ],
+     "answer": 1,
+     "explanation": "Rubbing charges the comb."
+    },
+    {
+     "id": "s8-ch05-s2-04",
+     "q": "Treads on tyres are provided to:",
+     "options": [
+      "Increase grip (friction)",
+      "Reduce friction",
+      "Look nice",
+      "Reduce weight"
+     ],
+     "answer": 0,
+     "explanation": "Treads increase friction with the road for better grip."
+    },
+    {
+     "id": "s8-ch05-s2-05",
+     "q": "Mass of an object on the Moon compared to Earth is:",
+     "options": [
+      "Less",
+      "More",
+      "The same",
+      "Zero"
+     ],
+     "answer": 2,
+     "explanation": "Mass does not change; weight does."
+    },
+    {
+     "id": "s8-ch05-s2-06",
+     "q": "Forces of 8 N and 3 N act in the same direction. Net force =",
+     "options": [
+      "5 N",
+      "11 N",
+      "24 N",
+      "0 N"
+     ],
+     "answer": 1,
+     "explanation": "Same direction: add, 8 + 3 = 11 N."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch05-p1",
+   "title": "Chapter 5: Exploring Forces — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between contact and non-contact forces with one example each.",
+       "answer": "Contact force needs touching (friction, muscular force). Non-contact force acts from a distance (gravity, magnetic, electrostatic).",
+       "scheme": [
+        "1 mark difference",
+        "1 mark examples"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two advantages and one disadvantage of friction.",
+       "answer": "Advantages: helps us walk, brakes work, writing possible. Disadvantage: causes wear and tear, wastes energy as heat.",
+       "scheme": [
+        "1 mark advantages",
+        "1 mark disadvantage"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "What is the difference between mass and weight?",
+       "answer": "Mass is the amount of matter in an object, measured in kg, same everywhere. Weight is the force of gravity on it, measured in newtons, changes from place to place (less on the Moon).",
+       "scheme": [
+        "1 mark mass",
+        "1 mark weight",
+        "1 mark change on Moon"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "A box is pushed with 20 N to the right while friction acts with 6 N. Find the net force and its direction. What will happen to the box?",
+       "answer": "Net force = 20 − 6 = 14 N to the right. The box will move (speed up) to the right.",
+       "scheme": [
+        "1 mark subtraction",
+        "1 mark direction",
+        "1 mark effect"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "e8-ch02",
+ "number": 2,
+ "name": "Grammar: Subject–Verb Agreement",
+ "sets": [
+  {
+   "id": "e8-ch02-s1",
+   "mcqs": [
+    {
+     "id": "e8-ch02-s1-01",
+     "q": "Neither of the boys ____ present.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "'Neither of' takes a singular verb."
+    },
+    {
+     "id": "e8-ch02-s1-02",
+     "q": "The team ____ playing well this season.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "be"
+     ],
+     "answer": 1,
+     "explanation": "A collective noun acting as one unit takes a singular verb."
+    },
+    {
+     "id": "e8-ch02-s1-03",
+     "q": "Bread and butter ____ my favourite breakfast.",
+     "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "Two nouns forming one idea take a singular verb."
+    },
+    {
+     "id": "e8-ch02-s1-04",
+     "q": "Each of the students ____ a book.",
+     "options": [
+      "have",
+      "has",
+      "are having",
+      "were"
+     ],
+     "answer": 1,
+     "explanation": "'Each' is singular."
+    },
+    {
+     "id": "e8-ch02-s1-05",
+     "q": "The teacher, along with her students, ____ going to the museum.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "The verb agrees with 'teacher'; 'along with' does not add."
+    },
+    {
+     "id": "e8-ch02-s1-06",
+     "q": "Mathematics ____ my favourite subject.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+     ],
+     "answer": 1,
+     "explanation": "Mathematics is singular in meaning."
+    }
+   ]
+  },
+  {
+   "id": "e8-ch02-s2",
+   "mcqs": [
+    {
+     "id": "e8-ch02-s2-01",
+     "q": "Either Rahul or his friends ____ coming.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "With 'either…or', the verb agrees with the nearer subject (friends)."
+    },
+    {
+     "id": "e8-ch02-s2-02",
+     "q": "Ten kilometres ____ a long distance to walk.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "Distance as one amount is singular."
+    },
+    {
+     "id": "e8-ch02-s2-03",
+     "q": "The scissors ____ on the table.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "'Scissors' is always plural."
+    },
+    {
+     "id": "e8-ch02-s2-04",
+     "q": "One of my friends ____ in Pune.",
+     "options": [
+      "live",
+      "lives",
+      "are living",
+      "have lived"
+     ],
+     "answer": 1,
+     "explanation": "'One of' takes a singular verb."
+    },
+    {
+     "id": "e8-ch02-s2-05",
+     "q": "There ____ many birds on the tree.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "The real subject 'birds' is plural."
+    },
+    {
+     "id": "e8-ch02-s2-06",
+     "q": "The news ____ good today.",
+     "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "'News' is singular."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "e8-ch02-p1",
+   "title": "Chapter 2: Grammar: Subject–Verb Agreement — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Choose the correct verb: (a) Everybody (know/knows) the answer. (b) My shoes (is/are) new.",
+       "answer": "(a) knows (b) are",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Correct the sentences: (a) The quality of the mangoes are good. (b) Ram as well as his brothers are clever.",
+       "answer": "(a) The quality of the mangoes is good. (b) Ram as well as his brothers is clever.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three sentences using 'each', 'neither…nor' and 'a pair of' correctly.",
+       "answer": "e.g. Each girl has a pen. Neither the teacher nor the students were late. A pair of socks is lying here.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Explain the rule for subjects joined by 'either…or' with an example.",
+       "answer": "The verb agrees with the subject closest to it. E.g. Either the cat or the dogs are in the garden. / Either the dogs or the cat is in the garden.",
+       "scheme": [
+        "2 marks rule",
+        "1 mark example"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

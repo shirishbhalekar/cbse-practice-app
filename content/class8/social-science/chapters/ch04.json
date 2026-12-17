@@ -1,0 +1,218 @@
+{
+ "id": "ss8-ch04",
+ "number": 4,
+ "name": "The Colonial Era in India",
+ "sets": [
+  {
+   "id": "ss8-ch04-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch04-s1-01",
+     "q": "The English East India Company came to India mainly for:",
+     "options": [
+      "Religion",
+      "Trade",
+      "Tourism",
+      "Education"
+     ],
+     "answer": 1,
+     "explanation": "It came to trade in spices, cotton and other goods."
+    },
+    {
+     "id": "ss8-ch04-s1-02",
+     "q": "The Battle of Plassey was fought in:",
+     "options": [
+      "1757",
+      "1857",
+      "1764",
+      "1947"
+     ],
+     "answer": 0,
+     "explanation": "Robert Clive defeated Siraj-ud-Daulah in 1757."
+    },
+    {
+     "id": "ss8-ch04-s1-03",
+     "q": "The Doctrine of Lapse was introduced by:",
+     "options": [
+      "Lord Dalhousie",
+      "Lord Curzon",
+      "Robert Clive",
+      "Lord Mountbatten"
+     ],
+     "answer": 0,
+     "explanation": "States without a natural heir were annexed."
+    },
+    {
+     "id": "ss8-ch04-s1-04",
+     "q": "After the Battle of Buxar (1764), the Company got the right to collect revenue, called:",
+     "options": [
+      "Diwani",
+      "Jizya",
+      "Chauth",
+      "Zakat"
+     ],
+     "answer": 0,
+     "explanation": "Diwani of Bengal, Bihar and Orissa."
+    },
+    {
+     "id": "ss8-ch04-s1-05",
+     "q": "Indigo farmers were forced to grow indigo by:",
+     "options": [
+      "Mughal nobles",
+      "European planters",
+      "Marathas",
+      "Peasants' unions"
+     ],
+     "answer": 1,
+     "explanation": "Planters forced ryots under unfair contracts."
+    },
+    {
+     "id": "ss8-ch04-s1-06",
+     "q": "The revolt of 1857 began at:",
+     "options": [
+      "Meerut",
+      "Kolkata",
+      "Chennai",
+      "Mumbai"
+     ],
+     "answer": 0,
+     "explanation": "Sepoys rebelled at Meerut on 10 May 1857."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch04-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch04-s2-01",
+     "q": "Under the Permanent Settlement, land revenue was fixed with:",
+     "options": [
+      "Ryots",
+      "Zamindars",
+      "Village headmen",
+      "Merchants"
+     ],
+     "answer": 1,
+     "explanation": "Zamindars had to pay a fixed amount."
+    },
+    {
+     "id": "ss8-ch04-s2-02",
+     "q": "Indian handloom weavers suffered because:",
+     "options": [
+      "Cheap machine-made British cloth flooded markets",
+      "They stopped weaving",
+      "Cotton disappeared",
+      "Exports increased"
+     ],
+     "answer": 0,
+     "explanation": "British textiles and tariffs ruined weavers."
+    },
+    {
+     "id": "ss8-ch04-s2-03",
+     "q": "After 1857, power was transferred from the Company to the:",
+     "options": [
+      "Mughal emperor",
+      "British Crown",
+      "Marathas",
+      "Indian National Congress"
+     ],
+     "answer": 1,
+     "explanation": "The Government of India Act 1858."
+    },
+    {
+     "id": "ss8-ch04-s2-04",
+     "q": "'Drain of wealth' refers to:",
+     "options": [
+      "Water draining from fields",
+      "Wealth flowing from India to Britain",
+      "Gold mines drying up",
+      "Floods"
+     ],
+     "answer": 1,
+     "explanation": "Dadabhai Naoroji highlighted this."
+    },
+    {
+     "id": "ss8-ch04-s2-05",
+     "q": "Railways in India were first started in:",
+     "options": [
+      "1853",
+      "1757",
+      "1947",
+      "1905"
+     ],
+     "answer": 0,
+     "explanation": "Bombay to Thane in 1853."
+    },
+    {
+     "id": "ss8-ch04-s2-06",
+     "q": "Who led the revolt of 1857 in Jhansi?",
+     "options": [
+      "Rani Lakshmibai",
+      "Begum Hazrat Mahal",
+      "Tantia Tope",
+      "Bahadur Shah Zafar"
+     ],
+     "answer": 0,
+     "explanation": "Rani Lakshmibai fought bravely at Jhansi."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch04-p1",
+   "title": "Chapter 4: The Colonial Era in India — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What was the Doctrine of Lapse? Name one state annexed under it.",
+       "answer": "A policy by which a state whose ruler died without a natural male heir was taken over by the Company. Examples: Satara, Jhansi, Nagpur.",
+       "scheme": [
+        "1 mark policy",
+        "1 mark example"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is the Battle of Plassey important?",
+       "answer": "It was the first major victory of the Company in India; it gave the British control over Bengal's wealth and laid the foundation of British rule.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How did British rule affect Indian farmers?",
+       "answer": "Heavy land revenue; forced cultivation of cash crops like indigo; debt to moneylenders; frequent famines; loss of land.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three causes of the revolt of 1857.",
+       "answer": "Annexation policies like Doctrine of Lapse; heavy taxes and loss of land; discontent among sepoys over pay and the greased cartridges; interference in social and religious customs.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

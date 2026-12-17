@@ -1,0 +1,219 @@
+{
+ "id": "ss8-ch08",
+ "number": 8,
+ "name": "World Geography: Some Glimpses",
+ "sets": [
+  {
+   "id": "ss8-ch08-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch08-s1-01",
+     "q": "The largest ocean in the world is the:",
+     "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+     ],
+     "answer": 2,
+     "explanation": "The Pacific is the largest and deepest."
+    },
+    {
+     "id": "ss8-ch08-s1-02",
+     "q": "The largest continent is:",
+     "options": [
+      "Africa",
+      "Asia",
+      "North America",
+      "Europe"
+     ],
+     "answer": 1,
+     "explanation": "Asia is the largest by area and population."
+    },
+    {
+     "id": "ss8-ch08-s1-03",
+     "q": "The Sahara desert is in:",
+     "options": [
+      "Asia",
+      "Africa",
+      "Australia",
+      "South America"
+     ],
+     "answer": 1,
+     "explanation": "It is the largest hot desert."
+    },
+    {
+     "id": "ss8-ch08-s1-04",
+     "q": "The Amazon rainforest is mainly in:",
+     "options": [
+      "Brazil",
+      "India",
+      "Russia",
+      "Egypt"
+     ],
+     "answer": 0,
+     "explanation": "Most of it lies in Brazil."
+    },
+    {
+     "id": "ss8-ch08-s1-05",
+     "q": "The line at 0° latitude is the:",
+     "options": [
+      "Prime Meridian",
+      "Equator",
+      "Tropic of Cancer",
+      "Arctic Circle"
+     ],
+     "answer": 1,
+     "explanation": "The Equator divides Earth into two hemispheres."
+    },
+    {
+     "id": "ss8-ch08-s1-06",
+     "q": "The highest mountain peak in the world is:",
+     "options": [
+      "K2",
+      "Mount Everest",
+      "Kilimanjaro",
+      "Mont Blanc"
+     ],
+     "answer": 1,
+     "explanation": "Everest is 8,849 m high."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch08-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch08-s2-01",
+     "q": "The longest river in the world is generally said to be the:",
+     "options": [
+      "Ganga",
+      "Nile",
+      "Mississippi",
+      "Yangtze"
+     ],
+     "answer": 1,
+     "explanation": "The Nile flows through north-east Africa."
+    },
+    {
+     "id": "ss8-ch08-s2-02",
+     "q": "The Prime Meridian passes through:",
+     "options": [
+      "Greenwich",
+      "New Delhi",
+      "Tokyo",
+      "Cairo"
+     ],
+     "answer": 0,
+     "explanation": "It is 0° longitude at Greenwich, London."
+    },
+    {
+     "id": "ss8-ch08-s2-03",
+     "q": "Australia is also called the:",
+     "options": [
+      "Dark continent",
+      "Island continent",
+      "Frozen continent",
+      "Old world"
+     ],
+     "answer": 1,
+     "explanation": "It is a continent and an island."
+    },
+    {
+     "id": "ss8-ch08-s2-04",
+     "q": "Which continent is covered almost fully with ice?",
+     "options": [
+      "Antarctica",
+      "Europe",
+      "Asia",
+      "Africa"
+     ],
+     "answer": 0,
+     "explanation": "Antarctica has a huge ice sheet."
+    },
+    {
+     "id": "ss8-ch08-s2-05",
+     "q": "The Andes mountains are in:",
+     "options": [
+      "North America",
+      "South America",
+      "Europe",
+      "Asia"
+     ],
+     "answer": 1,
+     "explanation": "They run along the west of South America."
+    },
+    {
+     "id": "ss8-ch08-s2-06",
+     "q": "Tropical rainforests are found near the:",
+     "options": [
+      "Poles",
+      "Equator",
+      "Tropic of Capricorn only",
+      "Arctic Circle"
+     ],
+     "answer": 1,
+     "explanation": "Hot, wet conditions near the Equator."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch08-p1",
+   "title": "Chapter 8: World Geography: Some Glimpses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the seven continents.",
+       "answer": "Asia, Africa, North America, South America, Antarctica, Europe, Australia.",
+       "scheme": [
+        "2 marks (½ off per missing)"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are tropical rainforests important for the world?",
+       "answer": "They are home to a huge variety of plants and animals, produce oxygen, absorb carbon dioxide and control climate and rainfall.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give the location and one feature each of: the Himalayas, the Sahara, the Amazon.",
+       "answer": "Himalayas: Asia (north of India), highest mountains. Sahara: North Africa, largest hot desert. Amazon: South America, largest rainforest/river by volume.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "What are latitudes and longitudes? How do they help us?",
+       "answer": "Latitudes are imaginary lines parallel to the Equator; longitudes run from pole to pole. Together they form a grid that helps locate any place exactly; longitudes also help find time.",
+       "scheme": [
+        "1 mark latitudes",
+        "1 mark longitudes",
+        "1 mark use"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

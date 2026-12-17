@@ -1,0 +1,217 @@
+{
+ "id": "ss8-ch12",
+ "number": 12,
+ "name": "Citizenship: Rights and Duties",
+ "sets": [
+  {
+   "id": "ss8-ch12-s1",
+   "mcqs": [
+    {
+     "id": "ss8-ch12-s1-01",
+     "q": "A citizen of India is a person who:",
+     "options": [
+      "Visits India",
+      "Is a full member of the country with rights and duties",
+      "Lives abroad always",
+      "Is a tourist"
+     ],
+     "answer": 1,
+     "explanation": "Citizens enjoy full rights."
+    },
+    {
+     "id": "ss8-ch12-s1-02",
+     "q": "Fundamental Rights are listed in Part ____ of the Constitution.",
+     "options": [
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "answer": 1,
+     "explanation": "Part III contains Fundamental Rights."
+    },
+    {
+     "id": "ss8-ch12-s1-03",
+     "q": "Right to Education applies to children aged:",
+     "options": [
+      "3–10",
+      "6–14",
+      "10–18",
+      "14–21"
+     ],
+     "answer": 1,
+     "explanation": "Free and compulsory education for 6–14 years."
+    },
+    {
+     "id": "ss8-ch12-s1-04",
+     "q": "Which is a Fundamental Duty?",
+     "options": [
+      "Paying no taxes",
+      "Respecting the national flag and anthem",
+      "Voting for one party",
+      "Owning land"
+     ],
+     "answer": 1,
+     "explanation": "Respecting national symbols is a Fundamental Duty."
+    },
+    {
+     "id": "ss8-ch12-s1-05",
+     "q": "Right to Equality means:",
+     "options": [
+      "Some people are above law",
+      "Everyone is equal before law",
+      "Only adults are equal",
+      "Only citizens of one religion are equal"
+     ],
+     "answer": 1,
+     "explanation": "All are equal before the law."
+    },
+    {
+     "id": "ss8-ch12-s1-06",
+     "q": "Untouchability has been:",
+     "options": [
+      "Encouraged",
+      "Abolished by the Constitution",
+      "Made compulsory",
+      "Ignored"
+     ],
+     "answer": 1,
+     "explanation": "Article 17 abolishes it."
+    }
+   ]
+  },
+  {
+   "id": "ss8-ch12-s2",
+   "mcqs": [
+    {
+     "id": "ss8-ch12-s2-01",
+     "q": "Fundamental Duties were added to the Constitution in:",
+     "options": [
+      "1950",
+      "1976",
+      "1990",
+      "2005"
+     ],
+     "answer": 1,
+     "explanation": "Added by the 42nd Amendment in 1976."
+    },
+    {
+     "id": "ss8-ch12-s2-02",
+     "q": "Which right allows a citizen to go to court if rights are violated?",
+     "options": [
+      "Right to Equality",
+      "Right to Constitutional Remedies",
+      "Right to Freedom",
+      "Right against Exploitation"
+     ],
+     "answer": 1,
+     "explanation": "Dr Ambedkar called it the heart and soul of the Constitution."
+    },
+    {
+     "id": "ss8-ch12-s2-03",
+     "q": "Right against Exploitation forbids:",
+     "options": [
+      "Free speech",
+      "Child labour and forced labour",
+      "Education",
+      "Religion"
+     ],
+     "answer": 1,
+     "explanation": "Children under 14 cannot work in hazardous jobs."
+    },
+    {
+     "id": "ss8-ch12-s2-04",
+     "q": "Protecting the environment is a:",
+     "options": [
+      "Fundamental Duty",
+      "Crime",
+      "Fundamental Right only",
+      "Choice without meaning"
+     ],
+     "answer": 0,
+     "explanation": "Protecting forests, rivers and wildlife is a duty."
+    },
+    {
+     "id": "ss8-ch12-s2-05",
+     "q": "Freedom of speech is part of the:",
+     "options": [
+      "Right to Freedom",
+      "Right to Equality",
+      "Cultural Rights",
+      "Right against Exploitation"
+     ],
+     "answer": 0,
+     "explanation": "It is in Article 19."
+    },
+    {
+     "id": "ss8-ch12-s2-06",
+     "q": "Rights and duties are:",
+     "options": [
+      "Unrelated",
+      "Two sides of the same coin",
+      "Only for adults",
+      "Only for government officers"
+     ],
+     "answer": 1,
+     "explanation": "Enjoying rights requires doing our duties."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "ss8-ch12-p1",
+   "title": "Chapter 12: Citizenship: Rights and Duties — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name any four Fundamental Rights.",
+       "answer": "Right to Equality, Right to Freedom, Right against Exploitation, Right to Freedom of Religion, Cultural and Educational Rights, Right to Constitutional Remedies.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are duties as important as rights?",
+       "answer": "If everyone performs their duties, others' rights are protected; rights cannot work without responsible behaviour by citizens.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "List three Fundamental Duties of Indian citizens.",
+       "answer": "Respect the Constitution, flag and anthem; protect the environment; safeguard public property; promote harmony; develop scientific temper; ensure children's education.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How does the Right to Education help the country?",
+       "answer": "It ensures free and compulsory education for children 6–14; reduces illiteracy and child labour; builds skilled citizens; helps reduce poverty and inequality.",
+       "scheme": [
+        "3 marks for 3 points"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

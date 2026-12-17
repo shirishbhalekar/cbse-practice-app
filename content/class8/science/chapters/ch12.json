@@ -1,0 +1,219 @@
+{
+ "id": "s8-ch12",
+ "number": 12,
+ "name": "How Nature Works in Harmony",
+ "sets": [
+  {
+   "id": "s8-ch12-s1",
+   "mcqs": [
+    {
+     "id": "s8-ch12-s1-01",
+     "q": "Organisms that make their own food are called:",
+     "options": [
+      "Consumers",
+      "Producers",
+      "Decomposers",
+      "Scavengers"
+     ],
+     "answer": 1,
+     "explanation": "Green plants are producers."
+    },
+    {
+     "id": "s8-ch12-s1-02",
+     "q": "In the food chain grass → deer → tiger, the deer is a:",
+     "options": [
+      "Producer",
+      "Herbivore (primary consumer)",
+      "Carnivore",
+      "Decomposer"
+     ],
+     "answer": 1,
+     "explanation": "Deer eat plants."
+    },
+    {
+     "id": "s8-ch12-s1-03",
+     "q": "Many interconnected food chains form a:",
+     "options": [
+      "Food web",
+      "Habitat",
+      "Population",
+      "Species"
+     ],
+     "answer": 0,
+     "explanation": "A food web shows many feeding links."
+    },
+    {
+     "id": "s8-ch12-s1-04",
+     "q": "The source of energy for almost all ecosystems is the:",
+     "options": [
+      "Moon",
+      "Sun",
+      "Soil",
+      "Water"
+     ],
+     "answer": 1,
+     "explanation": "Plants capture sunlight in photosynthesis."
+    },
+    {
+     "id": "s8-ch12-s1-05",
+     "q": "Bees visiting flowers and helping pollination is an example of:",
+     "options": [
+      "Competition",
+      "Mutualism (both benefit)",
+      "Parasitism",
+      "Predation"
+     ],
+     "answer": 1,
+     "explanation": "Bees get nectar; flowers get pollinated."
+    },
+    {
+     "id": "s8-ch12-s1-06",
+     "q": "An organism that lives on another and harms it is a:",
+     "options": [
+      "Producer",
+      "Parasite",
+      "Decomposer",
+      "Pollinator"
+     ],
+     "answer": 1,
+     "explanation": "Parasites, like lice, harm their host."
+    }
+   ]
+  },
+  {
+   "id": "s8-ch12-s2",
+   "mcqs": [
+    {
+     "id": "s8-ch12-s2-01",
+     "q": "Removing all frogs from a pond would most likely:",
+     "options": [
+      "Have no effect",
+      "Increase insects and reduce snakes",
+      "Increase snakes",
+      "Remove plants"
+     ],
+     "answer": 1,
+     "explanation": "Frogs eat insects and are eaten by snakes."
+    },
+    {
+     "id": "s8-ch12-s2-02",
+     "q": "Fungi and bacteria in soil help by:",
+     "options": [
+      "Making oxygen",
+      "Decomposing dead matter and returning nutrients",
+      "Eating plants alive",
+      "Causing rain"
+     ],
+     "answer": 1,
+     "explanation": "Decomposers recycle nutrients."
+    },
+    {
+     "id": "s8-ch12-s2-03",
+     "q": "Lichen is an association between:",
+     "options": [
+      "Fungus and alga",
+      "Bird and tree",
+      "Cow and grass",
+      "Fish and water"
+     ],
+     "answer": 0,
+     "explanation": "The alga makes food; the fungus provides shelter and water."
+    },
+    {
+     "id": "s8-ch12-s2-04",
+     "q": "Energy decreases at each step of a food chain because:",
+     "options": [
+      "Animals sleep",
+      "Much energy is used or lost as heat",
+      "Plants grow",
+      "Water evaporates"
+     ],
+     "answer": 1,
+     "explanation": "Only a small part passes to the next level."
+    },
+    {
+     "id": "s8-ch12-s2-05",
+     "q": "Which is a carnivore?",
+     "options": [
+      "Goat",
+      "Lion",
+      "Rabbit",
+      "Cow"
+     ],
+     "answer": 1,
+     "explanation": "Lions eat other animals."
+    },
+    {
+     "id": "s8-ch12-s2-06",
+     "q": "Cutting down forests disturbs nature's balance mainly by:",
+     "options": [
+      "Adding more animals",
+      "Destroying habitats and food sources",
+      "Increasing rain",
+      "Cooling the Earth"
+     ],
+     "answer": 1,
+     "explanation": "Deforestation removes homes and food for many organisms."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "s8-ch12-p1",
+   "title": "Chapter 12: How Nature Works in Harmony — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Make a food chain with four organisms and label the producer.",
+       "answer": "e.g. Grass (producer) → grasshopper → frog → snake.",
+       "scheme": [
+        "1 mark correct order",
+        "1 mark producer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What role do decomposers play in nature?",
+       "answer": "They break down dead plants and animals into simpler substances, returning nutrients to the soil for plants to reuse, and clean up the environment.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Explain with an example how removing one organism can affect a food web.",
+       "answer": "e.g. If snakes are removed, the rat population grows unchecked, eating crops and grains; this affects farmers and other animals that depend on those plants. All links in the web are connected.",
+       "scheme": [
+        "1 mark example",
+        "2 marks explanation"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give one example each of mutualism, parasitism and predation.",
+       "answer": "Mutualism: bees and flowers / lichen. Parasitism: lice on humans / Cuscuta on plants. Predation: lion hunting deer.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
