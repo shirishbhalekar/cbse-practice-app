@@ -1,0 +1,67 @@
+{
+ "id": "ss9-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Atmosphere and Climate) and Chapter 4 (Early Humans and Beginning of Civilization).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the layer of the atmosphere where weather occurs and the layer with ozone.",
+     "answer": "Troposphere; stratosphere.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name two early river valley civilisations and their rivers.",
+     "answer": "Harappan – Indus; Egyptian – Nile; Mesopotamian – Tigris-Euphrates; Chinese – Huang He (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain three factors that affect climate.",
+     "answer": "Latitude (sun angle), altitude (cooler higher), distance from sea (moderation), winds, relief.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "What changes did the Neolithic age bring?",
+     "answer": "Farming, domestication, settled villages, polished tools, pottery.",
+     "scheme": [
+      "1 mark each (any three)"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "How did climate influence where early civilisations developed? Use examples of Harappa and Egypt.",
+     "answer": "Warm climates with rivers gave water for farming; floods brought fertile silt (Nile); Indus provided irrigation; surplus food supported cities, trade and crafts; climate change (drying of rivers) may have caused Harappan decline.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

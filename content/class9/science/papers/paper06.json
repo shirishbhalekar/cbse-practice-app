@@ -1,0 +1,68 @@
+{
+ "id": "s9-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (Reproduction: How Life Continues) and Chapter 12 (Patterns in Life: Diversity and Classification).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name two methods of asexual reproduction with examples.",
+     "answer": "Binary fission – Amoeba; budding – yeast/Hydra; vegetative – potato (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Who gave binomial nomenclature? Write the scientific name of mango.",
+     "answer": "Linnaeus; Mangifera indica.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Describe pollination and fertilisation in flowering plants.",
+     "answer": "Pollen transferred to stigma; pollen tube grows to ovule; male gamete fuses with egg forming zygote; ovule → seed, ovary → fruit.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "List the five kingdoms with one example each.",
+     "answer": "Monera – bacteria; Protista – Amoeba; Fungi – mushroom; Plantae – mango; Animalia – frog.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Why does sexual reproduction lead to more variation than asexual reproduction? How does this variation help in classification and survival of species?",
+     "answer": "Combining genes from two parents gives new combinations; asexual gives copies. Variation lets some survive changing environments; accumulated differences over generations give rise to diverse groups that we classify.",
+     "scheme": [
+      "2 marks",
+      "3 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

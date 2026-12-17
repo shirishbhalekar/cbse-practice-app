@@ -156,6 +156,237 @@
      "explanation": "2 × 22/7 × 7 = 44."
     }
    ]
+  },
+  {
+   "id": "m9-ch05-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch05-s3-01",
+     "q": "Radius of circle with diameter 14:",
+     "options": [
+      "7",
+      "28",
+      "14",
+      "3.5"
+     ],
+     "answer": 0,
+     "explanation": "Half."
+    },
+    {
+     "id": "m9-ch05-s3-02",
+     "q": "Angle subtended by a diameter at the circle:",
+     "options": [
+      "90°",
+      "180°",
+      "60°",
+      "45°"
+     ],
+     "answer": 0,
+     "explanation": "Semicircle."
+    },
+    {
+     "id": "m9-ch05-s3-03",
+     "q": "Equal chords subtend ___ angles at centre.",
+     "options": [
+      "Equal",
+      "Unequal",
+      "Right",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m9-ch05-s3-04",
+     "q": "Perpendicular from centre to a chord:",
+     "options": [
+      "Bisects the chord",
+      "Doubles it",
+      "Is parallel",
+      "Is tangent"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m9-ch05-s3-05",
+     "q": "Angles in the same segment are:",
+     "options": [
+      "Equal",
+      "Supplementary",
+      "Complementary",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m9-ch05-s3-06",
+     "q": "Opposite angles of a cyclic quadrilateral sum to:",
+     "options": [
+      "180°",
+      "90°",
+      "360°",
+      "270°"
+     ],
+     "answer": 0,
+     "explanation": "Supplementary."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch05-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch05-s4-01",
+     "q": "Angle at centre is ___ the angle at circumference on the same arc.",
+     "options": [
+      "Twice",
+      "Half",
+      "Equal",
+      "Thrice"
+     ],
+     "answer": 0,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m9-ch05-s4-02",
+     "q": "Chord 16, distance from centre 6; radius:",
+     "options": [
+      "10",
+      "8",
+      "12",
+      "14"
+     ],
+     "answer": 0,
+     "explanation": "√(64 + 36)."
+    },
+    {
+     "id": "m9-ch05-s4-03",
+     "q": "Longest chord:",
+     "options": [
+      "Diameter",
+      "Radius",
+      "Arc",
+      "Secant"
+     ],
+     "answer": 0,
+     "explanation": "Through centre."
+    },
+    {
+     "id": "m9-ch05-s4-04",
+     "q": "A tangent touches the circle at:",
+     "options": [
+      "One point",
+      "Two points",
+      "No point",
+      "Three points"
+     ],
+     "answer": 0,
+     "explanation": "Tangent."
+    },
+    {
+     "id": "m9-ch05-s4-05",
+     "q": "Circumference with r = 7 (π = 22/7):",
+     "options": [
+      "44",
+      "22",
+      "154",
+      "14"
+     ],
+     "answer": 0,
+     "explanation": "2πr."
+    },
+    {
+     "id": "m9-ch05-s4-06",
+     "q": "If one angle of cyclic quadrilateral is 70°, opposite:",
+     "options": [
+      "110°",
+      "70°",
+      "20°",
+      "290°"
+     ],
+     "answer": 0,
+     "explanation": "180 − 70."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch05-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch05-s5-01",
+     "q": "Ferris wheel motion is an example of:",
+     "options": [
+      "Circular motion",
+      "Linear motion",
+      "Zigzag",
+      "Rest"
+     ],
+     "answer": 0,
+     "explanation": "Up and down, round."
+    },
+    {
+     "id": "m9-ch05-s5-02",
+     "q": "Angle at centre 100°; angle at circumference on same arc:",
+     "options": [
+      "50°",
+      "200°",
+      "100°",
+      "80°"
+     ],
+     "answer": 0,
+     "explanation": "Half."
+    },
+    {
+     "id": "m9-ch05-s5-03",
+     "q": "Equal chords are ___ from centre.",
+     "options": [
+      "Equidistant",
+      "Farther",
+      "Nearer",
+      "Unrelated"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m9-ch05-s5-04",
+     "q": "Through three non-collinear points, circles possible:",
+     "options": [
+      "Exactly one",
+      "Two",
+      "None",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "Unique."
+    },
+    {
+     "id": "m9-ch05-s5-05",
+     "q": "Distance travelled in one revolution of wheel radius 35 cm (π = 22/7):",
+     "options": [
+      "220 cm",
+      "110 cm",
+      "70 cm",
+      "3850 cm"
+     ],
+     "answer": 0,
+     "explanation": "2πr."
+    },
+    {
+     "id": "m9-ch05-s5-06",
+     "q": "Height of a point on a rotating wheel changes:",
+     "options": [
+      "Periodically",
+      "Linearly forever",
+      "Never",
+      "Randomly"
+     ],
+     "answer": 0,
+     "explanation": "Periodic."
+    }
+   ]
   }
  ],
  "papers": [

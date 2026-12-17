@@ -1,0 +1,69 @@
+{
+ "id": "m9-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (I'm Up and Down, and Round and Round) and Chapter 6 (Measuring Space: Perimeter and Area).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "A chord of length 24 cm is 5 cm from the centre. Find the radius.",
+     "answer": "√(144 + 25) = 13 cm.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the area of a triangle with sides 6, 8, 10 using Heron's formula.",
+     "answer": "s = 12; √(12·6·4·2) = 24.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "ABCD is a cyclic quadrilateral with ∠A = 75°, ∠B = 95°. Find ∠C and ∠D.",
+     "answer": "∠C = 105°, ∠D = 85°.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A circular park of radius 21 m has a 7 m wide path outside it. Find the area of the path (π = 22/7).",
+     "answer": "π(28² − 21²) = 22/7 × 343 = 1078 m².",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A triangular plot has sides 26 m, 28 m and 30 m. Find its area. A circular well of radius 3.5 m is dug in it. Find the remaining area and the circumference of the well (π = 22/7).",
+     "answer": "s = 42; √(42·16·14·12) = 336 m². Well 38.5 m²; remaining 297.5 m². Circumference 22 m.",
+     "scheme": [
+      "2 marks Heron",
+      "2 marks remaining",
+      "1 mark circumference"
+     ]
+    }
+   ]
+  }
+ ]
+}

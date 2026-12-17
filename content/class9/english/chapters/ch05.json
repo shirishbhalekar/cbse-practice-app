@@ -156,6 +156,237 @@
      "explanation": "Typical exam length."
     }
    ]
+  },
+  {
+   "id": "e9-ch05-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch05-s3-01",
+     "q": "A descriptive paragraph appeals to:",
+     "options": [
+      "The senses",
+      "Only logic",
+      "Numbers",
+      "Laws"
+     ],
+     "answer": 0,
+     "explanation": "Imagery."
+    },
+    {
+     "id": "e9-ch05-s3-02",
+     "q": "A story usually has:",
+     "options": [
+      "Beginning, middle, end",
+      "Only an end",
+      "No characters",
+      "Only dialogue"
+     ],
+     "answer": 0,
+     "explanation": "Structure."
+    },
+    {
+     "id": "e9-ch05-s3-03",
+     "q": "The climax of a story is:",
+     "options": [
+      "The turning point/high point",
+      "The title",
+      "The first line",
+      "The moral only"
+     ],
+     "answer": 0,
+     "explanation": "Climax."
+    },
+    {
+     "id": "e9-ch05-s3-04",
+     "q": "Good descriptive writing uses:",
+     "options": [
+      "Vivid adjectives and details",
+      "Only verbs",
+      "No details",
+      "Slang"
+     ],
+     "answer": 0,
+     "explanation": "Vivid."
+    },
+    {
+     "id": "e9-ch05-s3-05",
+     "q": "Point of view 'I saw…' is:",
+     "options": [
+      "First person",
+      "Third person",
+      "Second person",
+      "Passive"
+     ],
+     "answer": 0,
+     "explanation": "I."
+    },
+    {
+     "id": "e9-ch05-s3-06",
+     "q": "A story title should be:",
+     "options": [
+      "Catchy and relevant",
+      "Very long",
+      "Unrelated",
+      "Absent"
+     ],
+     "answer": 0,
+     "explanation": "Title."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch05-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch05-s4-01",
+     "q": "Setting of a story means:",
+     "options": [
+      "Time and place",
+      "Characters",
+      "Moral",
+      "Title"
+     ],
+     "answer": 0,
+     "explanation": "Setting."
+    },
+    {
+     "id": "e9-ch05-s4-02",
+     "q": "Conflict in a story is:",
+     "options": [
+      "The problem faced",
+      "The ending",
+      "The setting",
+      "The title"
+     ],
+     "answer": 0,
+     "explanation": "Problem."
+    },
+    {
+     "id": "e9-ch05-s4-03",
+     "q": "'The sun dipped behind the hills, painting the sky orange.' This is:",
+     "options": [
+      "Descriptive writing",
+      "A notice",
+      "A report",
+      "A letter"
+     ],
+     "answer": 0,
+     "explanation": "Imagery."
+    },
+    {
+     "id": "e9-ch05-s4-04",
+     "q": "Resolution of a story:",
+     "options": [
+      "How the problem is solved",
+      "The start",
+      "Setting",
+      "Characters"
+     ],
+     "answer": 0,
+     "explanation": "Ending."
+    },
+    {
+     "id": "e9-ch05-s4-05",
+     "q": "Dialogue in stories should be:",
+     "options": [
+      "In quotation marks",
+      "In capitals",
+      "Without punctuation",
+      "Avoided always"
+     ],
+     "answer": 0,
+     "explanation": "Punctuation."
+    },
+    {
+     "id": "e9-ch05-s4-06",
+     "q": "Using 'show, don't tell' means:",
+     "options": [
+      "Describe actions and details instead of stating feelings",
+      "Tell everything plainly",
+      "Use no verbs",
+      "Write short"
+     ],
+     "answer": 0,
+     "explanation": "Technique."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch05-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch05-s5-01",
+     "q": "Past tense is common in:",
+     "options": [
+      "Stories",
+      "Notices",
+      "Recipes",
+      "Timetables"
+     ],
+     "answer": 0,
+     "explanation": "Narration."
+    },
+    {
+     "id": "e9-ch05-s5-02",
+     "q": "Spatial order in description moves:",
+     "options": [
+      "From one place to another (left to right, near to far)",
+      "Randomly",
+      "By time only",
+      "Alphabetically"
+     ],
+     "answer": 0,
+     "explanation": "Spatial."
+    },
+    {
+     "id": "e9-ch05-s5-03",
+     "q": "A simile uses:",
+     "options": [
+      "like/as",
+      "is (without like)",
+      "no comparison",
+      "numbers"
+     ],
+     "answer": 0,
+     "explanation": "Comparison."
+    },
+    {
+     "id": "e9-ch05-s5-04",
+     "q": "'The wind whispered' is:",
+     "options": [
+      "Personification",
+      "Simile",
+      "Alliteration",
+      "Onomatopoeia"
+     ],
+     "answer": 0,
+     "explanation": "Human quality."
+    },
+    {
+     "id": "e9-ch05-s5-05",
+     "q": "A story given a starting line must:",
+     "options": [
+      "Continue logically from it",
+      "Ignore it",
+      "Change it",
+      "Repeat it"
+     ],
+     "answer": 0,
+     "explanation": "Coherence."
+    },
+    {
+     "id": "e9-ch05-s5-06",
+     "q": "Word limit for a short story in exams is often:",
+     "options": [
+      "150–200 words",
+      "10 words",
+      "1000 words",
+      "No limit"
+     ],
+     "answer": 0,
+     "explanation": "Brief."
+    }
+   ]
   }
  ],
  "papers": [

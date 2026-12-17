@@ -156,6 +156,237 @@
      "explanation": "a = 2x, b = y."
     }
    ]
+  },
+  {
+   "id": "m9-ch04-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch04-s3-01",
+     "q": "(a + b)² − 2ab =",
+     "options": [
+      "a² + b²",
+      "a² − b²",
+      "(a − b)²",
+      "2ab"
+     ],
+     "answer": 0,
+     "explanation": "Rearrange."
+    },
+    {
+     "id": "m9-ch04-s3-02",
+     "q": "(x + y)³ =",
+     "options": [
+      "x³ + y³ + 3xy(x + y)",
+      "x³ + y³",
+      "x³ + 3x²y + y³",
+      "(x + y)(x² + y²)"
+     ],
+     "answer": 0,
+     "explanation": "Cube identity."
+    },
+    {
+     "id": "m9-ch04-s3-03",
+     "q": "a³ + b³ =",
+     "options": [
+      "(a + b)(a² − ab + b²)",
+      "(a + b)³",
+      "(a − b)(a² + ab + b²)",
+      "(a + b)(a² + b²)"
+     ],
+     "answer": 0,
+     "explanation": "Sum of cubes."
+    },
+    {
+     "id": "m9-ch04-s3-04",
+     "q": "101 × 99 =",
+     "options": [
+      "9999",
+      "10000",
+      "9899",
+      "10001"
+     ],
+     "answer": 0,
+     "explanation": "100² − 1."
+    },
+    {
+     "id": "m9-ch04-s3-05",
+     "q": "If a + b = 5, ab = 6, a² + b² =",
+     "options": [
+      "13",
+      "25",
+      "19",
+      "11"
+     ],
+     "answer": 0,
+     "explanation": "25 − 12."
+    },
+    {
+     "id": "m9-ch04-s3-06",
+     "q": "x² − 16 factorises as:",
+     "options": [
+      "(x − 4)(x + 4)",
+      "(x − 8)(x + 2)",
+      "(x − 4)²",
+      "(x − 16)(x + 1)"
+     ],
+     "answer": 0,
+     "explanation": "Difference of squares."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch04-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch04-s4-01",
+     "q": "(a − b)³ =",
+     "options": [
+      "a³ − b³ − 3ab(a − b)",
+      "a³ − b³",
+      "a³ − 3a²b − b³",
+      "(a − b)(a² − b²)"
+     ],
+     "answer": 0,
+     "explanation": "Identity."
+    },
+    {
+     "id": "m9-ch04-s4-02",
+     "q": "If a + b + c = 0, a³ + b³ + c³ =",
+     "options": [
+      "3abc",
+      "0",
+      "abc",
+      "a + b + c"
+     ],
+     "answer": 0,
+     "explanation": "Special case."
+    },
+    {
+     "id": "m9-ch04-s4-03",
+     "q": "Factorise x² + 5x + 6:",
+     "options": [
+      "(x + 2)(x + 3)",
+      "(x + 1)(x + 6)",
+      "(x − 2)(x − 3)",
+      "(x + 5)(x + 1)"
+     ],
+     "answer": 0,
+     "explanation": "Split middle."
+    },
+    {
+     "id": "m9-ch04-s4-04",
+     "q": "(2x + 3y)² =",
+     "options": [
+      "4x² + 12xy + 9y²",
+      "4x² + 9y²",
+      "2x² + 6xy + 3y²",
+      "4x² + 6xy + 9y²"
+     ],
+     "answer": 0,
+     "explanation": "Identity."
+    },
+    {
+     "id": "m9-ch04-s4-05",
+     "q": "103³ via (100 + 3)³ leading term:",
+     "options": [
+      "1,000,000",
+      "100,000",
+      "10,000",
+      "300"
+     ],
+     "answer": 0,
+     "explanation": "100³."
+    },
+    {
+     "id": "m9-ch04-s4-06",
+     "q": "x³ − 27 =",
+     "options": [
+      "(x − 3)(x² + 3x + 9)",
+      "(x − 3)³",
+      "(x + 3)(x² − 3x + 9)",
+      "(x − 9)(x + 3)"
+     ],
+     "answer": 0,
+     "explanation": "Difference of cubes."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch04-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch04-s5-01",
+     "q": "Value of 25² − 15²:",
+     "options": [
+      "400",
+      "100",
+      "1000",
+      "625"
+     ],
+     "answer": 0,
+     "explanation": "(40)(10)."
+    },
+    {
+     "id": "m9-ch04-s5-02",
+     "q": "(x + 1/x)² =",
+     "options": [
+      "x² + 1/x² + 2",
+      "x² + 1/x²",
+      "x² − 2 + 1/x²",
+      "2x"
+     ],
+     "answer": 0,
+     "explanation": "Identity."
+    },
+    {
+     "id": "m9-ch04-s5-03",
+     "q": "If x + 1/x = 3, x² + 1/x² =",
+     "options": [
+      "7",
+      "9",
+      "11",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "9 − 2."
+    },
+    {
+     "id": "m9-ch04-s5-04",
+     "q": "Factorise 2x² + 7x + 3:",
+     "options": [
+      "(2x + 1)(x + 3)",
+      "(2x + 3)(x + 1)",
+      "(x + 7)(2x − 1)",
+      "(2x − 1)(x − 3)"
+     ],
+     "answer": 0,
+     "explanation": "Split 6 = 6 × 1."
+    },
+    {
+     "id": "m9-ch04-s5-05",
+     "q": "a² + b² + c² + 2ab + 2bc + 2ca =",
+     "options": [
+      "(a + b + c)²",
+      "(a + b)²",
+      "a + b + c",
+      "(abc)²"
+     ],
+     "answer": 0,
+     "explanation": "Three-term square."
+    },
+    {
+     "id": "m9-ch04-s5-06",
+     "q": "Geometric proof of (a + b)² uses a:",
+     "options": [
+      "Square split into parts",
+      "Circle",
+      "Triangle",
+      "Line"
+     ],
+     "answer": 0,
+     "explanation": "Area model."
+    }
+   ]
   }
  ],
  "papers": [

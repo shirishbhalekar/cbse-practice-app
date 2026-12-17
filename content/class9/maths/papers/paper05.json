@@ -1,0 +1,69 @@
+{
+ "id": "m9-paper05",
+ "title": "Practice Paper 5: Chapters 9 and 10",
+ "chapters": [
+  9,
+  10
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 9 (Propositions and their Converses) and Chapter 10 (How Quantities Combine: Understanding Data).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write the converse of: 'If a number is divisible by 4, it is divisible by 2.' Is it true?",
+     "answer": "If divisible by 2 then by 4. False (e.g., 6).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the mean of 12, 15, 18, 21, 24.",
+     "answer": "18.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Give a counterexample to: 'The sum of two irrational numbers is irrational.'",
+     "answer": "√2 + (−√2) = 0, rational.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Marks: 40 students average 65, 60 students average 75. Find the overall average.",
+     "answer": "(2600 + 4500)/100 = 71.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Statement: 'If the mean of a data set is 0, all values are 0.' (a) Is it true? Give a counterexample. (b) Write its converse and say whether it is true. (c) Find the mean of −3, 5, −2, 0.",
+     "answer": "(a) False: −1, 1 has mean 0. (b) If all values are 0, mean is 0 – true. (c) 0.",
+     "scheme": [
+      "2 marks",
+      "2 marks",
+      "1 mark"
+     ]
+    }
+   ]
+  }
+ ]
+}

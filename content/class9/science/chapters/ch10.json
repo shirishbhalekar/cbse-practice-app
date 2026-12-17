@@ -156,6 +156,237 @@
      "explanation": "Echolocation."
     }
    ]
+  },
+  {
+   "id": "s9-ch10-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch10-s3-01",
+     "q": "Sound needs a ___ to travel.",
+     "options": [
+      "Medium",
+      "Vacuum",
+      "Light",
+      "Magnet"
+     ],
+     "answer": 0,
+     "explanation": "Medium."
+    },
+    {
+     "id": "s9-ch10-s3-02",
+     "q": "Sound waves in air are:",
+     "options": [
+      "Longitudinal",
+      "Transverse",
+      "Electromagnetic",
+      "Standing only"
+     ],
+     "answer": 0,
+     "explanation": "Compressions."
+    },
+    {
+     "id": "s9-ch10-s3-03",
+     "q": "Frequency unit:",
+     "options": [
+      "Hertz",
+      "Metre",
+      "Decibel",
+      "Second"
+     ],
+     "answer": 0,
+     "explanation": "Hz."
+    },
+    {
+     "id": "s9-ch10-s3-04",
+     "q": "Human audible range:",
+     "options": [
+      "20 Hz–20 kHz",
+      "1–10 Hz",
+      "20–200 kHz",
+      "Above 100 kHz"
+     ],
+     "answer": 0,
+     "explanation": "Range."
+    },
+    {
+     "id": "s9-ch10-s3-05",
+     "q": "Speed of sound is greatest in:",
+     "options": [
+      "Solids",
+      "Liquids",
+      "Gases",
+      "Vacuum"
+     ],
+     "answer": 0,
+     "explanation": "Solids."
+    },
+    {
+     "id": "s9-ch10-s3-06",
+     "q": "Loudness depends on:",
+     "options": [
+      "Amplitude",
+      "Frequency",
+      "Wavelength only",
+      "Speed"
+     ],
+     "answer": 0,
+     "explanation": "Amplitude."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch10-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch10-s4-01",
+     "q": "Pitch depends on:",
+     "options": [
+      "Frequency",
+      "Amplitude",
+      "Speed",
+      "Medium only"
+     ],
+     "answer": 0,
+     "explanation": "Frequency."
+    },
+    {
+     "id": "s9-ch10-s4-02",
+     "q": "v = f × λ: f = 500 Hz, λ = 0.68 m; v:",
+     "options": [
+      "340 m/s",
+      "735 m/s",
+      "500 m/s",
+      "0.68 m/s"
+     ],
+     "answer": 0,
+     "explanation": "Product."
+    },
+    {
+     "id": "s9-ch10-s4-03",
+     "q": "Echo needs minimum distance (v = 344 m/s) of about:",
+     "options": [
+      "17.2 m",
+      "10 m",
+      "34 m",
+      "1 m"
+     ],
+     "answer": 0,
+     "explanation": "0.1 s."
+    },
+    {
+     "id": "s9-ch10-s4-04",
+     "q": "Ultrasound frequency:",
+     "options": [
+      "Above 20 kHz",
+      "Below 20 Hz",
+      "Exactly 20 Hz",
+      "1 kHz"
+     ],
+     "answer": 0,
+     "explanation": "Ultrasonic."
+    },
+    {
+     "id": "s9-ch10-s4-05",
+     "q": "SONAR uses:",
+     "options": [
+      "Ultrasound",
+      "Light",
+      "Radio",
+      "Infrasound only"
+     ],
+     "answer": 0,
+     "explanation": "Sea depth."
+    },
+    {
+     "id": "s9-ch10-s4-06",
+     "q": "Bats navigate using:",
+     "options": [
+      "Echolocation",
+      "Light",
+      "Smell only",
+      "Magnet"
+     ],
+     "answer": 0,
+     "explanation": "Ultrasound."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch10-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch10-s5-01",
+     "q": "Reverberation is:",
+     "options": [
+      "Persistence of sound due to repeated reflections",
+      "Single echo",
+      "Silence",
+      "Light reflection"
+     ],
+     "answer": 0,
+     "explanation": "Halls."
+    },
+    {
+     "id": "s9-ch10-s5-02",
+     "q": "Infrasound is produced by:",
+     "options": [
+      "Earthquakes, elephants",
+      "Bats",
+      "Dog whistles",
+      "Ultrasound machines"
+     ],
+     "answer": 0,
+     "explanation": "Below 20 Hz."
+    },
+    {
+     "id": "s9-ch10-s5-03",
+     "q": "Decibel measures:",
+     "options": [
+      "Sound intensity level",
+      "Pitch",
+      "Speed",
+      "Frequency"
+     ],
+     "answer": 0,
+     "explanation": "Loudness."
+    },
+    {
+     "id": "s9-ch10-s5-04",
+     "q": "Time period of 50 Hz wave:",
+     "options": [
+      "0.02 s",
+      "50 s",
+      "0.5 s",
+      "2 s"
+     ],
+     "answer": 0,
+     "explanation": "1/f."
+    },
+    {
+     "id": "s9-ch10-s5-05",
+     "q": "Sound cannot travel in:",
+     "options": [
+      "Vacuum",
+      "Air",
+      "Water",
+      "Steel"
+     ],
+     "answer": 0,
+     "explanation": "No medium."
+    },
+    {
+     "id": "s9-ch10-s5-06",
+     "q": "Ultrasound scan in medicine is used to see:",
+     "options": [
+      "Internal organs",
+      "Bones only",
+      "Stars",
+      "Teeth only"
+     ],
+     "answer": 0,
+     "explanation": "Imaging."
+    }
+   ]
   }
  ],
  "papers": [

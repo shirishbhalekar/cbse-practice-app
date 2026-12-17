@@ -156,6 +156,237 @@
      "explanation": "Standard formula."
     }
    ]
+  },
+  {
+   "id": "m9-ch14-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch14-s3-01",
+     "q": "Volume of a cube of side 4:",
+     "options": [
+      "64",
+      "16",
+      "96",
+      "48"
+     ],
+     "answer": 0,
+     "explanation": "a³."
+    },
+    {
+     "id": "m9-ch14-s3-02",
+     "q": "Total surface area of cube side a:",
+     "options": [
+      "6a²",
+      "4a²",
+      "a³",
+      "12a"
+     ],
+     "answer": 0,
+     "explanation": "6 faces."
+    },
+    {
+     "id": "m9-ch14-s3-03",
+     "q": "Volume of cuboid l × b × h:",
+     "options": [
+      "lbh",
+      "2(lb + bh + hl)",
+      "l + b + h",
+      "lb"
+     ],
+     "answer": 0,
+     "explanation": "Product."
+    },
+    {
+     "id": "m9-ch14-s3-04",
+     "q": "Volume of cylinder:",
+     "options": [
+      "πr²h",
+      "2πrh",
+      "πr²",
+      "⅓πr²h"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m9-ch14-s3-05",
+     "q": "Curved surface area of cylinder:",
+     "options": [
+      "2πrh",
+      "πr²h",
+      "2πr(r + h)",
+      "πrl"
+     ],
+     "answer": 0,
+     "explanation": "CSA."
+    },
+    {
+     "id": "m9-ch14-s3-06",
+     "q": "Volume of cone:",
+     "options": [
+      "⅓πr²h",
+      "πr²h",
+      "4/3πr³",
+      "πrl"
+     ],
+     "answer": 0,
+     "explanation": "One-third."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch14-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch14-s4-01",
+     "q": "Volume of sphere:",
+     "options": [
+      "4/3πr³",
+      "4πr²",
+      "⅔πr³",
+      "πr²h"
+     ],
+     "answer": 0,
+     "explanation": "Sphere."
+    },
+    {
+     "id": "m9-ch14-s4-02",
+     "q": "Surface area of sphere:",
+     "options": [
+      "4πr²",
+      "2πr²",
+      "3πr²",
+      "πr²"
+     ],
+     "answer": 0,
+     "explanation": "Sphere."
+    },
+    {
+     "id": "m9-ch14-s4-03",
+     "q": "1 litre =",
+     "options": [
+      "1000 cm³",
+      "100 cm³",
+      "1 m³",
+      "10 cm³"
+     ],
+     "answer": 0,
+     "explanation": "Litre."
+    },
+    {
+     "id": "m9-ch14-s4-04",
+     "q": "Volume of cylinder r = 7, h = 10 (π = 22/7):",
+     "options": [
+      "1540",
+      "440",
+      "154",
+      "3080"
+     ],
+     "answer": 0,
+     "explanation": "22/7 × 49 × 10."
+    },
+    {
+     "id": "m9-ch14-s4-05",
+     "q": "Slant height of cone r = 3, h = 4:",
+     "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "√25."
+    },
+    {
+     "id": "m9-ch14-s4-06",
+     "q": "TSA of cuboid 5 × 4 × 3:",
+     "options": [
+      "94",
+      "60",
+      "47",
+      "120"
+     ],
+     "answer": 0,
+     "explanation": "2(20 + 12 + 15)."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch14-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch14-s5-01",
+     "q": "CSA of cone r = 7, l = 10 (π = 22/7):",
+     "options": [
+      "220",
+      "154",
+      "440",
+      "70"
+     ],
+     "answer": 0,
+     "explanation": "πrl."
+    },
+    {
+     "id": "m9-ch14-s5-02",
+     "q": "Volume of hemisphere:",
+     "options": [
+      "⅔πr³",
+      "4/3πr³",
+      "πr³",
+      "2πr²"
+     ],
+     "answer": 0,
+     "explanation": "Half sphere."
+    },
+    {
+     "id": "m9-ch14-s5-03",
+     "q": "If radius of sphere doubles, volume becomes:",
+     "options": [
+      "8 times",
+      "2 times",
+      "4 times",
+      "6 times"
+     ],
+     "answer": 0,
+     "explanation": "r³."
+    },
+    {
+     "id": "m9-ch14-s5-04",
+     "q": "A cone and cylinder with same base and height: cone volume is:",
+     "options": [
+      "⅓ of cylinder",
+      "Equal",
+      "½",
+      "3 times"
+     ],
+     "answer": 0,
+     "explanation": "One-third."
+    },
+    {
+     "id": "m9-ch14-s5-05",
+     "q": "1 m³ =",
+     "options": [
+      "1000 L",
+      "100 L",
+      "10 L",
+      "1 L"
+     ],
+     "answer": 0,
+     "explanation": "Kilolitre."
+    },
+    {
+     "id": "m9-ch14-s5-06",
+     "q": "Lateral surface area of cube side 5:",
+     "options": [
+      "100",
+      "150",
+      "125",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "4a²."
+    }
+   ]
   }
  ],
  "papers": [

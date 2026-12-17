@@ -156,6 +156,237 @@
      "explanation": "Scholars cannot yet read it."
     }
    ]
+  },
+  {
+   "id": "ss9-ch04-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch04-s3-01",
+     "q": "Early humans who made stone tools lived in the:",
+     "options": [
+      "Palaeolithic age",
+      "Iron age",
+      "Modern age",
+      "Bronze age"
+     ],
+     "answer": 0,
+     "explanation": "Old Stone Age."
+    },
+    {
+     "id": "ss9-ch04-s3-02",
+     "q": "Neolithic age saw:",
+     "options": [
+      "Beginning of farming",
+      "Use of computers",
+      "Iron tools only",
+      "Writing"
+     ],
+     "answer": 0,
+     "explanation": "Farming."
+    },
+    {
+     "id": "ss9-ch04-s3-03",
+     "q": "Bhimbetka is famous for:",
+     "options": [
+      "Rock paintings",
+      "Iron pillars",
+      "Temples",
+      "Forts"
+     ],
+     "answer": 0,
+     "explanation": "MP."
+    },
+    {
+     "id": "ss9-ch04-s3-04",
+     "q": "Mehrgarh is an early site of:",
+     "options": [
+      "Farming and herding",
+      "Iron smelting",
+      "Factories",
+      "Ports"
+     ],
+     "answer": 0,
+     "explanation": "Balochistan."
+    },
+    {
+     "id": "ss9-ch04-s3-05",
+     "q": "Fire helped early humans to:",
+     "options": [
+      "Cook, keep warm, protect",
+      "Write",
+      "Farm",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Uses."
+    },
+    {
+     "id": "ss9-ch04-s3-06",
+     "q": "Mesopotamian civilisation grew near:",
+     "options": [
+      "Tigris and Euphrates",
+      "Nile",
+      "Indus",
+      "Huang He"
+     ],
+     "answer": 0,
+     "explanation": "Rivers."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch04-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch04-s4-01",
+     "q": "Egyptian civilisation grew along the:",
+     "options": [
+      "Nile",
+      "Indus",
+      "Ganga",
+      "Yangtze"
+     ],
+     "answer": 0,
+     "explanation": "Nile."
+    },
+    {
+     "id": "ss9-ch04-s4-02",
+     "q": "Chinese civilisation grew along:",
+     "options": [
+      "Huang He",
+      "Nile",
+      "Indus",
+      "Thames"
+     ],
+     "answer": 0,
+     "explanation": "Yellow River."
+    },
+    {
+     "id": "ss9-ch04-s4-03",
+     "q": "Cuneiform was the writing of:",
+     "options": [
+      "Mesopotamia",
+      "Egypt",
+      "China",
+      "India"
+     ],
+     "answer": 0,
+     "explanation": "Wedge-shaped."
+    },
+    {
+     "id": "ss9-ch04-s4-04",
+     "q": "Hieroglyphics were used in:",
+     "options": [
+      "Egypt",
+      "Mesopotamia",
+      "China",
+      "Greece"
+     ],
+     "answer": 0,
+     "explanation": "Egypt."
+    },
+    {
+     "id": "ss9-ch04-s4-05",
+     "q": "Harappan cities had:",
+     "options": [
+      "Planned streets and drains",
+      "Skyscrapers",
+      "Railways",
+      "Factories"
+     ],
+     "answer": 0,
+     "explanation": "Urban planning."
+    },
+    {
+     "id": "ss9-ch04-s4-06",
+     "q": "Microliths are:",
+     "options": [
+      "Tiny stone tools",
+      "Large statues",
+      "Coins",
+      "Pots"
+     ],
+     "answer": 0,
+     "explanation": "Mesolithic."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch04-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch04-s5-01",
+     "q": "Domestication of animals began in the:",
+     "options": [
+      "Neolithic age",
+      "Palaeolithic",
+      "Iron age",
+      "Modern era"
+     ],
+     "answer": 0,
+     "explanation": "Neolithic."
+    },
+    {
+     "id": "ss9-ch04-s5-02",
+     "q": "Civilisation features include:",
+     "options": [
+      "Cities, writing, trade",
+      "Only hunting",
+      "No settlement",
+      "Only caves"
+     ],
+     "answer": 0,
+     "explanation": "Features."
+    },
+    {
+     "id": "ss9-ch04-s5-03",
+     "q": "Pyramids were built as:",
+     "options": [
+      "Tombs for pharaohs",
+      "Markets",
+      "Schools",
+      "Ports"
+     ],
+     "answer": 0,
+     "explanation": "Egypt."
+    },
+    {
+     "id": "ss9-ch04-s5-04",
+     "q": "Ziggurats are:",
+     "options": [
+      "Mesopotamian temple towers",
+      "Egyptian tombs",
+      "Chinese walls",
+      "Harappan baths"
+     ],
+     "answer": 0,
+     "explanation": "Stepped."
+    },
+    {
+     "id": "ss9-ch04-s5-05",
+     "q": "Burzahom is a Neolithic site in:",
+     "options": [
+      "Kashmir",
+      "Kerala",
+      "Gujarat",
+      "Bihar"
+     ],
+     "answer": 0,
+     "explanation": "Pit houses."
+    },
+    {
+     "id": "ss9-ch04-s5-06",
+     "q": "Wheel helped in:",
+     "options": [
+      "Transport and pottery",
+      "Writing",
+      "Painting",
+      "Farming only"
+     ],
+     "answer": 0,
+     "explanation": "Invention."
+    }
+   ]
   }
  ],
  "papers": [

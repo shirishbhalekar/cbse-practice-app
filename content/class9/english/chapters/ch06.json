@@ -156,6 +156,237 @@
      "explanation": "Duration → for."
     }
    ]
+  },
+  {
+   "id": "e9-ch06-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch06-s3-01",
+     "q": "'She is fond ___ music.'",
+     "options": [
+      "of",
+      "for",
+      "with",
+      "at"
+     ],
+     "answer": 0,
+     "explanation": "Fond of."
+    },
+    {
+     "id": "e9-ch06-s3-02",
+     "q": "'He apologised ___ being late.'",
+     "options": [
+      "for",
+      "of",
+      "on",
+      "about to"
+     ],
+     "answer": 0,
+     "explanation": "Apologise for."
+    },
+    {
+     "id": "e9-ch06-s3-03",
+     "q": "'___ he was ill, he came to school.'",
+     "options": [
+      "Although",
+      "Because",
+      "So",
+      "Unless"
+     ],
+     "answer": 0,
+     "explanation": "Contrast."
+    },
+    {
+     "id": "e9-ch06-s3-04",
+     "q": "'I'll wait ___ you come.'",
+     "options": [
+      "until",
+      "since",
+      "for",
+      "during"
+     ],
+     "answer": 0,
+     "explanation": "Time."
+    },
+    {
+     "id": "e9-ch06-s3-05",
+     "q": "'She succeeded ___ passing.'",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "Succeed in."
+    },
+    {
+     "id": "e9-ch06-s3-06",
+     "q": "'He worked hard; ___, he failed.'",
+     "options": [
+      "however",
+      "therefore",
+      "because",
+      "so"
+     ],
+     "answer": 0,
+     "explanation": "Contrast connector."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch06-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch06-s4-01",
+     "q": "'The book is ___ the table and the chair.'",
+     "options": [
+      "between",
+      "among",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "explanation": "Two items."
+    },
+    {
+     "id": "e9-ch06-s4-02",
+     "q": "'Divide the sweets ___ the children.'",
+     "options": [
+      "among",
+      "between",
+      "with",
+      "to"
+     ],
+     "answer": 0,
+     "explanation": "More than two."
+    },
+    {
+     "id": "e9-ch06-s4-03",
+     "q": "'It was raining; ___, the match was cancelled.'",
+     "options": [
+      "therefore",
+      "however",
+      "although",
+      "unless"
+     ],
+     "answer": 0,
+     "explanation": "Result."
+    },
+    {
+     "id": "e9-ch06-s4-04",
+     "q": "'He is junior ___ me.'",
+     "options": [
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "answer": 0,
+     "explanation": "Latin comparatives."
+    },
+    {
+     "id": "e9-ch06-s4-05",
+     "q": "'Besides being smart, she is ___ kind.'",
+     "options": [
+      "also",
+      "but",
+      "yet",
+      "though"
+     ],
+     "answer": 0,
+     "explanation": "Addition."
+    },
+    {
+     "id": "e9-ch06-s4-06",
+     "q": "'I prefer tea ___ coffee.'",
+     "options": [
+      "to",
+      "than",
+      "over than",
+      "from"
+     ],
+     "answer": 0,
+     "explanation": "Prefer to."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch06-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch06-s5-01",
+     "q": "'In spite ___ the rain, they played.'",
+     "options": [
+      "of",
+      "for",
+      "with",
+      "to"
+     ],
+     "answer": 0,
+     "explanation": "In spite of."
+    },
+    {
+     "id": "e9-ch06-s5-02",
+     "q": "'The cat jumped ___ the wall.'",
+     "options": [
+      "over",
+      "between",
+      "among",
+      "since"
+     ],
+     "answer": 0,
+     "explanation": "Movement."
+    },
+    {
+     "id": "e9-ch06-s5-03",
+     "q": "'She has lived here ___ 2010.'",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Point in time."
+    },
+    {
+     "id": "e9-ch06-s5-04",
+     "q": "'Study hard, ___ you will fail.'",
+     "options": [
+      "otherwise",
+      "therefore",
+      "so",
+      "because"
+     ],
+     "answer": 0,
+     "explanation": "Warning."
+    },
+    {
+     "id": "e9-ch06-s5-05",
+     "q": "'He is accused ___ theft.'",
+     "options": [
+      "of",
+      "for",
+      "with",
+      "on"
+     ],
+     "answer": 0,
+     "explanation": "Accused of."
+    },
+    {
+     "id": "e9-ch06-s5-06",
+     "q": "'Not only did he sing, ___ he also danced.'",
+     "options": [
+      "but",
+      "and",
+      "or",
+      "yet so"
+     ],
+     "answer": 0,
+     "explanation": "Correlative."
+    }
+   ]
   }
  ],
  "papers": [

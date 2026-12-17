@@ -1,0 +1,70 @@
+{
+ "id": "e9-paper04",
+ "title": "Practice Paper 4: Chapters 6 and 7",
+ "chapters": [
+  6,
+  7
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 6 (Grammar: Prepositions and Connectors) and Chapter 7 (Vocabulary: Synonyms, Antonyms and One-word Substitution).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Give one-word substitutes: (a) a place where bees are kept (b) fear of heights.",
+     "answer": "(a) apiary (b) acrophobia.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Fill in: (a) between/among: Divide it ___ the three boys. (b) since/for: I have known him ___ 2015.",
+     "answer": "(a) among (b) since.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Give synonyms: abundant, diligent, candid.",
+     "answer": "Plentiful, hardworking, frank.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Give antonyms and use one in a sentence: humble, genuine.",
+     "answer": "Arrogant, fake. e.g. The arrogant man ignored advice.",
+     "scheme": [
+      "1 mark each",
+      "1 mark sentence"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a paragraph (100 words) on 'A Person I Admire' using at least three one-word substitutes, two synonyms/antonyms and three connectors.",
+     "answer": "Answers vary. Vocabulary and connectors used correctly.",
+     "scheme": [
+      "2 marks vocabulary",
+      "2 marks connectors",
+      "1 mark coherence"
+     ]
+    }
+   ]
+  }
+ ]
+}

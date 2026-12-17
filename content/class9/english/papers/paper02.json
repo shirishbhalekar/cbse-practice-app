@@ -1,0 +1,68 @@
+{
+ "id": "e9-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Grammar: Reported Speech (Mixed)) and Chapter 4 (Grammar: Editing and Omission).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Change to indirect: He said, \"I can't come today.\"",
+     "answer": "He said that he couldn't come that day.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Correct the error: 'He don't know the answer.'",
+     "answer": "He doesn't know the answer.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Report the dialogue: Teacher: \"Why are you late?\" Student: \"I missed the bus.\"",
+     "answer": "The teacher asked the student why he/she was late. The student replied that he/she had missed the bus.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Edit: 'Yesterday I go to the market with my mother. We buyed vegetables and fruits. It were very crowded.'",
+     "answer": "went; bought; was.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Edit the passage and report the final line: 'My friend and me went to a fair last sunday. There was many stalls. My friend said, \"I want to buy a kite.\"'",
+     "answer": "My friend and I; Sunday; There were many stalls. My friend said that he wanted to buy a kite.",
+     "scheme": [
+      "3 marks editing",
+      "2 marks reporting"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "m9-paper06",
+ "title": "Practice Paper 6: Chapters 11 and 12",
+ "chapters": [
+  11,
+  12
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 11 (The World of Algorithms) and Chapter 12 (Quadrilaterals).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Use Euclid's algorithm to find HCF(56, 21).",
+     "answer": "56 = 2×21 + 14; 21 = 1×14 + 7; 14 = 2×7. HCF 7.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "In parallelogram PQRS, ∠P = 70°. Find ∠Q and ∠R.",
+     "answer": "110°, 70°.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Write an algorithm (steps) to find the largest of three numbers.",
+     "answer": "Read a, b, c; set max = a; if b > max, max = b; if c > max, max = c; output max.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "State and use the mid-point theorem: in △ABC, D and E are midpoints of AB and AC; BC = 14 cm. Find DE and state its relation to BC.",
+     "answer": "DE ∥ BC and DE = 7 cm.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Prove that the quadrilateral formed by joining the midpoints of the sides of any quadrilateral is a parallelogram. Write the steps as an ordered algorithm of reasoning.",
+     "answer": "Join diagonal AC. In △ABC, PQ ∥ AC and = ½AC (mid-point theorem). In △ADC, SR ∥ AC and = ½AC. So PQ ∥ SR and PQ = SR, so PQRS is a parallelogram.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

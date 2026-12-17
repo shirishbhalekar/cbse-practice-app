@@ -1,0 +1,67 @@
+{
+ "id": "ss9-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (State and Society up to 1000 CE) and Chapter 6 (Understanding Democracy).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What were shrenis?",
+     "answer": "Guilds of merchants and craftspeople in early India.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give two features of democracy.",
+     "answer": "Free elections, rule of law, rights, accountability (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "How were villages governed under the Cholas?",
+     "answer": "Ur and sabha assemblies; committees; selection by lots (Uttaramerur); managed irrigation, temples, taxes.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why is the rule of law important in a democracy?",
+     "answer": "Equal treatment, prevents misuse of power, protects rights.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Compare governance in early Indian states (up to 1000 CE) with modern Indian democracy. Mention any democratic features found in the past.",
+     "answer": "Past: kings, hereditary rule, land grants, some assemblies (ganas, sabhas). Now: elected government, Constitution, universal franchise, rights, courts. Democratic elements: village assemblies, gana-sanghas, discussion.",
+     "scheme": [
+      "5 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

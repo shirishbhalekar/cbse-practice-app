@@ -156,6 +156,237 @@
      "explanation": "Electrons occupy discrete shells."
     }
    ]
+  },
+  {
+   "id": "s9-ch08-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch08-s3-01",
+     "q": "Electron was discovered by:",
+     "options": [
+      "J. J. Thomson",
+      "Rutherford",
+      "Chadwick",
+      "Bohr"
+     ],
+     "answer": 0,
+     "explanation": "Cathode rays."
+    },
+    {
+     "id": "s9-ch08-s3-02",
+     "q": "Nucleus was discovered by:",
+     "options": [
+      "Rutherford",
+      "Thomson",
+      "Dalton",
+      "Bohr"
+     ],
+     "answer": 0,
+     "explanation": "Gold foil."
+    },
+    {
+     "id": "s9-ch08-s3-03",
+     "q": "Neutron was discovered by:",
+     "options": [
+      "Chadwick",
+      "Thomson",
+      "Rutherford",
+      "Dalton"
+     ],
+     "answer": 0,
+     "explanation": "1932."
+    },
+    {
+     "id": "s9-ch08-s3-04",
+     "q": "Charge on a proton:",
+     "options": [
+      "Positive",
+      "Negative",
+      "Neutral",
+      "Variable"
+     ],
+     "answer": 0,
+     "explanation": "+1."
+    },
+    {
+     "id": "s9-ch08-s3-05",
+     "q": "Atomic number is number of:",
+     "options": [
+      "Protons",
+      "Neutrons",
+      "Nucleons",
+      "Electrons + neutrons"
+     ],
+     "answer": 0,
+     "explanation": "Z."
+    },
+    {
+     "id": "s9-ch08-s3-06",
+     "q": "Mass number =",
+     "options": [
+      "Protons + neutrons",
+      "Protons only",
+      "Electrons",
+      "Neutrons only"
+     ],
+     "answer": 0,
+     "explanation": "A."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch08-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch08-s4-01",
+     "q": "Isotopes have same:",
+     "options": [
+      "Atomic number",
+      "Mass number",
+      "Neutron number",
+      "Mass"
+     ],
+     "answer": 0,
+     "explanation": "Same Z."
+    },
+    {
+     "id": "s9-ch08-s4-02",
+     "q": "Isobars have same:",
+     "options": [
+      "Mass number",
+      "Atomic number",
+      "Electrons",
+      "Properties"
+     ],
+     "answer": 0,
+     "explanation": "Same A."
+    },
+    {
+     "id": "s9-ch08-s4-03",
+     "q": "Maximum electrons in K shell:",
+     "options": [
+      "2",
+      "8",
+      "18",
+      "32"
+     ],
+     "answer": 0,
+     "explanation": "2n²."
+    },
+    {
+     "id": "s9-ch08-s4-04",
+     "q": "Electronic configuration of sodium (11):",
+     "options": [
+      "2, 8, 1",
+      "2, 9",
+      "2, 8, 2",
+      "8, 2, 1"
+     ],
+     "answer": 0,
+     "explanation": "Shells."
+    },
+    {
+     "id": "s9-ch08-s4-05",
+     "q": "Valency of chlorine (2, 8, 7):",
+     "options": [
+      "1",
+      "7",
+      "2",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "Needs 1."
+    },
+    {
+     "id": "s9-ch08-s4-06",
+     "q": "Thomson's model is called:",
+     "options": [
+      "Plum pudding model",
+      "Planetary model",
+      "Quantum model",
+      "Nuclear model"
+     ],
+     "answer": 0,
+     "explanation": "Pudding."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch08-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch08-s5-01",
+     "q": "Rutherford found most of the atom is:",
+     "options": [
+      "Empty space",
+      "Solid",
+      "Liquid",
+      "Nucleus"
+     ],
+     "answer": 0,
+     "explanation": "Most alpha passed."
+    },
+    {
+     "id": "s9-ch08-s5-02",
+     "q": "Bohr proposed electrons move in:",
+     "options": [
+      "Fixed orbits (shells)",
+      "Random paths",
+      "Nucleus",
+      "Straight lines"
+     ],
+     "answer": 0,
+     "explanation": "Shells."
+    },
+    {
+     "id": "s9-ch08-s5-03",
+     "q": "Neutrons in ¹⁴C (Z = 6):",
+     "options": [
+      "8",
+      "6",
+      "14",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "14 − 6."
+    },
+    {
+     "id": "s9-ch08-s5-04",
+     "q": "Isotope used in cancer treatment:",
+     "options": [
+      "Cobalt-60",
+      "Carbon-12",
+      "Oxygen-16",
+      "Sodium-23"
+     ],
+     "answer": 0,
+     "explanation": "Radiotherapy."
+    },
+    {
+     "id": "s9-ch08-s5-05",
+     "q": "Valence electrons of oxygen (8):",
+     "options": [
+      "6",
+      "2",
+      "8",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "2, 6."
+    },
+    {
+     "id": "s9-ch08-s5-06",
+     "q": "Electron mass compared to proton:",
+     "options": [
+      "About 1/1836",
+      "Equal",
+      "Double",
+      "1/2"
+     ],
+     "answer": 0,
+     "explanation": "Tiny."
+    }
+   ]
   }
  ],
  "papers": [

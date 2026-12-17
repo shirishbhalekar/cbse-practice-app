@@ -1,0 +1,69 @@
+{
+ "id": "e9-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Writing: Descriptive Paragraph and Story Writing) and Chapter 6 (Grammar: Prepositions and Connectors).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the parts of a story's structure.",
+     "answer": "Beginning (setting/characters), middle (conflict/climax), end (resolution).",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Fill in prepositions: She is fond ___ music. He apologised ___ the delay.",
+     "answer": "of; for.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Write a descriptive paragraph (60 words) about a busy market using at least two sense details.",
+     "answer": "Answers vary; sights, sounds, smells; vivid adjectives.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Join using suitable connectors: (a) He was tired. He kept working. (b) It rained heavily. The match was cancelled. (c) Hurry up. You will miss the train.",
+     "answer": "(a) Although he was tired, he kept working. (b) It rained heavily; therefore, the match was cancelled. (c) Hurry up, otherwise you will miss the train.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Write a short story (150 words) beginning: 'The power went off just as the storm grew louder…' Use at least three connectors and correct prepositions.",
+     "answer": "Answers vary. Structure, connectors, accuracy.",
+     "scheme": [
+      "2 marks structure",
+      "2 marks language",
+      "1 mark creativity"
+     ]
+    }
+   ]
+  }
+ ]
+}

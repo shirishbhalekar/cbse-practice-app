@@ -156,6 +156,237 @@
      "explanation": "Not necessary for survival."
     }
    ]
+  },
+  {
+   "id": "ss9-ch08-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch08-s3-01",
+     "q": "Economics deals with:",
+     "options": [
+      "Scarcity and choice",
+      "Unlimited resources",
+      "Only money",
+      "Only banks"
+     ],
+     "answer": 0,
+     "explanation": "Choice."
+    },
+    {
+     "id": "ss9-ch08-s3-02",
+     "q": "Scarcity means:",
+     "options": [
+      "Wants exceed resources",
+      "Resources exceed wants",
+      "No wants",
+      "Free goods"
+     ],
+     "answer": 0,
+     "explanation": "Limited."
+    },
+    {
+     "id": "ss9-ch08-s3-03",
+     "q": "Opportunity cost is:",
+     "options": [
+      "Value of the next best alternative given up",
+      "Price paid",
+      "Profit",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Trade-off."
+    },
+    {
+     "id": "ss9-ch08-s3-04",
+     "q": "Basic economic problems:",
+     "options": [
+      "What, how, for whom to produce",
+      "When to sleep",
+      "Where to travel",
+      "Whom to vote"
+     ],
+     "answer": 0,
+     "explanation": "Central problems."
+    },
+    {
+     "id": "ss9-ch08-s3-05",
+     "q": "Needs are:",
+     "options": [
+      "Essential for survival",
+      "Luxuries",
+      "Optional",
+      "Entertainment only"
+     ],
+     "answer": 0,
+     "explanation": "Needs."
+    },
+    {
+     "id": "ss9-ch08-s3-06",
+     "q": "Wants are:",
+     "options": [
+      "Unlimited",
+      "Limited",
+      "Zero",
+      "Fixed"
+     ],
+     "answer": 0,
+     "explanation": "Unlimited."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch08-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch08-s4-01",
+     "q": "Free goods are:",
+     "options": [
+      "Not scarce, e.g., air",
+      "Expensive",
+      "Scarce",
+      "Made in factories"
+     ],
+     "answer": 0,
+     "explanation": "Free."
+    },
+    {
+     "id": "ss9-ch08-s4-02",
+     "q": "Economic goods are:",
+     "options": [
+      "Scarce and have a price",
+      "Free",
+      "Unlimited",
+      "Natural only"
+     ],
+     "answer": 0,
+     "explanation": "Scarce."
+    },
+    {
+     "id": "ss9-ch08-s4-03",
+     "q": "Production possibility curve shows:",
+     "options": [
+      "Choices between two goods with limited resources",
+      "Prices",
+      "Taxes",
+      "Population"
+     ],
+     "answer": 0,
+     "explanation": "PPC."
+    },
+    {
+     "id": "ss9-ch08-s4-04",
+     "q": "Choosing to study instead of working part-time: opportunity cost is:",
+     "options": [
+      "Wages forgone",
+      "Fees",
+      "Books",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Forgone."
+    },
+    {
+     "id": "ss9-ch08-s4-05",
+     "q": "Microeconomics studies:",
+     "options": [
+      "Individual units like households and firms",
+      "Whole economy",
+      "Only government",
+      "Only trade"
+     ],
+     "answer": 0,
+     "explanation": "Micro."
+    },
+    {
+     "id": "ss9-ch08-s4-06",
+     "q": "Macroeconomics studies:",
+     "options": [
+      "Whole economy like GDP, inflation",
+      "One shop",
+      "One family",
+      "One worker"
+     ],
+     "answer": 0,
+     "explanation": "Macro."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch08-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch08-s5-01",
+     "q": "Rational choice means:",
+     "options": [
+      "Weighing costs and benefits",
+      "Random choice",
+      "Following others",
+      "Never choosing"
+     ],
+     "answer": 0,
+     "explanation": "Rational."
+    },
+    {
+     "id": "ss9-ch08-s5-02",
+     "q": "Budget constraint limits:",
+     "options": [
+      "What a consumer can buy",
+      "Wants",
+      "Needs",
+      "Prices"
+     ],
+     "answer": 0,
+     "explanation": "Income."
+    },
+    {
+     "id": "ss9-ch08-s5-03",
+     "q": "Economic system where government decides:",
+     "options": [
+      "Command/centrally planned",
+      "Market",
+      "Barter",
+      "Feudal"
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "ss9-ch08-s5-04",
+     "q": "India has a ___ economy.",
+     "options": [
+      "Mixed",
+      "Pure market",
+      "Pure command",
+      "Barter"
+     ],
+     "answer": 0,
+     "explanation": "Mixed."
+    },
+    {
+     "id": "ss9-ch08-s5-05",
+     "q": "Marginal thinking means:",
+     "options": [
+      "Considering one more unit",
+      "Total only",
+      "Average only",
+      "Ignoring cost"
+     ],
+     "answer": 0,
+     "explanation": "Margin."
+    },
+    {
+     "id": "ss9-ch08-s5-06",
+     "q": "Incentives affect:",
+     "options": [
+      "People's choices",
+      "Nothing",
+      "Only prices",
+      "Only taxes"
+     ],
+     "answer": 0,
+     "explanation": "Incentives."
+    }
+   ]
   }
  ],
  "papers": [

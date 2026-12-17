@@ -156,6 +156,237 @@
      "explanation": "Here → there."
     }
    ]
+  },
+  {
+   "id": "e9-ch03-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch03-s3-01",
+     "q": "Indirect: He said, \"I have finished my work.\"",
+     "options": [
+      "He said that he had finished his work.",
+      "He said he has finished.",
+      "He said I had finished.",
+      "He says he finished."
+     ],
+     "answer": 0,
+     "explanation": "Backshift."
+    },
+    {
+     "id": "e9-ch03-s3-02",
+     "q": "Indirect: She asked, \"Can I go home?\"",
+     "options": [
+      "She asked if she could go home.",
+      "She asked can she go home.",
+      "She asked if I can go.",
+      "She said go home."
+     ],
+     "answer": 0,
+     "explanation": "Modal change."
+    },
+    {
+     "id": "e9-ch03-s3-03",
+     "q": "Indirect: The teacher said, \"Water boils at 100 °C.\"",
+     "options": [
+      "The teacher said that water boils at 100 °C.",
+      "The teacher said water boiled.",
+      "The teacher asked water boils.",
+      "The teacher said that water had boiled."
+     ],
+     "answer": 0,
+     "explanation": "Universal truth."
+    },
+    {
+     "id": "e9-ch03-s3-04",
+     "q": "Indirect: Ravi said, \"Let us play.\"",
+     "options": [
+      "Ravi suggested that they should play.",
+      "Ravi said let us play.",
+      "Ravi ordered play.",
+      "Ravi asked playing."
+     ],
+     "answer": 0,
+     "explanation": "Suggestion."
+    },
+    {
+     "id": "e9-ch03-s3-05",
+     "q": "Indirect: He said, \"Alas! I have lost.\"",
+     "options": [
+      "He exclaimed sadly that he had lost.",
+      "He said alas he lost.",
+      "He asked alas.",
+      "He ordered lose."
+     ],
+     "answer": 0,
+     "explanation": "Exclamation."
+    },
+    {
+     "id": "e9-ch03-s3-06",
+     "q": "Indirect: She said, \"I was reading.\"",
+     "options": [
+      "She said that she had been reading.",
+      "She said she was read.",
+      "She said I was reading.",
+      "She says reading."
+     ],
+     "answer": 0,
+     "explanation": "Past continuous → past perfect continuous."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch03-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch03-s4-01",
+     "q": "Indirect: Mother said, \"Have you eaten?\"",
+     "options": [
+      "Mother asked if I had eaten.",
+      "Mother asked have I eaten.",
+      "Mother said eaten.",
+      "Mother told me eat."
+     ],
+     "answer": 0,
+     "explanation": "Question."
+    },
+    {
+     "id": "e9-ch03-s4-02",
+     "q": "Indirect: He said, \"Please lend me your pen.\"",
+     "options": [
+      "He requested me to lend him my pen.",
+      "He said lend pen.",
+      "He ordered pen.",
+      "He asked lending."
+     ],
+     "answer": 0,
+     "explanation": "Request."
+    },
+    {
+     "id": "e9-ch03-s4-03",
+     "q": "Indirect: The captain said, \"Don't lose hope.\"",
+     "options": [
+      "The captain told them not to lose hope.",
+      "The captain said don't.",
+      "The captain asked lose.",
+      "The captain lost hope."
+     ],
+     "answer": 0,
+     "explanation": "Negative."
+    },
+    {
+     "id": "e9-ch03-s4-04",
+     "q": "Indirect: She said, \"I will call you tomorrow.\"",
+     "options": [
+      "She said that she would call me the next day.",
+      "She said she will call tomorrow.",
+      "She said I will call.",
+      "She calls."
+     ],
+     "answer": 0,
+     "explanation": "Future."
+    },
+    {
+     "id": "e9-ch03-s4-05",
+     "q": "Indirect: He asked, \"Why did you leave?\"",
+     "options": [
+      "He asked why I had left.",
+      "He asked why did I leave.",
+      "He asked why you left?",
+      "He said leave."
+     ],
+     "answer": 0,
+     "explanation": "Past → past perfect."
+    },
+    {
+     "id": "e9-ch03-s4-06",
+     "q": "Indirect: The man said, \"Good morning, sir.\"",
+     "options": [
+      "The man wished him good morning respectfully.",
+      "The man said morning.",
+      "The man asked morning.",
+      "The man told sir."
+     ],
+     "answer": 0,
+     "explanation": "Greeting."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch03-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch03-s5-01",
+     "q": "Dialogue to report: A: \"Where are you going?\" B: \"To the market.\"",
+     "options": [
+      "A asked B where he was going. B replied that he was going to the market.",
+      "A said where going.",
+      "B asked A market.",
+      "A told market."
+     ],
+     "answer": 0,
+     "explanation": "Mixed."
+    },
+    {
+     "id": "e9-ch03-s5-02",
+     "q": "Indirect: He said, \"May God bless you!\"",
+     "options": [
+      "He prayed that God might bless me.",
+      "He said God bless.",
+      "He asked bless.",
+      "He ordered bless."
+     ],
+     "answer": 0,
+     "explanation": "Wish."
+    },
+    {
+     "id": "e9-ch03-s5-03",
+     "q": "Indirect: The guide said, \"This fort was built in 1600.\"",
+     "options": [
+      "The guide said that that fort had been built in 1600.",
+      "The guide said this fort is built.",
+      "The guide asked fort.",
+      "The guide built fort."
+     ],
+     "answer": 0,
+     "explanation": "Historical fact often kept; backshift acceptable."
+    },
+    {
+     "id": "e9-ch03-s5-04",
+     "q": "Indirect: She asked, \"Is it raining?\"",
+     "options": [
+      "She asked whether it was raining.",
+      "She asked is it raining.",
+      "She said raining.",
+      "She asked rain?"
+     ],
+     "answer": 0,
+     "explanation": "Whether."
+    },
+    {
+     "id": "e9-ch03-s5-05",
+     "q": "Reporting verb for advice:",
+     "options": [
+      "advised",
+      "exclaimed",
+      "prayed",
+      "wondered"
+     ],
+     "answer": 0,
+     "explanation": "Advice."
+    },
+    {
+     "id": "e9-ch03-s5-06",
+     "q": "Indirect: He said, \"I must go now.\"",
+     "options": [
+      "He said that he had to go then.",
+      "He said he must goes.",
+      "He said I must go.",
+      "He went."
+     ],
+     "answer": 0,
+     "explanation": "must → had to; now → then."
+    }
+   ]
   }
  ],
  "papers": [

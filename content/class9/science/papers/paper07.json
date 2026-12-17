@@ -1,0 +1,68 @@
+{
+ "id": "s9-paper07",
+ "title": "Practice Paper 7: Chapters 12 and 13",
+ "chapters": [
+  12,
+  13
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 12 (Patterns in Life: Diversity and Classification) and Chapter 13 (Earth as a System: Energy, Matter, and Life).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the four spheres of the Earth system.",
+     "answer": "Atmosphere, hydrosphere, lithosphere, biosphere.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Why are fungi not placed in Plantae?",
+     "answer": "No chlorophyll; heterotrophic; cell wall of chitin.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Explain the role of microorganisms in the nitrogen cycle.",
+     "answer": "Rhizobium fixes N₂; nitrifying bacteria make nitrates; denitrifying bacteria release N₂; decomposers make ammonia.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "How does loss of biodiversity affect Earth's systems?",
+     "answer": "Food webs break, nutrient cycles slow, soil erosion rises, climate regulation weakens.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Explain how energy flows and matter cycles through an ecosystem using a forest example. Why is classification of organisms useful for studying such ecosystems?",
+     "answer": "Sun → producers (trees) → herbivores → carnivores; energy lost as heat at each level (10%). Matter: dead leaves decomposed by fungi/bacteria into nutrients reused by plants; carbon and nitrogen cycle. Classification helps identify roles and track species.",
+     "scheme": [
+      "3 marks",
+      "2 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

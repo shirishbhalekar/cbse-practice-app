@@ -156,6 +156,237 @@
      "explanation": "Converse of the parallelogram property."
     }
    ]
+  },
+  {
+   "id": "m9-ch12-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch12-s3-01",
+     "q": "Diagonals of a parallelogram:",
+     "options": [
+      "Bisect each other",
+      "Are equal always",
+      "Are perpendicular always",
+      "Do not meet"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m9-ch12-s3-02",
+     "q": "Mid-point theorem: segment joining midpoints of two sides is:",
+     "options": [
+      "Parallel to third side and half of it",
+      "Equal to third side",
+      "Perpendicular",
+      "Double"
+     ],
+     "answer": 0,
+     "explanation": "Theorem."
+    },
+    {
+     "id": "m9-ch12-s3-03",
+     "q": "Sum of angles of a quadrilateral:",
+     "options": [
+      "360°",
+      "180°",
+      "540°",
+      "720°"
+     ],
+     "answer": 0,
+     "explanation": "Two triangles."
+    },
+    {
+     "id": "m9-ch12-s3-04",
+     "q": "If diagonals of a parallelogram are equal, it is a:",
+     "options": [
+      "Rectangle",
+      "Rhombus only",
+      "Trapezium",
+      "Kite"
+     ],
+     "answer": 0,
+     "explanation": "Equal diagonals."
+    },
+    {
+     "id": "m9-ch12-s3-05",
+     "q": "If diagonals bisect at 90°, the parallelogram is a:",
+     "options": [
+      "Rhombus",
+      "Rectangle only",
+      "Trapezium",
+      "Kite only"
+     ],
+     "answer": 0,
+     "explanation": "Perpendicular."
+    },
+    {
+     "id": "m9-ch12-s3-06",
+     "q": "Opposite angles of a parallelogram are:",
+     "options": [
+      "Equal",
+      "Supplementary",
+      "Complementary",
+      "Right"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch12-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch12-s4-01",
+     "q": "A quadrilateral with one pair of opposite sides equal and parallel is a:",
+     "options": [
+      "Parallelogram",
+      "Trapezium only",
+      "Kite",
+      "Rhombus always"
+     ],
+     "answer": 0,
+     "explanation": "Test."
+    },
+    {
+     "id": "m9-ch12-s4-02",
+     "q": "Joining midpoints of sides of any quadrilateral gives a:",
+     "options": [
+      "Parallelogram",
+      "Square always",
+      "Triangle",
+      "Circle"
+     ],
+     "answer": 0,
+     "explanation": "Varignon."
+    },
+    {
+     "id": "m9-ch12-s4-03",
+     "q": "In parallelogram ABCD, ∠A = 65°; ∠B =",
+     "options": [
+      "115°",
+      "65°",
+      "25°",
+      "135°"
+     ],
+     "answer": 0,
+     "explanation": "Adjacent supplementary."
+    },
+    {
+     "id": "m9-ch12-s4-04",
+     "q": "A square is a rhombus with:",
+     "options": [
+      "A right angle",
+      "Unequal sides",
+      "No parallel sides",
+      "Curved sides"
+     ],
+     "answer": 0,
+     "explanation": "Square."
+    },
+    {
+     "id": "m9-ch12-s4-05",
+     "q": "If D, E are midpoints of AB, AC and BC = 12, DE =",
+     "options": [
+      "6",
+      "12",
+      "24",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "Half."
+    },
+    {
+     "id": "m9-ch12-s4-06",
+     "q": "Diagonal divides a parallelogram into:",
+     "options": [
+      "Two congruent triangles",
+      "Two squares",
+      "Three triangles",
+      "Unequal parts"
+     ],
+     "answer": 0,
+     "explanation": "Congruent."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch12-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch12-s5-01",
+     "q": "Kite's diagonals are:",
+     "options": [
+      "Perpendicular",
+      "Equal",
+      "Parallel",
+      "Bisect each other always"
+     ],
+     "answer": 0,
+     "explanation": "Kite."
+    },
+    {
+     "id": "m9-ch12-s5-02",
+     "q": "Each angle of a rectangle:",
+     "options": [
+      "90°",
+      "60°",
+      "120°",
+      "45°"
+     ],
+     "answer": 0,
+     "explanation": "Right."
+    },
+    {
+     "id": "m9-ch12-s5-03",
+     "q": "Angles of a quadrilateral in ratio 1:2:3:4; largest:",
+     "options": [
+      "144°",
+      "120°",
+      "108°",
+      "160°"
+     ],
+     "answer": 0,
+     "explanation": "4 × 36."
+    },
+    {
+     "id": "m9-ch12-s5-04",
+     "q": "Isosceles trapezium has equal:",
+     "options": [
+      "Base angles",
+      "Bases",
+      "All sides",
+      "Diagonals unequal"
+     ],
+     "answer": 0,
+     "explanation": "Property."
+    },
+    {
+     "id": "m9-ch12-s5-05",
+     "q": "Converse of 'diagonals of a parallelogram bisect each other':",
+     "options": [
+      "If diagonals bisect each other, it's a parallelogram",
+      "All quadrilaterals have bisecting diagonals",
+      "Rhombus diagonals are equal",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "True converse."
+    },
+    {
+     "id": "m9-ch12-s5-06",
+     "q": "A rhombus has ___ lines of symmetry.",
+     "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "Diagonals."
+    }
+   ]
   }
  ],
  "papers": [

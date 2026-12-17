@@ -1,0 +1,68 @@
+{
+ "id": "ss9-paper05",
+ "title": "Practice Paper 5: Chapters 8 and 9",
+ "chapters": [
+  8,
+  9
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 8 (Building Blocks in Economics: The Problem of Choice) and Chapter 9 (The Price Puzzle: What Drives the Market).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "State the law of demand.",
+     "answer": "Other things same, as price rises, quantity demanded falls.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Give one example each of substitutes and complements.",
+     "answer": "Tea–coffee; car–petrol.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "What happens to price when there is excess demand? Why?",
+     "answer": "Price rises; buyers compete for limited goods; sellers raise price until demand equals supply.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Why does the government fix MSP for some crops?",
+     "answer": "Protects farmers from price falls, ensures income, encourages production.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "Tomato prices jump from ₹ 20 to ₹ 100 per kg after heavy rains. Explain using demand and supply. What choices do households face and what is their opportunity cost?",
+     "answer": "Rains destroy crops, supply falls, demand stays, price rises to new equilibrium. Households buy less tomatoes or substitutes; spending more on tomatoes means giving up other goods (opportunity cost).",
+     "scheme": [
+      "3 marks market",
+      "2 marks choices"
+     ]
+    }
+   ]
+  }
+ ]
+}

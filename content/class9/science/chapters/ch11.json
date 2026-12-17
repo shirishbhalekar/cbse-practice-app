@@ -156,6 +156,237 @@
      "explanation": "Mixing of genes from two parents."
     }
    ]
+  },
+  {
+   "id": "s9-ch11-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch11-s3-01",
+     "q": "Reproduction ensures:",
+     "options": [
+      "Continuity of species",
+      "Growth only",
+      "Digestion",
+      "Breathing"
+     ],
+     "answer": 0,
+     "explanation": "Continuity."
+    },
+    {
+     "id": "s9-ch11-s3-02",
+     "q": "Asexual reproduction involves:",
+     "options": [
+      "One parent",
+      "Two parents",
+      "Gametes always",
+      "Fertilisation"
+     ],
+     "answer": 0,
+     "explanation": "Single."
+    },
+    {
+     "id": "s9-ch11-s3-03",
+     "q": "Binary fission occurs in:",
+     "options": [
+      "Amoeba",
+      "Humans",
+      "Mango",
+      "Frog"
+     ],
+     "answer": 0,
+     "explanation": "Splitting."
+    },
+    {
+     "id": "s9-ch11-s3-04",
+     "q": "Budding occurs in:",
+     "options": [
+      "Yeast and Hydra",
+      "Amoeba",
+      "Humans",
+      "Rose"
+     ],
+     "answer": 0,
+     "explanation": "Bud."
+    },
+    {
+     "id": "s9-ch11-s3-05",
+     "q": "Vegetative propagation by stem cuttings:",
+     "options": [
+      "Rose, sugarcane",
+      "Wheat",
+      "Rice",
+      "Mustard"
+     ],
+     "answer": 0,
+     "explanation": "Cutting."
+    },
+    {
+     "id": "s9-ch11-s3-06",
+     "q": "Fusion of gametes is:",
+     "options": [
+      "Fertilisation",
+      "Budding",
+      "Fission",
+      "Spore formation"
+     ],
+     "answer": 0,
+     "explanation": "Fertilisation."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch11-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch11-s4-01",
+     "q": "Male reproductive part of a flower:",
+     "options": [
+      "Stamen",
+      "Pistil",
+      "Sepal",
+      "Petal"
+     ],
+     "answer": 0,
+     "explanation": "Stamen."
+    },
+    {
+     "id": "s9-ch11-s4-02",
+     "q": "Female reproductive part:",
+     "options": [
+      "Pistil (carpel)",
+      "Stamen",
+      "Sepal",
+      "Petal"
+     ],
+     "answer": 0,
+     "explanation": "Carpel."
+    },
+    {
+     "id": "s9-ch11-s4-03",
+     "q": "Transfer of pollen to stigma:",
+     "options": [
+      "Pollination",
+      "Fertilisation",
+      "Germination",
+      "Budding"
+     ],
+     "answer": 0,
+     "explanation": "Pollination."
+    },
+    {
+     "id": "s9-ch11-s4-04",
+     "q": "After fertilisation, the ovary becomes the:",
+     "options": [
+      "Fruit",
+      "Seed",
+      "Flower",
+      "Root"
+     ],
+     "answer": 0,
+     "explanation": "Fruit."
+    },
+    {
+     "id": "s9-ch11-s4-05",
+     "q": "Ovule becomes the:",
+     "options": [
+      "Seed",
+      "Fruit",
+      "Leaf",
+      "Stem"
+     ],
+     "answer": 0,
+     "explanation": "Seed."
+    },
+    {
+     "id": "s9-ch11-s4-06",
+     "q": "Potato reproduces vegetatively through:",
+     "options": [
+      "Tuber (eyes)",
+      "Leaves",
+      "Seeds only",
+      "Roots only"
+     ],
+     "answer": 0,
+     "explanation": "Stem tuber."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch11-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch11-s5-01",
+     "q": "Sexual reproduction brings:",
+     "options": [
+      "Variation",
+      "Exact copies",
+      "No change",
+      "Only growth"
+     ],
+     "answer": 0,
+     "explanation": "Variation."
+    },
+    {
+     "id": "s9-ch11-s5-02",
+     "q": "Bryophyllum reproduces by:",
+     "options": [
+      "Leaf buds",
+      "Seeds only",
+      "Fission",
+      "Spores only"
+     ],
+     "answer": 0,
+     "explanation": "Leaf margins."
+    },
+    {
+     "id": "s9-ch11-s5-03",
+     "q": "Spore formation occurs in:",
+     "options": [
+      "Rhizopus (bread mould)",
+      "Humans",
+      "Mango",
+      "Cow"
+     ],
+     "answer": 0,
+     "explanation": "Fungus."
+    },
+    {
+     "id": "s9-ch11-s5-04",
+     "q": "Regeneration is shown by:",
+     "options": [
+      "Planaria",
+      "Humans",
+      "Dogs",
+      "Birds"
+     ],
+     "answer": 0,
+     "explanation": "Regrows."
+    },
+    {
+     "id": "s9-ch11-s5-05",
+     "q": "Self-pollination: pollen goes to:",
+     "options": [
+      "Same flower or plant",
+      "Another plant",
+      "Animal",
+      "Soil"
+     ],
+     "answer": 0,
+     "explanation": "Self."
+    },
+    {
+     "id": "s9-ch11-s5-06",
+     "q": "Grafting is used for:",
+     "options": [
+      "Combining desirable traits in plants",
+      "Animals",
+      "Bacteria",
+      "Fish"
+     ],
+     "answer": 0,
+     "explanation": "Horticulture."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Fulcrum is between load and effort."
     }
    ]
+  },
+  {
+   "id": "s9-ch07-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch07-s3-01",
+     "q": "Work = Force ×",
+     "options": [
+      "Displacement in direction of force",
+      "Time",
+      "Mass",
+      "Velocity"
+     ],
+     "answer": 0,
+     "explanation": "W = Fs."
+    },
+    {
+     "id": "s9-ch07-s3-02",
+     "q": "SI unit of work:",
+     "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+     ],
+     "answer": 0,
+     "explanation": "J."
+    },
+    {
+     "id": "s9-ch07-s3-03",
+     "q": "Kinetic energy =",
+     "options": [
+      "½mv²",
+      "mgh",
+      "mv",
+      "Fs²"
+     ],
+     "answer": 0,
+     "explanation": "KE."
+    },
+    {
+     "id": "s9-ch07-s3-04",
+     "q": "Potential energy (gravitational) =",
+     "options": [
+      "mgh",
+      "½mv²",
+      "mv",
+      "F/t"
+     ],
+     "answer": 0,
+     "explanation": "PE."
+    },
+    {
+     "id": "s9-ch07-s3-05",
+     "q": "Power =",
+     "options": [
+      "Work ÷ time",
+      "Work × time",
+      "Force × mass",
+      "Energy × time"
+     ],
+     "answer": 0,
+     "explanation": "Rate."
+    },
+    {
+     "id": "s9-ch07-s3-06",
+     "q": "SI unit of power:",
+     "options": [
+      "Watt",
+      "Joule",
+      "Newton",
+      "Volt"
+     ],
+     "answer": 0,
+     "explanation": "W."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch07-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch07-s4-01",
+     "q": "Work done when force ⟂ displacement:",
+     "options": [
+      "Zero",
+      "Maximum",
+      "Negative always",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "cos 90°."
+    },
+    {
+     "id": "s9-ch07-s4-02",
+     "q": "Lever with fulcrum between effort and load:",
+     "options": [
+      "Class I",
+      "Class II",
+      "Class III",
+      "Pulley"
+     ],
+     "answer": 0,
+     "explanation": "Seesaw."
+    },
+    {
+     "id": "s9-ch07-s4-03",
+     "q": "Mechanical advantage =",
+     "options": [
+      "Load ÷ Effort",
+      "Effort ÷ Load",
+      "Load × Effort",
+      "Work ÷ time"
+     ],
+     "answer": 0,
+     "explanation": "MA."
+    },
+    {
+     "id": "s9-ch07-s4-04",
+     "q": "Wheelbarrow is a ___ lever.",
+     "options": [
+      "Class II",
+      "Class I",
+      "Class III",
+      "Not a lever"
+     ],
+     "answer": 0,
+     "explanation": "Load in middle."
+    },
+    {
+     "id": "s9-ch07-s4-05",
+     "q": "KE of 2 kg at 5 m/s:",
+     "options": [
+      "25 J",
+      "10 J",
+      "50 J",
+      "5 J"
+     ],
+     "answer": 0,
+     "explanation": "½ × 2 × 25."
+    },
+    {
+     "id": "s9-ch07-s4-06",
+     "q": "Energy is conserved means:",
+     "options": [
+      "It changes form but total stays same",
+      "It disappears",
+      "It is created",
+      "It doubles"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch07-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch07-s5-01",
+     "q": "PE of 10 kg at 5 m (g = 10):",
+     "options": [
+      "500 J",
+      "50 J",
+      "5000 J",
+      "15 J"
+     ],
+     "answer": 0,
+     "explanation": "mgh."
+    },
+    {
+     "id": "s9-ch07-s5-02",
+     "q": "1 kWh =",
+     "options": [
+      "3.6 × 10⁶ J",
+      "1000 J",
+      "3600 J",
+      "10⁶ J"
+     ],
+     "answer": 0,
+     "explanation": "Unit of energy."
+    },
+    {
+     "id": "s9-ch07-s5-03",
+     "q": "Inclined plane helps by:",
+     "options": [
+      "Reducing effort over longer distance",
+      "Increasing effort",
+      "No benefit",
+      "Reducing distance"
+     ],
+     "answer": 0,
+     "explanation": "Ramp."
+    },
+    {
+     "id": "s9-ch07-s5-04",
+     "q": "Forceps is a ___ lever.",
+     "options": [
+      "Class III",
+      "Class I",
+      "Class II",
+      "Pulley"
+     ],
+     "answer": 0,
+     "explanation": "Effort in middle."
+    },
+    {
+     "id": "s9-ch07-s5-05",
+     "q": "Power of a 60 W bulb in 1 hour uses:",
+     "options": [
+      "0.06 kWh",
+      "60 kWh",
+      "6 kWh",
+      "0.6 kWh"
+     ],
+     "answer": 0,
+     "explanation": "60 Wh."
+    },
+    {
+     "id": "s9-ch07-s5-06",
+     "q": "A falling ball converts:",
+     "options": [
+      "PE to KE",
+      "KE to PE",
+      "Heat to PE",
+      "Sound to KE"
+     ],
+     "answer": 0,
+     "explanation": "Falling."
+    }
+   ]
   }
  ],
  "papers": [

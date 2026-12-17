@@ -156,6 +156,237 @@
      "explanation": "'Most' with plural countable nouns."
     }
    ]
+  },
+  {
+   "id": "e9-ch01-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch01-s3-01",
+     "q": "'___ students in my class like cricket.' (most of them)",
+     "options": [
+      "Most",
+      "Much",
+      "Little",
+      "Every"
+     ],
+     "answer": 0,
+     "explanation": "Countable plural."
+    },
+    {
+     "id": "e9-ch01-s3-02",
+     "q": "'There isn't ___ milk left.'",
+     "options": [
+      "much",
+      "many",
+      "few",
+      "a few"
+     ],
+     "answer": 0,
+     "explanation": "Uncountable."
+    },
+    {
+     "id": "e9-ch01-s3-03",
+     "q": "'___ boy was given a prize.' (each one)",
+     "options": [
+      "Every",
+      "All",
+      "Many",
+      "Few"
+     ],
+     "answer": 0,
+     "explanation": "Singular."
+    },
+    {
+     "id": "e9-ch01-s3-04",
+     "q": "'I have ___ friends here; I feel lonely.'",
+     "options": [
+      "few",
+      "a few",
+      "many",
+      "much"
+     ],
+     "answer": 0,
+     "explanation": "Negative sense."
+    },
+    {
+     "id": "e9-ch01-s3-05",
+     "q": "'She has ___ money to buy a book.' (enough)",
+     "options": [
+      "a little",
+      "little",
+      "few",
+      "many"
+     ],
+     "answer": 0,
+     "explanation": "Positive sense."
+    },
+    {
+     "id": "e9-ch01-s3-06",
+     "q": "'___ of the two answers is correct.'",
+     "options": [
+      "Either",
+      "Any",
+      "All",
+      "Every"
+     ],
+     "answer": 0,
+     "explanation": "Two options."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch01-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch01-s4-01",
+     "q": "'This is ___ best day of my life.'",
+     "options": [
+      "the",
+      "a",
+      "an",
+      "some"
+     ],
+     "answer": 0,
+     "explanation": "Superlative."
+    },
+    {
+     "id": "e9-ch01-s4-02",
+     "q": "'Can I have ___ water?'",
+     "options": [
+      "some",
+      "many",
+      "a",
+      "few"
+     ],
+     "answer": 0,
+     "explanation": "Offer/request."
+    },
+    {
+     "id": "e9-ch01-s4-03",
+     "q": "'Do you have ___ questions?'",
+     "options": [
+      "any",
+      "much",
+      "a",
+      "little"
+     ],
+     "answer": 0,
+     "explanation": "Questions."
+    },
+    {
+     "id": "e9-ch01-s4-04",
+     "q": "'___ apples are rotten.' (pointing near)",
+     "options": [
+      "These",
+      "This",
+      "That",
+      "Those far"
+     ],
+     "answer": 0,
+     "explanation": "Near plural."
+    },
+    {
+     "id": "e9-ch01-s4-05",
+     "q": "'He drank ___ whole bottle.'",
+     "options": [
+      "the",
+      "a few",
+      "many",
+      "few"
+     ],
+     "answer": 0,
+     "explanation": "Definite."
+    },
+    {
+     "id": "e9-ch01-s4-06",
+     "q": "'Neither ___ is suitable.'",
+     "options": [
+      "option",
+      "options",
+      "the options all",
+      "many options"
+     ],
+     "answer": 0,
+     "explanation": "Neither + singular."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch01-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch01-s5-01",
+     "q": "'I met ___ European tourist.'",
+     "options": [
+      "a",
+      "an",
+      "the only",
+      "some"
+     ],
+     "answer": 0,
+     "explanation": "'Yu' sound."
+    },
+    {
+     "id": "e9-ch01-s5-02",
+     "q": "'There are ___ chairs in the hall.' (large number)",
+     "options": [
+      "several",
+      "much",
+      "little",
+      "a little"
+     ],
+     "answer": 0,
+     "explanation": "Countable."
+    },
+    {
+     "id": "e9-ch01-s5-03",
+     "q": "'___ his books were wet.'",
+     "options": [
+      "All",
+      "Every",
+      "Each",
+      "Much"
+     ],
+     "answer": 0,
+     "explanation": "All + plural."
+    },
+    {
+     "id": "e9-ch01-s5-04",
+     "q": "'She speaks ___ languages.' (two)",
+     "options": [
+      "both",
+      "either",
+      "neither",
+      "each"
+     ],
+     "answer": 0,
+     "explanation": "Two together."
+    },
+    {
+     "id": "e9-ch01-s5-05",
+     "q": "'Give me ___ pen, please.' (any one)",
+     "options": [
+      "a",
+      "the",
+      "an",
+      "some"
+     ],
+     "answer": 0,
+     "explanation": "Indefinite."
+    },
+    {
+     "id": "e9-ch01-s5-06",
+     "q": "'___ water is needed for plants.' (sufficient)",
+     "options": [
+      "Enough",
+      "Many",
+      "Few",
+      "Several"
+     ],
+     "answer": 0,
+     "explanation": "Quantity."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Sellers try to attract buyers."
     }
    ]
+  },
+  {
+   "id": "ss9-ch09-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch09-s3-01",
+     "q": "Law of demand: price rises, quantity demanded:",
+     "options": [
+      "Falls",
+      "Rises",
+      "Same",
+      "Doubles"
+     ],
+     "answer": 0,
+     "explanation": "Inverse."
+    },
+    {
+     "id": "ss9-ch09-s3-02",
+     "q": "Law of supply: price rises, quantity supplied:",
+     "options": [
+      "Rises",
+      "Falls",
+      "Same",
+      "Zero"
+     ],
+     "answer": 0,
+     "explanation": "Direct."
+    },
+    {
+     "id": "ss9-ch09-s3-03",
+     "q": "Equilibrium price is where:",
+     "options": [
+      "Demand equals supply",
+      "Demand exceeds supply",
+      "Supply exceeds demand",
+      "Prices are zero"
+     ],
+     "answer": 0,
+     "explanation": "Balance."
+    },
+    {
+     "id": "ss9-ch09-s3-04",
+     "q": "Excess demand leads to:",
+     "options": [
+      "Price rise",
+      "Price fall",
+      "No change",
+      "Zero supply"
+     ],
+     "answer": 0,
+     "explanation": "Shortage."
+    },
+    {
+     "id": "ss9-ch09-s3-05",
+     "q": "Excess supply leads to:",
+     "options": [
+      "Price fall",
+      "Price rise",
+      "No change",
+      "Shortage"
+     ],
+     "answer": 0,
+     "explanation": "Surplus."
+    },
+    {
+     "id": "ss9-ch09-s3-06",
+     "q": "Inflation means:",
+     "options": [
+      "General rise in prices",
+      "Fall in prices",
+      "Stable prices",
+      "No money"
+     ],
+     "answer": 0,
+     "explanation": "Inflation."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch09-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch09-s4-01",
+     "q": "Onion prices rise after floods because:",
+     "options": [
+      "Supply falls",
+      "Demand falls",
+      "Supply rises",
+      "Tax falls"
+     ],
+     "answer": 0,
+     "explanation": "Supply shock."
+    },
+    {
+     "id": "ss9-ch09-s4-02",
+     "q": "Substitutes example:",
+     "options": [
+      "Tea and coffee",
+      "Car and petrol",
+      "Pen and ink",
+      "Shoes and laces"
+     ],
+     "answer": 0,
+     "explanation": "Substitutes."
+    },
+    {
+     "id": "ss9-ch09-s4-03",
+     "q": "Complements example:",
+     "options": [
+      "Car and petrol",
+      "Tea and coffee",
+      "Rice and wheat",
+      "Butter and margarine"
+     ],
+     "answer": 0,
+     "explanation": "Used together."
+    },
+    {
+     "id": "ss9-ch09-s4-04",
+     "q": "Government fixing maximum price is:",
+     "options": [
+      "Price ceiling",
+      "Price floor",
+      "Subsidy",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Ceiling."
+    },
+    {
+     "id": "ss9-ch09-s4-05",
+     "q": "MSP for farmers is a:",
+     "options": [
+      "Price floor",
+      "Price ceiling",
+      "Tax",
+      "Loan"
+     ],
+     "answer": 0,
+     "explanation": "Floor."
+    },
+    {
+     "id": "ss9-ch09-s4-06",
+     "q": "Demand increases with income for:",
+     "options": [
+      "Normal goods",
+      "Inferior goods",
+      "All goods",
+      "No goods"
+     ],
+     "answer": 0,
+     "explanation": "Normal."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch09-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch09-s5-01",
+     "q": "CPI measures:",
+     "options": [
+      "Change in consumer prices",
+      "Population",
+      "Exports",
+      "Rain"
+     ],
+     "answer": 0,
+     "explanation": "Index."
+    },
+    {
+     "id": "ss9-ch09-s5-02",
+     "q": "Monopoly means:",
+     "options": [
+      "Single seller",
+      "Many sellers",
+      "Two sellers",
+      "No seller"
+     ],
+     "answer": 0,
+     "explanation": "Mono."
+    },
+    {
+     "id": "ss9-ch09-s5-03",
+     "q": "Perfect competition has:",
+     "options": [
+      "Many buyers and sellers, identical goods",
+      "One seller",
+      "Two firms",
+      "No buyers"
+     ],
+     "answer": 0,
+     "explanation": "Perfect."
+    },
+    {
+     "id": "ss9-ch09-s5-04",
+     "q": "Festival season raises demand for sweets, so price tends to:",
+     "options": [
+      "Rise",
+      "Fall",
+      "Stay zero",
+      "Disappear"
+     ],
+     "answer": 0,
+     "explanation": "Demand up."
+    },
+    {
+     "id": "ss9-ch09-s5-05",
+     "q": "Black marketing happens during:",
+     "options": [
+      "Shortages with price controls",
+      "Surplus",
+      "Free markets",
+      "Deflation"
+     ],
+     "answer": 0,
+     "explanation": "Shortage."
+    },
+    {
+     "id": "ss9-ch09-s5-06",
+     "q": "Price signals help:",
+     "options": [
+      "Allocate resources",
+      "Stop trade",
+      "Create scarcity",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Markets."
+    }
+   ]
   }
  ],
  "papers": [

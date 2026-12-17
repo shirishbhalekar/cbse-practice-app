@@ -156,6 +156,237 @@
      "explanation": "Only it has a truth value."
     }
    ]
+  },
+  {
+   "id": "m9-ch09-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch09-s3-01",
+     "q": "A proposition is a statement that is:",
+     "options": [
+      "Either true or false",
+      "A question",
+      "A command",
+      "An exclamation"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "m9-ch09-s3-02",
+     "q": "Converse of 'If p then q':",
+     "options": [
+      "If q then p",
+      "If not p then not q",
+      "If not q then not p",
+      "p and q"
+     ],
+     "answer": 0,
+     "explanation": "Swap."
+    },
+    {
+     "id": "m9-ch09-s3-03",
+     "q": "Contrapositive of 'If p then q':",
+     "options": [
+      "If not q then not p",
+      "If q then p",
+      "If not p then not q",
+      "p or q"
+     ],
+     "answer": 0,
+     "explanation": "Equivalent."
+    },
+    {
+     "id": "m9-ch09-s3-04",
+     "q": "'If a figure is a square, it is a rectangle.' Converse:",
+     "options": [
+      "If a figure is a rectangle, it is a square.",
+      "If not a square, not a rectangle.",
+      "All rectangles are squares.",
+      "No squares are rectangles."
+     ],
+     "answer": 0,
+     "explanation": "Swap."
+    },
+    {
+     "id": "m9-ch09-s3-05",
+     "q": "Is the converse above true?",
+     "options": [
+      "No",
+      "Yes",
+      "Always",
+      "Cannot tell"
+     ],
+     "answer": 0,
+     "explanation": "Not all rectangles are squares."
+    },
+    {
+     "id": "m9-ch09-s3-06",
+     "q": "A counterexample shows a statement is:",
+     "options": [
+      "False",
+      "True",
+      "Proven",
+      "Converse"
+     ],
+     "answer": 0,
+     "explanation": "Disprove."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch09-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch09-s4-01",
+     "q": "'7 is prime' is a:",
+     "options": [
+      "True proposition",
+      "False proposition",
+      "Question",
+      "Not a proposition"
+     ],
+     "answer": 0,
+     "explanation": "True."
+    },
+    {
+     "id": "m9-ch09-s4-02",
+     "q": "'Close the door' is:",
+     "options": [
+      "Not a proposition",
+      "True proposition",
+      "False proposition",
+      "Converse"
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "m9-ch09-s4-03",
+     "q": "Negation of 'All birds fly':",
+     "options": [
+      "Some birds do not fly",
+      "No birds fly",
+      "All birds don't fly",
+      "Birds fly"
+     ],
+     "answer": 0,
+     "explanation": "Negation."
+    },
+    {
+     "id": "m9-ch09-s4-04",
+     "q": "Statement and its contrapositive are:",
+     "options": [
+      "Logically equivalent",
+      "Always opposite",
+      "Unrelated",
+      "Converses"
+     ],
+     "answer": 0,
+     "explanation": "Equivalent."
+    },
+    {
+     "id": "m9-ch09-s4-05",
+     "q": "'If n is even, n² is even.' Converse:",
+     "options": [
+      "If n² is even, n is even.",
+      "If n is odd, n² is odd.",
+      "n² is even.",
+      "n is even."
+     ],
+     "answer": 0,
+     "explanation": "Swap."
+    },
+    {
+     "id": "m9-ch09-s4-06",
+     "q": "A biconditional 'p if and only if q' means:",
+     "options": [
+      "Both p→q and q→p",
+      "Only p→q",
+      "Only q→p",
+      "Neither"
+     ],
+     "answer": 0,
+     "explanation": "Iff."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch09-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch09-s5-01",
+     "q": "Counterexample to 'All primes are odd':",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": "2 is even."
+    },
+    {
+     "id": "m9-ch09-s5-02",
+     "q": "'x + 2 = 5' (x unknown) is:",
+     "options": [
+      "An open sentence, not a proposition",
+      "Always true",
+      "Always false",
+      "Converse"
+     ],
+     "answer": 0,
+     "explanation": "Depends on x."
+    },
+    {
+     "id": "m9-ch09-s5-03",
+     "q": "If a statement is true, its converse is:",
+     "options": [
+      "Not necessarily true",
+      "Always true",
+      "Always false",
+      "Same"
+     ],
+     "answer": 0,
+     "explanation": "Independent."
+    },
+    {
+     "id": "m9-ch09-s5-04",
+     "q": "Negation of 'It is raining':",
+     "options": [
+      "It is not raining",
+      "It is snowing",
+      "It was raining",
+      "It will rain"
+     ],
+     "answer": 0,
+     "explanation": "Not."
+    },
+    {
+     "id": "m9-ch09-s5-05",
+     "q": "Converse of Pythagoras theorem is:",
+     "options": [
+      "True",
+      "False",
+      "Undefined",
+      "Not a statement"
+     ],
+     "answer": 0,
+     "explanation": "If a² + b² = c², right angle."
+    },
+    {
+     "id": "m9-ch09-s5-06",
+     "q": "'p and q' is true when:",
+     "options": [
+      "Both are true",
+      "Either is true",
+      "Both false",
+      "p false"
+     ],
+     "answer": 0,
+     "explanation": "Conjunction."
+    }
+   ]
   }
  ],
  "papers": [

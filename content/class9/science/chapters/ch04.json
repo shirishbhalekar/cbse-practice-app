@@ -156,6 +156,237 @@
      "explanation": "Deceleration/retardation."
     }
    ]
+  },
+  {
+   "id": "s9-ch04-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch04-s3-01",
+     "q": "Distance is a:",
+     "options": [
+      "Scalar",
+      "Vector",
+      "Force",
+      "Ratio"
+     ],
+     "answer": 0,
+     "explanation": "Magnitude."
+    },
+    {
+     "id": "s9-ch04-s3-02",
+     "q": "Displacement is a:",
+     "options": [
+      "Vector",
+      "Scalar",
+      "Constant",
+      "Speed"
+     ],
+     "answer": 0,
+     "explanation": "Direction."
+    },
+    {
+     "id": "s9-ch04-s3-03",
+     "q": "Velocity =",
+     "options": [
+      "Displacement ÷ time",
+      "Distance × time",
+      "Speed × time",
+      "Mass ÷ time"
+     ],
+     "answer": 0,
+     "explanation": "Rate."
+    },
+    {
+     "id": "s9-ch04-s3-04",
+     "q": "Acceleration SI unit:",
+     "options": [
+      "m/s²",
+      "m/s",
+      "m",
+      "N"
+     ],
+     "answer": 0,
+     "explanation": "Unit."
+    },
+    {
+     "id": "s9-ch04-s3-05",
+     "q": "Uniform motion: distance-time graph is:",
+     "options": [
+      "Straight line",
+      "Curve",
+      "Horizontal",
+      "Vertical"
+     ],
+     "answer": 0,
+     "explanation": "Constant slope."
+    },
+    {
+     "id": "s9-ch04-s3-06",
+     "q": "Slope of velocity-time graph gives:",
+     "options": [
+      "Acceleration",
+      "Distance",
+      "Speed",
+      "Mass"
+     ],
+     "answer": 0,
+     "explanation": "Slope."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch04-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch04-s4-01",
+     "q": "Area under v-t graph gives:",
+     "options": [
+      "Displacement",
+      "Acceleration",
+      "Force",
+      "Mass"
+     ],
+     "answer": 0,
+     "explanation": "Area."
+    },
+    {
+     "id": "s9-ch04-s4-02",
+     "q": "v = u + at; car from rest, a = 2 m/s², after 5 s:",
+     "options": [
+      "10 m/s",
+      "7 m/s",
+      "2.5 m/s",
+      "25 m/s"
+     ],
+     "answer": 0,
+     "explanation": "0 + 10."
+    },
+    {
+     "id": "s9-ch04-s4-03",
+     "q": "s = ut + ½at²; u = 0, a = 4, t = 3:",
+     "options": [
+      "18 m",
+      "12 m",
+      "36 m",
+      "6 m"
+     ],
+     "answer": 0,
+     "explanation": "½ × 4 × 9."
+    },
+    {
+     "id": "s9-ch04-s4-04",
+     "q": "Uniform circular motion has:",
+     "options": [
+      "Changing velocity",
+      "Constant velocity",
+      "No acceleration",
+      "Zero speed"
+     ],
+     "answer": 0,
+     "explanation": "Direction changes."
+    },
+    {
+     "id": "s9-ch04-s4-05",
+     "q": "Deceleration means:",
+     "options": [
+      "Negative acceleration",
+      "Positive acceleration",
+      "Zero speed",
+      "Constant speed"
+     ],
+     "answer": 0,
+     "explanation": "Slowing."
+    },
+    {
+     "id": "s9-ch04-s4-06",
+     "q": "Displacement can be:",
+     "options": [
+      "Zero even if distance is not",
+      "Never zero",
+      "Always equal to distance",
+      "Larger than distance"
+     ],
+     "answer": 0,
+     "explanation": "Round trip."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch04-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch04-s5-01",
+     "q": "v² − u² =",
+     "options": [
+      "2as",
+      "at",
+      "2at",
+      "as"
+     ],
+     "answer": 0,
+     "explanation": "Third equation."
+    },
+    {
+     "id": "s9-ch04-s5-02",
+     "q": "Average speed: 100 m in 20 s:",
+     "options": [
+      "5 m/s",
+      "2000 m/s",
+      "0.2 m/s",
+      "120 m/s"
+     ],
+     "answer": 0,
+     "explanation": "100/20."
+    },
+    {
+     "id": "s9-ch04-s5-03",
+     "q": "Speed of a body moving in a circle of radius r in time T:",
+     "options": [
+      "2πr/T",
+      "πr²/T",
+      "r/T",
+      "2r/T"
+     ],
+     "answer": 0,
+     "explanation": "Circumference/time."
+    },
+    {
+     "id": "s9-ch04-s5-04",
+     "q": "A body at rest has velocity:",
+     "options": [
+      "0",
+      "1",
+      "Constant non-zero",
+      "Infinite"
+     ],
+     "answer": 0,
+     "explanation": "Rest."
+    },
+    {
+     "id": "s9-ch04-s5-05",
+     "q": "Braking car from 20 m/s stops in 4 s; acceleration:",
+     "options": [
+      "−5 m/s²",
+      "5 m/s²",
+      "−80 m/s²",
+      "−4 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "(0 − 20)/4."
+    },
+    {
+     "id": "s9-ch04-s5-06",
+     "q": "Odometer measures:",
+     "options": [
+      "Distance",
+      "Displacement",
+      "Speed",
+      "Acceleration"
+     ],
+     "answer": 0,
+     "explanation": "Distance."
+    }
+   ]
   }
  ],
  "papers": [

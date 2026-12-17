@@ -156,6 +156,237 @@
      "explanation": "Maps represent places."
     }
    ]
+  },
+  {
+   "id": "ss9-ch01-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch01-s3-01",
+     "q": "Social science studies:",
+     "options": [
+      "Human society and relationships",
+      "Only rocks",
+      "Only chemicals",
+      "Only planets"
+     ],
+     "answer": 0,
+     "explanation": "Society."
+    },
+    {
+     "id": "ss9-ch01-s3-02",
+     "q": "History studies:",
+     "options": [
+      "The past",
+      "Only the future",
+      "Only maps",
+      "Only prices"
+     ],
+     "answer": 0,
+     "explanation": "Past."
+    },
+    {
+     "id": "ss9-ch01-s3-03",
+     "q": "Geography studies:",
+     "options": [
+      "Earth and human-environment relations",
+      "Only kings",
+      "Only laws",
+      "Only money"
+     ],
+     "answer": 0,
+     "explanation": "Space."
+    },
+    {
+     "id": "ss9-ch01-s3-04",
+     "q": "Political science studies:",
+     "options": [
+      "Government and power",
+      "Rocks",
+      "Weather",
+      "Atoms"
+     ],
+     "answer": 0,
+     "explanation": "Politics."
+    },
+    {
+     "id": "ss9-ch01-s3-05",
+     "q": "Economics studies:",
+     "options": [
+      "Production, distribution and consumption",
+      "Only stars",
+      "Only history",
+      "Only maps"
+     ],
+     "answer": 0,
+     "explanation": "Economy."
+    },
+    {
+     "id": "ss9-ch01-s3-06",
+     "q": "Social science helps us become:",
+     "options": [
+      "Informed citizens",
+      "Only scientists",
+      "Only engineers",
+      "Isolated"
+     ],
+     "answer": 0,
+     "explanation": "Citizenship."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch01-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch01-s4-01",
+     "q": "Primary sources are:",
+     "options": [
+      "Original records from the time",
+      "Later textbooks",
+      "Movies",
+      "Guesses"
+     ],
+     "answer": 0,
+     "explanation": "Original."
+    },
+    {
+     "id": "ss9-ch01-s4-02",
+     "q": "Secondary sources are:",
+     "options": [
+      "Interpretations of primary sources",
+      "Original letters",
+      "Coins found",
+      "Inscriptions"
+     ],
+     "answer": 0,
+     "explanation": "Later."
+    },
+    {
+     "id": "ss9-ch01-s4-03",
+     "q": "Interdisciplinary means:",
+     "options": [
+      "Using ideas from many subjects",
+      "One subject only",
+      "No subject",
+      "Science only"
+     ],
+     "answer": 0,
+     "explanation": "Linked."
+    },
+    {
+     "id": "ss9-ch01-s4-04",
+     "q": "Fieldwork in geography involves:",
+     "options": [
+      "Observing places directly",
+      "Only reading",
+      "Only memorising",
+      "Watching TV"
+     ],
+     "answer": 0,
+     "explanation": "Field."
+    },
+    {
+     "id": "ss9-ch01-s4-05",
+     "q": "Bias means:",
+     "options": [
+      "One-sided view",
+      "Balanced view",
+      "Fact",
+      "Evidence"
+     ],
+     "answer": 0,
+     "explanation": "Bias."
+    },
+    {
+     "id": "ss9-ch01-s4-06",
+     "q": "Critical thinking means:",
+     "options": [
+      "Questioning and evaluating evidence",
+      "Accepting everything",
+      "Ignoring facts",
+      "Copying"
+     ],
+     "answer": 0,
+     "explanation": "Thinking."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch01-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch01-s5-01",
+     "q": "Sociology studies:",
+     "options": [
+      "Groups and society",
+      "Atoms",
+      "Rocks",
+      "Stars"
+     ],
+     "answer": 0,
+     "explanation": "Society."
+    },
+    {
+     "id": "ss9-ch01-s5-02",
+     "q": "Maps are tools of:",
+     "options": [
+      "Geography",
+      "Chemistry",
+      "Music",
+      "Sports"
+     ],
+     "answer": 0,
+     "explanation": "Spatial."
+    },
+    {
+     "id": "ss9-ch01-s5-03",
+     "q": "Census data helps in:",
+     "options": [
+      "Planning",
+      "Painting",
+      "Cooking",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Population data."
+    },
+    {
+     "id": "ss9-ch01-s5-04",
+     "q": "Oral history comes from:",
+     "options": [
+      "People's memories and stories",
+      "Coins",
+      "Satellites",
+      "Fossils"
+     ],
+     "answer": 0,
+     "explanation": "Oral."
+    },
+    {
+     "id": "ss9-ch01-s5-05",
+     "q": "Social science methods include:",
+     "options": [
+      "Surveys, interviews, observation",
+      "Only lab tests",
+      "Only telescopes",
+      "Only computers"
+     ],
+     "answer": 0,
+     "explanation": "Methods."
+    },
+    {
+     "id": "ss9-ch01-s5-06",
+     "q": "Studying society helps solve:",
+     "options": [
+      "Social problems",
+      "Only maths",
+      "Only physics",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Purpose."
+    }
+   ]
   }
  ],
  "papers": [

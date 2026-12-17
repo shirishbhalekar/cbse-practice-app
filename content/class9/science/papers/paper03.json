@@ -1,0 +1,68 @@
+{
+ "id": "s9-paper03",
+ "title": "Practice Paper 3: Chapters 5 and 6",
+ "chapters": [
+  5,
+  6
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 5 (Exploring Mixtures and their Separation) and Chapter 6 (How Forces Affect Motion).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the method to separate (a) cream from milk (b) dyes in ink.",
+     "answer": "(a) centrifugation (b) chromatography.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "State Newton's second law.",
+     "answer": "Rate of change of momentum is proportional to applied force, F = ma.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Distinguish true solution, colloid and suspension (particle size and one property).",
+     "answer": "True: < 1 nm, no Tyndall. Colloid: 1–1000 nm, Tyndall effect. Suspension: > 1000 nm, settles.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A 50 g bullet leaves a 4 kg gun at 200 m/s. Find the recoil velocity.",
+     "answer": "0.05 × 200 = 4v; v = 2.5 m/s backwards.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "In a centrifuge, a test tube spins rapidly. Explain using inertia and force why denser particles collect at the bottom. Give two uses of centrifugation.",
+     "answer": "Denser particles have more inertia and tend to move outward in straight lines; the tube pushes them towards the centre less effectively, so they settle at the bottom (outer end). Uses: cream separation, blood tests, washing machine dryers.",
+     "scheme": [
+      "3 marks explanation",
+      "2 marks uses"
+     ]
+    }
+   ]
+  }
+ ]
+}

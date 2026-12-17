@@ -1,0 +1,70 @@
+{
+ "id": "s9-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Work, Energy, and Simple Machines) and Chapter 8 (Journey Inside the Atom).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the work done when a 20 N force moves a box 3 m in its direction.",
+     "answer": "60 J.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Write the electronic configuration of magnesium (Z = 12).",
+     "answer": "2, 8, 2.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Give one example each of Class I, II and III levers.",
+     "answer": "Seesaw/scissors; wheelbarrow/nutcracker; forceps/fishing rod.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "State three observations of Rutherford's gold foil experiment and conclusions.",
+     "answer": "Most α passed: atom mostly empty. Some deflected: positive centre. Very few bounced back: tiny dense nucleus.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A 2 kg ball is dropped from 20 m (g = 10 m/s²). Find PE at top and KE just before hitting the ground. Explain energy conservation. If the ball were made of atoms with mass number 12 and Z = 6, how many neutrons are in each atom?",
+     "answer": "PE = 400 J; KE = 400 J; total energy constant, PE converts to KE. Neutrons = 6.",
+     "scheme": [
+      "2 marks PE",
+      "1 mark KE",
+      "1 mark conservation",
+      "1 mark neutrons"
+     ]
+    }
+   ]
+  }
+ ]
+}

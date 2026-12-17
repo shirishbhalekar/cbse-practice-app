@@ -156,6 +156,237 @@
      "explanation": "Transparent × opaque."
     }
    ]
+  },
+  {
+   "id": "e9-ch07-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch07-s3-01",
+     "q": "Synonym of 'abundant':",
+     "options": [
+      "Plentiful",
+      "Scarce",
+      "Rare",
+      "Empty"
+     ],
+     "answer": 0,
+     "explanation": "Many."
+    },
+    {
+     "id": "e9-ch07-s3-02",
+     "q": "Antonym of 'transparent':",
+     "options": [
+      "Opaque",
+      "Clear",
+      "Visible",
+      "Bright"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e9-ch07-s3-03",
+     "q": "One who loves mankind:",
+     "options": [
+      "Philanthropist",
+      "Misanthrope",
+      "Atheist",
+      "Optimist"
+     ],
+     "answer": 0,
+     "explanation": "Lover of people."
+    },
+    {
+     "id": "e9-ch07-s3-04",
+     "q": "One who sees the bright side:",
+     "options": [
+      "Optimist",
+      "Pessimist",
+      "Realist",
+      "Cynic"
+     ],
+     "answer": 0,
+     "explanation": "Positive."
+    },
+    {
+     "id": "e9-ch07-s3-05",
+     "q": "Synonym of 'candid':",
+     "options": [
+      "Frank",
+      "Secretive",
+      "Rude",
+      "Shy"
+     ],
+     "answer": 0,
+     "explanation": "Honest."
+    },
+    {
+     "id": "e9-ch07-s3-06",
+     "q": "Antonym of 'expand':",
+     "options": [
+      "Contract",
+      "Grow",
+      "Spread",
+      "Increase"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch07-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch07-s4-01",
+     "q": "A place where birds are kept:",
+     "options": [
+      "Aviary",
+      "Apiary",
+      "Aquarium",
+      "Kennel"
+     ],
+     "answer": 0,
+     "explanation": "Birds."
+    },
+    {
+     "id": "e9-ch07-s4-02",
+     "q": "A place where bees are kept:",
+     "options": [
+      "Apiary",
+      "Aviary",
+      "Stable",
+      "Zoo"
+     ],
+     "answer": 0,
+     "explanation": "Bees."
+    },
+    {
+     "id": "e9-ch07-s4-03",
+     "q": "Synonym of 'diligent':",
+     "options": [
+      "Hardworking",
+      "Lazy",
+      "Careless",
+      "Idle"
+     ],
+     "answer": 0,
+     "explanation": "Industrious."
+    },
+    {
+     "id": "e9-ch07-s4-04",
+     "q": "Antonym of 'humble':",
+     "options": [
+      "Arrogant",
+      "Modest",
+      "Meek",
+      "Simple"
+     ],
+     "answer": 0,
+     "explanation": "Proud."
+    },
+    {
+     "id": "e9-ch07-s4-05",
+     "q": "Fear of heights:",
+     "options": [
+      "Acrophobia",
+      "Hydrophobia",
+      "Claustrophobia",
+      "Arachnophobia"
+     ],
+     "answer": 0,
+     "explanation": "Heights."
+    },
+    {
+     "id": "e9-ch07-s4-06",
+     "q": "Life story written by oneself:",
+     "options": [
+      "Autobiography",
+      "Biography",
+      "Novel",
+      "Diary"
+     ],
+     "answer": 0,
+     "explanation": "Self."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch07-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch07-s5-01",
+     "q": "One who does not believe in God:",
+     "options": [
+      "Atheist",
+      "Theist",
+      "Saint",
+      "Pilgrim"
+     ],
+     "answer": 0,
+     "explanation": "Atheist."
+    },
+    {
+     "id": "e9-ch07-s5-02",
+     "q": "Synonym of 'obsolete':",
+     "options": [
+      "Outdated",
+      "Modern",
+      "New",
+      "Fresh"
+     ],
+     "answer": 0,
+     "explanation": "Old."
+    },
+    {
+     "id": "e9-ch07-s5-03",
+     "q": "Antonym of 'genuine':",
+     "options": [
+      "Fake",
+      "Real",
+      "True",
+      "Authentic"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e9-ch07-s5-04",
+     "q": "Speech made without preparation:",
+     "options": [
+      "Extempore",
+      "Rehearsed",
+      "Written",
+      "Recited"
+     ],
+     "answer": 0,
+     "explanation": "Impromptu."
+    },
+    {
+     "id": "e9-ch07-s5-05",
+     "q": "A person who eats only plants:",
+     "options": [
+      "Vegetarian",
+      "Carnivore",
+      "Omnivore",
+      "Cannibal"
+     ],
+     "answer": 0,
+     "explanation": "Plant food."
+    },
+    {
+     "id": "e9-ch07-s5-06",
+     "q": "Synonym of 'brief':",
+     "options": [
+      "Short",
+      "Long",
+      "Lengthy",
+      "Endless"
+     ],
+     "answer": 0,
+     "explanation": "Concise."
+    }
+   ]
   }
  ],
  "papers": [

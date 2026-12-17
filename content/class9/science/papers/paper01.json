@@ -1,0 +1,69 @@
+{
+ "id": "s9-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Exploration: Entering the World of Secondary Science) and Chapter 2 (Cell: The Building Block of Life).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Write 0.000072 m in scientific notation and state its significant figures.",
+     "answer": "7.2 × 10⁻⁵ m; 2 significant figures.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Name the organelle: (a) powerhouse (b) protein synthesis.",
+     "answer": "(a) mitochondria (b) ribosomes.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Differentiate prokaryotic and eukaryotic cells (three points).",
+     "answer": "Prokaryotic: no nuclear membrane, no membrane-bound organelles, small (bacteria). Eukaryotic: true nucleus, organelles, larger.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Describe an experiment to show osmosis using a potato.",
+     "answer": "Hollow potato cup with sugar solution in a dish of water; water level in cup rises as water enters through cells.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A student measured a cell under a microscope five times: 21, 22, 20, 22, 21 μm. Find the mean. Discuss precision. Name two organelles the student would see only in a plant cell and their functions.",
+     "answer": "Mean 21.2 μm; readings close → precise. Cell wall (support), chloroplast (photosynthesis), large vacuole.",
+     "scheme": [
+      "2 marks mean",
+      "1 mark precision",
+      "2 marks organelles"
+     ]
+    }
+   ]
+  }
+ ]
+}

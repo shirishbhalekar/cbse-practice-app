@@ -156,6 +156,237 @@
      "explanation": "543 constituencies."
     }
    ]
+  },
+  {
+   "id": "ss9-ch07-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch07-s3-01",
+     "q": "Election Commission of India is:",
+     "options": [
+      "Independent constitutional body",
+      "Part of a party",
+      "Private company",
+      "A court"
+     ],
+     "answer": 0,
+     "explanation": "Article 324."
+    },
+    {
+     "id": "ss9-ch07-s3-02",
+     "q": "Model Code of Conduct applies:",
+     "options": [
+      "During elections",
+      "Always to citizens",
+      "Only to judges",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Election time."
+    },
+    {
+     "id": "ss9-ch07-s3-03",
+     "q": "Constituencies are drawn by:",
+     "options": [
+      "Delimitation Commission",
+      "Supreme Court",
+      "PM",
+      "Parties"
+     ],
+     "answer": 0,
+     "explanation": "Delimitation."
+    },
+    {
+     "id": "ss9-ch07-s3-04",
+     "q": "A by-election is held when:",
+     "options": [
+      "A seat falls vacant",
+      "Every year",
+      "Parliament dissolves always",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Vacancy."
+    },
+    {
+     "id": "ss9-ch07-s3-05",
+     "q": "Electoral roll is:",
+     "options": [
+      "List of eligible voters",
+      "List of candidates",
+      "Party list",
+      "Results"
+     ],
+     "answer": 0,
+     "explanation": "Voters list."
+    },
+    {
+     "id": "ss9-ch07-s3-06",
+     "q": "Minimum age to contest Lok Sabha:",
+     "options": [
+      "25",
+      "18",
+      "21",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "25 years."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch07-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch07-s4-01",
+     "q": "Nomination papers are filed by:",
+     "options": [
+      "Candidates",
+      "Voters",
+      "Judges",
+      "Police"
+     ],
+     "answer": 0,
+     "explanation": "Candidates."
+    },
+    {
+     "id": "ss9-ch07-s4-02",
+     "q": "Security deposit is:",
+     "options": [
+      "Money a candidate deposits",
+      "Voter fee",
+      "Tax",
+      "Fine"
+     ],
+     "answer": 0,
+     "explanation": "Deposit."
+    },
+    {
+     "id": "ss9-ch07-s4-03",
+     "q": "Campaigning stops ___ before polling.",
+     "options": [
+      "48 hours",
+      "1 week",
+      "1 hour",
+      "Never"
+     ],
+     "answer": 0,
+     "explanation": "Silence period."
+    },
+    {
+     "id": "ss9-ch07-s4-04",
+     "q": "Booth capturing is:",
+     "options": [
+      "Electoral malpractice",
+      "Legal",
+      "Voting method",
+      "Counting"
+     ],
+     "answer": 0,
+     "explanation": "Illegal."
+    },
+    {
+     "id": "ss9-ch07-s4-05",
+     "q": "Results are declared after:",
+     "options": [
+      "Counting of votes",
+      "Nomination",
+      "Campaign",
+      "Delimitation"
+     ],
+     "answer": 0,
+     "explanation": "Counting."
+    },
+    {
+     "id": "ss9-ch07-s4-06",
+     "q": "Recognised national parties get:",
+     "options": [
+      "Reserved symbols",
+      "Free seats",
+      "Courts",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "Symbols."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch07-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch07-s5-01",
+     "q": "Voter turnout means:",
+     "options": [
+      "Percentage of voters who voted",
+      "Number of candidates",
+      "Booths",
+      "Parties"
+     ],
+     "answer": 0,
+     "explanation": "Turnout."
+    },
+    {
+     "id": "ss9-ch07-s5-02",
+     "q": "Anti-defection law prevents:",
+     "options": [
+      "Elected members switching parties freely",
+      "Voting",
+      "Campaigning",
+      "Counting"
+     ],
+     "answer": 0,
+     "explanation": "10th Schedule."
+    },
+    {
+     "id": "ss9-ch07-s5-03",
+     "q": "Rajya Sabha members are elected by:",
+     "options": [
+      "MLAs",
+      "People directly",
+      "President",
+      "Judges"
+     ],
+     "answer": 0,
+     "explanation": "Indirect."
+    },
+    {
+     "id": "ss9-ch07-s5-04",
+     "q": "Free and fair election requires:",
+     "options": [
+      "Independent Election Commission",
+      "Government control",
+      "Army",
+      "Single party"
+     ],
+     "answer": 0,
+     "explanation": "Independence."
+    },
+    {
+     "id": "ss9-ch07-s5-05",
+     "q": "SVEEP programme of ECI promotes:",
+     "options": [
+      "Voter awareness",
+      "Taxes",
+      "Sports",
+      "Health"
+     ],
+     "answer": 0,
+     "explanation": "Education."
+    },
+    {
+     "id": "ss9-ch07-s5-06",
+     "q": "First-past-the-post means:",
+     "options": [
+      "Candidate with most votes wins",
+      "Majority over 50% needed",
+      "Lottery",
+      "Seniority"
+     ],
+     "answer": 0,
+     "explanation": "Plurality."
+    }
+   ]
   }
  ],
  "papers": [

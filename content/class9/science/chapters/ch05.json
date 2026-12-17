@@ -156,6 +156,237 @@
      "explanation": "Crystallisation gives pure crystals."
     }
    ]
+  },
+  {
+   "id": "s9-ch05-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch05-s3-01",
+     "q": "Mixture of salt and water is:",
+     "options": [
+      "Homogeneous",
+      "Heterogeneous",
+      "Compound",
+      "Element"
+     ],
+     "answer": 0,
+     "explanation": "Solution."
+    },
+    {
+     "id": "s9-ch05-s3-02",
+     "q": "Separating cream from milk:",
+     "options": [
+      "Centrifugation",
+      "Distillation",
+      "Sublimation",
+      "Chromatography"
+     ],
+     "answer": 0,
+     "explanation": "Spin."
+    },
+    {
+     "id": "s9-ch05-s3-03",
+     "q": "Separating dyes in ink:",
+     "options": [
+      "Chromatography",
+      "Filtration",
+      "Evaporation",
+      "Decantation"
+     ],
+     "answer": 0,
+     "explanation": "Different speeds."
+    },
+    {
+     "id": "s9-ch05-s3-04",
+     "q": "Separating two miscible liquids with different boiling points:",
+     "options": [
+      "Fractional distillation",
+      "Filtration",
+      "Magnet",
+      "Sieving"
+     ],
+     "answer": 0,
+     "explanation": "Distillation."
+    },
+    {
+     "id": "s9-ch05-s3-05",
+     "q": "Ammonium chloride from salt:",
+     "options": [
+      "Sublimation",
+      "Filtration",
+      "Centrifugation",
+      "Distillation"
+     ],
+     "answer": 0,
+     "explanation": "Sublimes."
+    },
+    {
+     "id": "s9-ch05-s3-06",
+     "q": "Oil and water separated using:",
+     "options": [
+      "Separating funnel",
+      "Filter paper",
+      "Magnet",
+      "Sieve"
+     ],
+     "answer": 0,
+     "explanation": "Immiscible."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch05-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch05-s4-01",
+     "q": "Tyndall effect is shown by:",
+     "options": [
+      "Colloids",
+      "True solutions",
+      "Pure water",
+      "Salt solution"
+     ],
+     "answer": 0,
+     "explanation": "Scattering."
+    },
+    {
+     "id": "s9-ch05-s4-02",
+     "q": "Milk is a:",
+     "options": [
+      "Colloid",
+      "True solution",
+      "Suspension",
+      "Element"
+     ],
+     "answer": 0,
+     "explanation": "Colloid."
+    },
+    {
+     "id": "s9-ch05-s4-03",
+     "q": "Suspension particles:",
+     "options": [
+      "Settle on standing",
+      "Never settle",
+      "Pass through filter",
+      "Are invisible"
+     ],
+     "answer": 0,
+     "explanation": "Suspension."
+    },
+    {
+     "id": "s9-ch05-s4-04",
+     "q": "Pure substance:",
+     "options": [
+      "Distilled water",
+      "Air",
+      "Sea water",
+      "Milk"
+     ],
+     "answer": 0,
+     "explanation": "Pure."
+    },
+    {
+     "id": "s9-ch05-s4-05",
+     "q": "Crystallisation is better than evaporation because:",
+     "options": [
+      "It gives pure crystals",
+      "It is faster",
+      "It uses no heat",
+      "It removes water only"
+     ],
+     "answer": 0,
+     "explanation": "Purity."
+    },
+    {
+     "id": "s9-ch05-s4-06",
+     "q": "Gases of air separated by:",
+     "options": [
+      "Fractional distillation of liquid air",
+      "Filtration",
+      "Sieving",
+      "Magnet"
+     ],
+     "answer": 0,
+     "explanation": "Liquid air."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch05-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch05-s5-01",
+     "q": "Solute particle size in true solution:",
+     "options": [
+      "< 1 nm",
+      "> 1000 nm",
+      "1–1000 nm",
+      "Visible"
+     ],
+     "answer": 0,
+     "explanation": "Tiny."
+    },
+    {
+     "id": "s9-ch05-s5-02",
+     "q": "Fog is a colloid of:",
+     "options": [
+      "Liquid in gas",
+      "Gas in liquid",
+      "Solid in gas",
+      "Solid in liquid"
+     ],
+     "answer": 0,
+     "explanation": "Aerosol."
+    },
+    {
+     "id": "s9-ch05-s5-03",
+     "q": "Alloys are:",
+     "options": [
+      "Mixtures",
+      "Compounds",
+      "Elements",
+      "Colloids only"
+     ],
+     "answer": 0,
+     "explanation": "Homogeneous mixtures."
+    },
+    {
+     "id": "s9-ch05-s5-04",
+     "q": "Chromatography is used in:",
+     "options": [
+      "Forensics and drug testing",
+      "Cooking only",
+      "Painting",
+      "Farming only"
+     ],
+     "answer": 0,
+     "explanation": "Uses."
+    },
+    {
+     "id": "s9-ch05-s5-05",
+     "q": "Concentration in g/L: 20 g in 500 mL:",
+     "options": [
+      "40 g/L",
+      "10 g/L",
+      "20 g/L",
+      "4 g/L"
+     ],
+     "answer": 0,
+     "explanation": "20/0.5."
+    },
+    {
+     "id": "s9-ch05-s5-06",
+     "q": "Water purification plant step to kill germs:",
+     "options": [
+      "Chlorination",
+      "Sedimentation",
+      "Filtration only",
+      "Loading"
+     ],
+     "answer": 0,
+     "explanation": "Disinfection."
+    }
+   ]
   }
  ],
  "papers": [

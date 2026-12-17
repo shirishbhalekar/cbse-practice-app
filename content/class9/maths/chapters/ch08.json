@@ -156,6 +156,237 @@
      "explanation": "Constant ratio → GP."
     }
    ]
+  },
+  {
+   "id": "m9-ch08-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch08-s3-01",
+     "q": "Next in 3, 7, 11, 15, …:",
+     "options": [
+      "19",
+      "18",
+      "21",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "AP, d = 4."
+    },
+    {
+     "id": "m9-ch08-s3-02",
+     "q": "Common difference of 10, 7, 4, …:",
+     "options": [
+      "−3",
+      "3",
+      "7",
+      "−7"
+     ],
+     "answer": 0,
+     "explanation": "7 − 10."
+    },
+    {
+     "id": "m9-ch08-s3-03",
+     "q": "n-th term of AP:",
+     "options": [
+      "a + (n − 1)d",
+      "a + nd",
+      "ar^(n−1)",
+      "n(a + l)/2"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "m9-ch08-s3-04",
+     "q": "10th term of 2, 5, 8, …:",
+     "options": [
+      "29",
+      "32",
+      "30",
+      "27"
+     ],
+     "answer": 0,
+     "explanation": "2 + 9 × 3."
+    },
+    {
+     "id": "m9-ch08-s3-05",
+     "q": "Sequence 2, 4, 8, 16 is:",
+     "options": [
+      "Geometric",
+      "Arithmetic",
+      "Constant",
+      "Random"
+     ],
+     "answer": 0,
+     "explanation": "Ratio 2."
+    },
+    {
+     "id": "m9-ch08-s3-06",
+     "q": "Sum of first n natural numbers:",
+     "options": [
+      "n(n + 1)/2",
+      "n²",
+      "n(n − 1)/2",
+      "2n"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch08-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch08-s4-01",
+     "q": "Sum of 1 + 2 + … + 50:",
+     "options": [
+      "1275",
+      "1250",
+      "2550",
+      "1225"
+     ],
+     "answer": 0,
+     "explanation": "50 × 51 ÷ 2."
+    },
+    {
+     "id": "m9-ch08-s4-02",
+     "q": "Sum of first n odd numbers:",
+     "options": [
+      "n²",
+      "n(n + 1)",
+      "2n",
+      "n²/2"
+     ],
+     "answer": 0,
+     "explanation": "Squares."
+    },
+    {
+     "id": "m9-ch08-s4-03",
+     "q": "Common ratio of 81, 27, 9, …:",
+     "options": [
+      "1/3",
+      "3",
+      "−3",
+      "27"
+     ],
+     "answer": 0,
+     "explanation": "27/81."
+    },
+    {
+     "id": "m9-ch08-s4-04",
+     "q": "Which is an AP?",
+     "options": [
+      "5, 9, 13, 17",
+      "1, 4, 9, 16",
+      "2, 6, 18",
+      "1, 1, 2, 3"
+     ],
+     "answer": 0,
+     "explanation": "d = 4."
+    },
+    {
+     "id": "m9-ch08-s4-05",
+     "q": "Fibonacci: next after 5, 8, 13:",
+     "options": [
+      "21",
+      "18",
+      "26",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "8 + 13."
+    },
+    {
+     "id": "m9-ch08-s4-06",
+     "q": "Term 47 in AP 2, 5, 8, …: position?",
+     "options": [
+      "16",
+      "15",
+      "17",
+      "47"
+     ],
+     "answer": 0,
+     "explanation": "2 + 3(n − 1) = 47."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch08-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch08-s5-01",
+     "q": "Sum of AP 3 + 7 + 11 + … 10 terms:",
+     "options": [
+      "210",
+      "200",
+      "220",
+      "190"
+     ],
+     "answer": 0,
+     "explanation": "5(6 + 36)."
+    },
+    {
+     "id": "m9-ch08-s5-02",
+     "q": "Savings ₹ 100 first month, +₹ 50 each month; 6th month:",
+     "options": [
+      "₹ 350",
+      "₹ 400",
+      "₹ 300",
+      "₹ 600"
+     ],
+     "answer": 0,
+     "explanation": "100 + 5 × 50."
+    },
+    {
+     "id": "m9-ch08-s5-03",
+     "q": "5th term of GP 3, 6, 12, …:",
+     "options": [
+      "48",
+      "24",
+      "96",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "3 × 2⁴."
+    },
+    {
+     "id": "m9-ch08-s5-04",
+     "q": "Triangular numbers: 1, 3, 6, 10, next:",
+     "options": [
+      "15",
+      "14",
+      "16",
+      "13"
+     ],
+     "answer": 0,
+     "explanation": "+5."
+    },
+    {
+     "id": "m9-ch08-s5-05",
+     "q": "Middle term of AP 4, 9, 14, 19, 24:",
+     "options": [
+      "14",
+      "9",
+      "19",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Third."
+    },
+    {
+     "id": "m9-ch08-s5-06",
+     "q": "If a = 7, d = 0, AP is:",
+     "options": [
+      "Constant",
+      "Increasing",
+      "Decreasing",
+      "Not an AP"
+     ],
+     "answer": 0,
+     "explanation": "All 7."
+    }
+   ]
   }
  ],
  "papers": [

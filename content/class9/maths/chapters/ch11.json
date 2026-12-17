@@ -156,6 +156,237 @@
      "explanation": "It may check every item."
     }
    ]
+  },
+  {
+   "id": "m9-ch11-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch11-s3-01",
+     "q": "An algorithm is:",
+     "options": [
+      "A step-by-step procedure",
+      "A random guess",
+      "A number",
+      "A graph"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "m9-ch11-s3-02",
+     "q": "Euclid's algorithm finds:",
+     "options": [
+      "HCF",
+      "LCM only",
+      "Square root",
+      "Prime factors"
+     ],
+     "answer": 0,
+     "explanation": "GCD."
+    },
+    {
+     "id": "m9-ch11-s3-03",
+     "q": "HCF(48, 18) by Euclid:",
+     "options": [
+      "6",
+      "3",
+      "12",
+      "18"
+     ],
+     "answer": 0,
+     "explanation": "48 = 2×18 + 12; 18 = 1×12 + 6; 12 = 2×6."
+    },
+    {
+     "id": "m9-ch11-s3-04",
+     "q": "A flowchart shows:",
+     "options": [
+      "Steps of an algorithm",
+      "Only data",
+      "Maps",
+      "Pictures"
+     ],
+     "answer": 0,
+     "explanation": "Diagram."
+    },
+    {
+     "id": "m9-ch11-s3-05",
+     "q": "An algorithm must:",
+     "options": [
+      "End after finite steps",
+      "Run forever",
+      "Be random",
+      "Have no input"
+     ],
+     "answer": 0,
+     "explanation": "Finite."
+    },
+    {
+     "id": "m9-ch11-s3-06",
+     "q": "Binary search works on:",
+     "options": [
+      "Sorted lists",
+      "Unsorted lists",
+      "Graphs only",
+      "Images"
+     ],
+     "answer": 0,
+     "explanation": "Sorted."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch11-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch11-s4-01",
+     "q": "Steps to check if n is even:",
+     "options": [
+      "Divide by 2, check remainder 0",
+      "Add 2",
+      "Square it",
+      "Multiply by 3"
+     ],
+     "answer": 0,
+     "explanation": "Remainder."
+    },
+    {
+     "id": "m9-ch11-s4-02",
+     "q": "Sorting arranges data in:",
+     "options": [
+      "Order",
+      "Random order",
+      "Circles",
+      "Graphs"
+     ],
+     "answer": 0,
+     "explanation": "Order."
+    },
+    {
+     "id": "m9-ch11-s4-03",
+     "q": "Sieve of Eratosthenes finds:",
+     "options": [
+      "Primes",
+      "Squares",
+      "HCF",
+      "Fractions"
+     ],
+     "answer": 0,
+     "explanation": "Primes."
+    },
+    {
+     "id": "m9-ch11-s4-04",
+     "q": "Input → process → ___",
+     "options": [
+      "Output",
+      "Error",
+      "Input",
+      "Loop"
+     ],
+     "answer": 0,
+     "explanation": "Model."
+    },
+    {
+     "id": "m9-ch11-s4-05",
+     "q": "Repeating steps in an algorithm is called a:",
+     "options": [
+      "Loop",
+      "Input",
+      "Output",
+      "Variable"
+     ],
+     "answer": 0,
+     "explanation": "Loop."
+    },
+    {
+     "id": "m9-ch11-s4-06",
+     "q": "Decision step in flowchart is shaped like a:",
+     "options": [
+      "Diamond",
+      "Circle",
+      "Rectangle",
+      "Arrow"
+     ],
+     "answer": 0,
+     "explanation": "Diamond."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch11-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch11-s5-01",
+     "q": "Linear search checks items:",
+     "options": [
+      "One by one",
+      "Middle first",
+      "Last only",
+      "Randomly"
+     ],
+     "answer": 0,
+     "explanation": "Sequential."
+    },
+    {
+     "id": "m9-ch11-s5-02",
+     "q": "Max comparisons in binary search for 16 items:",
+     "options": [
+      "4 (about log₂16)",
+      "16",
+      "8",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Halving."
+    },
+    {
+     "id": "m9-ch11-s5-03",
+     "q": "Indian mathematician known for kuttaka (algorithm):",
+     "options": [
+      "Aryabhata",
+      "Newton",
+      "Euclid",
+      "Gauss"
+     ],
+     "answer": 0,
+     "explanation": "Linear equations."
+    },
+    {
+     "id": "m9-ch11-s5-04",
+     "q": "HCF(35, 14) by Euclid:",
+     "options": [
+      "7",
+      "14",
+      "5",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "35 = 2×14 + 7."
+    },
+    {
+     "id": "m9-ch11-s5-05",
+     "q": "An efficient algorithm uses:",
+     "options": [
+      "Fewer steps",
+      "More steps",
+      "No steps",
+      "Random steps"
+     ],
+     "answer": 0,
+     "explanation": "Efficiency."
+    },
+    {
+     "id": "m9-ch11-s5-06",
+     "q": "Recipe for making tea is like an:",
+     "options": [
+      "Algorithm",
+      "Equation",
+      "Graph",
+      "Proof"
+     ],
+     "answer": 0,
+     "explanation": "Steps."
+    }
+   ]
   }
  ],
  "papers": [

@@ -1,0 +1,71 @@
+{
+ "id": "m9-paper01",
+ "title": "Practice Paper 1: Chapters 1 and 2",
+ "chapters": [
+  1,
+  2
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 1 (Orienting Yourself: The Use of Coordinates) and Chapter 2 (Introduction to Linear Polynomials).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find the distance between (2, 3) and (5, 7).",
+     "answer": "√(9 + 16) = 5.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the zero of p(x) = 3x − 12.",
+     "answer": "x = 4.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Plot A(1, 2), B(4, 2), C(4, 6). Name the figure ABC and find AC.",
+     "answer": "Right triangle at B; AC = √(9 + 16) = 5.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A phone plan charges ₹ 99 plus ₹ 2 per minute. Write the linear polynomial for cost C(m) and find the cost for 45 minutes.",
+     "answer": "C(m) = 2m + 99; C(45) = ₹ 189.",
+     "scheme": [
+      "1 mark",
+      "2 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "The line y = 2x − 4 is drawn on a graph. (a) Find where it cuts the x- and y-axes. (b) Find the distance between these two points. (c) In which quadrant does the point on the line with x = −1 lie?",
+     "answer": "(a) (2, 0) and (0, −4). (b) √(4 + 16) = 2√5. (c) x = −1, y = −6: quadrant III.",
+     "scheme": [
+      "2 marks",
+      "2 marks",
+      "1 mark"
+     ]
+    }
+   ]
+  }
+ ]
+}

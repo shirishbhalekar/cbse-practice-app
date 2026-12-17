@@ -156,6 +156,237 @@
      "explanation": "Cartilage is flexible connective tissue."
     }
    ]
+  },
+  {
+   "id": "s9-ch03-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch03-s3-01",
+     "q": "Group of similar cells performing a function:",
+     "options": [
+      "Tissue",
+      "Organ",
+      "System",
+      "Organism"
+     ],
+     "answer": 0,
+     "explanation": "Tissue."
+    },
+    {
+     "id": "s9-ch03-s3-02",
+     "q": "Meristematic tissue is responsible for:",
+     "options": [
+      "Growth",
+      "Storage only",
+      "Protection only",
+      "Transport only"
+     ],
+     "answer": 0,
+     "explanation": "Dividing cells."
+    },
+    {
+     "id": "s9-ch03-s3-03",
+     "q": "Xylem conducts:",
+     "options": [
+      "Water and minerals",
+      "Food",
+      "Hormones only",
+      "Air"
+     ],
+     "answer": 0,
+     "explanation": "Upward."
+    },
+    {
+     "id": "s9-ch03-s3-04",
+     "q": "Phloem conducts:",
+     "options": [
+      "Food",
+      "Water only",
+      "Minerals only",
+      "Gases"
+     ],
+     "answer": 0,
+     "explanation": "Translocation."
+    },
+    {
+     "id": "s9-ch03-s3-05",
+     "q": "Blood is a:",
+     "options": [
+      "Connective tissue",
+      "Epithelial tissue",
+      "Muscle tissue",
+      "Nervous tissue"
+     ],
+     "answer": 0,
+     "explanation": "Fluid connective."
+    },
+    {
+     "id": "s9-ch03-s3-06",
+     "q": "Neurons form:",
+     "options": [
+      "Nervous tissue",
+      "Muscle tissue",
+      "Bone",
+      "Blood"
+     ],
+     "answer": 0,
+     "explanation": "Nerve."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch03-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch03-s4-01",
+     "q": "Voluntary muscles are:",
+     "options": [
+      "Striated/skeletal",
+      "Smooth",
+      "Cardiac",
+      "Unstriated"
+     ],
+     "answer": 0,
+     "explanation": "Skeletal."
+    },
+    {
+     "id": "s9-ch03-s4-02",
+     "q": "Heart muscle is:",
+     "options": [
+      "Cardiac",
+      "Smooth",
+      "Skeletal",
+      "Epithelial"
+     ],
+     "answer": 0,
+     "explanation": "Cardiac."
+    },
+    {
+     "id": "s9-ch03-s4-03",
+     "q": "Tendon connects:",
+     "options": [
+      "Muscle to bone",
+      "Bone to bone",
+      "Skin to muscle",
+      "Nerve to muscle"
+     ],
+     "answer": 0,
+     "explanation": "Tendon."
+    },
+    {
+     "id": "s9-ch03-s4-04",
+     "q": "Ligament connects:",
+     "options": [
+      "Bone to bone",
+      "Muscle to bone",
+      "Skin",
+      "Nerve"
+     ],
+     "answer": 0,
+     "explanation": "Ligament."
+    },
+    {
+     "id": "s9-ch03-s4-05",
+     "q": "Epidermis in plants is a:",
+     "options": [
+      "Protective tissue",
+      "Conducting tissue",
+      "Meristem",
+      "Storage"
+     ],
+     "answer": 0,
+     "explanation": "Protection."
+    },
+    {
+     "id": "s9-ch03-s4-06",
+     "q": "Parenchyma stores:",
+     "options": [
+      "Food",
+      "Nothing",
+      "Only water",
+      "Only air"
+     ],
+     "answer": 0,
+     "explanation": "Storage."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch03-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch03-s5-01",
+     "q": "Squamous epithelium lines:",
+     "options": [
+      "Mouth and blood vessels",
+      "Bones",
+      "Muscles",
+      "Nerves"
+     ],
+     "answer": 0,
+     "explanation": "Lining."
+    },
+    {
+     "id": "s9-ch03-s5-02",
+     "q": "Cartilage is found in:",
+     "options": [
+      "Ear and nose",
+      "Teeth",
+      "Brain",
+      "Liver"
+     ],
+     "answer": 0,
+     "explanation": "Flexible."
+    },
+    {
+     "id": "s9-ch03-s5-03",
+     "q": "Collenchyma provides:",
+     "options": [
+      "Flexibility",
+      "Hardness",
+      "Transport",
+      "Storage only"
+     ],
+     "answer": 0,
+     "explanation": "Support."
+    },
+    {
+     "id": "s9-ch03-s5-04",
+     "q": "Sclerenchyma cells are:",
+     "options": [
+      "Dead, thick-walled",
+      "Living, thin",
+      "Green",
+      "Dividing"
+     ],
+     "answer": 0,
+     "explanation": "Husk of coconut."
+    },
+    {
+     "id": "s9-ch03-s5-05",
+     "q": "Smooth muscles are found in:",
+     "options": [
+      "Stomach and intestine walls",
+      "Arms",
+      "Legs",
+      "Heart"
+     ],
+     "answer": 0,
+     "explanation": "Involuntary."
+    },
+    {
+     "id": "s9-ch03-s5-06",
+     "q": "Apical meristem is at:",
+     "options": [
+      "Root and shoot tips",
+      "Bark",
+      "Leaves only",
+      "Flowers"
+     ],
+     "answer": 0,
+     "explanation": "Tips."
+    }
+   ]
   }
  ],
  "papers": [

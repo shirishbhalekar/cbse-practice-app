@@ -1,0 +1,68 @@
+{
+ "id": "ss9-paper04",
+ "title": "Practice Paper 4: Chapters 7 and 8",
+ "chapters": [
+  7,
+  8
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 7 (Elections) and Chapter 8 (Building Blocks in Economics: The Problem of Choice).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "What is the minimum age to vote and to contest Lok Sabha elections?",
+     "answer": "18; 25.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Define opportunity cost.",
+     "answer": "Value of the next best alternative given up when making a choice.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "State three functions of the Election Commission.",
+     "answer": "Prepares electoral rolls, conducts elections, enforces Model Code, recognises parties, allots symbols.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Explain the three central problems of an economy.",
+     "answer": "What to produce, how to produce, for whom to produce.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A government has a fixed budget and must choose between building hospitals and roads before elections. Explain this using scarcity and opportunity cost, and how elections make the government accountable for its choice.",
+     "answer": "Limited funds = scarcity; choosing hospitals means giving up roads (opportunity cost). Voters judge choices at elections; media and opposition question decisions; government must justify priorities.",
+     "scheme": [
+      "3 marks economics",
+      "2 marks accountability"
+     ]
+    }
+   ]
+  }
+ ]
+}

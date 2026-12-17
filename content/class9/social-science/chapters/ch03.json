@@ -156,6 +156,237 @@
      "explanation": "Retreating/NE monsoon."
     }
    ]
+  },
+  {
+   "id": "ss9-ch03-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch03-s3-01",
+     "q": "Layer of atmosphere where weather occurs:",
+     "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "answer": 0,
+     "explanation": "Lowest."
+    },
+    {
+     "id": "ss9-ch03-s3-02",
+     "q": "Ozone layer is in the:",
+     "options": [
+      "Stratosphere",
+      "Troposphere",
+      "Exosphere",
+      "Mesosphere"
+     ],
+     "answer": 0,
+     "explanation": "Ozone."
+    },
+    {
+     "id": "ss9-ch03-s3-03",
+     "q": "Temperature falls with height in troposphere at about:",
+     "options": [
+      "6.5 °C per km",
+      "1 °C per km",
+      "20 °C per km",
+      "No change"
+     ],
+     "answer": 0,
+     "explanation": "Lapse rate."
+    },
+    {
+     "id": "ss9-ch03-s3-04",
+     "q": "Factors affecting climate:",
+     "options": [
+      "Latitude, altitude, distance from sea",
+      "Language",
+      "Currency",
+      "Population"
+     ],
+     "answer": 0,
+     "explanation": "Factors."
+    },
+    {
+     "id": "ss9-ch03-s3-05",
+     "q": "Trade winds blow towards the:",
+     "options": [
+      "Equator",
+      "Poles",
+      "Mountains",
+      "Deserts only"
+     ],
+     "answer": 0,
+     "explanation": "Low pressure."
+    },
+    {
+     "id": "ss9-ch03-s3-06",
+     "q": "Monsoon means:",
+     "options": [
+      "Seasonal reversal of winds",
+      "Daily breeze",
+      "Cyclone",
+      "Tornado"
+     ],
+     "answer": 0,
+     "explanation": "Seasonal."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch03-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch03-s4-01",
+     "q": "Jet streams are:",
+     "options": [
+      "Fast upper-air winds",
+      "Ocean currents",
+      "Rivers",
+      "Clouds"
+     ],
+     "answer": 0,
+     "explanation": "Upper winds."
+    },
+    {
+     "id": "ss9-ch03-s4-02",
+     "q": "El Niño affects:",
+     "options": [
+      "Monsoon rainfall",
+      "Earthquakes",
+      "Tides",
+      "Ozone only"
+     ],
+     "answer": 0,
+     "explanation": "Pacific warming."
+    },
+    {
+     "id": "ss9-ch03-s4-03",
+     "q": "Relative humidity measured by:",
+     "options": [
+      "Hygrometer",
+      "Barometer",
+      "Anemometer",
+      "Rain gauge"
+     ],
+     "answer": 0,
+     "explanation": "Moisture."
+    },
+    {
+     "id": "ss9-ch03-s4-04",
+     "q": "Climate change means:",
+     "options": [
+      "Long-term changes in climate patterns",
+      "Daily weather",
+      "One storm",
+      "Seasons"
+     ],
+     "answer": 0,
+     "explanation": "Long-term."
+    },
+    {
+     "id": "ss9-ch03-s4-05",
+     "q": "India's climate is:",
+     "options": [
+      "Tropical monsoon",
+      "Polar",
+      "Mediterranean",
+      "Desert only"
+     ],
+     "answer": 0,
+     "explanation": "Monsoon."
+    },
+    {
+     "id": "ss9-ch03-s4-06",
+     "q": "Western disturbances cause rain in:",
+     "options": [
+      "North-west India in winter",
+      "Kerala in June",
+      "Tamil Nadu in October",
+      "Assam in May"
+     ],
+     "answer": 0,
+     "explanation": "Winter."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch03-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch03-s5-01",
+     "q": "Coriolis force deflects winds due to:",
+     "options": [
+      "Earth's rotation",
+      "Moon",
+      "Sun",
+      "Mountains"
+     ],
+     "answer": 0,
+     "explanation": "Rotation."
+    },
+    {
+     "id": "ss9-ch03-s5-02",
+     "q": "Greenhouse gases trap:",
+     "options": [
+      "Heat",
+      "Light only",
+      "Water",
+      "Sound"
+     ],
+     "answer": 0,
+     "explanation": "Infrared."
+    },
+    {
+     "id": "ss9-ch03-s5-03",
+     "q": "Mawsynram gets heavy rain due to:",
+     "options": [
+      "Orographic rainfall",
+      "Convection only",
+      "Cyclones only",
+      "Snow"
+     ],
+     "answer": 0,
+     "explanation": "Relief."
+    },
+    {
+     "id": "ss9-ch03-s5-04",
+     "q": "Rain-shadow region example:",
+     "options": [
+      "Leh / interior Deccan",
+      "Mumbai",
+      "Cherrapunji",
+      "Kerala coast"
+     ],
+     "answer": 0,
+     "explanation": "Leeward."
+    },
+    {
+     "id": "ss9-ch03-s5-05",
+     "q": "Heatwaves are increasing due to:",
+     "options": [
+      "Global warming",
+      "Cooling",
+      "More forests",
+      "Less sun"
+     ],
+     "answer": 0,
+     "explanation": "Warming."
+    },
+    {
+     "id": "ss9-ch03-s5-06",
+     "q": "Paris Agreement aims to limit warming to well below:",
+     "options": [
+      "2 °C",
+      "5 °C",
+      "10 °C",
+      "0 °C"
+     ],
+     "answer": 0,
+     "explanation": "Target."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Both add CO₂ and reduce absorption."
     }
    ]
+  },
+  {
+   "id": "s9-ch13-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch13-s3-01",
+     "q": "Earth's systems: atmosphere, hydrosphere, lithosphere and:",
+     "options": [
+      "Biosphere",
+      "Ionosphere only",
+      "Stratosphere",
+      "Core"
+     ],
+     "answer": 0,
+     "explanation": "Four spheres."
+    },
+    {
+     "id": "s9-ch13-s3-02",
+     "q": "Main source of energy for Earth:",
+     "options": [
+      "Sun",
+      "Moon",
+      "Core only",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Solar."
+    },
+    {
+     "id": "s9-ch13-s3-03",
+     "q": "Nitrogen cycle involves:",
+     "options": [
+      "Fixation, nitrification, denitrification",
+      "Only rain",
+      "Only photosynthesis",
+      "Only respiration"
+     ],
+     "answer": 0,
+     "explanation": "Steps."
+    },
+    {
+     "id": "s9-ch13-s3-04",
+     "q": "Carbon is stored in:",
+     "options": [
+      "Fossil fuels, oceans, living things",
+      "Only air",
+      "Only rocks",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "explanation": "Reservoirs."
+    },
+    {
+     "id": "s9-ch13-s3-05",
+     "q": "Energy flow in ecosystems is:",
+     "options": [
+      "Unidirectional",
+      "Cyclic",
+      "Backward",
+      "Random"
+     ],
+     "answer": 0,
+     "explanation": "One-way."
+    },
+    {
+     "id": "s9-ch13-s3-06",
+     "q": "Matter in ecosystems is:",
+     "options": [
+      "Recycled",
+      "Lost",
+      "Created",
+      "Destroyed"
+     ],
+     "answer": 0,
+     "explanation": "Cycles."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch13-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch13-s4-01",
+     "q": "Greenhouse gases include:",
+     "options": [
+      "CO₂, CH₄, water vapour",
+      "O₂ and N₂ only",
+      "Helium",
+      "Argon"
+     ],
+     "answer": 0,
+     "explanation": "GHGs."
+    },
+    {
+     "id": "s9-ch13-s4-02",
+     "q": "Ozone depletion is caused by:",
+     "options": [
+      "CFCs",
+      "Oxygen",
+      "Nitrogen",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "CFCs."
+    },
+    {
+     "id": "s9-ch13-s4-03",
+     "q": "Soil erosion is reduced by:",
+     "options": [
+      "Vegetation cover",
+      "Deforestation",
+      "Overgrazing",
+      "Mining"
+     ],
+     "answer": 0,
+     "explanation": "Roots."
+    },
+    {
+     "id": "s9-ch13-s4-04",
+     "q": "Biogeochemical cycle example:",
+     "options": [
+      "Water cycle",
+      "Life cycle of frog",
+      "Moon phases",
+      "Seasons"
+     ],
+     "answer": 0,
+     "explanation": "Cycle."
+    },
+    {
+     "id": "s9-ch13-s4-05",
+     "q": "Acid rain is caused by:",
+     "options": [
+      "SO₂ and NOₓ",
+      "Oxygen",
+      "CO",
+      "Helium"
+     ],
+     "answer": 0,
+     "explanation": "Oxides."
+    },
+    {
+     "id": "s9-ch13-s4-06",
+     "q": "Decomposers convert dead matter into:",
+     "options": [
+      "Nutrients",
+      "Plastic",
+      "Metal",
+      "Fuel only"
+     ],
+     "answer": 0,
+     "explanation": "Recycling."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch13-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch13-s5-01",
+     "q": "Plate tectonics shapes:",
+     "options": [
+      "Lithosphere",
+      "Biosphere only",
+      "Atmosphere",
+      "Ozone"
+     ],
+     "answer": 0,
+     "explanation": "Crust."
+    },
+    {
+     "id": "s9-ch13-s5-02",
+     "q": "Albedo is:",
+     "options": [
+      "Reflectivity of a surface",
+      "Temperature",
+      "Rainfall",
+      "Wind"
+     ],
+     "answer": 0,
+     "explanation": "Reflection."
+    },
+    {
+     "id": "s9-ch13-s5-03",
+     "q": "Photosynthesis removes ___ from air.",
+     "options": [
+      "CO₂",
+      "O₂",
+      "N₂",
+      "Ar"
+     ],
+     "answer": 0,
+     "explanation": "Carbon sink."
+    },
+    {
+     "id": "s9-ch13-s5-04",
+     "q": "Interactions among spheres example:",
+     "options": [
+      "Volcano releasing gases into air",
+      "A book",
+      "A car parked",
+      "A chair"
+     ],
+     "answer": 0,
+     "explanation": "Lithosphere-atmosphere."
+    },
+    {
+     "id": "s9-ch13-s5-05",
+     "q": "Sustainable use of Earth means:",
+     "options": [
+      "Using resources within natural limits",
+      "Using all",
+      "No use",
+      "Polluting"
+     ],
+     "answer": 0,
+     "explanation": "Limits."
+    },
+    {
+     "id": "s9-ch13-s5-06",
+     "q": "Water cycle is driven by:",
+     "options": [
+      "Solar energy and gravity",
+      "Moon only",
+      "Wind only",
+      "Core heat only"
+     ],
+     "answer": 0,
+     "explanation": "Drivers."
+    }
+   ]
   }
  ],
  "papers": [

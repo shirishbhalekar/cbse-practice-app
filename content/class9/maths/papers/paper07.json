@@ -1,0 +1,69 @@
+{
+ "id": "m9-paper07",
+ "title": "Practice Paper 7: Chapters 13 and 14",
+ "chapters": [
+  13,
+  14
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 13 (Two Variables, One Line) and Chapter 14 (Math of Space: Surface Area and Volume).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Find two solutions of x + 2y = 8.",
+     "answer": "(8, 0), (0, 4), (2, 3) (any two).",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "Find the volume of a cylinder of radius 7 cm and height 20 cm (π = 22/7).",
+     "answer": "3080 cm³.",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Solve: x + y = 14, x − y = 4. Interpret as the sum and difference of two numbers.",
+     "answer": "x = 9, y = 5.",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "Find the total surface area of a cone with r = 6 cm and h = 8 cm (π = 3.14).",
+     "answer": "l = 10; πr(l + r) = 3.14 × 6 × 16 = 301.44 cm².",
+     "scheme": [
+      "3 marks"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A water tank is a cuboid 2 m × 1.5 m × 1 m. (a) Find its capacity in litres. (b) Water flows in at 50 L per minute after 200 L is already present. Write a linear equation for volume V after t minutes. (c) When will it be full?",
+     "answer": "(a) 3 m³ = 3000 L. (b) V = 50t + 200. (c) 50t + 200 = 3000 → t = 56 min.",
+     "scheme": [
+      "1 mark",
+      "2 marks",
+      "2 marks"
+     ]
+    }
+   ]
+  }
+ ]
+}

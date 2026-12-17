@@ -156,6 +156,237 @@
      "explanation": "Newton's first law."
     }
    ]
+  },
+  {
+   "id": "s9-ch06-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch06-s3-01",
+     "q": "Newton's first law is the law of:",
+     "options": [
+      "Inertia",
+      "Acceleration",
+      "Action-reaction",
+      "Gravitation"
+     ],
+     "answer": 0,
+     "explanation": "Inertia."
+    },
+    {
+     "id": "s9-ch06-s3-02",
+     "q": "F = ma is Newton's:",
+     "options": [
+      "Second law",
+      "First law",
+      "Third law",
+      "Law of gravitation"
+     ],
+     "answer": 0,
+     "explanation": "Second."
+    },
+    {
+     "id": "s9-ch06-s3-03",
+     "q": "Action and reaction are:",
+     "options": [
+      "Equal and opposite on different bodies",
+      "On same body",
+      "Unequal",
+      "Same direction"
+     ],
+     "answer": 0,
+     "explanation": "Third law."
+    },
+    {
+     "id": "s9-ch06-s3-04",
+     "q": "Momentum =",
+     "options": [
+      "mass × velocity",
+      "mass × acceleration",
+      "force × time only",
+      "mass ÷ velocity"
+     ],
+     "answer": 0,
+     "explanation": "p = mv."
+    },
+    {
+     "id": "s9-ch06-s3-05",
+     "q": "SI unit of momentum:",
+     "options": [
+      "kg m/s",
+      "N",
+      "kg",
+      "m/s²"
+     ],
+     "answer": 0,
+     "explanation": "Unit."
+    },
+    {
+     "id": "s9-ch06-s3-06",
+     "q": "Passengers jerk forward when a bus stops due to:",
+     "options": [
+      "Inertia of motion",
+      "Gravity",
+      "Friction",
+      "Reaction"
+     ],
+     "answer": 0,
+     "explanation": "Inertia."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch06-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch06-s4-01",
+     "q": "Force on 5 kg with a = 2 m/s²:",
+     "options": [
+      "10 N",
+      "7 N",
+      "2.5 N",
+      "3 N"
+     ],
+     "answer": 0,
+     "explanation": "ma."
+    },
+    {
+     "id": "s9-ch06-s4-02",
+     "q": "Recoil of a gun is explained by:",
+     "options": [
+      "Third law / conservation of momentum",
+      "First law",
+      "Gravity",
+      "Friction"
+     ],
+     "answer": 0,
+     "explanation": "Recoil."
+    },
+    {
+     "id": "s9-ch06-s4-03",
+     "q": "Mass is a measure of:",
+     "options": [
+      "Inertia",
+      "Weight",
+      "Speed",
+      "Volume"
+     ],
+     "answer": 0,
+     "explanation": "Inertia."
+    },
+    {
+     "id": "s9-ch06-s4-04",
+     "q": "Impulse =",
+     "options": [
+      "Force × time",
+      "Mass × time",
+      "Force ÷ time",
+      "Mass × velocity²"
+     ],
+     "answer": 0,
+     "explanation": "Change in momentum."
+    },
+    {
+     "id": "s9-ch06-s4-05",
+     "q": "Cricketer pulls hands back while catching to:",
+     "options": [
+      "Increase time, reduce force",
+      "Increase force",
+      "Look stylish",
+      "Decrease time"
+     ],
+     "answer": 0,
+     "explanation": "Impulse."
+    },
+    {
+     "id": "s9-ch06-s4-06",
+     "q": "Unbalanced force causes:",
+     "options": [
+      "Acceleration",
+      "No change",
+      "Rest always",
+      "Constant velocity"
+     ],
+     "answer": 0,
+     "explanation": "Change."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch06-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch06-s5-01",
+     "q": "Momentum of 2 kg at 3 m/s:",
+     "options": [
+      "6 kg m/s",
+      "5",
+      "1.5",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "mv."
+    },
+    {
+     "id": "s9-ch06-s5-02",
+     "q": "Total momentum before and after collision (no external force):",
+     "options": [
+      "Conserved",
+      "Doubled",
+      "Lost",
+      "Zero always"
+     ],
+     "answer": 0,
+     "explanation": "Conservation."
+    },
+    {
+     "id": "s9-ch06-s5-03",
+     "q": "Rocket works on:",
+     "options": [
+      "Third law",
+      "First law",
+      "Zero law",
+      "Hooke's law"
+     ],
+     "answer": 0,
+     "explanation": "Thrust."
+    },
+    {
+     "id": "s9-ch06-s5-04",
+     "q": "Seat belts help by:",
+     "options": [
+      "Increasing stopping time",
+      "Increasing speed",
+      "Reducing mass",
+      "Adding force"
+     ],
+     "answer": 0,
+     "explanation": "Safety."
+    },
+    {
+     "id": "s9-ch06-s5-05",
+     "q": "1 N =",
+     "options": [
+      "1 kg m/s²",
+      "1 kg m/s",
+      "1 g cm/s²",
+      "10 kg m/s²"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "s9-ch06-s5-06",
+     "q": "Heavier objects have ___ inertia.",
+     "options": [
+      "More",
+      "Less",
+      "No",
+      "Same"
+     ],
+     "answer": 0,
+     "explanation": "Mass."
+    }
+   ]
   }
  ],
  "papers": [

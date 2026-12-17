@@ -1,0 +1,69 @@
+{
+ "id": "s9-paper02",
+ "title": "Practice Paper 2: Chapters 3 and 4",
+ "chapters": [
+  3,
+  4
+ ],
+ "durationMinutes": 30,
+ "totalMarks": 15,
+ "instructions": [
+  "This paper covers Chapter 3 (Tissues in Action) and Chapter 4 (Describing Motion Around Us).",
+  "All questions are compulsory. Show your working."
+ ],
+ "sections": [
+  {
+   "name": "A",
+   "title": "Questions",
+   "questions": [
+    {
+     "no": 1,
+     "marks": 2,
+     "q": "Name the tissues that transport water and food in plants.",
+     "answer": "Xylem, phloem.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 2,
+     "marks": 2,
+     "q": "A car accelerates from 10 m/s to 30 m/s in 5 s. Find acceleration.",
+     "answer": "4 m/s².",
+     "scheme": [
+      "2 marks"
+     ]
+    },
+    {
+     "no": 3,
+     "marks": 3,
+     "q": "Differentiate between striated, smooth and cardiac muscles.",
+     "answer": "Striated: voluntary, limbs. Smooth: involuntary, gut. Cardiac: involuntary, heart, branched.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 4,
+     "marks": 3,
+     "q": "A runner goes once around a circular track of radius 70 m in 88 s. Find distance, displacement and average speed (π = 22/7).",
+     "answer": "440 m; 0; 5 m/s.",
+     "scheme": [
+      "1 mark each"
+     ]
+    },
+    {
+     "no": 5,
+     "marks": 5,
+     "q": "A sprinter starts from rest and accelerates uniformly at 2 m/s² for 5 s, then runs at constant speed for 5 s. Find the maximum speed and total distance. Name the muscle type mainly working in the legs and why.",
+     "answer": "v = 10 m/s; s₁ = 25 m, s₂ = 50 m; total 75 m. Striated (skeletal) muscles: voluntary, fast contraction.",
+     "scheme": [
+      "2 marks speed",
+      "2 marks distance",
+      "1 mark muscle"
+     ]
+    }
+   ]
+  }
+ ]
+}

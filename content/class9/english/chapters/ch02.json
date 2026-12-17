@@ -156,6 +156,237 @@
      "explanation": "Strong deduction about the past."
     }
    ]
+  },
+  {
+   "id": "e9-ch02-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch02-s3-01",
+     "q": "'You ___ not shout in the library.' (prohibition)",
+     "options": [
+      "must",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Rule."
+    },
+    {
+     "id": "e9-ch02-s3-02",
+     "q": "'He ___ be the thief; he was with me.'",
+     "options": [
+      "can't",
+      "must",
+      "should",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Impossibility."
+    },
+    {
+     "id": "e9-ch02-s3-03",
+     "q": "'___ I borrow your book?' (polite)",
+     "options": [
+      "May",
+      "Must",
+      "Shall I have to",
+      "Ought"
+     ],
+     "answer": 0,
+     "explanation": "Permission."
+    },
+    {
+     "id": "e9-ch02-s3-04",
+     "q": "'You ___ have told me earlier.' (criticism)",
+     "options": [
+      "should",
+      "can",
+      "will",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Past advice."
+    },
+    {
+     "id": "e9-ch02-s3-05",
+     "q": "'She ___ swim when she was five.'",
+     "options": [
+      "could",
+      "can",
+      "must",
+      "shall"
+     ],
+     "answer": 0,
+     "explanation": "Past ability."
+    },
+    {
+     "id": "e9-ch02-s3-06",
+     "q": "'It ___ rain later; take an umbrella.'",
+     "options": [
+      "may",
+      "must not",
+      "shall",
+      "needn't"
+     ],
+     "answer": 0,
+     "explanation": "Possibility."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch02-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch02-s4-01",
+     "q": "'We ___ respect our elders.'",
+     "options": [
+      "ought to",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Duty."
+    },
+    {
+     "id": "e9-ch02-s4-02",
+     "q": "'You ___ come if you don't want to.'",
+     "options": [
+      "needn't",
+      "mustn't",
+      "can't",
+      "shouldn't have"
+     ],
+     "answer": 0,
+     "explanation": "No obligation."
+    },
+    {
+     "id": "e9-ch02-s4-03",
+     "q": "'___ you mind closing the door?'",
+     "options": [
+      "Would",
+      "Shall",
+      "Must",
+      "May"
+     ],
+     "answer": 0,
+     "explanation": "Polite."
+    },
+    {
+     "id": "e9-ch02-s4-04",
+     "q": "'He ___ have reached by now.' (deduction)",
+     "options": [
+      "must",
+      "can't",
+      "needn't",
+      "shall"
+     ],
+     "answer": 0,
+     "explanation": "Certainty."
+    },
+    {
+     "id": "e9-ch02-s4-05",
+     "q": "'I ___ help you tomorrow.' (willingness)",
+     "options": [
+      "will",
+      "must",
+      "might have",
+      "ought"
+     ],
+     "answer": 0,
+     "explanation": "Future."
+    },
+    {
+     "id": "e9-ch02-s4-06",
+     "q": "'You ___ wear a helmet while riding.' (law)",
+     "options": [
+      "must",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Obligation."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch02-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch02-s5-01",
+     "q": "'___ we start the meeting?' (suggestion)",
+     "options": [
+      "Shall",
+      "Must",
+      "Would",
+      "Need"
+     ],
+     "answer": 0,
+     "explanation": "Shall."
+    },
+    {
+     "id": "e9-ch02-s5-02",
+     "q": "'He ___ have missed the bus.' (possibility past)",
+     "options": [
+      "might",
+      "must not",
+      "shall",
+      "ought"
+     ],
+     "answer": 0,
+     "explanation": "Possibility."
+    },
+    {
+     "id": "e9-ch02-s5-03",
+     "q": "'Students ___ not use phones in the exam hall.'",
+     "options": [
+      "must",
+      "might",
+      "could",
+      "would"
+     ],
+     "answer": 0,
+     "explanation": "Prohibition."
+    },
+    {
+     "id": "e9-ch02-s5-04",
+     "q": "'When I was young, I ___ play for hours.' (habit)",
+     "options": [
+      "would",
+      "shall",
+      "must",
+      "may"
+     ],
+     "answer": 0,
+     "explanation": "Past habit."
+    },
+    {
+     "id": "e9-ch02-s5-05",
+     "q": "'You ___ to see a doctor.'",
+     "options": [
+      "ought",
+      "should",
+      "must",
+      "can"
+     ],
+     "answer": 0,
+     "explanation": "Ought to."
+    },
+    {
+     "id": "e9-ch02-s5-06",
+     "q": "'___ you help me with this?' (request)",
+     "options": [
+      "Could",
+      "Must",
+      "Shall",
+      "Ought"
+     ],
+     "answer": 0,
+     "explanation": "Polite request."
+    }
+   ]
   }
  ],
  "papers": [

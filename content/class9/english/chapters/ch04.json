@@ -156,6 +156,237 @@
      "explanation": "Prefer … to."
     }
    ]
+  },
+  {
+   "id": "e9-ch04-s3",
+   "mcqs": [
+    {
+     "id": "e9-ch04-s3-01",
+     "q": "Find the error: 'She don't like coffee.'",
+     "options": [
+      "don't → doesn't",
+      "She → Her",
+      "like → likes",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Agreement."
+    },
+    {
+     "id": "e9-ch04-s3-02",
+     "q": "Find the error: 'He is more taller than me.'",
+     "options": [
+      "more taller → taller",
+      "He → Him",
+      "than → then",
+      "me → I only"
+     ],
+     "answer": 0,
+     "explanation": "Double comparative."
+    },
+    {
+     "id": "e9-ch04-s3-03",
+     "q": "Omission: 'She went ___ market.'",
+     "options": [
+      "to the",
+      "on",
+      "at a",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "Missing words."
+    },
+    {
+     "id": "e9-ch04-s3-04",
+     "q": "Find the error: 'Each of the students have a book.'",
+     "options": [
+      "have → has",
+      "Each → All",
+      "book → books",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Each = singular."
+    },
+    {
+     "id": "e9-ch04-s3-05",
+     "q": "Omission: 'He is good ___ maths.'",
+     "options": [
+      "at",
+      "in",
+      "on",
+      "with"
+     ],
+     "answer": 0,
+     "explanation": "Preposition."
+    },
+    {
+     "id": "e9-ch04-s3-06",
+     "q": "Find the error: 'I am knowing the answer.'",
+     "options": [
+      "am knowing → know",
+      "I → Me",
+      "the → a",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Stative verb."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch04-s4",
+   "mcqs": [
+    {
+     "id": "e9-ch04-s4-01",
+     "q": "Find the error: 'The news are true.'",
+     "options": [
+      "are → is",
+      "The → A",
+      "true → truth",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Uncountable."
+    },
+    {
+     "id": "e9-ch04-s4-02",
+     "q": "Omission: 'I have been waiting ___ two hours.'",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Duration."
+    },
+    {
+     "id": "e9-ch04-s4-03",
+     "q": "Find the error: 'He has went home.'",
+     "options": [
+      "went → gone",
+      "has → have",
+      "home → house",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "V3."
+    },
+    {
+     "id": "e9-ch04-s4-04",
+     "q": "Omission: 'This is ___ honest man.'",
+     "options": [
+      "an",
+      "a",
+      "the",
+      "some"
+     ],
+     "answer": 0,
+     "explanation": "Silent h."
+    },
+    {
+     "id": "e9-ch04-s4-05",
+     "q": "Find the error: 'Neither of them were present.'",
+     "options": [
+      "were → was",
+      "Neither → Either",
+      "them → they",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Singular."
+    },
+    {
+     "id": "e9-ch04-s4-06",
+     "q": "Omission: 'She is the girl ___ won the race.'",
+     "options": [
+      "who",
+      "which",
+      "whom",
+      "whose"
+     ],
+     "answer": 0,
+     "explanation": "Relative pronoun."
+    }
+   ]
+  },
+  {
+   "id": "e9-ch04-s5",
+   "mcqs": [
+    {
+     "id": "e9-ch04-s5-01",
+     "q": "Find the error: 'Please return back the book.'",
+     "options": [
+      "Remove 'back'",
+      "return → returns",
+      "the → a",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Redundancy."
+    },
+    {
+     "id": "e9-ch04-s5-02",
+     "q": "Omission: 'He insisted ___ paying the bill.'",
+     "options": [
+      "on",
+      "for",
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "explanation": "Insist on."
+    },
+    {
+     "id": "e9-ch04-s5-03",
+     "q": "Find the error: 'Despite of the rain, we went.'",
+     "options": [
+      "Remove 'of'",
+      "went → go",
+      "rain → rains",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "Despite."
+    },
+    {
+     "id": "e9-ch04-s5-04",
+     "q": "Omission: 'We reached ___ station late.'",
+     "options": [
+      "the",
+      "to",
+      "at the to",
+      "on"
+     ],
+     "answer": 0,
+     "explanation": "Reach + object."
+    },
+    {
+     "id": "e9-ch04-s5-05",
+     "q": "Find the error: 'One of my friend is a doctor.'",
+     "options": [
+      "friend → friends",
+      "is → are",
+      "One → Ones",
+      "No error"
+     ],
+     "answer": 0,
+     "explanation": "One of + plural."
+    },
+    {
+     "id": "e9-ch04-s5-06",
+     "q": "Omission: 'If it rains, we ___ stay home.'",
+     "options": [
+      "will",
+      "would have",
+      "had",
+      "are"
+     ],
+     "answer": 0,
+     "explanation": "First conditional."
+    }
+   ]
   }
  ],
  "papers": [

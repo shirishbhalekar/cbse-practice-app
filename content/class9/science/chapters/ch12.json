@@ -156,6 +156,237 @@
      "explanation": "Angio = enclosed."
     }
    ]
+  },
+  {
+   "id": "s9-ch12-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch12-s3-01",
+     "q": "Basic unit of classification:",
+     "options": [
+      "Species",
+      "Kingdom",
+      "Genus",
+      "Order"
+     ],
+     "answer": 0,
+     "explanation": "Species."
+    },
+    {
+     "id": "s9-ch12-s3-02",
+     "q": "Binomial nomenclature by:",
+     "options": [
+      "Linnaeus",
+      "Darwin",
+      "Mendel",
+      "Whittaker"
+     ],
+     "answer": 0,
+     "explanation": "Carolus."
+    },
+    {
+     "id": "s9-ch12-s3-03",
+     "q": "Five-kingdom system by:",
+     "options": [
+      "Whittaker",
+      "Linnaeus",
+      "Haeckel",
+      "Aristotle"
+     ],
+     "answer": 0,
+     "explanation": "1969."
+    },
+    {
+     "id": "s9-ch12-s3-04",
+     "q": "Bacteria belong to:",
+     "options": [
+      "Monera",
+      "Protista",
+      "Fungi",
+      "Plantae"
+     ],
+     "answer": 0,
+     "explanation": "Prokaryotes."
+    },
+    {
+     "id": "s9-ch12-s3-05",
+     "q": "Mushrooms belong to:",
+     "options": [
+      "Fungi",
+      "Plantae",
+      "Monera",
+      "Animalia"
+     ],
+     "answer": 0,
+     "explanation": "Fungi."
+    },
+    {
+     "id": "s9-ch12-s3-06",
+     "q": "Scientific name of humans:",
+     "options": [
+      "Homo sapiens",
+      "Panthera leo",
+      "Mangifera indica",
+      "Rana tigrina"
+     ],
+     "answer": 0,
+     "explanation": "Humans."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch12-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch12-s4-01",
+     "q": "Vertebrates have a:",
+     "options": [
+      "Backbone",
+      "No backbone",
+      "Shell only",
+      "Exoskeleton only"
+     ],
+     "answer": 0,
+     "explanation": "Spine."
+    },
+    {
+     "id": "s9-ch12-s4-02",
+     "q": "Arthropods have:",
+     "options": [
+      "Jointed legs",
+      "No legs",
+      "Backbone",
+      "Feathers"
+     ],
+     "answer": 0,
+     "explanation": "Insects etc."
+    },
+    {
+     "id": "s9-ch12-s4-03",
+     "q": "Mammals have:",
+     "options": [
+      "Mammary glands and hair",
+      "Scales and gills",
+      "Feathers",
+      "Shells"
+     ],
+     "answer": 0,
+     "explanation": "Mammals."
+    },
+    {
+     "id": "s9-ch12-s4-04",
+     "q": "Flowering plants are:",
+     "options": [
+      "Angiosperms",
+      "Gymnosperms",
+      "Bryophytes",
+      "Algae"
+     ],
+     "answer": 0,
+     "explanation": "Angiosperms."
+    },
+    {
+     "id": "s9-ch12-s4-05",
+     "q": "Ferns belong to:",
+     "options": [
+      "Pteridophyta",
+      "Bryophyta",
+      "Angiosperms",
+      "Fungi"
+     ],
+     "answer": 0,
+     "explanation": "Vascular, no seeds."
+    },
+    {
+     "id": "s9-ch12-s4-06",
+     "q": "Hierarchy order: Kingdom, Phylum, Class, Order, ___, Genus, Species",
+     "options": [
+      "Family",
+      "Tribe",
+      "Group",
+      "Division"
+     ],
+     "answer": 0,
+     "explanation": "Family."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch12-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch12-s5-01",
+     "q": "Mosses are:",
+     "options": [
+      "Bryophytes",
+      "Pteridophytes",
+      "Gymnosperms",
+      "Angiosperms"
+     ],
+     "answer": 0,
+     "explanation": "Amphibians of plants."
+    },
+    {
+     "id": "s9-ch12-s5-02",
+     "q": "Pine is a:",
+     "options": [
+      "Gymnosperm",
+      "Angiosperm",
+      "Bryophyte",
+      "Alga"
+     ],
+     "answer": 0,
+     "explanation": "Naked seeds."
+    },
+    {
+     "id": "s9-ch12-s5-03",
+     "q": "Frog is an:",
+     "options": [
+      "Amphibian",
+      "Reptile",
+      "Mammal",
+      "Fish"
+     ],
+     "answer": 0,
+     "explanation": "Land and water."
+    },
+    {
+     "id": "s9-ch12-s5-04",
+     "q": "Snake is a:",
+     "options": [
+      "Reptile",
+      "Amphibian",
+      "Mammal",
+      "Bird"
+     ],
+     "answer": 0,
+     "explanation": "Scales."
+    },
+    {
+     "id": "s9-ch12-s5-05",
+     "q": "Starfish belongs to:",
+     "options": [
+      "Echinodermata",
+      "Pisces",
+      "Mollusca",
+      "Arthropoda"
+     ],
+     "answer": 0,
+     "explanation": "Spiny skin."
+    },
+    {
+     "id": "s9-ch12-s5-06",
+     "q": "Amoeba belongs to:",
+     "options": [
+      "Protista",
+      "Monera",
+      "Fungi",
+      "Animalia"
+     ],
+     "answer": 0,
+     "explanation": "Eukaryotic unicellular."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "Ordinate = y-coordinate."
     }
    ]
+  },
+  {
+   "id": "m9-ch01-s3",
+   "mcqs": [
+    {
+     "id": "m9-ch01-s3-01",
+     "q": "Point (−3, 5) lies in quadrant:",
+     "options": [
+      "II",
+      "I",
+      "III",
+      "IV"
+     ],
+     "answer": 0,
+     "explanation": "x < 0, y > 0."
+    },
+    {
+     "id": "m9-ch01-s3-02",
+     "q": "Abscissa of (7, −2):",
+     "options": [
+      "7",
+      "−2",
+      "5",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": "x-coordinate."
+    },
+    {
+     "id": "m9-ch01-s3-03",
+     "q": "Point on x-axis has:",
+     "options": [
+      "y = 0",
+      "x = 0",
+      "x = y",
+      "Both zero always"
+     ],
+     "answer": 0,
+     "explanation": "On x-axis."
+    },
+    {
+     "id": "m9-ch01-s3-04",
+     "q": "Distance between (0, 0) and (6, 8):",
+     "options": [
+      "10",
+      "14",
+      "2",
+      "48"
+     ],
+     "answer": 0,
+     "explanation": "√100."
+    },
+    {
+     "id": "m9-ch01-s3-05",
+     "q": "Midpoint of (2, 4) and (6, 8):",
+     "options": [
+      "(4, 6)",
+      "(8, 12)",
+      "(3, 4)",
+      "(2, 2)"
+     ],
+     "answer": 0,
+     "explanation": "Average."
+    },
+    {
+     "id": "m9-ch01-s3-06",
+     "q": "(0, −4) lies on:",
+     "options": [
+      "y-axis",
+      "x-axis",
+      "Quadrant III",
+      "Quadrant IV"
+     ],
+     "answer": 0,
+     "explanation": "x = 0."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch01-s4",
+   "mcqs": [
+    {
+     "id": "m9-ch01-s4-01",
+     "q": "Reflection of (3, 2) in x-axis:",
+     "options": [
+      "(3, −2)",
+      "(−3, 2)",
+      "(−3, −2)",
+      "(2, 3)"
+     ],
+     "answer": 0,
+     "explanation": "Change y sign."
+    },
+    {
+     "id": "m9-ch01-s4-02",
+     "q": "Distance between (1, 1) and (4, 5):",
+     "options": [
+      "5",
+      "7",
+      "3",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "√(9 + 16)."
+    },
+    {
+     "id": "m9-ch01-s4-03",
+     "q": "Quadrant of (−2, −7):",
+     "options": [
+      "III",
+      "II",
+      "IV",
+      "I"
+     ],
+     "answer": 0,
+     "explanation": "Both negative."
+    },
+    {
+     "id": "m9-ch01-s4-04",
+     "q": "Ordinate of (4, 9):",
+     "options": [
+      "9",
+      "4",
+      "13",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "y."
+    },
+    {
+     "id": "m9-ch01-s4-05",
+     "q": "Coordinate system was developed by:",
+     "options": [
+      "René Descartes",
+      "Euclid",
+      "Pythagoras",
+      "Newton"
+     ],
+     "answer": 0,
+     "explanation": "Cartesian."
+    },
+    {
+     "id": "m9-ch01-s4-06",
+     "q": "Distance of (−5, 12) from origin:",
+     "options": [
+      "13",
+      "17",
+      "7",
+      "60"
+     ],
+     "answer": 0,
+     "explanation": "√169."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch01-s5",
+   "mcqs": [
+    {
+     "id": "m9-ch01-s5-01",
+     "q": "Points (1, 2), (2, 4), (3, 6) lie on a:",
+     "options": [
+      "Straight line",
+      "Circle",
+      "Parabola",
+      "Square"
+     ],
+     "answer": 0,
+     "explanation": "y = 2x."
+    },
+    {
+     "id": "m9-ch01-s5-02",
+     "q": "Reflection of (−4, 1) in y-axis:",
+     "options": [
+      "(4, 1)",
+      "(−4, −1)",
+      "(4, −1)",
+      "(1, −4)"
+     ],
+     "answer": 0,
+     "explanation": "Change x sign."
+    },
+    {
+     "id": "m9-ch01-s5-03",
+     "q": "Point equidistant from axes in quadrant I:",
+     "options": [
+      "(3, 3)",
+      "(3, 0)",
+      "(0, 3)",
+      "(3, 1)"
+     ],
+     "answer": 0,
+     "explanation": "x = y."
+    },
+    {
+     "id": "m9-ch01-s5-04",
+     "q": "Distance between (2, −1) and (2, 5):",
+     "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": "Vertical."
+    },
+    {
+     "id": "m9-ch01-s5-05",
+     "q": "Area of rectangle with vertices (0,0), (4,0), (4,3), (0,3):",
+     "options": [
+      "12",
+      "7",
+      "14",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "4 × 3."
+    },
+    {
+     "id": "m9-ch01-s5-06",
+     "q": "Point where axes meet:",
+     "options": [
+      "Origin",
+      "Abscissa",
+      "Quadrant",
+      "Ordinate"
+     ],
+     "answer": 0,
+     "explanation": "(0, 0)."
+    }
+   ]
   }
  ],
  "papers": [

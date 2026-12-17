@@ -156,6 +156,237 @@
      "explanation": "K = °C + 273."
     }
    ]
+  },
+  {
+   "id": "s9-ch01-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch01-s3-01",
+     "q": "Secondary science asks us to:",
+     "options": [
+      "Explain 'why' with evidence",
+      "Memorise only",
+      "Avoid experiments",
+      "Guess"
+     ],
+     "answer": 0,
+     "explanation": "Reasoning."
+    },
+    {
+     "id": "s9-ch01-s3-02",
+     "q": "A good measurement includes:",
+     "options": [
+      "Number and unit",
+      "Only number",
+      "Only unit",
+      "Colour"
+     ],
+     "answer": 0,
+     "explanation": "Complete."
+    },
+    {
+     "id": "s9-ch01-s3-03",
+     "q": "SI unit of mass:",
+     "options": [
+      "Kilogram",
+      "Gram",
+      "Newton",
+      "Litre"
+     ],
+     "answer": 0,
+     "explanation": "kg."
+    },
+    {
+     "id": "s9-ch01-s3-04",
+     "q": "Precision means:",
+     "options": [
+      "Repeated measurements are close together",
+      "Being correct once",
+      "Using big numbers",
+      "Guessing well"
+     ],
+     "answer": 0,
+     "explanation": "Precision."
+    },
+    {
+     "id": "s9-ch01-s3-05",
+     "q": "Accuracy means:",
+     "options": [
+      "Close to the true value",
+      "Repeatable only",
+      "Large",
+      "Rounded"
+     ],
+     "answer": 0,
+     "explanation": "Accuracy."
+    },
+    {
+     "id": "s9-ch01-s3-06",
+     "q": "Significant figures show:",
+     "options": [
+      "Precision of a measurement",
+      "Colour",
+      "Mass only",
+      "Time only"
+     ],
+     "answer": 0,
+     "explanation": "Precision."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch01-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch01-s4-01",
+     "q": "1 km in metres:",
+     "options": [
+      "10³ m",
+      "10² m",
+      "10⁶ m",
+      "10 m"
+     ],
+     "answer": 0,
+     "explanation": "Kilo."
+    },
+    {
+     "id": "s9-ch01-s4-02",
+     "q": "1 mg in grams:",
+     "options": [
+      "10⁻³ g",
+      "10³ g",
+      "10⁻⁶ g",
+      "10 g"
+     ],
+     "answer": 0,
+     "explanation": "Milli."
+    },
+    {
+     "id": "s9-ch01-s4-03",
+     "q": "Scientific notation of 0.00045:",
+     "options": [
+      "4.5 × 10⁻⁴",
+      "45 × 10⁻⁵",
+      "4.5 × 10⁴",
+      "0.45 × 10⁻³"
+     ],
+     "answer": 0,
+     "explanation": "Standard form."
+    },
+    {
+     "id": "s9-ch01-s4-04",
+     "q": "Least count of a metre scale:",
+     "options": [
+      "1 mm",
+      "1 cm",
+      "1 m",
+      "0.1 mm"
+     ],
+     "answer": 0,
+     "explanation": "Smallest division."
+    },
+    {
+     "id": "s9-ch01-s4-05",
+     "q": "A hypothesis that survives many tests may become a:",
+     "options": [
+      "Theory",
+      "Guess",
+      "Opinion",
+      "Rumour"
+     ],
+     "answer": 0,
+     "explanation": "Theory."
+    },
+    {
+     "id": "s9-ch01-s4-06",
+     "q": "Safety goggles protect:",
+     "options": [
+      "Eyes",
+      "Hands",
+      "Feet",
+      "Ears"
+     ],
+     "answer": 0,
+     "explanation": "Lab safety."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch01-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch01-s5-01",
+     "q": "Derived unit of speed:",
+     "options": [
+      "m/s",
+      "kg",
+      "s",
+      "m"
+     ],
+     "answer": 0,
+     "explanation": "Derived."
+    },
+    {
+     "id": "s9-ch01-s5-02",
+     "q": "Density =",
+     "options": [
+      "Mass ÷ Volume",
+      "Volume ÷ Mass",
+      "Mass × Volume",
+      "Weight × Volume"
+     ],
+     "answer": 0,
+     "explanation": "Formula."
+    },
+    {
+     "id": "s9-ch01-s5-03",
+     "q": "Random errors can be reduced by:",
+     "options": [
+      "Taking averages of repeats",
+      "One reading",
+      "Changing units",
+      "Ignoring data"
+     ],
+     "answer": 0,
+     "explanation": "Average."
+    },
+    {
+     "id": "s9-ch01-s5-04",
+     "q": "A graph's independent variable goes on the:",
+     "options": [
+      "x-axis",
+      "y-axis",
+      "Title",
+      "Legend"
+     ],
+     "answer": 0,
+     "explanation": "Convention."
+    },
+    {
+     "id": "s9-ch01-s5-05",
+     "q": "Number of significant figures in 0.0230:",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "2, 3, 0."
+    },
+    {
+     "id": "s9-ch01-s5-06",
+     "q": "Science, technology and society are:",
+     "options": [
+      "Interlinked",
+      "Separate",
+      "Opposed",
+      "Unrelated"
+     ],
+     "answer": 0,
+     "explanation": "STS."
+    }
+   ]
   }
  ],
  "papers": [

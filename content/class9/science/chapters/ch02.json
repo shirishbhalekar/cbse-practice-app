@@ -156,6 +156,237 @@
      "explanation": "It lets some substances pass."
     }
    ]
+  },
+  {
+   "id": "s9-ch02-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch02-s3-01",
+     "q": "Cell was discovered by:",
+     "options": [
+      "Robert Hooke",
+      "Leeuwenhoek",
+      "Schleiden",
+      "Virchow"
+     ],
+     "answer": 0,
+     "explanation": "1665, cork."
+    },
+    {
+     "id": "s9-ch02-s3-02",
+     "q": "Powerhouse of the cell:",
+     "options": [
+      "Mitochondria",
+      "Ribosome",
+      "Nucleus",
+      "Golgi"
+     ],
+     "answer": 0,
+     "explanation": "ATP."
+    },
+    {
+     "id": "s9-ch02-s3-03",
+     "q": "Protein synthesis occurs on:",
+     "options": [
+      "Ribosomes",
+      "Lysosomes",
+      "Vacuoles",
+      "Cell wall"
+     ],
+     "answer": 0,
+     "explanation": "Ribosomes."
+    },
+    {
+     "id": "s9-ch02-s3-04",
+     "q": "Suicide bags of the cell:",
+     "options": [
+      "Lysosomes",
+      "Plastids",
+      "Mitochondria",
+      "Ribosomes"
+     ],
+     "answer": 0,
+     "explanation": "Enzymes."
+    },
+    {
+     "id": "s9-ch02-s3-05",
+     "q": "Cell wall of plants is made of:",
+     "options": [
+      "Cellulose",
+      "Protein",
+      "Fat",
+      "Chitin"
+     ],
+     "answer": 0,
+     "explanation": "Cellulose."
+    },
+    {
+     "id": "s9-ch02-s3-06",
+     "q": "Prokaryotes lack:",
+     "options": [
+      "A well-defined nucleus",
+      "Cytoplasm",
+      "Ribosomes",
+      "Membrane"
+     ],
+     "answer": 0,
+     "explanation": "Nucleoid."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch02-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch02-s4-01",
+     "q": "Cell membrane is:",
+     "options": [
+      "Selectively permeable",
+      "Fully permeable",
+      "Impermeable",
+      "Rigid"
+     ],
+     "answer": 0,
+     "explanation": "Selective."
+    },
+    {
+     "id": "s9-ch02-s4-02",
+     "q": "Osmosis is movement of:",
+     "options": [
+      "Water through a semi-permeable membrane",
+      "Solutes only",
+      "Gases only",
+      "Cells"
+     ],
+     "answer": 0,
+     "explanation": "Osmosis."
+    },
+    {
+     "id": "s9-ch02-s4-03",
+     "q": "Chloroplasts contain:",
+     "options": [
+      "Chlorophyll",
+      "Haemoglobin",
+      "Starch only",
+      "DNA only"
+     ],
+     "answer": 0,
+     "explanation": "Green."
+    },
+    {
+     "id": "s9-ch02-s4-04",
+     "q": "Golgi apparatus packages:",
+     "options": [
+      "Materials for transport",
+      "DNA",
+      "Light",
+      "Water only"
+     ],
+     "answer": 0,
+     "explanation": "Packaging."
+    },
+    {
+     "id": "s9-ch02-s4-05",
+     "q": "Cell theory: all cells arise from:",
+     "options": [
+      "Pre-existing cells",
+      "Non-living matter",
+      "Air",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Virchow."
+    },
+    {
+     "id": "s9-ch02-s4-06",
+     "q": "Genetic material is in the:",
+     "options": [
+      "Nucleus",
+      "Vacuole",
+      "Cell wall",
+      "Lysosome"
+     ],
+     "answer": 0,
+     "explanation": "DNA."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch02-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch02-s5-01",
+     "q": "A cell in hypotonic solution:",
+     "options": [
+      "Swells",
+      "Shrinks",
+      "Stays same",
+      "Bursts always (plant)"
+     ],
+     "answer": 0,
+     "explanation": "Water enters."
+    },
+    {
+     "id": "s9-ch02-s5-02",
+     "q": "Plasmolysis is:",
+     "options": [
+      "Shrinking of cytoplasm in plant cell",
+      "Swelling",
+      "Division",
+      "Photosynthesis"
+     ],
+     "answer": 0,
+     "explanation": "Water loss."
+    },
+    {
+     "id": "s9-ch02-s5-03",
+     "q": "Endoplasmic reticulum types:",
+     "options": [
+      "Rough and smooth",
+      "Hot and cold",
+      "Large and small",
+      "Red and white"
+     ],
+     "answer": 0,
+     "explanation": "RER, SER."
+    },
+    {
+     "id": "s9-ch02-s5-04",
+     "q": "Largest cell:",
+     "options": [
+      "Ostrich egg",
+      "Nerve cell",
+      "Bacterium",
+      "RBC"
+     ],
+     "answer": 0,
+     "explanation": "Single cell."
+    },
+    {
+     "id": "s9-ch02-s5-05",
+     "q": "Longest cell in humans:",
+     "options": [
+      "Nerve cell",
+      "RBC",
+      "Skin cell",
+      "Liver cell"
+     ],
+     "answer": 0,
+     "explanation": "Neuron."
+    },
+    {
+     "id": "s9-ch02-s5-06",
+     "q": "Plastids are found in:",
+     "options": [
+      "Plant cells",
+      "Animal cells",
+      "Viruses",
+      "Bacteria only"
+     ],
+     "answer": 0,
+     "explanation": "Plants."
+    }
+   ]
   }
  ],
  "papers": [

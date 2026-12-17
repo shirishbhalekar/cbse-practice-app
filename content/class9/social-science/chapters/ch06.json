@@ -156,6 +156,237 @@
      "explanation": "Peaceful change of government."
     }
    ]
+  },
+  {
+   "id": "ss9-ch06-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch06-s3-01",
+     "q": "Democracy is:",
+     "options": [
+      "Government by the people",
+      "Rule by one",
+      "Rule by army",
+      "Rule by priests"
+     ],
+     "answer": 0,
+     "explanation": "Lincoln."
+    },
+    {
+     "id": "ss9-ch06-s3-02",
+     "q": "A key feature of democracy:",
+     "options": [
+      "Free and fair elections",
+      "Hereditary rule",
+      "Censorship",
+      "One party only"
+     ],
+     "answer": 0,
+     "explanation": "Elections."
+    },
+    {
+     "id": "ss9-ch06-s3-03",
+     "q": "Rule of law means:",
+     "options": [
+      "Law is above everyone",
+      "Ruler above law",
+      "No laws",
+      "Only some follow law"
+     ],
+     "answer": 0,
+     "explanation": "Equality."
+    },
+    {
+     "id": "ss9-ch06-s3-04",
+     "q": "Universal adult franchise:",
+     "options": [
+      "One person, one vote",
+      "Vote by wealth",
+      "Only men",
+      "Only educated"
+     ],
+     "answer": 0,
+     "explanation": "Equality."
+    },
+    {
+     "id": "ss9-ch06-s3-05",
+     "q": "In a democracy, rights are protected by:",
+     "options": [
+      "Constitution and courts",
+      "Army",
+      "King",
+      "Police alone"
+     ],
+     "answer": 0,
+     "explanation": "Courts."
+    },
+    {
+     "id": "ss9-ch06-s3-06",
+     "q": "Majority rule must respect:",
+     "options": [
+      "Minority rights",
+      "Only majority",
+      "Nobody",
+      "Army"
+     ],
+     "answer": 0,
+     "explanation": "Balance."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch06-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch06-s4-01",
+     "q": "Accountability means rulers:",
+     "options": [
+      "Answer to people",
+      "Do what they like",
+      "Hide decisions",
+      "Rule forever"
+     ],
+     "answer": 0,
+     "explanation": "Accountable."
+    },
+    {
+     "id": "ss9-ch06-s4-02",
+     "q": "Free press helps democracy by:",
+     "options": [
+      "Informing citizens",
+      "Spreading rumours",
+      "Supporting dictators",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Information."
+    },
+    {
+     "id": "ss9-ch06-s4-03",
+     "q": "Separation of powers among:",
+     "options": [
+      "Legislature, executive, judiciary",
+      "Army, police, court",
+      "Centre, state, local",
+      "Parties"
+     ],
+     "answer": 0,
+     "explanation": "Organs."
+    },
+    {
+     "id": "ss9-ch06-s4-04",
+     "q": "Direct democracy is practised in:",
+     "options": [
+      "Gram Sabha (locally)",
+      "Parliament",
+      "Supreme Court",
+      "Cabinet"
+     ],
+     "answer": 0,
+     "explanation": "Direct."
+    },
+    {
+     "id": "ss9-ch06-s4-05",
+     "q": "Dignity of the individual is a value of:",
+     "options": [
+      "Democracy",
+      "Dictatorship",
+      "Monarchy",
+      "Colonialism"
+     ],
+     "answer": 0,
+     "explanation": "Value."
+    },
+    {
+     "id": "ss9-ch06-s4-06",
+     "q": "Pluralism means:",
+     "options": [
+      "Many groups and views coexist",
+      "One view only",
+      "No views",
+      "Army rule"
+     ],
+     "answer": 0,
+     "explanation": "Diversity."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch06-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch06-s5-01",
+     "q": "Democracy allows correction of mistakes through:",
+     "options": [
+      "Elections and debate",
+      "Force",
+      "Silence",
+      "Censorship"
+     ],
+     "answer": 0,
+     "explanation": "Correction."
+    },
+    {
+     "id": "ss9-ch06-s5-02",
+     "q": "Ancient Indian republics (ganas) had:",
+     "options": [
+      "Assemblies",
+      "Emperors",
+      "Parliaments like today",
+      "Dictators"
+     ],
+     "answer": 0,
+     "explanation": "Sabha."
+    },
+    {
+     "id": "ss9-ch06-s5-03",
+     "q": "Citizens' participation includes:",
+     "options": [
+      "Voting, protest, petitions",
+      "Only paying tax",
+      "Nothing",
+      "Violence"
+     ],
+     "answer": 0,
+     "explanation": "Participation."
+    },
+    {
+     "id": "ss9-ch06-s5-04",
+     "q": "Fundamental Rights are essential because they:",
+     "options": [
+      "Protect individuals from misuse of power",
+      "Help rulers",
+      "Limit citizens",
+      "Create kings"
+     ],
+     "answer": 0,
+     "explanation": "Protection."
+    },
+    {
+     "id": "ss9-ch06-s5-05",
+     "q": "Constitutional democracy means:",
+     "options": [
+      "Government limited by a constitution",
+      "Unlimited rulers",
+      "No rules",
+      "Military rule"
+     ],
+     "answer": 0,
+     "explanation": "Limits."
+    },
+    {
+     "id": "ss9-ch06-s5-06",
+     "q": "A challenge to democracy:",
+     "options": [
+      "Corruption",
+      "Elections",
+      "Free press",
+      "Courts"
+     ],
+     "answer": 0,
+     "explanation": "Challenge."
+    }
+   ]
   }
  ],
  "papers": [

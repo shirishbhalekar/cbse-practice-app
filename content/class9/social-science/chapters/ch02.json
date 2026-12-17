@@ -156,6 +156,237 @@
      "explanation": "Focus is underground; epicentre above it."
     }
    ]
+  },
+  {
+   "id": "ss9-ch02-s3",
+   "mcqs": [
+    {
+     "id": "ss9-ch02-s3-01",
+     "q": "Forces from inside Earth are:",
+     "options": [
+      "Endogenic",
+      "Exogenic",
+      "Solar",
+      "Lunar"
+     ],
+     "answer": 0,
+     "explanation": "Internal."
+    },
+    {
+     "id": "ss9-ch02-s3-02",
+     "q": "Weathering and erosion are:",
+     "options": [
+      "Exogenic processes",
+      "Endogenic",
+      "Volcanic only",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "External."
+    },
+    {
+     "id": "ss9-ch02-s3-03",
+     "q": "Earth's outermost layer:",
+     "options": [
+      "Crust",
+      "Mantle",
+      "Core",
+      "Asthenosphere"
+     ],
+     "answer": 0,
+     "explanation": "Crust."
+    },
+    {
+     "id": "ss9-ch02-s3-04",
+     "q": "Fold mountains form due to:",
+     "options": [
+      "Compression of plates",
+      "Rivers",
+      "Wind",
+      "Glaciers only"
+     ],
+     "answer": 0,
+     "explanation": "Collision."
+    },
+    {
+     "id": "ss9-ch02-s3-05",
+     "q": "Earthquakes are measured by:",
+     "options": [
+      "Seismograph",
+      "Barometer",
+      "Thermometer",
+      "Anemometer"
+     ],
+     "answer": 0,
+     "explanation": "Seismograph."
+    },
+    {
+     "id": "ss9-ch02-s3-06",
+     "q": "Himalayas formed by collision of Indian and:",
+     "options": [
+      "Eurasian plates",
+      "Pacific plates",
+      "African plates",
+      "American plates"
+     ],
+     "answer": 0,
+     "explanation": "Collision."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch02-s4",
+   "mcqs": [
+    {
+     "id": "ss9-ch02-s4-01",
+     "q": "Delta is formed by:",
+     "options": [
+      "River deposition",
+      "Wind erosion",
+      "Glacier melting",
+      "Volcano"
+     ],
+     "answer": 0,
+     "explanation": "Deposition."
+    },
+    {
+     "id": "ss9-ch02-s4-02",
+     "q": "Sand dunes are formed by:",
+     "options": [
+      "Wind",
+      "Rivers",
+      "Sea waves only",
+      "Volcano"
+     ],
+     "answer": 0,
+     "explanation": "Aeolian."
+    },
+    {
+     "id": "ss9-ch02-s4-03",
+     "q": "U-shaped valleys are carved by:",
+     "options": [
+      "Glaciers",
+      "Rivers",
+      "Wind",
+      "Waves"
+     ],
+     "answer": 0,
+     "explanation": "Glacial."
+    },
+    {
+     "id": "ss9-ch02-s4-04",
+     "q": "V-shaped valleys are carved by:",
+     "options": [
+      "Rivers",
+      "Glaciers",
+      "Wind",
+      "Waves"
+     ],
+     "answer": 0,
+     "explanation": "Fluvial."
+    },
+    {
+     "id": "ss9-ch02-s4-05",
+     "q": "Sea cliffs are formed by:",
+     "options": [
+      "Wave erosion",
+      "Wind deposition",
+      "Glaciers",
+      "Volcanoes"
+     ],
+     "answer": 0,
+     "explanation": "Coastal."
+    },
+    {
+     "id": "ss9-ch02-s4-06",
+     "q": "Magma that reaches the surface is called:",
+     "options": [
+      "Lava",
+      "Crust",
+      "Mantle",
+      "Core"
+     ],
+     "answer": 0,
+     "explanation": "Lava."
+    }
+   ]
+  },
+  {
+   "id": "ss9-ch02-s5",
+   "mcqs": [
+    {
+     "id": "ss9-ch02-s5-01",
+     "q": "Plate tectonics theory explains:",
+     "options": [
+      "Movement of Earth's plates",
+      "Weather",
+      "Tides",
+      "Seasons"
+     ],
+     "answer": 0,
+     "explanation": "Plates."
+    },
+    {
+     "id": "ss9-ch02-s5-02",
+     "q": "Ox-bow lake forms from:",
+     "options": [
+      "Meanders of a river",
+      "Glacier",
+      "Wind",
+      "Volcano"
+     ],
+     "answer": 0,
+     "explanation": "Cut-off loop."
+    },
+    {
+     "id": "ss9-ch02-s5-03",
+     "q": "Mushroom rocks are formed by:",
+     "options": [
+      "Wind erosion",
+      "Rivers",
+      "Waves",
+      "Glaciers"
+     ],
+     "answer": 0,
+     "explanation": "Desert."
+    },
+    {
+     "id": "ss9-ch02-s5-04",
+     "q": "Rift valley forms due to:",
+     "options": [
+      "Tension (plates pulling apart)",
+      "Compression",
+      "Wind",
+      "Rain"
+     ],
+     "answer": 0,
+     "explanation": "Faulting."
+    },
+    {
+     "id": "ss9-ch02-s5-05",
+     "q": "Physical weathering example:",
+     "options": [
+      "Rocks cracking due to temperature changes",
+      "Rusting",
+      "Dissolution",
+      "Oxidation"
+     ],
+     "answer": 0,
+     "explanation": "Mechanical."
+    },
+    {
+     "id": "ss9-ch02-s5-06",
+     "q": "Earth's core is mainly:",
+     "options": [
+      "Iron and nickel",
+      "Silica",
+      "Water",
+      "Gas"
+     ],
+     "answer": 0,
+     "explanation": "NiFe."
+    }
+   ]
   }
  ],
  "papers": [

@@ -156,6 +156,237 @@
      "explanation": "e.g. Na⁺."
     }
    ]
+  },
+  {
+   "id": "s9-ch09-s3",
+   "mcqs": [
+    {
+     "id": "s9-ch09-s3-01",
+     "q": "Law of conservation of mass:",
+     "options": [
+      "Mass is neither created nor destroyed in a reaction",
+      "Mass doubles",
+      "Mass disappears",
+      "Mass changes"
+     ],
+     "answer": 0,
+     "explanation": "Lavoisier."
+    },
+    {
+     "id": "s9-ch09-s3-02",
+     "q": "Law of constant proportions:",
+     "options": [
+      "A compound has fixed ratio of elements by mass",
+      "Ratios vary",
+      "Mass changes",
+      "Elements change"
+     ],
+     "answer": 0,
+     "explanation": "Proust."
+    },
+    {
+     "id": "s9-ch09-s3-03",
+     "q": "Dalton said atoms are:",
+     "options": [
+      "Indivisible",
+      "Divisible",
+      "Made of quarks",
+      "Charged"
+     ],
+     "answer": 0,
+     "explanation": "Then."
+    },
+    {
+     "id": "s9-ch09-s3-04",
+     "q": "Atomicity of O₂:",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Diatomic."
+    },
+    {
+     "id": "s9-ch09-s3-05",
+     "q": "Mole contains:",
+     "options": [
+      "6.022 × 10²³ particles",
+      "1000 particles",
+      "10²³ exactly",
+      "1 particle"
+     ],
+     "answer": 0,
+     "explanation": "Avogadro."
+    },
+    {
+     "id": "s9-ch09-s3-06",
+     "q": "Molar mass of water (H = 1, O = 16):",
+     "options": [
+      "18 g/mol",
+      "16 g/mol",
+      "17 g/mol",
+      "20 g/mol"
+     ],
+     "answer": 0,
+     "explanation": "2 + 16."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch09-s4",
+   "mcqs": [
+    {
+     "id": "s9-ch09-s4-01",
+     "q": "Formula of calcium oxide:",
+     "options": [
+      "CaO",
+      "Ca₂O",
+      "CaO₂",
+      "C₂O"
+     ],
+     "answer": 0,
+     "explanation": "Valency 2 each."
+    },
+    {
+     "id": "s9-ch09-s4-02",
+     "q": "Formula of aluminium chloride:",
+     "options": [
+      "AlCl₃",
+      "AlCl",
+      "Al₃Cl",
+      "Al₂Cl₃"
+     ],
+     "answer": 0,
+     "explanation": "Al³⁺, Cl⁻."
+    },
+    {
+     "id": "s9-ch09-s4-03",
+     "q": "Molecular mass of CO₂ (C = 12, O = 16):",
+     "options": [
+      "44",
+      "28",
+      "32",
+      "40"
+     ],
+     "answer": 0,
+     "explanation": "12 + 32."
+    },
+    {
+     "id": "s9-ch09-s4-04",
+     "q": "Number of moles in 36 g of water:",
+     "options": [
+      "2",
+      "1",
+      "18",
+      "0.5"
+     ],
+     "answer": 0,
+     "explanation": "36/18."
+    },
+    {
+     "id": "s9-ch09-s4-05",
+     "q": "Ion with positive charge:",
+     "options": [
+      "Cation",
+      "Anion",
+      "Neutron",
+      "Isotope"
+     ],
+     "answer": 0,
+     "explanation": "Cation."
+    },
+    {
+     "id": "s9-ch09-s4-06",
+     "q": "Polyatomic ion:",
+     "options": [
+      "SO₄²⁻",
+      "Cl⁻",
+      "Na⁺",
+      "O²⁻"
+     ],
+     "answer": 0,
+     "explanation": "Many atoms."
+    }
+   ]
+  },
+  {
+   "id": "s9-ch09-s5",
+   "mcqs": [
+    {
+     "id": "s9-ch09-s5-01",
+     "q": "Formula of ammonium sulphate:",
+     "options": [
+      "(NH₄)₂SO₄",
+      "NH₄SO₄",
+      "NH₄(SO₄)₂",
+      "(NH₄)₃SO₄"
+     ],
+     "answer": 0,
+     "explanation": "Charges balance."
+    },
+    {
+     "id": "s9-ch09-s5-02",
+     "q": "Mass of 1 mole of carbon atoms:",
+     "options": [
+      "12 g",
+      "6 g",
+      "1 g",
+      "24 g"
+     ],
+     "answer": 0,
+     "explanation": "Molar mass."
+    },
+    {
+     "id": "s9-ch09-s5-03",
+     "q": "Number of atoms in 1 mole of O₂ molecules:",
+     "options": [
+      "2 × 6.022 × 10²³",
+      "6.022 × 10²³",
+      "3 × 10²³",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Two per molecule."
+    },
+    {
+     "id": "s9-ch09-s5-04",
+     "q": "Valency of magnesium:",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Mg²⁺."
+    },
+    {
+     "id": "s9-ch09-s5-05",
+     "q": "Formula of sodium carbonate:",
+     "options": [
+      "Na₂CO₃",
+      "NaCO₃",
+      "Na(CO₃)₂",
+      "Na₃CO₃"
+     ],
+     "answer": 0,
+     "explanation": "Na⁺, CO₃²⁻."
+    },
+    {
+     "id": "s9-ch09-s5-06",
+     "q": "Atoms are extremely small; radius about:",
+     "options": [
+      "10⁻¹⁰ m",
+      "1 mm",
+      "1 cm",
+      "10⁻³ m"
+     ],
+     "answer": 0,
+     "explanation": "Ångström."
+    }
+   ]
   }
  ],
  "papers": [
