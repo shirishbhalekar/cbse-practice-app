@@ -1,0 +1,22 @@
+{
+  "id": "m6-ch02",
+  "number": 2,
+  "name": "Lines and Angles",
+  "mcqs": [
+    {"id": "m6-02-01", "q": "A line segment has:", "options": ["No end points", "One end point", "Two end points", "Three end points"], "answer": 2, "explanation": "A line segment is the part of a line between two end points."},
+    {"id": "m6-02-02", "q": "A ray has:", "options": ["No end points", "One end point", "Two end points", "A fixed length"], "answer": 1, "explanation": "A ray starts at one end point and goes on endlessly in one direction."},
+    {"id": "m6-02-03", "q": "How many lines can pass through two given points?", "options": ["Zero", "Exactly one", "Two", "Infinitely many"], "answer": 1, "explanation": "Exactly one line passes through any two distinct points."},
+    {"id": "m6-02-04", "q": "How many lines can pass through one given point?", "options": ["One", "Two", "Ten", "Infinitely many"], "answer": 3, "explanation": "Through a single point, we can draw as many lines as we like in different directions."},
+    {"id": "m6-02-05", "q": "An angle of exactly 90° is called:", "options": ["Acute angle", "Right angle", "Obtuse angle", "Straight angle"], "answer": 1, "explanation": "A right angle measures exactly 90°."},
+    {"id": "m6-02-06", "q": "An angle of 130° is:", "options": ["Acute", "Right", "Obtuse", "Reflex"], "answer": 2, "explanation": "An obtuse angle is more than 90° and less than 180°."},
+    {"id": "m6-02-07", "q": "A straight angle measures:", "options": ["90°", "180°", "270°", "360°"], "answer": 1, "explanation": "A straight angle is half a full turn, which is 180°."},
+    {"id": "m6-02-08", "q": "A full turn (complete angle) measures:", "options": ["90°", "180°", "270°", "360°"], "answer": 3, "explanation": "One complete turn is 360°."},
+    {"id": "m6-02-09", "q": "What is the angle between the hands of a clock at 3 o'clock?", "options": ["30°", "60°", "90°", "180°"], "answer": 2, "explanation": "At 3 o'clock the hands make a quarter turn, which is 90°."},
+    {"id": "m6-02-10", "q": "What is the angle between the hands of a clock at 6 o'clock?", "options": ["90°", "120°", "180°", "360°"], "answer": 2, "explanation": "At 6 o'clock the hands point in opposite directions, making a straight angle of 180°."},
+    {"id": "m6-02-11", "q": "Which angle is an acute angle?", "options": ["45°", "90°", "120°", "180°"], "answer": 0, "explanation": "An acute angle is less than 90°. 45° is acute."},
+    {"id": "m6-02-12", "q": "In angle ∠ABC, the vertex is:", "options": ["A", "B", "C", "AC"], "answer": 1, "explanation": "The middle letter in an angle's name is always the vertex."},
+    {"id": "m6-02-13", "q": "Which instrument is used to measure an angle?", "options": ["Ruler", "Compass", "Protractor", "Divider"], "answer": 2, "explanation": "A protractor is used to measure angles in degrees."},
+    {"id": "m6-02-14", "q": "The angle between the hands of a clock at 1 o'clock is:", "options": ["15°", "30°", "45°", "60°"], "answer": 1, "explanation": "A clock face has 12 equal parts of 360° ÷ 12 = 30° each. At 1 o'clock the angle is 30°."},
+    {"id": "m6-02-15", "q": "An angle that is more than 180° but less than 360° is called:", "options": ["Obtuse angle", "Straight angle", "Reflex angle", "Complete angle"], "answer": 2, "explanation": "A reflex angle lies between 180° and 360°."}
+  ]
+}

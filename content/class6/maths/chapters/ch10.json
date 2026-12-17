@@ -1,0 +1,22 @@
+{
+  "id": "m6-ch10",
+  "number": 10,
+  "name": "The Other Side of Zero",
+  "mcqs": [
+    {"id": "m6-10-01", "q": "Which number is smaller than 0?", "options": ["5", "0", "−3", "1"], "answer": 2, "explanation": "Negative numbers like −3 are to the left of 0 on the number line."},
+    {"id": "m6-10-02", "q": "What is (−4) + 7?", "options": ["−11", "−3", "3", "11"], "answer": 2, "explanation": "Start at −4 and move 7 steps right: you reach 3."},
+    {"id": "m6-10-03", "q": "What is (−5) + (−3)?", "options": ["−8", "−2", "2", "8"], "answer": 0, "explanation": "Adding two negative numbers: move further left. −5 − 3 = −8."},
+    {"id": "m6-10-04", "q": "What is 3 − 8?", "options": ["5", "−5", "11", "−11"], "answer": 1, "explanation": "Start at 3 and move 8 steps left: you reach −5."},
+    {"id": "m6-10-05", "q": "What is (−2) − (−6)?", "options": ["−8", "−4", "4", "8"], "answer": 2, "explanation": "Subtracting a negative is the same as adding: −2 + 6 = 4."},
+    {"id": "m6-10-06", "q": "Which is the greatest?", "options": ["−10", "−1", "−5", "−100"], "answer": 1, "explanation": "On the number line, −1 is furthest to the right among these, so it is the greatest."},
+    {"id": "m6-10-07", "q": "The inverse (opposite) of +9 is:", "options": ["9", "−9", "0", "1/9"], "answer": 1, "explanation": "A number and its inverse add up to 0. 9 + (−9) = 0."},
+    {"id": "m6-10-08", "q": "A lift is at floor −2 (basement). It goes up 5 floors. Which floor is it on now?", "options": ["−7", "−3", "3", "7"], "answer": 2, "explanation": "−2 + 5 = 3."},
+    {"id": "m6-10-09", "q": "The temperature is −3 °C at night and rises by 8 °C by noon. What is the noon temperature?", "options": ["−11 °C", "−5 °C", "5 °C", "11 °C"], "answer": 2, "explanation": "−3 + 8 = 5 °C."},
+    {"id": "m6-10-10", "q": "A deposit of ₹500 is +500. A withdrawal of ₹200 is written as:", "options": ["+200", "−200", "+300", "−700"], "answer": 1, "explanation": "Money taken out reduces the balance, so it is shown as negative."},
+    {"id": "m6-10-11", "q": "What is (+6) + (−6)?", "options": ["12", "−12", "0", "6"], "answer": 2, "explanation": "A number added to its inverse gives 0."},
+    {"id": "m6-10-12", "q": "Arrange in increasing order: 2, −4, 0, −1.", "options": ["−1, −4, 0, 2", "−4, −1, 0, 2", "2, 0, −1, −4", "0, −1, 2, −4"], "answer": 1, "explanation": "From left to right on the number line: −4, −1, 0, 2."},
+    {"id": "m6-10-13", "q": "How many integers are there between −3 and 3 (not including −3 and 3)?", "options": ["4", "5", "6", "7"], "answer": 1, "explanation": "They are −2, −1, 0, 1, 2. That is 5 integers."},
+    {"id": "m6-10-14", "q": "A submarine is 40 m below sea level and rises 15 m. Where is it now?", "options": ["−55 m", "−25 m", "25 m", "55 m"], "answer": 1, "explanation": "−40 + 15 = −25 m, which is 25 m below sea level."},
+    {"id": "m6-10-15", "q": "What is (−7) − 3?", "options": ["−10", "−4", "4", "10"], "answer": 0, "explanation": "Start at −7 and move 3 more steps left: −10."}
+  ]
+}

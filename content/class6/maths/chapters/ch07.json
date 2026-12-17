@@ -1,0 +1,22 @@
+{
+  "id": "m6-ch07",
+  "number": 7,
+  "name": "Fractions",
+  "mcqs": [
+    {"id": "m6-07-01", "q": "Which fraction is equal to 1/2?", "options": ["2/3", "3/6", "4/6", "5/8"], "answer": 1, "explanation": "3/6 = (3 ÷ 3)/(6 ÷ 3) = 1/2."},
+    {"id": "m6-07-02", "q": "In the fraction 5/8, the denominator is:", "options": ["5", "8", "13", "3"], "answer": 1, "explanation": "The denominator is the number below the line. Here it is 8."},
+    {"id": "m6-07-03", "q": "Which is a proper fraction?", "options": ["7/4", "5/5", "3/8", "9/2"], "answer": 2, "explanation": "In a proper fraction the numerator is smaller than the denominator. 3 < 8."},
+    {"id": "m6-07-04", "q": "Write 7/3 as a mixed fraction.", "options": ["1 4/3", "2 1/3", "2 2/3", "3 1/3"], "answer": 1, "explanation": "7 ÷ 3 = 2 remainder 1, so 7/3 = 2 1/3."},
+    {"id": "m6-07-05", "q": "Write 3 1/4 as an improper fraction.", "options": ["4/4", "7/4", "12/4", "13/4"], "answer": 3, "explanation": "3 1/4 = (3 × 4 + 1)/4 = 13/4."},
+    {"id": "m6-07-06", "q": "What is 2/7 + 3/7?", "options": ["5/14", "5/7", "6/7", "1"], "answer": 1, "explanation": "The denominators are the same, so add the numerators: 2 + 3 = 5. Answer 5/7."},
+    {"id": "m6-07-07", "q": "What is 5/6 − 1/6?", "options": ["4/6", "4/12", "6/6", "1/6"], "answer": 0, "explanation": "5/6 − 1/6 = 4/6, which can also be written as 2/3."},
+    {"id": "m6-07-08", "q": "Which fraction is the largest?", "options": ["1/2", "1/3", "1/5", "1/8"], "answer": 0, "explanation": "With the same numerator, the fraction with the smallest denominator is the largest."},
+    {"id": "m6-07-09", "q": "What is the simplest form of 12/18?", "options": ["6/9", "4/6", "2/3", "3/2"], "answer": 2, "explanation": "Divide top and bottom by 6: 12/18 = 2/3."},
+    {"id": "m6-07-10", "q": "What is 1/2 + 1/4?", "options": ["2/6", "1/6", "3/4", "2/4"], "answer": 2, "explanation": "1/2 = 2/4. So 2/4 + 1/4 = 3/4."},
+    {"id": "m6-07-11", "q": "What is 2/3 − 1/2?", "options": ["1/1", "1/6", "1/3", "1/5"], "answer": 1, "explanation": "2/3 = 4/6 and 1/2 = 3/6. 4/6 − 3/6 = 1/6."},
+    {"id": "m6-07-12", "q": "Which is greater: 3/5 or 2/3?", "options": ["3/5", "2/3", "Both are equal", "Cannot be compared"], "answer": 1, "explanation": "3/5 = 9/15 and 2/3 = 10/15. So 2/3 is greater."},
+    {"id": "m6-07-13", "q": "A roti is divided equally among 4 children. What fraction does each child get?", "options": ["1/2", "1/3", "1/4", "4/1"], "answer": 2, "explanation": "One whole shared equally by 4 gives each 1/4."},
+    {"id": "m6-07-14", "q": "What fraction of an hour is 15 minutes?", "options": ["1/2", "1/3", "1/4", "1/15"], "answer": 2, "explanation": "15/60 = 1/4."},
+    {"id": "m6-07-15", "q": "On a number line, which fraction lies exactly halfway between 0 and 1?", "options": ["1/3", "1/2", "2/3", "3/4"], "answer": 1, "explanation": "The point halfway between 0 and 1 is 1/2."}
+  ]
+}

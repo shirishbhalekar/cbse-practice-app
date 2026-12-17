@@ -1,0 +1,22 @@
+{
+  "id": "m6-ch09",
+  "number": 9,
+  "name": "Symmetry",
+  "mcqs": [
+    {"id": "m6-09-01", "q": "How many lines of symmetry does a square have?", "options": ["1", "2", "4", "8"], "answer": 2, "explanation": "A square has 2 diagonal lines and 2 lines through the midpoints of opposite sides."},
+    {"id": "m6-09-02", "q": "How many lines of symmetry does a rectangle (not a square) have?", "options": ["0", "1", "2", "4"], "answer": 2, "explanation": "It has one vertical and one horizontal line of symmetry. Its diagonals are not lines of symmetry."},
+    {"id": "m6-09-03", "q": "How many lines of symmetry does an equilateral triangle have?", "options": ["1", "2", "3", "6"], "answer": 2, "explanation": "Each line from a corner to the midpoint of the opposite side is a line of symmetry."},
+    {"id": "m6-09-04", "q": "How many lines of symmetry does a circle have?", "options": ["1", "2", "4", "Infinitely many"], "answer": 3, "explanation": "Every line through the centre of a circle is a line of symmetry."},
+    {"id": "m6-09-05", "q": "Which capital letter has a vertical line of symmetry?", "options": ["F", "A", "J", "G"], "answer": 1, "explanation": "The letter A is the same on both sides of a vertical line through its middle."},
+    {"id": "m6-09-06", "q": "Which letter has no line of symmetry?", "options": ["H", "O", "R", "X"], "answer": 2, "explanation": "R cannot be folded to match itself in any direction."},
+    {"id": "m6-09-07", "q": "An isosceles triangle (with only two equal sides) has how many lines of symmetry?", "options": ["0", "1", "2", "3"], "answer": 1, "explanation": "It has one line of symmetry, through the corner between the two equal sides."},
+    {"id": "m6-09-08", "q": "A figure that looks the same after a turn of less than 360° has:", "options": ["Reflection symmetry only", "Rotational symmetry", "No symmetry", "Line symmetry only"], "answer": 1, "explanation": "Looking the same after a part turn is called rotational symmetry."},
+    {"id": "m6-09-09", "q": "What is the smallest angle a square can be turned so that it looks the same?", "options": ["45°", "90°", "180°", "360°"], "answer": 1, "explanation": "A square looks the same after every quarter turn, which is 90°."},
+    {"id": "m6-09-10", "q": "What is the smallest angle of rotation for an equilateral triangle to look the same?", "options": ["60°", "90°", "120°", "180°"], "answer": 2, "explanation": "360° ÷ 3 = 120°."},
+    {"id": "m6-09-11", "q": "How many lines of symmetry does a regular hexagon have?", "options": ["3", "4", "6", "12"], "answer": 2, "explanation": "A regular polygon with n sides has n lines of symmetry. A hexagon has 6."},
+    {"id": "m6-09-12", "q": "Which shape has rotational symmetry but no line of symmetry?", "options": ["Square", "Circle", "A parallelogram that is not a rectangle or rhombus", "Equilateral triangle"], "answer": 2, "explanation": "Such a parallelogram looks the same after a 180° turn but cannot be folded onto itself."},
+    {"id": "m6-09-13", "q": "Which digit has a horizontal line of symmetry?", "options": ["2", "3", "4", "7"], "answer": 1, "explanation": "The digit 3 (drawn as two equal curves) matches itself across a horizontal line."},
+    {"id": "m6-09-14", "q": "A shape has angles of symmetry 72°, 144°, 216°, 288° and 360°. How many times does it look the same in a full turn?", "options": ["4", "5", "6", "72"], "answer": 1, "explanation": "There are 5 angles in one full turn, such as a regular pentagon."},
+    {"id": "m6-09-15", "q": "The line of symmetry divides a figure into two parts that are:", "options": ["Of different sizes", "Mirror images of each other", "Always triangles", "Always squares"], "answer": 1, "explanation": "Each half is the mirror image of the other half."}
+  ]
+}
