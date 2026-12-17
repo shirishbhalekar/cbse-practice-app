@@ -1,0 +1,223 @@
+{
+ "id": "m9-ch14",
+ "number": 14,
+ "name": "Math of Space: Surface Area and Volume",
+ "sets": [
+  {
+   "id": "m9-ch14-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch14-s1-01",
+     "q": "Volume of a cube of side 4 cm is:",
+     "options": [
+      "16 cm³",
+      "64 cm³",
+      "48 cm³",
+      "96 cm³"
+     ],
+     "answer": 1,
+     "explanation": "4³."
+    },
+    {
+     "id": "m9-ch14-s1-02",
+     "q": "Total surface area of a cube of side a is:",
+     "options": [
+      "4a²",
+      "6a²",
+      "a³",
+      "12a"
+     ],
+     "answer": 1,
+     "explanation": "Six square faces."
+    },
+    {
+     "id": "m9-ch14-s1-03",
+     "q": "Volume of a cylinder is:",
+     "options": [
+      "πr²h",
+      "2πrh",
+      "πr²",
+      "⅓πr²h"
+     ],
+     "answer": 0,
+     "explanation": "Base area × height."
+    },
+    {
+     "id": "m9-ch14-s1-04",
+     "q": "Volume of a cone is:",
+     "options": [
+      "πr²h",
+      "⅓πr²h",
+      "4/3 πr³",
+      "2πrh"
+     ],
+     "answer": 1,
+     "explanation": "One-third of a cylinder."
+    },
+    {
+     "id": "m9-ch14-s1-05",
+     "q": "Surface area of a sphere is:",
+     "options": [
+      "4πr²",
+      "2πr²",
+      "πr²",
+      "4/3 πr³"
+     ],
+     "answer": 0,
+     "explanation": "Standard formula."
+    },
+    {
+     "id": "m9-ch14-s1-06",
+     "q": "1 litre =",
+     "options": [
+      "100 cm³",
+      "1000 cm³",
+      "10 cm³",
+      "1 m³"
+     ],
+     "answer": 1,
+     "explanation": "1 L = 1000 cm³."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch14-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch14-s2-01",
+     "q": "Volume of a cuboid 5 × 4 × 3 cm is:",
+     "options": [
+      "60 cm³",
+      "47 cm³",
+      "94 cm³",
+      "12 cm³"
+     ],
+     "answer": 0,
+     "explanation": "l × b × h."
+    },
+    {
+     "id": "m9-ch14-s2-02",
+     "q": "Curved surface area of a cylinder with r = 7 cm, h = 10 cm (π = 22/7) is:",
+     "options": [
+      "220 cm²",
+      "440 cm²",
+      "154 cm²",
+      "1540 cm²"
+     ],
+     "answer": 1,
+     "explanation": "2 × 22/7 × 7 × 10."
+    },
+    {
+     "id": "m9-ch14-s2-03",
+     "q": "Volume of a sphere of radius 3 cm (in terms of π) is:",
+     "options": [
+      "36π cm³",
+      "27π cm³",
+      "12π cm³",
+      "108π cm³"
+     ],
+     "answer": 0,
+     "explanation": "4/3 × π × 27."
+    },
+    {
+     "id": "m9-ch14-s2-04",
+     "q": "Slant height of a cone with r = 6, h = 8 is:",
+     "options": [
+      "10",
+      "14",
+      "48",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": "√(36 + 64)."
+    },
+    {
+     "id": "m9-ch14-s2-05",
+     "q": "If the radius of a sphere is doubled, its volume becomes:",
+     "options": [
+      "2 times",
+      "4 times",
+      "8 times",
+      "16 times"
+     ],
+     "answer": 2,
+     "explanation": "(2r)³ = 8r³."
+    },
+    {
+     "id": "m9-ch14-s2-06",
+     "q": "Curved surface area of a cone is:",
+     "options": [
+      "πrl",
+      "πr²",
+      "2πrl",
+      "πr(l + r)"
+     ],
+     "answer": 0,
+     "explanation": "Standard formula."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch14-p1",
+   "title": "Chapter 14: Math of Space: Surface Area and Volume — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the volume of a cylinder with radius 7 cm and height 20 cm (π = 22/7).",
+       "answer": "22/7 × 49 × 20 = 3080 cm³.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the total surface area of a cuboid 10 cm × 8 cm × 5 cm.",
+       "answer": "2(80 + 40 + 50) = 2 × 170 = 340 cm².",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A conical tent has radius 7 m and height 24 m. Find its slant height and the canvas needed for its curved surface (π = 22/7).",
+       "answer": "l = √(49 + 576) = 25 m. CSA = 22/7 × 7 × 25 = 550 m².",
+       "scheme": [
+        "1 mark slant height",
+        "1 mark formula",
+        "1 mark area"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How many litres of water can a cylindrical tank of radius 1 m and height 1.4 m hold? (π = 22/7)",
+       "answer": "V = 22/7 × 1 × 1.4 = 4.4 m³ = 4400 litres.",
+       "scheme": [
+        "1 mark volume",
+        "1 mark m³",
+        "1 mark litres"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

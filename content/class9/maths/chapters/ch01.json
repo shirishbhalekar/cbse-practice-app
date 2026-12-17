@@ -1,0 +1,222 @@
+{
+ "id": "m9-ch01",
+ "number": 1,
+ "name": "Orienting Yourself: The Use of Coordinates",
+ "sets": [
+  {
+   "id": "m9-ch01-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch01-s1-01",
+     "q": "The point (0, 0) is called the:",
+     "options": [
+      "Abscissa",
+      "Origin",
+      "Ordinate",
+      "Quadrant"
+     ],
+     "answer": 1,
+     "explanation": "Both axes meet at the origin."
+    },
+    {
+     "id": "m9-ch01-s1-02",
+     "q": "The point (−3, 5) lies in quadrant:",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "answer": 1,
+     "explanation": "x negative, y positive → Quadrant II."
+    },
+    {
+     "id": "m9-ch01-s1-03",
+     "q": "The x-coordinate of a point is also called its:",
+     "options": [
+      "Ordinate",
+      "Abscissa",
+      "Origin",
+      "Axis"
+     ],
+     "answer": 1,
+     "explanation": "Abscissa = x-coordinate."
+    },
+    {
+     "id": "m9-ch01-s1-04",
+     "q": "A point on the y-axis has x-coordinate:",
+     "options": [
+      "1",
+      "0",
+      "Equal to y",
+      "Any value"
+     ],
+     "answer": 1,
+     "explanation": "All points on the y-axis have x = 0."
+    },
+    {
+     "id": "m9-ch01-s1-05",
+     "q": "The point (4, −2) lies in quadrant:",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "answer": 3,
+     "explanation": "x positive, y negative → IV."
+    },
+    {
+     "id": "m9-ch01-s1-06",
+     "q": "Distance between (0, 3) and (0, −5) is:",
+     "options": [
+      "2",
+      "8",
+      "−8",
+      "15"
+     ],
+     "answer": 1,
+     "explanation": "Both on the y-axis: 3 − (−5) = 8."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch01-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch01-s2-01",
+     "q": "The point (−2, −7) lies in quadrant:",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "answer": 2,
+     "explanation": "Both negative → III."
+    },
+    {
+     "id": "m9-ch01-s2-02",
+     "q": "Which point lies on the x-axis?",
+     "options": [
+      "(0, 4)",
+      "(4, 0)",
+      "(4, 4)",
+      "(−4, 4)"
+     ],
+     "answer": 1,
+     "explanation": "y = 0 on the x-axis."
+    },
+    {
+     "id": "m9-ch01-s2-03",
+     "q": "The mirror image of (3, 5) in the x-axis is:",
+     "options": [
+      "(−3, 5)",
+      "(3, −5)",
+      "(5, 3)",
+      "(−3, −5)"
+     ],
+     "answer": 1,
+     "explanation": "Reflecting in the x-axis changes the sign of y."
+    },
+    {
+     "id": "m9-ch01-s2-04",
+     "q": "Distance of the point (6, −8) from the origin is:",
+     "options": [
+      "14",
+      "10",
+      "2",
+      "48"
+     ],
+     "answer": 1,
+     "explanation": "√(36 + 64) = √100 = 10."
+    },
+    {
+     "id": "m9-ch01-s2-05",
+     "q": "Distance between (2, 3) and (7, 3) is:",
+     "options": [
+      "5",
+      "9",
+      "10",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "Same y: 7 − 2 = 5."
+    },
+    {
+     "id": "m9-ch01-s2-06",
+     "q": "The ordinate of (−6, 9) is:",
+     "options": [
+      "−6",
+      "9",
+      "3",
+      "15"
+     ],
+     "answer": 1,
+     "explanation": "Ordinate = y-coordinate."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch01-p1",
+   "title": "Chapter 1: Orienting Yourself: The Use of Coordinates — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Plot-free check: name the quadrant or axis for (a) (5, 7) (b) (0, −3) (c) (−1, 4) (d) (−2, 0).",
+       "answer": "(a) I (b) negative y-axis (c) II (d) negative x-axis",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find the distance between A(1, 2) and B(4, 6).",
+       "answer": "AB = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5 units.",
+       "scheme": [
+        "1 mark formula/substitution",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Three vertices of a rectangle are (1, 1), (5, 1) and (5, 4). Find the fourth vertex and the area of the rectangle.",
+       "answer": "Fourth vertex (1, 4). Length = 4, breadth = 3, area = 12 sq units.",
+       "scheme": [
+        "1 mark vertex",
+        "1 mark sides",
+        "1 mark area"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Show that the points (0, 0), (3, 0) and (0, 4) form a right triangle and find its hypotenuse.",
+       "answer": "Legs lie along the axes, which are perpendicular, so the angle at the origin is 90°. Legs 3 and 4; hypotenuse = √(9 + 16) = 5 units.",
+       "scheme": [
+        "1 mark right angle reason",
+        "1 mark legs",
+        "1 mark hypotenuse"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

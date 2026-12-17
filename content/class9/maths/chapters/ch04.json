@@ -1,0 +1,220 @@
+{
+ "id": "m9-ch04",
+ "number": 4,
+ "name": "Exploring Algebraic Identities",
+ "sets": [
+  {
+   "id": "m9-ch04-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch04-s1-01",
+     "q": "(a + b)² =",
+     "options": [
+      "a² + b²",
+      "a² + 2ab + b²",
+      "a² − 2ab + b²",
+      "2a + 2b"
+     ],
+     "answer": 1,
+     "explanation": "Standard identity."
+    },
+    {
+     "id": "m9-ch04-s1-02",
+     "q": "a² − b² =",
+     "options": [
+      "(a − b)²",
+      "(a + b)(a − b)",
+      "(a + b)²",
+      "a(a − b)"
+     ],
+     "answer": 1,
+     "explanation": "Difference of squares."
+    },
+    {
+     "id": "m9-ch04-s1-03",
+     "q": "Using an identity, 101² =",
+     "options": [
+      "10101",
+      "10201",
+      "10001",
+      "1201"
+     ],
+     "answer": 1,
+     "explanation": "(100 + 1)² = 10000 + 200 + 1."
+    },
+    {
+     "id": "m9-ch04-s1-04",
+     "q": "(x − 3)² =",
+     "options": [
+      "x² − 9",
+      "x² − 6x + 9",
+      "x² + 9",
+      "x² − 3x + 9"
+     ],
+     "answer": 1,
+     "explanation": "a² − 2ab + b²."
+    },
+    {
+     "id": "m9-ch04-s1-05",
+     "q": "98 × 102 =",
+     "options": [
+      "9996",
+      "10004",
+      "9998",
+      "9904"
+     ],
+     "answer": 0,
+     "explanation": "(100 − 2)(100 + 2) = 10000 − 4."
+    },
+    {
+     "id": "m9-ch04-s1-06",
+     "q": "(x + 2)(x + 5) =",
+     "options": [
+      "x² + 7x + 10",
+      "x² + 10x + 7",
+      "x² + 3x + 10",
+      "x² + 7x + 7"
+     ],
+     "answer": 0,
+     "explanation": "x² + (a + b)x + ab."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch04-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch04-s2-01",
+     "q": "(a + b)³ =",
+     "options": [
+      "a³ + b³",
+      "a³ + 3a²b + 3ab² + b³",
+      "a³ + 3ab + b³",
+      "a³ − b³"
+     ],
+     "answer": 1,
+     "explanation": "Cube identity."
+    },
+    {
+     "id": "m9-ch04-s2-02",
+     "q": "Factorise x² − 16:",
+     "options": [
+      "(x − 4)²",
+      "(x + 4)(x − 4)",
+      "(x − 8)(x + 2)",
+      "x(x − 16)"
+     ],
+     "answer": 1,
+     "explanation": "Difference of squares."
+    },
+    {
+     "id": "m9-ch04-s2-03",
+     "q": "If a + b = 7 and ab = 10, a² + b² =",
+     "options": [
+      "49",
+      "29",
+      "39",
+      "69"
+     ],
+     "answer": 1,
+     "explanation": "(a + b)² − 2ab = 49 − 20."
+    },
+    {
+     "id": "m9-ch04-s2-04",
+     "q": "a³ + b³ + c³ − 3abc = 0 when:",
+     "options": [
+      "a = b",
+      "a + b + c = 0",
+      "abc = 0",
+      "a = 1"
+     ],
+     "answer": 1,
+     "explanation": "Since it factorises with (a + b + c)."
+    },
+    {
+     "id": "m9-ch04-s2-05",
+     "q": "Factorise 4x² + 12x + 9:",
+     "options": [
+      "(2x + 3)²",
+      "(4x + 3)²",
+      "(2x + 9)²",
+      "(x + 3)²"
+     ],
+     "answer": 0,
+     "explanation": "(2x)² + 2·2x·3 + 3²."
+    },
+    {
+     "id": "m9-ch04-s2-06",
+     "q": "(2x − y)² =",
+     "options": [
+      "4x² − y²",
+      "4x² − 4xy + y²",
+      "4x² − 2xy + y²",
+      "2x² − 4xy + y²"
+     ],
+     "answer": 1,
+     "explanation": "a = 2x, b = y."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch04-p1",
+   "title": "Chapter 4: Exploring Algebraic Identities — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Evaluate using identities: (a) 105² (b) 47 × 53",
+       "answer": "(a) (100 + 5)² = 11025 (b) (50 − 3)(50 + 3) = 2500 − 9 = 2491",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Factorise: (a) 9a² − 25b² (b) x² + 8x + 16",
+       "answer": "(a) (3a − 5b)(3a + 5b) (b) (x + 4)²",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "If x + 1/x = 5, find x² + 1/x².",
+       "answer": "(x + 1/x)² = x² + 2 + 1/x² → 25 = x² + 1/x² + 2 → x² + 1/x² = 23.",
+       "scheme": [
+        "1 mark squaring",
+        "1 mark middle term 2",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Expand (x + 2y)³.",
+       "answer": "x³ + 3x²(2y) + 3x(2y)² + (2y)³ = x³ + 6x²y + 12xy² + 8y³.",
+       "scheme": [
+        "1 mark identity",
+        "2 marks expansion"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

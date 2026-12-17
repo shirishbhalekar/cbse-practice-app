@@ -1,0 +1,220 @@
+{
+ "id": "m9-ch09",
+ "number": 9,
+ "name": "Propositions and their Converses",
+ "sets": [
+  {
+   "id": "m9-ch09-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch09-s1-01",
+     "q": "A statement that is either true or false is called a:",
+     "options": [
+      "Question",
+      "Proposition",
+      "Command",
+      "Exclamation"
+     ],
+     "answer": 1,
+     "explanation": "Propositions have a definite truth value."
+    },
+    {
+     "id": "m9-ch09-s1-02",
+     "q": "The converse of 'If p, then q' is:",
+     "options": [
+      "If q, then p",
+      "If not p, then not q",
+      "p and q",
+      "Not q"
+     ],
+     "answer": 0,
+     "explanation": "Swap hypothesis and conclusion."
+    },
+    {
+     "id": "m9-ch09-s1-03",
+     "q": "Vertically opposite angles are:",
+     "options": [
+      "Supplementary",
+      "Equal",
+      "Complementary",
+      "Unequal"
+     ],
+     "answer": 1,
+     "explanation": "A basic theorem."
+    },
+    {
+     "id": "m9-ch09-s1-04",
+     "q": "'If a number is divisible by 4, then it is even.' Its converse is:",
+     "options": [
+      "True",
+      "False",
+      "Same statement",
+      "Not a statement"
+     ],
+     "answer": 1,
+     "explanation": "6 is even but not divisible by 4."
+    },
+    {
+     "id": "m9-ch09-s1-05",
+     "q": "The sum of angles of a triangle is:",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "answer": 1,
+     "explanation": "Angle sum property."
+    },
+    {
+     "id": "m9-ch09-s1-06",
+     "q": "An example that shows a statement is false is called a:",
+     "options": [
+      "Proof",
+      "Counterexample",
+      "Axiom",
+      "Theorem"
+     ],
+     "answer": 1,
+     "explanation": "One counterexample disproves a general claim."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch09-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch09-s2-01",
+     "q": "If two parallel lines are cut by a transversal, alternate interior angles are:",
+     "options": [
+      "Equal",
+      "Supplementary",
+      "90°",
+      "Unequal"
+     ],
+     "answer": 0,
+     "explanation": "A property of parallel lines."
+    },
+    {
+     "id": "m9-ch09-s2-02",
+     "q": "The converse of 'If two angles are vertically opposite, they are equal' is:",
+     "options": [
+      "True",
+      "False",
+      "Meaningless",
+      "An axiom"
+     ],
+     "answer": 1,
+     "explanation": "Equal angles need not be vertically opposite."
+    },
+    {
+     "id": "m9-ch09-s2-03",
+     "q": "An exterior angle of a triangle equals:",
+     "options": [
+      "The adjacent interior angle",
+      "The sum of the two interior opposite angles",
+      "180°",
+      "90°"
+     ],
+     "answer": 1,
+     "explanation": "Exterior angle theorem."
+    },
+    {
+     "id": "m9-ch09-s2-04",
+     "q": "A statement accepted without proof is an:",
+     "options": [
+      "Axiom",
+      "Theorem",
+      "Converse",
+      "Counterexample"
+     ],
+     "answer": 0,
+     "explanation": "Axioms/postulates are assumed."
+    },
+    {
+     "id": "m9-ch09-s2-05",
+     "q": "In △ABC, ∠A = 50°, ∠B = 60°. Then ∠C =",
+     "options": [
+      "70°",
+      "80°",
+      "90°",
+      "110°"
+     ],
+     "answer": 0,
+     "explanation": "180 − 110."
+    },
+    {
+     "id": "m9-ch09-s2-06",
+     "q": "Which is a proposition?",
+     "options": [
+      "Close the door.",
+      "7 is a prime number.",
+      "How are you?",
+      "What a day!"
+     ],
+     "answer": 1,
+     "explanation": "Only it has a truth value."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch09-p1",
+   "title": "Chapter 9: Propositions and their Converses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the converse of: 'If a triangle is equilateral, then all its angles are 60°.' Is the converse true?",
+       "answer": "Converse: If all angles of a triangle are 60°, then it is equilateral. True.",
+       "scheme": [
+        "1 mark converse",
+        "1 mark truth"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give a counterexample to: 'Every prime number is odd.'",
+       "answer": "2 is prime and even.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Two lines intersect and one angle formed is 40°. Find the other three angles, giving reasons.",
+       "answer": "Vertically opposite angle = 40°. Adjacent angles = 180 − 40 = 140° each (linear pair).",
+       "scheme": [
+        "1 mark each correct angle with reason"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "An exterior angle of a triangle is 110° and one interior opposite angle is 45°. Find the other two angles of the triangle.",
+       "answer": "Other opposite interior angle = 110 − 45 = 65°. Adjacent interior angle = 180 − 110 = 70°.",
+       "scheme": [
+        "1 mark theorem",
+        "1 mark 65°",
+        "1 mark 70°"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

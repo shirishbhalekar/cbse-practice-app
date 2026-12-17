@@ -1,0 +1,222 @@
+{
+ "id": "m9-ch08",
+ "number": 8,
+ "name": "Predicting What Comes Next: Exploring Sequences and Progressions",
+ "sets": [
+  {
+   "id": "m9-ch08-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch08-s1-01",
+     "q": "The next term of 3, 7, 11, 15, … is:",
+     "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+     ],
+     "answer": 1,
+     "explanation": "Common difference 4."
+    },
+    {
+     "id": "m9-ch08-s1-02",
+     "q": "The common difference of 10, 7, 4, 1, … is:",
+     "options": [
+      "3",
+      "−3",
+      "7",
+      "−1"
+     ],
+     "answer": 1,
+     "explanation": "7 − 10 = −3."
+    },
+    {
+     "id": "m9-ch08-s1-03",
+     "q": "The nth term of an AP is:",
+     "options": [
+      "a + nd",
+      "a + (n − 1)d",
+      "a × dⁿ",
+      "n(a + d)"
+     ],
+     "answer": 1,
+     "explanation": "Standard formula."
+    },
+    {
+     "id": "m9-ch08-s1-04",
+     "q": "Which is an arithmetic progression?",
+     "options": [
+      "1, 2, 4, 8",
+      "2, 5, 8, 11",
+      "1, 4, 9, 16",
+      "1, 1, 2, 3"
+     ],
+     "answer": 1,
+     "explanation": "Constant difference 3."
+    },
+    {
+     "id": "m9-ch08-s1-05",
+     "q": "The 10th term of 2, 4, 6, … is:",
+     "options": [
+      "18",
+      "20",
+      "22",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "2 + 9 × 2 = 20."
+    },
+    {
+     "id": "m9-ch08-s1-06",
+     "q": "The next term of 2, 6, 18, 54, … is:",
+     "options": [
+      "108",
+      "162",
+      "72",
+      "216"
+     ],
+     "answer": 1,
+     "explanation": "Each term × 3."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch08-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch08-s2-01",
+     "q": "The sequence 1, 4, 9, 16, … is made of:",
+     "options": [
+      "Cubes",
+      "Squares",
+      "Primes",
+      "Even numbers"
+     ],
+     "answer": 1,
+     "explanation": "1², 2², 3², 4²."
+    },
+    {
+     "id": "m9-ch08-s2-02",
+     "q": "The 15th term of 5, 8, 11, … is:",
+     "options": [
+      "47",
+      "50",
+      "44",
+      "45"
+     ],
+     "answer": 0,
+     "explanation": "5 + 14 × 3 = 47."
+    },
+    {
+     "id": "m9-ch08-s2-03",
+     "q": "Which term of 3, 8, 13, … is 78?",
+     "options": [
+      "15th",
+      "16th",
+      "14th",
+      "17th"
+     ],
+     "answer": 1,
+     "explanation": "3 + (n − 1)5 = 78 → n = 16."
+    },
+    {
+     "id": "m9-ch08-s2-04",
+     "q": "Sum of the first 10 natural numbers is:",
+     "options": [
+      "45",
+      "55",
+      "50",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "10 × 11 ÷ 2."
+    },
+    {
+     "id": "m9-ch08-s2-05",
+     "q": "Next term in the Fibonacci-like sequence 1, 1, 2, 3, 5, 8, …:",
+     "options": [
+      "11",
+      "13",
+      "12",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "5 + 8 = 13."
+    },
+    {
+     "id": "m9-ch08-s2-06",
+     "q": "A sequence where each term is multiplied by a fixed number is a:",
+     "options": [
+      "Arithmetic progression",
+      "Geometric progression",
+      "Random sequence",
+      "Square sequence"
+     ],
+     "answer": 1,
+     "explanation": "Constant ratio → GP."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch08-p1",
+   "title": "Chapter 8: Predicting What Comes Next: Exploring Sequences and Progressions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the 20th term of the AP 7, 11, 15, …",
+       "answer": "a = 7, d = 4; a₂₀ = 7 + 19 × 4 = 83.",
+       "scheme": [
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Is 101 a term of the AP 5, 9, 13, …? Justify.",
+       "answer": "5 + (n − 1)4 = 101 → n − 1 = 24 → n = 25. Yes, the 25th term.",
+       "scheme": [
+        "1 mark equation",
+        "1 mark conclusion"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Riya saves ₹50 in week 1, ₹70 in week 2, ₹90 in week 3 and so on. How much will she save in week 12? What kind of sequence is this?",
+       "answer": "AP with a = 50, d = 20. a₁₂ = 50 + 11 × 20 = ₹270. Arithmetic progression.",
+       "scheme": [
+        "1 mark identify AP",
+        "1 mark formula",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write the first four terms of the sequence with nth term 3n + 2 and find its common difference.",
+       "answer": "5, 8, 11, 14; common difference 3.",
+       "scheme": [
+        "2 marks terms",
+        "1 mark difference"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

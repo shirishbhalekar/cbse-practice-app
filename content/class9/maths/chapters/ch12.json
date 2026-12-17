@@ -1,0 +1,223 @@
+{
+ "id": "m9-ch12",
+ "number": 12,
+ "name": "Quadrilaterals",
+ "sets": [
+  {
+   "id": "m9-ch12-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch12-s1-01",
+     "q": "Sum of the angles of a quadrilateral is:",
+     "options": [
+      "180°",
+      "270°",
+      "360°",
+      "540°"
+     ],
+     "answer": 2,
+     "explanation": "A quadrilateral splits into two triangles."
+    },
+    {
+     "id": "m9-ch12-s1-02",
+     "q": "Opposite sides of a parallelogram are:",
+     "options": [
+      "Perpendicular",
+      "Equal and parallel",
+      "Unequal",
+      "Always 90°"
+     ],
+     "answer": 1,
+     "explanation": "Parallelogram property."
+    },
+    {
+     "id": "m9-ch12-s1-03",
+     "q": "Diagonals of a parallelogram:",
+     "options": [
+      "Are always equal",
+      "Bisect each other",
+      "Are perpendicular always",
+      "Never meet"
+     ],
+     "answer": 1,
+     "explanation": "They cut each other in half."
+    },
+    {
+     "id": "m9-ch12-s1-04",
+     "q": "A parallelogram with all sides equal is a:",
+     "options": [
+      "Rectangle",
+      "Rhombus",
+      "Trapezium",
+      "Kite"
+     ],
+     "answer": 1,
+     "explanation": "All sides equal → rhombus."
+    },
+    {
+     "id": "m9-ch12-s1-05",
+     "q": "Diagonals of a rectangle are:",
+     "options": [
+      "Equal",
+      "Perpendicular always",
+      "Unequal",
+      "Parallel"
+     ],
+     "answer": 0,
+     "explanation": "Rectangle diagonals are equal."
+    },
+    {
+     "id": "m9-ch12-s1-06",
+     "q": "A quadrilateral with exactly one pair of parallel sides is a:",
+     "options": [
+      "Parallelogram",
+      "Trapezium",
+      "Rhombus",
+      "Square"
+     ],
+     "answer": 1,
+     "explanation": "Trapezium definition."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch12-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch12-s2-01",
+     "q": "In a parallelogram, one angle is 70°. The adjacent angle is:",
+     "options": [
+      "70°",
+      "110°",
+      "20°",
+      "290°"
+     ],
+     "answer": 1,
+     "explanation": "Adjacent angles are supplementary."
+    },
+    {
+     "id": "m9-ch12-s2-02",
+     "q": "Diagonals of a rhombus are:",
+     "options": [
+      "Equal",
+      "Perpendicular bisectors of each other",
+      "Parallel",
+      "Not bisected"
+     ],
+     "answer": 1,
+     "explanation": "Rhombus property."
+    },
+    {
+     "id": "m9-ch12-s2-03",
+     "q": "Three angles of a quadrilateral are 80°, 95°, 105°. The fourth is:",
+     "options": [
+      "80°",
+      "90°",
+      "70°",
+      "100°"
+     ],
+     "answer": 0,
+     "explanation": "360 − 280."
+    },
+    {
+     "id": "m9-ch12-s2-04",
+     "q": "The line joining mid-points of two sides of a triangle is ____ the third side.",
+     "options": [
+      "Equal to",
+      "Parallel to and half of",
+      "Twice",
+      "Perpendicular to"
+     ],
+     "answer": 1,
+     "explanation": "Mid-point theorem."
+    },
+    {
+     "id": "m9-ch12-s2-05",
+     "q": "A square is a:",
+     "options": [
+      "Rectangle and rhombus",
+      "Only rhombus",
+      "Only trapezium",
+      "Kite only"
+     ],
+     "answer": 0,
+     "explanation": "It has all properties of both."
+    },
+    {
+     "id": "m9-ch12-s2-06",
+     "q": "If the diagonals of a quadrilateral bisect each other, it is a:",
+     "options": [
+      "Trapezium",
+      "Parallelogram",
+      "Kite",
+      "Any quadrilateral"
+     ],
+     "answer": 1,
+     "explanation": "Converse of the parallelogram property."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch12-p1",
+   "title": "Chapter 12: Quadrilaterals — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "The angles of a quadrilateral are in the ratio 3 : 5 : 9 : 13. Find them.",
+       "answer": "Sum of parts 30; 360 ÷ 30 = 12. Angles: 36°, 60°, 108°, 156°.",
+       "scheme": [
+        "1 mark method",
+        "1 mark answers"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "In parallelogram ABCD, ∠A = (3x + 10)° and ∠C = (5x − 30)°. Find x and ∠A.",
+       "answer": "Opposite angles equal: 3x + 10 = 5x − 30 → x = 20; ∠A = 70°.",
+       "scheme": [
+        "1 mark equation",
+        "1 mark answers"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "In △ABC, D and E are mid-points of AB and AC. If BC = 12 cm, find DE and state the theorem used.",
+       "answer": "By the mid-point theorem, DE ∥ BC and DE = ½ BC = 6 cm.",
+       "scheme": [
+        "1 mark theorem",
+        "1 mark parallel",
+        "1 mark 6 cm"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "The diagonals of a rhombus are 16 cm and 12 cm. Find the side of the rhombus.",
+       "answer": "Diagonals bisect at right angles: halves 8 and 6. Side = √(64 + 36) = 10 cm.",
+       "scheme": [
+        "1 mark property",
+        "1 mark halves",
+        "1 mark side"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

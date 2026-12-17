@@ -1,0 +1,222 @@
+{
+ "id": "m9-ch05",
+ "number": 5,
+ "name": "I'm Up and Down, and Round and Round",
+ "sets": [
+  {
+   "id": "m9-ch05-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch05-s1-01",
+     "q": "A line segment joining two points on a circle is a:",
+     "options": [
+      "Radius",
+      "Chord",
+      "Tangent",
+      "Arc"
+     ],
+     "answer": 1,
+     "explanation": "A chord has both ends on the circle."
+    },
+    {
+     "id": "m9-ch05-s1-02",
+     "q": "The longest chord of a circle is the:",
+     "options": [
+      "Radius",
+      "Diameter",
+      "Arc",
+      "Secant"
+     ],
+     "answer": 1,
+     "explanation": "The diameter passes through the centre."
+    },
+    {
+     "id": "m9-ch05-s1-03",
+     "q": "Diameter = ",
+     "options": [
+      "Radius ÷ 2",
+      "2 × radius",
+      "π × radius",
+      "Radius²"
+     ],
+     "answer": 1,
+     "explanation": "d = 2r."
+    },
+    {
+     "id": "m9-ch05-s1-04",
+     "q": "The angle subtended by a diameter at a point on the circle is:",
+     "options": [
+      "45°",
+      "60°",
+      "90°",
+      "180°"
+     ],
+     "answer": 2,
+     "explanation": "Angle in a semicircle is a right angle."
+    },
+    {
+     "id": "m9-ch05-s1-05",
+     "q": "Equal chords of a circle are ____ from the centre.",
+     "options": [
+      "Unequally distant",
+      "Equidistant",
+      "Always 1 cm",
+      "Parallel"
+     ],
+     "answer": 1,
+     "explanation": "Equal chords are equidistant from the centre."
+    },
+    {
+     "id": "m9-ch05-s1-06",
+     "q": "The perpendicular from the centre to a chord:",
+     "options": [
+      "Bisects the chord",
+      "Is the diameter",
+      "Is a tangent",
+      "Doubles the chord"
+     ],
+     "answer": 0,
+     "explanation": "It divides the chord into two equal parts."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch05-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch05-s2-01",
+     "q": "A circle has radius 5 cm. A chord is 3 cm from the centre. Its length is:",
+     "options": [
+      "4 cm",
+      "8 cm",
+      "6 cm",
+      "10 cm"
+     ],
+     "answer": 1,
+     "explanation": "Half-chord = √(25 − 9) = 4, chord = 8."
+    },
+    {
+     "id": "m9-ch05-s2-02",
+     "q": "Angles in the same segment of a circle are:",
+     "options": [
+      "Supplementary",
+      "Equal",
+      "Complementary",
+      "Always 90°"
+     ],
+     "answer": 1,
+     "explanation": "They subtend the same arc."
+    },
+    {
+     "id": "m9-ch05-s2-03",
+     "q": "The angle at the centre is ____ the angle at the circle on the same arc.",
+     "options": [
+      "Half",
+      "Equal to",
+      "Twice",
+      "Three times"
+     ],
+     "answer": 2,
+     "explanation": "Central angle = 2 × inscribed angle."
+    },
+    {
+     "id": "m9-ch05-s2-04",
+     "q": "Opposite angles of a cyclic quadrilateral add up to:",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "answer": 1,
+     "explanation": "They are supplementary."
+    },
+    {
+     "id": "m9-ch05-s2-05",
+     "q": "In a cyclic quadrilateral, one angle is 75°. Its opposite angle is:",
+     "options": [
+      "75°",
+      "105°",
+      "15°",
+      "285°"
+     ],
+     "answer": 1,
+     "explanation": "180 − 75 = 105."
+    },
+    {
+     "id": "m9-ch05-s2-06",
+     "q": "Circumference of a circle with radius 7 cm (π = 22/7) is:",
+     "options": [
+      "22 cm",
+      "44 cm",
+      "154 cm",
+      "14 cm"
+     ],
+     "answer": 1,
+     "explanation": "2 × 22/7 × 7 = 44."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch05-p1",
+   "title": "Chapter 5: I'm Up and Down, and Round and Round — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "A chord of length 24 cm is 5 cm from the centre. Find the radius.",
+       "answer": "Half-chord = 12; r = √(12² + 5²) = √169 = 13 cm.",
+       "scheme": [
+        "1 mark setup",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "An arc subtends 80° at the centre. Find the angle it subtends at any point on the remaining part of the circle.",
+       "answer": "Inscribed angle = 80 ÷ 2 = 40°.",
+       "scheme": [
+        "1 mark theorem",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "ABCD is a cyclic quadrilateral with ∠A = 70° and ∠B = 95°. Find ∠C and ∠D.",
+       "answer": "∠C = 180 − 70 = 110°; ∠D = 180 − 95 = 85°.",
+       "scheme": [
+        "1 mark property",
+        "1 mark each angle"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Prove that the angle in a semicircle is a right angle (brief reasoning).",
+       "answer": "The diameter subtends a straight angle (180°) at the centre. The angle subtended at any point on the circle is half of it, so 180° ÷ 2 = 90°.",
+       "scheme": [
+        "1 mark central angle 180°",
+        "1 mark half rule",
+        "1 mark conclusion"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

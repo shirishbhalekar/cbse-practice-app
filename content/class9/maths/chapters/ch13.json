@@ -1,0 +1,219 @@
+{
+ "id": "m9-ch13",
+ "number": 13,
+ "name": "Two Variables, One Line",
+ "sets": [
+  {
+   "id": "m9-ch13-s1",
+   "mcqs": [
+    {
+     "id": "m9-ch13-s1-01",
+     "q": "Which is a linear equation in two variables?",
+     "options": [
+      "x² + y = 4",
+      "2x + 3y = 6",
+      "xy = 5",
+      "x + 1/y = 2"
+     ],
+     "answer": 1,
+     "explanation": "Both variables have power 1."
+    },
+    {
+     "id": "m9-ch13-s1-02",
+     "q": "How many solutions does 2x + y = 7 have?",
+     "options": [
+      "One",
+      "Two",
+      "Infinitely many",
+      "None"
+     ],
+     "answer": 2,
+     "explanation": "Every point on the line is a solution."
+    },
+    {
+     "id": "m9-ch13-s1-03",
+     "q": "Is (1, 5) a solution of 2x + y = 7?",
+     "options": [
+      "Yes",
+      "No",
+      "Only if x = 0",
+      "Cannot say"
+     ],
+     "answer": 0,
+     "explanation": "2 + 5 = 7."
+    },
+    {
+     "id": "m9-ch13-s1-04",
+     "q": "The graph of a linear equation in two variables is a:",
+     "options": [
+      "Circle",
+      "Straight line",
+      "Parabola",
+      "Point"
+     ],
+     "answer": 1,
+     "explanation": "Linear equations give lines."
+    },
+    {
+     "id": "m9-ch13-s1-05",
+     "q": "The equation of the x-axis is:",
+     "options": [
+      "x = 0",
+      "y = 0",
+      "x = y",
+      "y = 1"
+     ],
+     "answer": 1,
+     "explanation": "All points on the x-axis have y = 0."
+    },
+    {
+     "id": "m9-ch13-s1-06",
+     "q": "x = 3 represents a line:",
+     "options": [
+      "Parallel to the x-axis",
+      "Parallel to the y-axis",
+      "Through the origin",
+      "At 45°"
+     ],
+     "answer": 1,
+     "explanation": "Vertical line."
+    }
+   ]
+  },
+  {
+   "id": "m9-ch13-s2",
+   "mcqs": [
+    {
+     "id": "m9-ch13-s2-01",
+     "q": "If (2, k) is a solution of 3x + y = 10, then k =",
+     "options": [
+      "4",
+      "2",
+      "6",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "6 + k = 10."
+    },
+    {
+     "id": "m9-ch13-s2-02",
+     "q": "The line y = 2x passes through:",
+     "options": [
+      "(1, 3)",
+      "The origin",
+      "(0, 2)",
+      "(2, 2)"
+     ],
+     "answer": 1,
+     "explanation": "x = 0 gives y = 0."
+    },
+    {
+     "id": "m9-ch13-s2-03",
+     "q": "The line x + y = 5 meets the y-axis at:",
+     "options": [
+      "(5, 0)",
+      "(0, 5)",
+      "(0, 0)",
+      "(1, 4)"
+     ],
+     "answer": 1,
+     "explanation": "x = 0 → y = 5."
+    },
+    {
+     "id": "m9-ch13-s2-04",
+     "q": "Write 'the cost of a notebook is twice the cost of a pen' as an equation (notebook x, pen y):",
+     "options": [
+      "y = 2x",
+      "x = 2y",
+      "x + y = 2",
+      "2x + 2y = 0"
+     ],
+     "answer": 1,
+     "explanation": "Notebook = 2 × pen."
+    },
+    {
+     "id": "m9-ch13-s2-05",
+     "q": "Which point lies on y = 3x − 1?",
+     "options": [
+      "(1, 2)",
+      "(2, 3)",
+      "(0, 1)",
+      "(1, 4)"
+     ],
+     "answer": 0,
+     "explanation": "3 − 1 = 2."
+    },
+    {
+     "id": "m9-ch13-s2-06",
+     "q": "2x + 3y = 12 in the form ax + by + c = 0 has c =",
+     "options": [
+      "12",
+      "−12",
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "2x + 3y − 12 = 0."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m9-ch13-p1",
+   "title": "Chapter 13: Two Variables, One Line — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find two solutions of x + 2y = 8.",
+       "answer": "e.g. (0, 4), (8, 0), (2, 3).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Find k if x = 2, y = 1 is a solution of 2x + 3y = k.",
+       "answer": "k = 4 + 3 = 7.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Draw the table of values for y = x + 2 for x = −1, 0, 1, 2 and find where the line cuts both axes.",
+       "answer": "x: −1,0,1,2 → y: 1,2,3,4. y-axis at (0, 2); x-axis at (−2, 0).",
+       "scheme": [
+        "1 mark table",
+        "1 mark each intercept"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "The sum of two numbers is 15. Write a linear equation and give three pairs of solutions in whole numbers.",
+       "answer": "x + y = 15; e.g. (5, 10), (7, 8), (0, 15).",
+       "scheme": [
+        "1 mark equation",
+        "2 marks pairs"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

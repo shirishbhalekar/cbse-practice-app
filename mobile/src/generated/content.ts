@@ -168,6 +168,20 @@ import c163 from '../../../content/class8/social-science/chapters/ch12.json';
 import c164 from '../../../content/class8/social-science/chapters/ch13.json';
 import c165 from '../../../content/class8/social-science/chapters/ch14.json';
 import c166 from '../../../content/class8/social-science/chapters/ch15.json';
+import c167 from '../../../content/class9/maths/chapters/ch01.json';
+import c168 from '../../../content/class9/maths/chapters/ch02.json';
+import c169 from '../../../content/class9/maths/chapters/ch03.json';
+import c170 from '../../../content/class9/maths/chapters/ch04.json';
+import c171 from '../../../content/class9/maths/chapters/ch05.json';
+import c172 from '../../../content/class9/maths/chapters/ch06.json';
+import c173 from '../../../content/class9/maths/chapters/ch07.json';
+import c174 from '../../../content/class9/maths/chapters/ch08.json';
+import c175 from '../../../content/class9/maths/chapters/ch09.json';
+import c176 from '../../../content/class9/maths/chapters/ch10.json';
+import c177 from '../../../content/class9/maths/chapters/ch11.json';
+import c178 from '../../../content/class9/maths/chapters/ch12.json';
+import c179 from '../../../content/class9/maths/chapters/ch13.json';
+import c180 from '../../../content/class9/maths/chapters/ch14.json';
 
 export const content = {
   '6': {
@@ -190,5 +204,8 @@ export const content = {
     'maths': { chapters: [c125, c126, c127, c128, c129, c130, c131, c132, c133, c134, c135, c136, c137, c138], papers: [] },
     'science': { chapters: [c139, c140, c141, c142, c143, c144, c145, c146, c147, c148, c149, c150, c151], papers: [] },
     'social-science': { chapters: [c152, c153, c154, c155, c156, c157, c158, c159, c160, c161, c162, c163, c164, c165, c166], papers: [] },
+  },
+  '9': {
+    'maths': { chapters: [c167, c168, c169, c170, c171, c172, c173, c174, c175, c176, c177, c178, c179, c180], papers: [] },
   },
 } as unknown as ContentIndex;
