@@ -2,126 +2,264 @@
  "id": "e6-ch06",
  "number": 6,
  "name": "Grammar: Sentences and Punctuation",
- "mcqs": [
+ "sets": [
   {
-   "id": "e6-06-01",
-   "q": "Which is an interrogative sentence?",
-   "options": [
-    "Close the door.",
-    "What is your name?",
-    "What a lovely day!",
-    "I like mangoes."
-   ],
-   "answer": 1,
-   "explanation": "An interrogative sentence asks a question."
+   "id": "e6-ch06-s1",
+   "mcqs": [
+    {
+     "id": "e6-06-01",
+     "q": "Which is an interrogative sentence?",
+     "options": [
+      "Close the door.",
+      "What is your name?",
+      "What a lovely day!",
+      "I like mangoes."
+     ],
+     "answer": 1,
+     "explanation": "An interrogative sentence asks a question."
+    },
+    {
+     "id": "e6-06-02",
+     "q": "Which is an exclamatory sentence?",
+     "options": [
+      "How beautiful the garden is!",
+      "Sit down.",
+      "Where are you going?",
+      "He is my brother."
+     ],
+     "answer": 0,
+     "explanation": "It shows strong feeling and ends with '!'."
+    },
+    {
+     "id": "e6-06-03",
+     "q": "'Please pass the salt.' is a/an:",
+     "options": [
+      "Assertive sentence",
+      "Imperative sentence",
+      "Interrogative sentence",
+      "Exclamatory sentence"
+     ],
+     "answer": 1,
+     "explanation": "Imperative sentences give orders or requests."
+    },
+    {
+     "id": "e6-06-04",
+     "q": "Which sentence is punctuated correctly?",
+     "options": [
+      "where do you live",
+      "Where do you live?",
+      "where do you live?",
+      "Where do you live."
+     ],
+     "answer": 1,
+     "explanation": "Start with a capital letter and end a question with '?'."
+    },
+    {
+     "id": "e6-06-05",
+     "q": "In 'The little bird sang sweetly', the subject is:",
+     "options": [
+      "sang sweetly",
+      "The little bird",
+      "sweetly",
+      "sang"
+     ],
+     "answer": 1,
+     "explanation": "The subject is who or what the sentence is about."
+    },
+    {
+     "id": "e6-06-06",
+     "q": "In 'Ravi plays cricket', the predicate is:",
+     "options": [
+      "Ravi",
+      "plays cricket",
+      "cricket",
+      "Ravi plays"
+     ],
+     "answer": 1,
+     "explanation": "The predicate tells what the subject does."
+    },
+    {
+     "id": "e6-06-07",
+     "q": "Choose the correct use of commas:",
+     "options": [
+      "I bought apples, bananas, and grapes.",
+      "I bought, apples bananas and grapes.",
+      "I, bought apples bananas, and grapes.",
+      "I bought apples bananas grapes,"
+     ],
+     "answer": 0,
+     "explanation": "Commas separate items in a list."
+    },
+    {
+     "id": "e6-06-08",
+     "q": "Which word should begin with a capital letter?",
+     "options": [
+      "monday",
+      "school",
+      "river",
+      "tree"
+     ],
+     "answer": 0,
+     "explanation": "Days of the week are proper nouns: Monday."
+    },
+    {
+     "id": "e6-06-09",
+     "q": "Which is the negative form of 'She likes milk'?",
+     "options": [
+      "She not likes milk.",
+      "She does not like milk.",
+      "She do not like milk.",
+      "She not like milk."
+     ],
+     "answer": 1,
+     "explanation": "Use 'does not' + base verb."
+    },
+    {
+     "id": "e6-06-10",
+     "q": "Choose the correct question form of 'He can swim'.",
+     "options": [
+      "Can he swim?",
+      "He can swim?",
+      "Does he can swim?",
+      "Can swim he?"
+     ],
+     "answer": 0,
+     "explanation": "Move the helping verb 'can' to the front."
+    }
+   ]
   },
   {
-   "id": "e6-06-02",
-   "q": "Which is an exclamatory sentence?",
-   "options": [
-    "How beautiful the garden is!",
-    "Sit down.",
-    "Where are you going?",
-    "He is my brother."
-   ],
-   "answer": 0,
-   "explanation": "It shows strong feeling and ends with '!'."
-  },
+   "id": "e6-ch06-s2",
+   "mcqs": [
+    {
+     "id": "e6-ch06-s2-01",
+     "q": "Which is a question?",
+     "options": [
+      "Close the door.",
+      "Where are you going?",
+      "What a lovely day!",
+      "I like mangoes."
+     ],
+     "answer": 1,
+     "explanation": "Ends with ?"
+    },
+    {
+     "id": "e6-ch06-s2-02",
+     "q": "A sentence giving an order is:",
+     "options": [
+      "Imperative",
+      "Interrogative",
+      "Exclamatory",
+      "Declarative"
+     ],
+     "answer": 0,
+     "explanation": "Command."
+    },
+    {
+     "id": "e6-ch06-s2-03",
+     "q": "Which sentence is correctly punctuated?",
+     "options": [
+      "what is your name",
+      "What is your name?",
+      "what is your name?",
+      "What is your name."
+     ],
+     "answer": 1,
+     "explanation": "Capital + ?"
+    },
+    {
+     "id": "e6-ch06-s2-04",
+     "q": "'Hurrah! We won.' is a/an ____ sentence.",
+     "options": [
+      "Exclamatory",
+      "Interrogative",
+      "Imperative",
+      "Declarative"
+     ],
+     "answer": 0,
+     "explanation": "Strong feeling."
+    },
+    {
+     "id": "e6-ch06-s2-05",
+     "q": "Every sentence begins with a:",
+     "options": [
+      "Capital letter",
+      "Small letter",
+      "Comma",
+      "Number"
+     ],
+     "answer": 0,
+     "explanation": "Rule."
+    },
+    {
+     "id": "e6-ch06-s2-06",
+     "q": "Commas are used to:",
+     "options": [
+      "Separate items in a list",
+      "End sentences",
+      "Ask questions",
+      "Show excitement"
+     ],
+     "answer": 0,
+     "explanation": "e.g. apples, mangoes and grapes."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "e6-06-03",
-   "q": "'Please pass the salt.' is a/an:",
-   "options": [
-    "Assertive sentence",
-    "Imperative sentence",
-    "Interrogative sentence",
-    "Exclamatory sentence"
+   "id": "e6-ch06-p1",
+   "title": "Chapter 6: Grammar: Sentences and Punctuation — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Imperative sentences give orders or requests."
-  },
-  {
-   "id": "e6-06-04",
-   "q": "Which sentence is punctuated correctly?",
-   "options": [
-    "where do you live",
-    "Where do you live?",
-    "where do you live?",
-    "Where do you live."
-   ],
-   "answer": 1,
-   "explanation": "Start with a capital letter and end a question with '?'."
-  },
-  {
-   "id": "e6-06-05",
-   "q": "In 'The little bird sang sweetly', the subject is:",
-   "options": [
-    "sang sweetly",
-    "The little bird",
-    "sweetly",
-    "sang"
-   ],
-   "answer": 1,
-   "explanation": "The subject is who or what the sentence is about."
-  },
-  {
-   "id": "e6-06-06",
-   "q": "In 'Ravi plays cricket', the predicate is:",
-   "options": [
-    "Ravi",
-    "plays cricket",
-    "cricket",
-    "Ravi plays"
-   ],
-   "answer": 1,
-   "explanation": "The predicate tells what the subject does."
-  },
-  {
-   "id": "e6-06-07",
-   "q": "Choose the correct use of commas:",
-   "options": [
-    "I bought apples, bananas, and grapes.",
-    "I bought, apples bananas and grapes.",
-    "I, bought apples bananas, and grapes.",
-    "I bought apples bananas grapes,"
-   ],
-   "answer": 0,
-   "explanation": "Commas separate items in a list."
-  },
-  {
-   "id": "e6-06-08",
-   "q": "Which word should begin with a capital letter?",
-   "options": [
-    "monday",
-    "school",
-    "river",
-    "tree"
-   ],
-   "answer": 0,
-   "explanation": "Days of the week are proper nouns: Monday."
-  },
-  {
-   "id": "e6-06-09",
-   "q": "Which is the negative form of 'She likes milk'?",
-   "options": [
-    "She not likes milk.",
-    "She does not like milk.",
-    "She do not like milk.",
-    "She not like milk."
-   ],
-   "answer": 1,
-   "explanation": "Use 'does not' + base verb."
-  },
-  {
-   "id": "e6-06-10",
-   "q": "Choose the correct question form of 'He can swim'.",
-   "options": [
-    "Can he swim?",
-    "He can swim?",
-    "Does he can swim?",
-    "Can swim he?"
-   ],
-   "answer": 0,
-   "explanation": "Move the helping verb 'can' to the front."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Punctuate: 'ravi said i am going to delhi'",
+       "answer": "Ravi said, \"I am going to Delhi.\"",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Identify the type: (a) Please sit down. (b) The sky is blue.",
+       "answer": "(a) imperative (b) declarative",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Rearrange to make sentences: (a) is / my / this / bag (b) you / where / live / do (c) a / day / what / hot",
+       "answer": "(a) This is my bag. (b) Where do you live? (c) What a hot day!",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Write one sentence each: declarative, interrogative, exclamatory.",
+       "answer": "e.g. I love books. Do you like books? What a great book!",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

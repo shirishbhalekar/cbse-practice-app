@@ -1,22 +1,325 @@
 {
-  "id": "m6-ch04",
-  "number": 4,
-  "name": "Data Handling and Presentation",
-  "mcqs": [
-    {"id": "m6-04-01", "q": "A collection of numbers or facts gathered for a purpose is called:", "options": ["Data", "Tally", "Scale", "Graph"], "answer": 0, "explanation": "Information collected in the form of numbers or words is called data."},
-    {"id": "m6-04-02", "q": "In tally marks, what number does 卌 (four lines crossed by a fifth) represent?", "options": ["4", "5", "6", "10"], "answer": 1, "explanation": "Four vertical lines with one line across them stand for 5."},
-    {"id": "m6-04-03", "q": "How many tally marks are used to show 12?", "options": ["Two groups of 5 and 2 single marks", "One group of 5 and 7 single marks", "Twelve single marks only", "Three groups of 4"], "answer": 0, "explanation": "12 = 5 + 5 + 2, so we draw two bundles of five and two single marks."},
-    {"id": "m6-04-04", "q": "A pictograph shows 1 picture of a book = 10 books. How many books do 4 pictures show?", "options": ["4", "14", "40", "400"], "answer": 2, "explanation": "4 × 10 = 40 books."},
-    {"id": "m6-04-05", "q": "In a pictograph, 1 symbol = 5 students. How many symbols are needed to show 25 students?", "options": ["4", "5", "20", "25"], "answer": 1, "explanation": "25 ÷ 5 = 5 symbols."},
-    {"id": "m6-04-06", "q": "In a pictograph, 1 symbol = 10 cars. Half a symbol shows:", "options": ["2 cars", "5 cars", "10 cars", "20 cars"], "answer": 1, "explanation": "Half of 10 is 5 cars."},
-    {"id": "m6-04-07", "q": "In a bar graph, the bars should have:", "options": ["Different widths", "Equal widths", "Different colours only", "No gaps ever"], "answer": 1, "explanation": "All bars in a bar graph have equal width. Only the length or height shows the value."},
-    {"id": "m6-04-08", "q": "A bar graph uses a scale of 1 unit = 50 students. A bar 6 units tall shows:", "options": ["56 students", "250 students", "300 students", "350 students"], "answer": 2, "explanation": "6 × 50 = 300 students."},
-    {"id": "m6-04-09", "q": "Marks of 5 students are 12, 15, 9, 15, 18. Which mark appears most often?", "options": ["9", "12", "15", "18"], "answer": 2, "explanation": "15 appears twice, more than any other mark."},
-    {"id": "m6-04-10", "q": "For the marks 12, 15, 9, 15, 18, what is the difference between the highest and lowest mark?", "options": ["6", "9", "12", "18"], "answer": 1, "explanation": "Highest is 18 and lowest is 9. 18 − 9 = 9."},
-    {"id": "m6-04-11", "q": "Arranging data in a table makes it easier to:", "options": ["Hide information", "Read and understand", "Make data longer", "Change the data"], "answer": 1, "explanation": "Organising data in a table makes it easy to read and compare."},
-    {"id": "m6-04-12", "q": "A bar graph shows Monday = 30 and Tuesday = 45 visitors. How many more visitors came on Tuesday?", "options": ["10", "15", "25", "75"], "answer": 1, "explanation": "45 − 30 = 15 more visitors."},
-    {"id": "m6-04-13", "q": "Which is the best way to quickly count items as they are observed one by one?", "options": ["Bar graph", "Tally marks", "Pie chart", "Number line"], "answer": 1, "explanation": "Tally marks let us record each item quickly as it is counted."},
-    {"id": "m6-04-14", "q": "In a pictograph, 1 symbol = 4 mangoes. How many mangoes do 3 and a half symbols show?", "options": ["12", "13", "14", "16"], "answer": 2, "explanation": "3 symbols = 12 and half a symbol = 2. Total 14 mangoes."},
-    {"id": "m6-04-15", "q": "A good scale for a bar graph with values 120, 250, 380 and 400 is:", "options": ["1 unit = 1", "1 unit = 5", "1 unit = 50", "1 unit = 1000"], "answer": 2, "explanation": "With 1 unit = 50, the bars are between about 2 and 8 units, which fits well on paper."}
-  ]
+ "id": "m6-ch04",
+ "number": 4,
+ "name": "Data Handling and Presentation",
+ "sets": [
+  {
+   "id": "m6-ch04-s1",
+   "mcqs": [
+    {
+     "id": "m6-04-01",
+     "q": "A collection of numbers or facts gathered for a purpose is called:",
+     "options": [
+      "Data",
+      "Tally",
+      "Scale",
+      "Graph"
+     ],
+     "answer": 0,
+     "explanation": "Information collected in the form of numbers or words is called data."
+    },
+    {
+     "id": "m6-04-02",
+     "q": "In tally marks, what number does 卌 (four lines crossed by a fifth) represent?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "Four vertical lines with one line across them stand for 5."
+    },
+    {
+     "id": "m6-04-03",
+     "q": "How many tally marks are used to show 12?",
+     "options": [
+      "Two groups of 5 and 2 single marks",
+      "One group of 5 and 7 single marks",
+      "Twelve single marks only",
+      "Three groups of 4"
+     ],
+     "answer": 0,
+     "explanation": "12 = 5 + 5 + 2, so we draw two bundles of five and two single marks."
+    },
+    {
+     "id": "m6-04-04",
+     "q": "A pictograph shows 1 picture of a book = 10 books. How many books do 4 pictures show?",
+     "options": [
+      "4",
+      "14",
+      "40",
+      "400"
+     ],
+     "answer": 2,
+     "explanation": "4 × 10 = 40 books."
+    },
+    {
+     "id": "m6-04-05",
+     "q": "In a pictograph, 1 symbol = 5 students. How many symbols are needed to show 25 students?",
+     "options": [
+      "4",
+      "5",
+      "20",
+      "25"
+     ],
+     "answer": 1,
+     "explanation": "25 ÷ 5 = 5 symbols."
+    },
+    {
+     "id": "m6-04-06",
+     "q": "In a pictograph, 1 symbol = 10 cars. Half a symbol shows:",
+     "options": [
+      "2 cars",
+      "5 cars",
+      "10 cars",
+      "20 cars"
+     ],
+     "answer": 1,
+     "explanation": "Half of 10 is 5 cars."
+    },
+    {
+     "id": "m6-04-07",
+     "q": "In a bar graph, the bars should have:",
+     "options": [
+      "Different widths",
+      "Equal widths",
+      "Different colours only",
+      "No gaps ever"
+     ],
+     "answer": 1,
+     "explanation": "All bars in a bar graph have equal width. Only the length or height shows the value."
+    },
+    {
+     "id": "m6-04-08",
+     "q": "A bar graph uses a scale of 1 unit = 50 students. A bar 6 units tall shows:",
+     "options": [
+      "56 students",
+      "250 students",
+      "300 students",
+      "350 students"
+     ],
+     "answer": 2,
+     "explanation": "6 × 50 = 300 students."
+    },
+    {
+     "id": "m6-04-09",
+     "q": "Marks of 5 students are 12, 15, 9, 15, 18. Which mark appears most often?",
+     "options": [
+      "9",
+      "12",
+      "15",
+      "18"
+     ],
+     "answer": 2,
+     "explanation": "15 appears twice, more than any other mark."
+    },
+    {
+     "id": "m6-04-10",
+     "q": "For the marks 12, 15, 9, 15, 18, what is the difference between the highest and lowest mark?",
+     "options": [
+      "6",
+      "9",
+      "12",
+      "18"
+     ],
+     "answer": 1,
+     "explanation": "Highest is 18 and lowest is 9. 18 − 9 = 9."
+    },
+    {
+     "id": "m6-04-11",
+     "q": "Arranging data in a table makes it easier to:",
+     "options": [
+      "Hide information",
+      "Read and understand",
+      "Make data longer",
+      "Change the data"
+     ],
+     "answer": 1,
+     "explanation": "Organising data in a table makes it easy to read and compare."
+    },
+    {
+     "id": "m6-04-12",
+     "q": "A bar graph shows Monday = 30 and Tuesday = 45 visitors. How many more visitors came on Tuesday?",
+     "options": [
+      "10",
+      "15",
+      "25",
+      "75"
+     ],
+     "answer": 1,
+     "explanation": "45 − 30 = 15 more visitors."
+    },
+    {
+     "id": "m6-04-13",
+     "q": "Which is the best way to quickly count items as they are observed one by one?",
+     "options": [
+      "Bar graph",
+      "Tally marks",
+      "Pie chart",
+      "Number line"
+     ],
+     "answer": 1,
+     "explanation": "Tally marks let us record each item quickly as it is counted."
+    },
+    {
+     "id": "m6-04-14",
+     "q": "In a pictograph, 1 symbol = 4 mangoes. How many mangoes do 3 and a half symbols show?",
+     "options": [
+      "12",
+      "13",
+      "14",
+      "16"
+     ],
+     "answer": 2,
+     "explanation": "3 symbols = 12 and half a symbol = 2. Total 14 mangoes."
+    },
+    {
+     "id": "m6-04-15",
+     "q": "A good scale for a bar graph with values 120, 250, 380 and 400 is:",
+     "options": [
+      "1 unit = 1",
+      "1 unit = 5",
+      "1 unit = 50",
+      "1 unit = 1000"
+     ],
+     "answer": 2,
+     "explanation": "With 1 unit = 50, the bars are between about 2 and 8 units, which fits well on paper."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch04-s2",
+   "mcqs": [
+    {
+     "id": "m6-ch04-s2-01",
+     "q": "Data collected and arranged in a table helps us to:",
+     "options": [
+      "Confuse",
+      "Read and compare easily",
+      "Hide facts",
+      "Draw maps"
+     ],
+     "answer": 1,
+     "explanation": "Organisation."
+    },
+    {
+     "id": "m6-ch04-s2-02",
+     "q": "Tally marks for 7 are:",
+     "options": [
+      "|||| ||",
+      "|||||||",
+      "||||| ||",
+      "||"
+     ],
+     "answer": 0,
+     "explanation": "Group of five then two (fifth stroke crosses)."
+    },
+    {
+     "id": "m6-ch04-s2-03",
+     "q": "A pictograph uses:",
+     "options": [
+      "Pictures/symbols",
+      "Only numbers",
+      "Lines",
+      "Letters"
+     ],
+     "answer": 0,
+     "explanation": "Pictures represent data."
+    },
+    {
+     "id": "m6-ch04-s2-04",
+     "q": "In a bar graph, all bars have:",
+     "options": [
+      "Equal width",
+      "Equal height",
+      "Different width",
+      "No gaps"
+     ],
+     "answer": 0,
+     "explanation": "Height shows value."
+    },
+    {
+     "id": "m6-ch04-s2-05",
+     "q": "If 1 symbol = 5 books, 4 symbols show:",
+     "options": [
+      "9 books",
+      "20 books",
+      "4 books",
+      "45 books"
+     ],
+     "answer": 1,
+     "explanation": "4 × 5."
+    },
+    {
+     "id": "m6-ch04-s2-06",
+     "q": "Data about favourite fruits of a class is an example of:",
+     "options": [
+      "Collected data",
+      "A map",
+      "A story",
+      "A recipe"
+     ],
+     "answer": 0,
+     "explanation": "Survey data."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m6-ch04-p1",
+   "title": "Chapter 4: Data Handling and Presentation — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Draw tally marks for 13 and 9.",
+       "answer": "13: |||| (crossed) |||| (crossed) |||; 9: |||| (crossed) ||||",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "In a pictograph, 1 ☺ = 10 students. How many symbols show 40 students and 25 students?",
+       "answer": "40 → 4 symbols; 25 → 2½ symbols.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Marks of students: 5, 7, 5, 8, 7, 5, 9. Make a frequency table.",
+       "answer": "5 – 3, 7 – 2, 8 – 1, 9 – 1.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three things you should remember while drawing a bar graph.",
+       "answer": "Title; equal width and gaps; labelled axes; suitable scale.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

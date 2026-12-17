@@ -1,22 +1,328 @@
 {
-  "id": "m6-ch06",
-  "number": 6,
-  "name": "Perimeter and Area",
-  "mcqs": [
-    {"id": "m6-06-01", "q": "What is the perimeter of a rectangle with length 8 cm and breadth 5 cm?", "options": ["13 cm", "26 cm", "40 cm", "80 cm"], "answer": 1, "explanation": "Perimeter = 2 × (length + breadth) = 2 × (8 + 5) = 26 cm."},
-    {"id": "m6-06-02", "q": "What is the area of a rectangle with length 8 cm and breadth 5 cm?", "options": ["13 sq cm", "26 sq cm", "40 sq cm", "80 sq cm"], "answer": 2, "explanation": "Area = length × breadth = 8 × 5 = 40 sq cm."},
-    {"id": "m6-06-03", "q": "The perimeter of a square of side 7 cm is:", "options": ["14 cm", "21 cm", "28 cm", "49 cm"], "answer": 2, "explanation": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm."},
-    {"id": "m6-06-04", "q": "The area of a square of side 9 m is:", "options": ["18 sq m", "36 sq m", "81 sq m", "90 sq m"], "answer": 2, "explanation": "Area of a square = side × side = 9 × 9 = 81 sq m."},
-    {"id": "m6-06-05", "q": "What is the perimeter of an equilateral triangle with side 6 cm?", "options": ["12 cm", "18 cm", "24 cm", "36 cm"], "answer": 1, "explanation": "All three sides are equal, so perimeter = 3 × 6 = 18 cm."},
-    {"id": "m6-06-06", "q": "A square has a perimeter of 36 cm. What is its side?", "options": ["6 cm", "9 cm", "12 cm", "18 cm"], "answer": 1, "explanation": "Side = perimeter ÷ 4 = 36 ÷ 4 = 9 cm."},
-    {"id": "m6-06-07", "q": "A rectangle has area 48 sq cm and length 8 cm. What is its breadth?", "options": ["4 cm", "6 cm", "8 cm", "40 cm"], "answer": 1, "explanation": "Breadth = area ÷ length = 48 ÷ 8 = 6 cm."},
-    {"id": "m6-06-08", "q": "Perimeter is measured in:", "options": ["Square units", "Units of length (cm, m)", "Cubic units", "Degrees"], "answer": 1, "explanation": "Perimeter is the length of the boundary, so it uses units like cm or m."},
-    {"id": "m6-06-09", "q": "A rectangular park is 50 m long and 30 m wide. How far does Meera walk if she goes around it once?", "options": ["80 m", "150 m", "160 m", "1500 m"], "answer": 2, "explanation": "Distance = perimeter = 2 × (50 + 30) = 160 m."},
-    {"id": "m6-06-10", "q": "A triangle has sides 5 cm, 7 cm and 9 cm. Its perimeter is:", "options": ["19 cm", "21 cm", "23 cm", "315 cm"], "answer": 1, "explanation": "5 + 7 + 9 = 21 cm."},
-    {"id": "m6-06-11", "q": "Two rectangles both have area 24 sq cm. Which could be their sides?", "options": ["4 × 6 and 3 × 8", "4 × 6 and 5 × 5", "3 × 7 and 2 × 12", "6 × 6 and 4 × 6"], "answer": 0, "explanation": "4 × 6 = 24 and 3 × 8 = 24."},
-    {"id": "m6-06-12", "q": "A wire 40 cm long is bent into a square. What is the area of the square?", "options": ["10 sq cm", "40 sq cm", "100 sq cm", "160 sq cm"], "answer": 2, "explanation": "Side = 40 ÷ 4 = 10 cm. Area = 10 × 10 = 100 sq cm."},
-    {"id": "m6-06-13", "q": "A diagonal divides a rectangle of area 30 sq cm into two triangles. The area of each triangle is:", "options": ["10 sq cm", "15 sq cm", "30 sq cm", "60 sq cm"], "answer": 1, "explanation": "The diagonal cuts the rectangle into two equal triangles. 30 ÷ 2 = 15 sq cm."},
-    {"id": "m6-06-14", "q": "Tiles of size 1 m × 1 m cover a floor 6 m by 4 m. How many tiles are needed?", "options": ["10", "20", "24", "48"], "answer": 2, "explanation": "Area = 6 × 4 = 24 sq m. Each tile covers 1 sq m, so 24 tiles."},
-    {"id": "m6-06-15", "q": "If the side of a square is doubled, its perimeter becomes:", "options": ["The same", "Double", "Four times", "Half"], "answer": 1, "explanation": "Perimeter = 4 × side. Doubling the side doubles the perimeter."}
-  ]
+ "id": "m6-ch06",
+ "number": 6,
+ "name": "Perimeter and Area",
+ "sets": [
+  {
+   "id": "m6-ch06-s1",
+   "mcqs": [
+    {
+     "id": "m6-06-01",
+     "q": "What is the perimeter of a rectangle with length 8 cm and breadth 5 cm?",
+     "options": [
+      "13 cm",
+      "26 cm",
+      "40 cm",
+      "80 cm"
+     ],
+     "answer": 1,
+     "explanation": "Perimeter = 2 × (length + breadth) = 2 × (8 + 5) = 26 cm."
+    },
+    {
+     "id": "m6-06-02",
+     "q": "What is the area of a rectangle with length 8 cm and breadth 5 cm?",
+     "options": [
+      "13 sq cm",
+      "26 sq cm",
+      "40 sq cm",
+      "80 sq cm"
+     ],
+     "answer": 2,
+     "explanation": "Area = length × breadth = 8 × 5 = 40 sq cm."
+    },
+    {
+     "id": "m6-06-03",
+     "q": "The perimeter of a square of side 7 cm is:",
+     "options": [
+      "14 cm",
+      "21 cm",
+      "28 cm",
+      "49 cm"
+     ],
+     "answer": 2,
+     "explanation": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm."
+    },
+    {
+     "id": "m6-06-04",
+     "q": "The area of a square of side 9 m is:",
+     "options": [
+      "18 sq m",
+      "36 sq m",
+      "81 sq m",
+      "90 sq m"
+     ],
+     "answer": 2,
+     "explanation": "Area of a square = side × side = 9 × 9 = 81 sq m."
+    },
+    {
+     "id": "m6-06-05",
+     "q": "What is the perimeter of an equilateral triangle with side 6 cm?",
+     "options": [
+      "12 cm",
+      "18 cm",
+      "24 cm",
+      "36 cm"
+     ],
+     "answer": 1,
+     "explanation": "All three sides are equal, so perimeter = 3 × 6 = 18 cm."
+    },
+    {
+     "id": "m6-06-06",
+     "q": "A square has a perimeter of 36 cm. What is its side?",
+     "options": [
+      "6 cm",
+      "9 cm",
+      "12 cm",
+      "18 cm"
+     ],
+     "answer": 1,
+     "explanation": "Side = perimeter ÷ 4 = 36 ÷ 4 = 9 cm."
+    },
+    {
+     "id": "m6-06-07",
+     "q": "A rectangle has area 48 sq cm and length 8 cm. What is its breadth?",
+     "options": [
+      "4 cm",
+      "6 cm",
+      "8 cm",
+      "40 cm"
+     ],
+     "answer": 1,
+     "explanation": "Breadth = area ÷ length = 48 ÷ 8 = 6 cm."
+    },
+    {
+     "id": "m6-06-08",
+     "q": "Perimeter is measured in:",
+     "options": [
+      "Square units",
+      "Units of length (cm, m)",
+      "Cubic units",
+      "Degrees"
+     ],
+     "answer": 1,
+     "explanation": "Perimeter is the length of the boundary, so it uses units like cm or m."
+    },
+    {
+     "id": "m6-06-09",
+     "q": "A rectangular park is 50 m long and 30 m wide. How far does Meera walk if she goes around it once?",
+     "options": [
+      "80 m",
+      "150 m",
+      "160 m",
+      "1500 m"
+     ],
+     "answer": 2,
+     "explanation": "Distance = perimeter = 2 × (50 + 30) = 160 m."
+    },
+    {
+     "id": "m6-06-10",
+     "q": "A triangle has sides 5 cm, 7 cm and 9 cm. Its perimeter is:",
+     "options": [
+      "19 cm",
+      "21 cm",
+      "23 cm",
+      "315 cm"
+     ],
+     "answer": 1,
+     "explanation": "5 + 7 + 9 = 21 cm."
+    },
+    {
+     "id": "m6-06-11",
+     "q": "Two rectangles both have area 24 sq cm. Which could be their sides?",
+     "options": [
+      "4 × 6 and 3 × 8",
+      "4 × 6 and 5 × 5",
+      "3 × 7 and 2 × 12",
+      "6 × 6 and 4 × 6"
+     ],
+     "answer": 0,
+     "explanation": "4 × 6 = 24 and 3 × 8 = 24."
+    },
+    {
+     "id": "m6-06-12",
+     "q": "A wire 40 cm long is bent into a square. What is the area of the square?",
+     "options": [
+      "10 sq cm",
+      "40 sq cm",
+      "100 sq cm",
+      "160 sq cm"
+     ],
+     "answer": 2,
+     "explanation": "Side = 40 ÷ 4 = 10 cm. Area = 10 × 10 = 100 sq cm."
+    },
+    {
+     "id": "m6-06-13",
+     "q": "A diagonal divides a rectangle of area 30 sq cm into two triangles. The area of each triangle is:",
+     "options": [
+      "10 sq cm",
+      "15 sq cm",
+      "30 sq cm",
+      "60 sq cm"
+     ],
+     "answer": 1,
+     "explanation": "The diagonal cuts the rectangle into two equal triangles. 30 ÷ 2 = 15 sq cm."
+    },
+    {
+     "id": "m6-06-14",
+     "q": "Tiles of size 1 m × 1 m cover a floor 6 m by 4 m. How many tiles are needed?",
+     "options": [
+      "10",
+      "20",
+      "24",
+      "48"
+     ],
+     "answer": 2,
+     "explanation": "Area = 6 × 4 = 24 sq m. Each tile covers 1 sq m, so 24 tiles."
+    },
+    {
+     "id": "m6-06-15",
+     "q": "If the side of a square is doubled, its perimeter becomes:",
+     "options": [
+      "The same",
+      "Double",
+      "Four times",
+      "Half"
+     ],
+     "answer": 1,
+     "explanation": "Perimeter = 4 × side. Doubling the side doubles the perimeter."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch06-s2",
+   "mcqs": [
+    {
+     "id": "m6-ch06-s2-01",
+     "q": "Perimeter of a rectangle = ",
+     "options": [
+      "l × b",
+      "2(l + b)",
+      "l + b",
+      "4l"
+     ],
+     "answer": 1,
+     "explanation": "Boundary length."
+    },
+    {
+     "id": "m6-ch06-s2-02",
+     "q": "Area of a square of side 6 cm:",
+     "options": [
+      "24 cm²",
+      "36 cm²",
+      "12 cm²",
+      "18 cm²"
+     ],
+     "answer": 1,
+     "explanation": "6 × 6."
+    },
+    {
+     "id": "m6-ch06-s2-03",
+     "q": "Perimeter of an equilateral triangle of side 5 cm:",
+     "options": [
+      "10 cm",
+      "15 cm",
+      "25 cm",
+      "8 cm"
+     ],
+     "answer": 1,
+     "explanation": "3 × 5."
+    },
+    {
+     "id": "m6-ch06-s2-04",
+     "q": "Area of a rectangle 8 m by 3 m:",
+     "options": [
+      "11 m²",
+      "22 m²",
+      "24 m²",
+      "16 m²"
+     ],
+     "answer": 2,
+     "explanation": "8 × 3."
+    },
+    {
+     "id": "m6-ch06-s2-05",
+     "q": "The unit of area is:",
+     "options": [
+      "cm",
+      "cm²",
+      "cm³",
+      "kg"
+     ],
+     "answer": 1,
+     "explanation": "Square units."
+    },
+    {
+     "id": "m6-ch06-s2-06",
+     "q": "A square has perimeter 20 cm. Its side is:",
+     "options": [
+      "4 cm",
+      "5 cm",
+      "10 cm",
+      "80 cm"
+     ],
+     "answer": 1,
+     "explanation": "20 ÷ 4."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m6-ch06-p1",
+   "title": "Chapter 6: Perimeter and Area — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Find the perimeter and area of a rectangle 12 cm × 5 cm.",
+       "answer": "Perimeter = 34 cm; area = 60 cm².",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "A square garden has side 15 m. How much fencing is needed?",
+       "answer": "Perimeter = 4 × 15 = 60 m.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "A room is 5 m long and 4 m wide. How many tiles of 1 m × 1 m are needed? What is the cost at ₹200 per tile?",
+       "answer": "Area 20 m² → 20 tiles; cost ₹4,000.",
+       "scheme": [
+        "1 mark area",
+        "1 mark tiles",
+        "1 mark cost"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Two shapes have the same area 16 cm². One is a square, the other a 8 cm × 2 cm rectangle. Compare their perimeters.",
+       "answer": "Square side 4 → perimeter 16 cm. Rectangle perimeter 20 cm. Same area, different perimeters.",
+       "scheme": [
+        "1 mark each",
+        "1 mark comparison"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

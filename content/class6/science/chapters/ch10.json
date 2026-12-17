@@ -2,150 +2,290 @@
  "id": "s6-ch10",
  "number": 10,
  "name": "Living Creatures: Exploring their Characteristics",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-10-01",
-   "q": "Which is a characteristic of all living things?",
-   "options": [
-    "They do not grow",
-    "They need food",
-    "They never move",
-    "They do not breathe"
-   ],
-   "answer": 1,
-   "explanation": "All living things need food for energy."
+   "id": "s6-ch10-s1",
+   "mcqs": [
+    {
+     "id": "s6-10-01",
+     "q": "Which is a characteristic of all living things?",
+     "options": [
+      "They do not grow",
+      "They need food",
+      "They never move",
+      "They do not breathe"
+     ],
+     "answer": 1,
+     "explanation": "All living things need food for energy."
+    },
+    {
+     "id": "s6-10-02",
+     "q": "Plants make their own food by:",
+     "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Digestion",
+      "Excretion"
+     ],
+     "answer": 1,
+     "explanation": "Plants use sunlight, water and carbon dioxide to make food."
+    },
+    {
+     "id": "s6-10-03",
+     "q": "Removal of waste from the body is called:",
+     "options": [
+      "Respiration",
+      "Excretion",
+      "Reproduction",
+      "Growth"
+     ],
+     "answer": 1,
+     "explanation": "Excretion removes waste."
+    },
+    {
+     "id": "s6-10-04",
+     "q": "Producing young ones of the same kind is called:",
+     "options": [
+      "Growth",
+      "Reproduction",
+      "Excretion",
+      "Respiration"
+     ],
+     "answer": 1,
+     "explanation": "Reproduction keeps the species going."
+    },
+    {
+     "id": "s6-10-05",
+     "q": "A seed starting to grow into a new plant is called:",
+     "options": [
+      "Germination",
+      "Pollination",
+      "Excretion",
+      "Evaporation"
+     ],
+     "answer": 0,
+     "explanation": "Germination is the sprouting of a seed."
+    },
+    {
+     "id": "s6-10-06",
+     "q": "Which of these is a non-living thing?",
+     "options": [
+      "Mushroom",
+      "Stone",
+      "Ant",
+      "Grass"
+     ],
+     "answer": 1,
+     "explanation": "A stone does not grow, breathe or reproduce."
+    },
+    {
+     "id": "s6-10-07",
+     "q": "A seed needs which of these to germinate?",
+     "options": [
+      "Water, air and the right temperature",
+      "Only soil",
+      "Only light",
+      "Only sugar"
+     ],
+     "answer": 0,
+     "explanation": "Seeds need water, air and warmth to germinate."
+    },
+    {
+     "id": "s6-10-08",
+     "q": "Plants lose water through tiny pores in leaves called:",
+     "options": [
+      "Roots",
+      "Stomata",
+      "Veins",
+      "Petals"
+     ],
+     "answer": 1,
+     "explanation": "Stomata let gases and water vapour in and out."
+    },
+    {
+     "id": "s6-10-09",
+     "q": "The life cycle of a mosquito has which stages?",
+     "options": [
+      "Egg, larva, pupa, adult",
+      "Egg, adult only",
+      "Seed, plant",
+      "Egg, tadpole, frog"
+     ],
+     "answer": 0,
+     "explanation": "Mosquitoes go through egg, larva, pupa and adult stages."
+    },
+    {
+     "id": "s6-10-10",
+     "q": "Living things respond to changes around them called:",
+     "options": [
+      "Stimuli",
+      "Habitats",
+      "Nutrients",
+      "Wastes"
+     ],
+     "answer": 0,
+     "explanation": "A stimulus is a change that living things react to."
+    },
+    {
+     "id": "s6-10-11",
+     "q": "Touch-me-not (mimosa) leaves fold when touched. This shows:",
+     "options": [
+      "Growth",
+      "Response to stimulus",
+      "Reproduction",
+      "Excretion"
+     ],
+     "answer": 1,
+     "explanation": "The plant is responding to touch."
+    },
+    {
+     "id": "s6-10-12",
+     "q": "Living things take in oxygen and release energy from food. This is called:",
+     "options": [
+      "Photosynthesis",
+      "Respiration",
+      "Germination",
+      "Evaporation"
+     ],
+     "answer": 1,
+     "explanation": "Respiration releases energy from food."
+    }
+   ]
   },
   {
-   "id": "s6-10-02",
-   "q": "Plants make their own food by:",
-   "options": [
-    "Respiration",
-    "Photosynthesis",
-    "Digestion",
-    "Excretion"
-   ],
-   "answer": 1,
-   "explanation": "Plants use sunlight, water and carbon dioxide to make food."
-  },
+   "id": "s6-ch10-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch10-s2-01",
+     "q": "Which is a characteristic of all living things?",
+     "options": [
+      "They grow",
+      "They are made of plastic",
+      "They never move",
+      "They don't need food"
+     ],
+     "answer": 0,
+     "explanation": "Growth."
+    },
+    {
+     "id": "s6-ch10-s2-02",
+     "q": "Plants make their food by:",
+     "options": [
+      "Photosynthesis",
+      "Hunting",
+      "Eating soil",
+      "Breathing only"
+     ],
+     "answer": 0,
+     "explanation": "Using sunlight."
+    },
+    {
+     "id": "s6-ch10-s2-03",
+     "q": "Living beings respond to changes around them. This is called:",
+     "options": [
+      "Response to stimuli",
+      "Excretion",
+      "Reproduction",
+      "Respiration"
+     ],
+     "answer": 0,
+     "explanation": "e.g. touch-me-not."
+    },
+    {
+     "id": "s6-ch10-s2-04",
+     "q": "Seeds need ____ to germinate.",
+     "options": [
+      "Water, air and suitable temperature",
+      "Only soil",
+      "Darkness only",
+      "Plastic"
+     ],
+     "answer": 0,
+     "explanation": "Conditions for germination."
+    },
+    {
+     "id": "s6-ch10-s2-05",
+     "q": "Which is non-living?",
+     "options": [
+      "Stone",
+      "Mushroom",
+      "Ant",
+      "Tree"
+     ],
+     "answer": 0,
+     "explanation": "No life processes."
+    },
+    {
+     "id": "s6-ch10-s2-06",
+     "q": "Getting rid of wastes from the body is:",
+     "options": [
+      "Excretion",
+      "Nutrition",
+      "Growth",
+      "Movement"
+     ],
+     "answer": 0,
+     "explanation": "Life process."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-10-03",
-   "q": "Removal of waste from the body is called:",
-   "options": [
-    "Respiration",
-    "Excretion",
-    "Reproduction",
-    "Growth"
+   "id": "s6-ch10-p1",
+   "title": "Chapter 10: Living Creatures: Exploring their Characteristics — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Excretion removes waste."
-  },
-  {
-   "id": "s6-10-04",
-   "q": "Producing young ones of the same kind is called:",
-   "options": [
-    "Growth",
-    "Reproduction",
-    "Excretion",
-    "Respiration"
-   ],
-   "answer": 1,
-   "explanation": "Reproduction keeps the species going."
-  },
-  {
-   "id": "s6-10-05",
-   "q": "A seed starting to grow into a new plant is called:",
-   "options": [
-    "Germination",
-    "Pollination",
-    "Excretion",
-    "Evaporation"
-   ],
-   "answer": 0,
-   "explanation": "Germination is the sprouting of a seed."
-  },
-  {
-   "id": "s6-10-06",
-   "q": "Which of these is a non-living thing?",
-   "options": [
-    "Mushroom",
-    "Stone",
-    "Ant",
-    "Grass"
-   ],
-   "answer": 1,
-   "explanation": "A stone does not grow, breathe or reproduce."
-  },
-  {
-   "id": "s6-10-07",
-   "q": "A seed needs which of these to germinate?",
-   "options": [
-    "Water, air and the right temperature",
-    "Only soil",
-    "Only light",
-    "Only sugar"
-   ],
-   "answer": 0,
-   "explanation": "Seeds need water, air and warmth to germinate."
-  },
-  {
-   "id": "s6-10-08",
-   "q": "Plants lose water through tiny pores in leaves called:",
-   "options": [
-    "Roots",
-    "Stomata",
-    "Veins",
-    "Petals"
-   ],
-   "answer": 1,
-   "explanation": "Stomata let gases and water vapour in and out."
-  },
-  {
-   "id": "s6-10-09",
-   "q": "The life cycle of a mosquito has which stages?",
-   "options": [
-    "Egg, larva, pupa, adult",
-    "Egg, adult only",
-    "Seed, plant",
-    "Egg, tadpole, frog"
-   ],
-   "answer": 0,
-   "explanation": "Mosquitoes go through egg, larva, pupa and adult stages."
-  },
-  {
-   "id": "s6-10-10",
-   "q": "Living things respond to changes around them called:",
-   "options": [
-    "Stimuli",
-    "Habitats",
-    "Nutrients",
-    "Wastes"
-   ],
-   "answer": 0,
-   "explanation": "A stimulus is a change that living things react to."
-  },
-  {
-   "id": "s6-10-11",
-   "q": "Touch-me-not (mimosa) leaves fold when touched. This shows:",
-   "options": [
-    "Growth",
-    "Response to stimulus",
-    "Reproduction",
-    "Excretion"
-   ],
-   "answer": 1,
-   "explanation": "The plant is responding to touch."
-  },
-  {
-   "id": "s6-10-12",
-   "q": "Living things take in oxygen and release energy from food. This is called:",
-   "options": [
-    "Photosynthesis",
-    "Respiration",
-    "Germination",
-    "Evaporation"
-   ],
-   "answer": 1,
-   "explanation": "Respiration releases energy from food."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write four characteristics of living things.",
+       "answer": "Grow, need food, breathe, respond to stimuli, reproduce, excrete, die.",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Is a car living? Give two reasons.",
+       "answer": "No. It does not grow, reproduce or respond by itself; it moves only using fuel and a driver.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Describe an activity to show that seeds need water to germinate.",
+       "answer": "Keep two sets of seeds, one dry and one moist, in similar places. After a few days only moist seeds sprout, showing water is needed.",
+       "scheme": [
+        "1 mark setup",
+        "1 mark observation",
+        "1 mark conclusion"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three stages in the life cycle of a frog.",
+       "answer": "Egg → tadpole → froglet → adult frog.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,22 +1,326 @@
 {
-  "id": "m6-ch05",
-  "number": 5,
-  "name": "Prime Time",
-  "mcqs": [
-    {"id": "m6-05-01", "q": "Which of these is a prime number?", "options": ["1", "9", "15", "17"], "answer": 3, "explanation": "17 has exactly two factors, 1 and 17, so it is prime."},
-    {"id": "m6-05-02", "q": "The only even prime number is:", "options": ["0", "2", "4", "6"], "answer": 1, "explanation": "2 is prime and even. Every other even number is divisible by 2, so it is not prime."},
-    {"id": "m6-05-03", "q": "The number 1 is:", "options": ["Prime", "Composite", "Neither prime nor composite", "Both prime and composite"], "answer": 2, "explanation": "1 has only one factor, so it is neither prime nor composite."},
-    {"id": "m6-05-04", "q": "How many factors does 12 have?", "options": ["4", "5", "6", "7"], "answer": 2, "explanation": "The factors of 12 are 1, 2, 3, 4, 6 and 12. That is 6 factors."},
-    {"id": "m6-05-05", "q": "What is the prime factorisation of 36?", "options": ["4 × 9", "2 × 2 × 3 × 3", "6 × 6", "2 × 3 × 6"], "answer": 1, "explanation": "36 = 2 × 2 × 3 × 3. All factors here are prime."},
-    {"id": "m6-05-06", "q": "Which pair is co-prime?", "options": ["4 and 6", "8 and 15", "9 and 12", "10 and 25"], "answer": 1, "explanation": "8 and 15 have no common factor other than 1."},
-    {"id": "m6-05-07", "q": "What is the smallest common multiple of 4 and 6?", "options": ["2", "10", "12", "24"], "answer": 2, "explanation": "Multiples of 4: 4, 8, 12, ... Multiples of 6: 6, 12, ... The smallest common one is 12."},
-    {"id": "m6-05-08", "q": "A number is divisible by 3 if:", "options": ["Its last digit is 3", "The sum of its digits is divisible by 3", "It is odd", "Its last two digits are divisible by 3"], "answer": 1, "explanation": "For example, 123: 1 + 2 + 3 = 6, which is divisible by 3, so 123 is divisible by 3."},
-    {"id": "m6-05-09", "q": "Which number is divisible by 4?", "options": ["1,234", "2,018", "3,116", "4,522"], "answer": 2, "explanation": "A number is divisible by 4 if its last two digits are. 16 is divisible by 4, so 3,116 is."},
-    {"id": "m6-05-10", "q": "Which number is divisible by both 2 and 5?", "options": ["25", "42", "70", "85"], "answer": 2, "explanation": "A number divisible by both 2 and 5 must end in 0. That is 70."},
-    {"id": "m6-05-11", "q": "How many prime numbers are there between 1 and 20?", "options": ["6", "7", "8", "9"], "answer": 2, "explanation": "They are 2, 3, 5, 7, 11, 13, 17 and 19. That is 8 primes."},
-    {"id": "m6-05-12", "q": "Twin primes are two primes that differ by 2. Which is a pair of twin primes?", "options": ["7 and 9", "11 and 13", "13 and 17", "19 and 23"], "answer": 1, "explanation": "11 and 13 are both prime and differ by 2."},
-    {"id": "m6-05-13", "q": "Which number is composite?", "options": ["23", "29", "31", "33"], "answer": 3, "explanation": "33 = 3 × 11, so it has more than two factors."},
-    {"id": "m6-05-14", "q": "What is the smallest prime factor of 91?", "options": ["3", "7", "11", "13"], "answer": 1, "explanation": "91 = 7 × 13. The smallest prime factor is 7."},
-    {"id": "m6-05-15", "q": "A number is divisible by 8 if:", "options": ["Its last digit is 8", "Its last two digits are divisible by 8", "Its last three digits are divisible by 8", "Its digit sum is 8"], "answer": 2, "explanation": "Since 1000 is divisible by 8, we only need to check the last three digits."}
-  ]
+ "id": "m6-ch05",
+ "number": 5,
+ "name": "Prime Time",
+ "sets": [
+  {
+   "id": "m6-ch05-s1",
+   "mcqs": [
+    {
+     "id": "m6-05-01",
+     "q": "Which of these is a prime number?",
+     "options": [
+      "1",
+      "9",
+      "15",
+      "17"
+     ],
+     "answer": 3,
+     "explanation": "17 has exactly two factors, 1 and 17, so it is prime."
+    },
+    {
+     "id": "m6-05-02",
+     "q": "The only even prime number is:",
+     "options": [
+      "0",
+      "2",
+      "4",
+      "6"
+     ],
+     "answer": 1,
+     "explanation": "2 is prime and even. Every other even number is divisible by 2, so it is not prime."
+    },
+    {
+     "id": "m6-05-03",
+     "q": "The number 1 is:",
+     "options": [
+      "Prime",
+      "Composite",
+      "Neither prime nor composite",
+      "Both prime and composite"
+     ],
+     "answer": 2,
+     "explanation": "1 has only one factor, so it is neither prime nor composite."
+    },
+    {
+     "id": "m6-05-04",
+     "q": "How many factors does 12 have?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 2,
+     "explanation": "The factors of 12 are 1, 2, 3, 4, 6 and 12. That is 6 factors."
+    },
+    {
+     "id": "m6-05-05",
+     "q": "What is the prime factorisation of 36?",
+     "options": [
+      "4 × 9",
+      "2 × 2 × 3 × 3",
+      "6 × 6",
+      "2 × 3 × 6"
+     ],
+     "answer": 1,
+     "explanation": "36 = 2 × 2 × 3 × 3. All factors here are prime."
+    },
+    {
+     "id": "m6-05-06",
+     "q": "Which pair is co-prime?",
+     "options": [
+      "4 and 6",
+      "8 and 15",
+      "9 and 12",
+      "10 and 25"
+     ],
+     "answer": 1,
+     "explanation": "8 and 15 have no common factor other than 1."
+    },
+    {
+     "id": "m6-05-07",
+     "q": "What is the smallest common multiple of 4 and 6?",
+     "options": [
+      "2",
+      "10",
+      "12",
+      "24"
+     ],
+     "answer": 2,
+     "explanation": "Multiples of 4: 4, 8, 12, ... Multiples of 6: 6, 12, ... The smallest common one is 12."
+    },
+    {
+     "id": "m6-05-08",
+     "q": "A number is divisible by 3 if:",
+     "options": [
+      "Its last digit is 3",
+      "The sum of its digits is divisible by 3",
+      "It is odd",
+      "Its last two digits are divisible by 3"
+     ],
+     "answer": 1,
+     "explanation": "For example, 123: 1 + 2 + 3 = 6, which is divisible by 3, so 123 is divisible by 3."
+    },
+    {
+     "id": "m6-05-09",
+     "q": "Which number is divisible by 4?",
+     "options": [
+      "1,234",
+      "2,018",
+      "3,116",
+      "4,522"
+     ],
+     "answer": 2,
+     "explanation": "A number is divisible by 4 if its last two digits are. 16 is divisible by 4, so 3,116 is."
+    },
+    {
+     "id": "m6-05-10",
+     "q": "Which number is divisible by both 2 and 5?",
+     "options": [
+      "25",
+      "42",
+      "70",
+      "85"
+     ],
+     "answer": 2,
+     "explanation": "A number divisible by both 2 and 5 must end in 0. That is 70."
+    },
+    {
+     "id": "m6-05-11",
+     "q": "How many prime numbers are there between 1 and 20?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": 2,
+     "explanation": "They are 2, 3, 5, 7, 11, 13, 17 and 19. That is 8 primes."
+    },
+    {
+     "id": "m6-05-12",
+     "q": "Twin primes are two primes that differ by 2. Which is a pair of twin primes?",
+     "options": [
+      "7 and 9",
+      "11 and 13",
+      "13 and 17",
+      "19 and 23"
+     ],
+     "answer": 1,
+     "explanation": "11 and 13 are both prime and differ by 2."
+    },
+    {
+     "id": "m6-05-13",
+     "q": "Which number is composite?",
+     "options": [
+      "23",
+      "29",
+      "31",
+      "33"
+     ],
+     "answer": 3,
+     "explanation": "33 = 3 × 11, so it has more than two factors."
+    },
+    {
+     "id": "m6-05-14",
+     "q": "What is the smallest prime factor of 91?",
+     "options": [
+      "3",
+      "7",
+      "11",
+      "13"
+     ],
+     "answer": 1,
+     "explanation": "91 = 7 × 13. The smallest prime factor is 7."
+    },
+    {
+     "id": "m6-05-15",
+     "q": "A number is divisible by 8 if:",
+     "options": [
+      "Its last digit is 8",
+      "Its last two digits are divisible by 8",
+      "Its last three digits are divisible by 8",
+      "Its digit sum is 8"
+     ],
+     "answer": 2,
+     "explanation": "Since 1000 is divisible by 8, we only need to check the last three digits."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch05-s2",
+   "mcqs": [
+    {
+     "id": "m6-ch05-s2-01",
+     "q": "A number with exactly two factors is:",
+     "options": [
+      "Composite",
+      "Prime",
+      "Even",
+      "Zero"
+     ],
+     "answer": 1,
+     "explanation": "1 and itself."
+    },
+    {
+     "id": "m6-ch05-s2-02",
+     "q": "The smallest prime number is:",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 2,
+     "explanation": "Only even prime."
+    },
+    {
+     "id": "m6-ch05-s2-03",
+     "q": "Factors of 12 are:",
+     "options": [
+      "1, 2, 3, 4, 6, 12",
+      "1, 2, 12",
+      "2, 4, 8",
+      "12, 24"
+     ],
+     "answer": 0,
+     "explanation": "All divisors."
+    },
+    {
+     "id": "m6-ch05-s2-04",
+     "q": "The first three multiples of 7 are:",
+     "options": [
+      "7, 14, 21",
+      "1, 7, 14",
+      "7, 17, 27",
+      "0, 7, 14"
+     ],
+     "answer": 0,
+     "explanation": "7 × 1, 2, 3."
+    },
+    {
+     "id": "m6-ch05-s2-05",
+     "q": "Which is a composite number?",
+     "options": [
+      "13",
+      "17",
+      "21",
+      "19"
+     ],
+     "answer": 2,
+     "explanation": "21 = 3 × 7."
+    },
+    {
+     "id": "m6-ch05-s2-06",
+     "q": "Two numbers with HCF 1 are called:",
+     "options": [
+      "Co-prime",
+      "Twin",
+      "Even",
+      "Composite"
+     ],
+     "answer": 0,
+     "explanation": "e.g. 8 and 9."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m6-ch05-p1",
+   "title": "Chapter 5: Prime Time — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the prime factorisation of 60.",
+       "answer": "60 = 2 × 2 × 3 × 5.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "List all prime numbers between 20 and 40.",
+       "answer": "23, 29, 31, 37.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Find the common factors of 18 and 24 and their HCF.",
+       "answer": "Factors of 18: 1,2,3,6,9,18. Of 24: 1,2,3,4,6,8,12,24. Common: 1,2,3,6. HCF 6.",
+       "scheme": [
+        "1 mark each list",
+        "1 mark HCF"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Check whether 2,376 is divisible by 2, 3 and 4. Give reasons.",
+       "answer": "By 2: last digit 6 even – yes. By 3: digit sum 18 – yes. By 4: last two digits 76 divisible by 4 – yes.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

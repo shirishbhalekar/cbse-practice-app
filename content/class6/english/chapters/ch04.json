@@ -2,126 +2,264 @@
  "id": "e6-ch04",
  "number": 4,
  "name": "Grammar: Verbs and Tenses",
- "mcqs": [
+ "sets": [
   {
-   "id": "e6-04-01",
-   "q": "Find the verb: 'The children play in the park.'",
-   "options": [
-    "children",
-    "play",
-    "park",
-    "the"
-   ],
-   "answer": 1,
-   "explanation": "'Play' is the action word."
+   "id": "e6-ch04-s1",
+   "mcqs": [
+    {
+     "id": "e6-04-01",
+     "q": "Find the verb: 'The children play in the park.'",
+     "options": [
+      "children",
+      "play",
+      "park",
+      "the"
+     ],
+     "answer": 1,
+     "explanation": "'Play' is the action word."
+    },
+    {
+     "id": "e6-04-02",
+     "q": "Past tense of 'go' is:",
+     "options": [
+      "goed",
+      "gone",
+      "went",
+      "going"
+     ],
+     "answer": 2,
+     "explanation": "Go → went → gone."
+    },
+    {
+     "id": "e6-04-03",
+     "q": "Past tense of 'write' is:",
+     "options": [
+      "writed",
+      "wrote",
+      "written",
+      "writes"
+     ],
+     "answer": 1,
+     "explanation": "Write → wrote → written."
+    },
+    {
+     "id": "e6-04-04",
+     "q": "'She ___ to school every day.' (simple present)",
+     "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+     ],
+     "answer": 1,
+     "explanation": "With he/she/it in simple present, add -es/-s."
+    },
+    {
+     "id": "e6-04-05",
+     "q": "'They ___ football now.' (present continuous)",
+     "options": [
+      "play",
+      "are playing",
+      "is playing",
+      "played"
+     ],
+     "answer": 1,
+     "explanation": "Present continuous = am/is/are + verb-ing. 'They' takes 'are'."
+    },
+    {
+     "id": "e6-04-06",
+     "q": "'I ___ my homework yesterday.'",
+     "options": [
+      "finish",
+      "finished",
+      "will finish",
+      "am finishing"
+     ],
+     "answer": 1,
+     "explanation": "'Yesterday' shows past tense."
+    },
+    {
+     "id": "e6-04-07",
+     "q": "'We ___ visit our grandparents tomorrow.'",
+     "options": [
+      "will",
+      "did",
+      "were",
+      "have"
+     ],
+     "answer": 0,
+     "explanation": "'Tomorrow' shows future, so we use 'will'."
+    },
+    {
+     "id": "e6-04-08",
+     "q": "'The sun ___ in the east.'",
+     "options": [
+      "rise",
+      "rises",
+      "rose",
+      "rising"
+     ],
+     "answer": 1,
+     "explanation": "Universal truths use simple present."
+    },
+    {
+     "id": "e6-04-09",
+     "q": "Choose the correct helping verb: 'They ___ watching TV.'",
+     "options": [
+      "is",
+      "am",
+      "are",
+      "was"
+     ],
+     "answer": 2,
+     "explanation": "'They' takes 'are'."
+    },
+    {
+     "id": "e6-04-10",
+     "q": "'She has ___ her lunch.'",
+     "options": [
+      "ate",
+      "eat",
+      "eaten",
+      "eating"
+     ],
+     "answer": 2,
+     "explanation": "Present perfect: has + past participle (eaten)."
+    }
+   ]
   },
   {
-   "id": "e6-04-02",
-   "q": "Past tense of 'go' is:",
-   "options": [
-    "goed",
-    "gone",
-    "went",
-    "going"
-   ],
-   "answer": 2,
-   "explanation": "Go → went → gone."
-  },
+   "id": "e6-ch04-s2",
+   "mcqs": [
+    {
+     "id": "e6-ch04-s2-01",
+     "q": "'He ____ to school every day.'",
+     "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+     ],
+     "answer": 1,
+     "explanation": "Simple present, he."
+    },
+    {
+     "id": "e6-ch04-s2-02",
+     "q": "Past tense of 'eat':",
+     "options": [
+      "eated",
+      "ate",
+      "eaten",
+      "eats"
+     ],
+     "answer": 1,
+     "explanation": "Irregular."
+    },
+    {
+     "id": "e6-ch04-s2-03",
+     "q": "'They ____ football now.'",
+     "options": [
+      "are playing",
+      "plays",
+      "played",
+      "play"
+     ],
+     "answer": 0,
+     "explanation": "Present continuous."
+    },
+    {
+     "id": "e6-ch04-s2-04",
+     "q": "'I ____ my homework yesterday.'",
+     "options": [
+      "do",
+      "did",
+      "done",
+      "doing"
+     ],
+     "answer": 1,
+     "explanation": "Past."
+    },
+    {
+     "id": "e6-ch04-s2-05",
+     "q": "'She ____ a letter tomorrow.'",
+     "options": [
+      "wrote",
+      "will write",
+      "writes",
+      "writing"
+     ],
+     "answer": 1,
+     "explanation": "Future."
+    },
+    {
+     "id": "e6-ch04-s2-06",
+     "q": "Which is a helping verb?",
+     "options": [
+      "is",
+      "run",
+      "eat",
+      "jump"
+     ],
+     "answer": 0,
+     "explanation": "Auxiliary."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "e6-04-03",
-   "q": "Past tense of 'write' is:",
-   "options": [
-    "writed",
-    "wrote",
-    "written",
-    "writes"
+   "id": "e6-ch04-p1",
+   "title": "Chapter 4: Grammar: Verbs and Tenses — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Write → wrote → written."
-  },
-  {
-   "id": "e6-04-04",
-   "q": "'She ___ to school every day.' (simple present)",
-   "options": [
-    "go",
-    "goes",
-    "going",
-    "gone"
-   ],
-   "answer": 1,
-   "explanation": "With he/she/it in simple present, add -es/-s."
-  },
-  {
-   "id": "e6-04-05",
-   "q": "'They ___ football now.' (present continuous)",
-   "options": [
-    "play",
-    "are playing",
-    "is playing",
-    "played"
-   ],
-   "answer": 1,
-   "explanation": "Present continuous = am/is/are + verb-ing. 'They' takes 'are'."
-  },
-  {
-   "id": "e6-04-06",
-   "q": "'I ___ my homework yesterday.'",
-   "options": [
-    "finish",
-    "finished",
-    "will finish",
-    "am finishing"
-   ],
-   "answer": 1,
-   "explanation": "'Yesterday' shows past tense."
-  },
-  {
-   "id": "e6-04-07",
-   "q": "'We ___ visit our grandparents tomorrow.'",
-   "options": [
-    "will",
-    "did",
-    "were",
-    "have"
-   ],
-   "answer": 0,
-   "explanation": "'Tomorrow' shows future, so we use 'will'."
-  },
-  {
-   "id": "e6-04-08",
-   "q": "'The sun ___ in the east.'",
-   "options": [
-    "rise",
-    "rises",
-    "rose",
-    "rising"
-   ],
-   "answer": 1,
-   "explanation": "Universal truths use simple present."
-  },
-  {
-   "id": "e6-04-09",
-   "q": "Choose the correct helping verb: 'They ___ watching TV.'",
-   "options": [
-    "is",
-    "am",
-    "are",
-    "was"
-   ],
-   "answer": 2,
-   "explanation": "'They' takes 'are'."
-  },
-  {
-   "id": "e6-04-10",
-   "q": "'She has ___ her lunch.'",
-   "options": [
-    "ate",
-    "eat",
-    "eaten",
-    "eating"
-   ],
-   "answer": 2,
-   "explanation": "Present perfect: has + past participle (eaten)."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the past tense: (a) go (b) write (c) see (d) bring",
+       "answer": "(a) went (b) wrote (c) saw (d) brought",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Change into past tense: (a) She sings well. (b) They are playing.",
+       "answer": "(a) She sang well. (b) They were playing.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three sentences about your morning in the simple present tense.",
+       "answer": "e.g. I wake up at 6. I brush my teeth. I eat breakfast.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Fill in with correct verb forms: 'Yesterday I ____ (go) to the park. I ____ (see) many birds. Tomorrow I ____ (visit) the zoo.'",
+       "answer": "went; saw; will visit",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

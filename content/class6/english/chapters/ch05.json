@@ -2,126 +2,264 @@
  "id": "e6-ch05",
  "number": 5,
  "name": "Grammar: Articles, Prepositions and Conjunctions",
- "mcqs": [
+ "sets": [
   {
-   "id": "e6-05-01",
-   "q": "'I saw ___ elephant at the zoo.'",
-   "options": [
-    "a",
-    "an",
-    "the a",
-    "no article"
-   ],
-   "answer": 1,
-   "explanation": "'Elephant' starts with a vowel sound."
+   "id": "e6-ch05-s1",
+   "mcqs": [
+    {
+     "id": "e6-05-01",
+     "q": "'I saw ___ elephant at the zoo.'",
+     "options": [
+      "a",
+      "an",
+      "the a",
+      "no article"
+     ],
+     "answer": 1,
+     "explanation": "'Elephant' starts with a vowel sound."
+    },
+    {
+     "id": "e6-05-02",
+     "q": "'He is ___ honest man.'",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "answer": 1,
+     "explanation": "'Honest' begins with a vowel sound (the h is silent)."
+    },
+    {
+     "id": "e6-05-03",
+     "q": "'She is ___ university student.'",
+     "options": [
+      "a",
+      "an",
+      "the a",
+      "no article"
+     ],
+     "answer": 0,
+     "explanation": "'University' begins with a 'yu' consonant sound."
+    },
+    {
+     "id": "e6-05-04",
+     "q": "'___ Ganga is a holy river.'",
+     "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+     ],
+     "answer": 2,
+     "explanation": "We use 'the' before names of rivers."
+    },
+    {
+     "id": "e6-05-05",
+     "q": "'The cat is hiding ___ the table.'",
+     "options": [
+      "under",
+      "on top",
+      "at",
+      "since"
+     ],
+     "answer": 0,
+     "explanation": "'Under' shows position below."
+    },
+    {
+     "id": "e6-05-06",
+     "q": "'I have lived here ___ 2020.'",
+     "options": [
+      "for",
+      "since",
+      "from to",
+      "during"
+     ],
+     "answer": 1,
+     "explanation": "'Since' is used with a point in time."
+    },
+    {
+     "id": "e6-05-07",
+     "q": "'We will meet ___ Monday.'",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "by on"
+     ],
+     "answer": 2,
+     "explanation": "We use 'on' with days."
+    },
+    {
+     "id": "e6-05-08",
+     "q": "'I like tea ___ coffee.'",
+     "options": [
+      "and",
+      "but not",
+      "because",
+      "so"
+     ],
+     "answer": 0,
+     "explanation": "'And' joins two similar ideas."
+    },
+    {
+     "id": "e6-05-09",
+     "q": "'He was tired, ___ he kept working.'",
+     "options": [
+      "and",
+      "but",
+      "because",
+      "or"
+     ],
+     "answer": 1,
+     "explanation": "'But' shows contrast."
+    },
+    {
+     "id": "e6-05-10",
+     "q": "'She stayed home ___ she was ill.'",
+     "options": [
+      "but",
+      "or",
+      "because",
+      "although"
+     ],
+     "answer": 2,
+     "explanation": "'Because' gives a reason."
+    }
+   ]
   },
   {
-   "id": "e6-05-02",
-   "q": "'He is ___ honest man.'",
-   "options": [
-    "a",
-    "an",
-    "the",
-    "no article"
-   ],
-   "answer": 1,
-   "explanation": "'Honest' begins with a vowel sound (the h is silent)."
-  },
+   "id": "e6-ch05-s2",
+   "mcqs": [
+    {
+     "id": "e6-ch05-s2-01",
+     "q": "'She is ____ honest girl.'",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "answer": 1,
+     "explanation": "Vowel sound."
+    },
+    {
+     "id": "e6-ch05-s2-02",
+     "q": "'The book is ____ the table.'",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "of"
+     ],
+     "answer": 0,
+     "explanation": "Surface."
+    },
+    {
+     "id": "e6-ch05-s2-03",
+     "q": "'I like tea ____ coffee.'",
+     "options": [
+      "and",
+      "but",
+      "or",
+      "because"
+     ],
+     "answer": 0,
+     "explanation": "Joins two likes."
+    },
+    {
+     "id": "e6-ch05-s2-04",
+     "q": "'He was tired ____ he went to bed.'",
+     "options": [
+      "so",
+      "but",
+      "or",
+      "if"
+     ],
+     "answer": 0,
+     "explanation": "Result."
+    },
+    {
+     "id": "e6-ch05-s2-05",
+     "q": "'____ Sun rises in the east.'",
+     "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+     ],
+     "answer": 2,
+     "explanation": "Unique."
+    },
+    {
+     "id": "e6-ch05-s2-06",
+     "q": "'The cat jumped ____ the wall.'",
+     "options": [
+      "over",
+      "in",
+      "at",
+      "of"
+     ],
+     "answer": 0,
+     "explanation": "Movement across top."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "e6-05-03",
-   "q": "'She is ___ university student.'",
-   "options": [
-    "a",
-    "an",
-    "the a",
-    "no article"
+   "id": "e6-ch05-p1",
+   "title": "Chapter 5: Grammar: Articles, Prepositions and Conjunctions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "'University' begins with a 'yu' consonant sound."
-  },
-  {
-   "id": "e6-05-04",
-   "q": "'___ Ganga is a holy river.'",
-   "options": [
-    "A",
-    "An",
-    "The",
-    "No article"
-   ],
-   "answer": 2,
-   "explanation": "We use 'the' before names of rivers."
-  },
-  {
-   "id": "e6-05-05",
-   "q": "'The cat is hiding ___ the table.'",
-   "options": [
-    "under",
-    "on top",
-    "at",
-    "since"
-   ],
-   "answer": 0,
-   "explanation": "'Under' shows position below."
-  },
-  {
-   "id": "e6-05-06",
-   "q": "'I have lived here ___ 2020.'",
-   "options": [
-    "for",
-    "since",
-    "from to",
-    "during"
-   ],
-   "answer": 1,
-   "explanation": "'Since' is used with a point in time."
-  },
-  {
-   "id": "e6-05-07",
-   "q": "'We will meet ___ Monday.'",
-   "options": [
-    "in",
-    "at",
-    "on",
-    "by on"
-   ],
-   "answer": 2,
-   "explanation": "We use 'on' with days."
-  },
-  {
-   "id": "e6-05-08",
-   "q": "'I like tea ___ coffee.'",
-   "options": [
-    "and",
-    "but not",
-    "because",
-    "so"
-   ],
-   "answer": 0,
-   "explanation": "'And' joins two similar ideas."
-  },
-  {
-   "id": "e6-05-09",
-   "q": "'He was tired, ___ he kept working.'",
-   "options": [
-    "and",
-    "but",
-    "because",
-    "or"
-   ],
-   "answer": 1,
-   "explanation": "'But' shows contrast."
-  },
-  {
-   "id": "e6-05-10",
-   "q": "'She stayed home ___ she was ill.'",
-   "options": [
-    "but",
-    "or",
-    "because",
-    "although"
-   ],
-   "answer": 2,
-   "explanation": "'Because' gives a reason."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Fill in a/an/the: (a) ____ apple a day (b) ____ moon is bright.",
+       "answer": "(a) An (b) The",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Join using and/but/or: (a) She is poor. She is happy. (b) Do you want tea? Do you want milk?",
+       "answer": "(a) She is poor but happy. (b) Do you want tea or milk?",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Fill in prepositions: 'The ball is ____ the box. The dog is sitting ____ the table. We go to school ____ bus.'",
+       "answer": "in; under; by",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Use 'because', 'so' and 'but' in sentences.",
+       "answer": "e.g. I stayed home because it rained. It rained, so we stayed in. I was tired but happy.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

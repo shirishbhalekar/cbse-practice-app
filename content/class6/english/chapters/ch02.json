@@ -2,126 +2,264 @@
  "id": "e6-ch02",
  "number": 2,
  "name": "Grammar: Pronouns",
- "mcqs": [
+ "sets": [
   {
-   "id": "e6-02-01",
-   "q": "Choose the correct pronoun: 'Meera is my friend. ___ lives near my house.'",
-   "options": [
-    "He",
-    "She",
-    "It",
-    "They"
-   ],
-   "answer": 1,
-   "explanation": "Meera is a girl, so we use 'she'."
+   "id": "e6-ch02-s1",
+   "mcqs": [
+    {
+     "id": "e6-02-01",
+     "q": "Choose the correct pronoun: 'Meera is my friend. ___ lives near my house.'",
+     "options": [
+      "He",
+      "She",
+      "It",
+      "They"
+     ],
+     "answer": 1,
+     "explanation": "Meera is a girl, so we use 'she'."
+    },
+    {
+     "id": "e6-02-02",
+     "q": "Choose the correct pronoun: 'Rahul and I are going. ___ will be back soon.'",
+     "options": [
+      "They",
+      "We",
+      "Us",
+      "Them"
+     ],
+     "answer": 1,
+     "explanation": "Rahul and I = we."
+    },
+    {
+     "id": "e6-02-03",
+     "q": "'This book is ___.' (belongs to me)",
+     "options": [
+      "my",
+      "me",
+      "mine",
+      "I"
+     ],
+     "answer": 2,
+     "explanation": "'Mine' is a possessive pronoun used without a noun after it."
+    },
+    {
+     "id": "e6-02-04",
+     "q": "Which is a reflexive pronoun?",
+     "options": [
+      "him",
+      "himself",
+      "his",
+      "he"
+     ],
+     "answer": 1,
+     "explanation": "Reflexive pronouns end in -self or -selves."
+    },
+    {
+     "id": "e6-02-05",
+     "q": "'Give the pen to ___.'",
+     "options": [
+      "I",
+      "me",
+      "my",
+      "mine"
+     ],
+     "answer": 1,
+     "explanation": "After a preposition like 'to', we use the object form 'me'."
+    },
+    {
+     "id": "e6-02-06",
+     "q": "'The dog wagged ___ tail.'",
+     "options": [
+      "it's",
+      "its",
+      "it",
+      "itself"
+     ],
+     "answer": 1,
+     "explanation": "'Its' shows possession. 'It's' means 'it is'."
+    },
+    {
+     "id": "e6-02-07",
+     "q": "'Who' is used for:",
+     "options": [
+      "Things",
+      "Animals only",
+      "People",
+      "Places"
+     ],
+     "answer": 2,
+     "explanation": "We use 'who' for people and 'which' for things."
+    },
+    {
+     "id": "e6-02-08",
+     "q": "'The boy ___ won the race is my brother.'",
+     "options": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "answer": 1,
+     "explanation": "'Who' refers to the boy, a person, and is the subject."
+    },
+    {
+     "id": "e6-02-09",
+     "q": "'They' is a pronoun in the:",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person",
+      "No person"
+     ],
+     "answer": 2,
+     "explanation": "I/we = first, you = second, he/she/it/they = third person."
+    },
+    {
+     "id": "e6-02-10",
+     "q": "'Everyone must bring ___ own lunch.'",
+     "options": [
+      "their",
+      "there",
+      "they're",
+      "them"
+     ],
+     "answer": 0,
+     "explanation": "'Their' shows possession. 'There' is a place, and 'they're' means 'they are'."
+    }
+   ]
   },
   {
-   "id": "e6-02-02",
-   "q": "Choose the correct pronoun: 'Rahul and I are going. ___ will be back soon.'",
-   "options": [
-    "They",
-    "We",
-    "Us",
-    "Them"
-   ],
-   "answer": 1,
-   "explanation": "Rahul and I = we."
-  },
+   "id": "e6-ch02-s2",
+   "mcqs": [
+    {
+     "id": "e6-ch02-s2-01",
+     "q": "'She is my friend.' — 'She' is a:",
+     "options": [
+      "Pronoun",
+      "Noun",
+      "Verb",
+      "Adjective"
+     ],
+     "answer": 0,
+     "explanation": "Replaces a noun."
+    },
+    {
+     "id": "e6-ch02-s2-02",
+     "q": "Choose the correct pronoun: 'This book is ____.'",
+     "options": [
+      "my",
+      "mine",
+      "me",
+      "I"
+     ],
+     "answer": 1,
+     "explanation": "Possessive pronoun."
+    },
+    {
+     "id": "e6-ch02-s2-03",
+     "q": "'They hurt ____.'",
+     "options": [
+      "themselves",
+      "theirselves",
+      "them self",
+      "theyself"
+     ],
+     "answer": 0,
+     "explanation": "Reflexive."
+    },
+    {
+     "id": "e6-ch02-s2-04",
+     "q": "'Who is at the door?' — 'Who' is a:",
+     "options": [
+      "Interrogative pronoun",
+      "Personal pronoun",
+      "Reflexive pronoun",
+      "Noun"
+     ],
+     "answer": 0,
+     "explanation": "Asks a question."
+    },
+    {
+     "id": "e6-ch02-s2-05",
+     "q": "Choose the correct option: 'Ravi and ____ went to school.'",
+     "options": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "answer": 1,
+     "explanation": "Subject pronoun."
+    },
+    {
+     "id": "e6-ch02-s2-06",
+     "q": "'This is the boy ____ won the prize.'",
+     "options": [
+      "who",
+      "which",
+      "whom",
+      "whose"
+     ],
+     "answer": 0,
+     "explanation": "Relative pronoun for people."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "e6-02-03",
-   "q": "'This book is ___.' (belongs to me)",
-   "options": [
-    "my",
-    "me",
-    "mine",
-    "I"
+   "id": "e6-ch02-p1",
+   "title": "Chapter 2: Grammar: Pronouns — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "'Mine' is a possessive pronoun used without a noun after it."
-  },
-  {
-   "id": "e6-02-04",
-   "q": "Which is a reflexive pronoun?",
-   "options": [
-    "him",
-    "himself",
-    "his",
-    "he"
-   ],
-   "answer": 1,
-   "explanation": "Reflexive pronouns end in -self or -selves."
-  },
-  {
-   "id": "e6-02-05",
-   "q": "'Give the pen to ___.'",
-   "options": [
-    "I",
-    "me",
-    "my",
-    "mine"
-   ],
-   "answer": 1,
-   "explanation": "After a preposition like 'to', we use the object form 'me'."
-  },
-  {
-   "id": "e6-02-06",
-   "q": "'The dog wagged ___ tail.'",
-   "options": [
-    "it's",
-    "its",
-    "it",
-    "itself"
-   ],
-   "answer": 1,
-   "explanation": "'Its' shows possession. 'It's' means 'it is'."
-  },
-  {
-   "id": "e6-02-07",
-   "q": "'Who' is used for:",
-   "options": [
-    "Things",
-    "Animals only",
-    "People",
-    "Places"
-   ],
-   "answer": 2,
-   "explanation": "We use 'who' for people and 'which' for things."
-  },
-  {
-   "id": "e6-02-08",
-   "q": "'The boy ___ won the race is my brother.'",
-   "options": [
-    "which",
-    "who",
-    "whom",
-    "whose"
-   ],
-   "answer": 1,
-   "explanation": "'Who' refers to the boy, a person, and is the subject."
-  },
-  {
-   "id": "e6-02-09",
-   "q": "'They' is a pronoun in the:",
-   "options": [
-    "First person",
-    "Second person",
-    "Third person",
-    "No person"
-   ],
-   "answer": 2,
-   "explanation": "I/we = first, you = second, he/she/it/they = third person."
-  },
-  {
-   "id": "e6-02-10",
-   "q": "'Everyone must bring ___ own lunch.'",
-   "options": [
-    "their",
-    "there",
-    "they're",
-    "them"
-   ],
-   "answer": 0,
-   "explanation": "'Their' shows possession. 'There' is a place, and 'they're' means 'they are'."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Replace the nouns with pronouns: 'Sita likes apples. Sita eats apples daily.'",
+       "answer": "Sita likes apples. She eats them daily.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Fill in: (a) The cat licked ____ paw. (b) We did it ____.",
+       "answer": "(a) its (b) ourselves",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Identify the type of pronoun: (a) Is this pen yours? (b) What do you want? (c) He hurt himself.",
+       "answer": "(a) possessive (b) interrogative (c) reflexive",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Correct the errors: (a) Me and Sam are friends. (b) This bag is her's. (c) Him is my brother.",
+       "answer": "(a) Sam and I are friends. (b) This bag is hers. (c) He is my brother.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

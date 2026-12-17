@@ -2,126 +2,264 @@
  "id": "e6-ch01",
  "number": 1,
  "name": "Grammar: Nouns",
- "mcqs": [
+ "sets": [
   {
-   "id": "e6-01-01",
-   "q": "Which word is a proper noun?",
-   "options": [
-    "city",
-    "river",
-    "Delhi",
-    "boy"
-   ],
-   "answer": 2,
-   "explanation": "A proper noun names a particular person, place or thing, and begins with a capital letter."
+   "id": "e6-ch01-s1",
+   "mcqs": [
+    {
+     "id": "e6-01-01",
+     "q": "Which word is a proper noun?",
+     "options": [
+      "city",
+      "river",
+      "Delhi",
+      "boy"
+     ],
+     "answer": 2,
+     "explanation": "A proper noun names a particular person, place or thing, and begins with a capital letter."
+    },
+    {
+     "id": "e6-01-02",
+     "q": "Which word is a common noun?",
+     "options": [
+      "Ganga",
+      "Ravi",
+      "mountain",
+      "Everest"
+     ],
+     "answer": 2,
+     "explanation": "'Mountain' is a general name, so it is a common noun."
+    },
+    {
+     "id": "e6-01-03",
+     "q": "A 'herd' of cattle is an example of a:",
+     "options": [
+      "Proper noun",
+      "Collective noun",
+      "Abstract noun",
+      "Material noun"
+     ],
+     "answer": 1,
+     "explanation": "A collective noun names a group."
+    },
+    {
+     "id": "e6-01-04",
+     "q": "Which is an abstract noun?",
+     "options": [
+      "table",
+      "honesty",
+      "gold",
+      "teacher"
+     ],
+     "answer": 1,
+     "explanation": "Honesty is a quality we cannot touch or see."
+    },
+    {
+     "id": "e6-01-05",
+     "q": "The plural of 'child' is:",
+     "options": [
+      "childs",
+      "childes",
+      "children",
+      "childrens"
+     ],
+     "answer": 2,
+     "explanation": "'Child' has an irregular plural: children."
+    },
+    {
+     "id": "e6-01-06",
+     "q": "The plural of 'box' is:",
+     "options": [
+      "boxs",
+      "boxes",
+      "boxies",
+      "boxen"
+     ],
+     "answer": 1,
+     "explanation": "Nouns ending in -x add -es."
+    },
+    {
+     "id": "e6-01-07",
+     "q": "The plural of 'baby' is:",
+     "options": [
+      "babys",
+      "babyes",
+      "babies",
+      "babyies"
+     ],
+     "answer": 2,
+     "explanation": "Consonant + y changes to -ies."
+    },
+    {
+     "id": "e6-01-08",
+     "q": "The feminine of 'king' is:",
+     "options": [
+      "princess",
+      "queen",
+      "lady",
+      "kingess"
+     ],
+     "answer": 1,
+     "explanation": "King → queen."
+    },
+    {
+     "id": "e6-01-09",
+     "q": "Choose the correct possessive: 'This is ___ bag.'",
+     "options": [
+      "Ravis",
+      "Ravi's",
+      "Ravis'",
+      "Ravi"
+     ],
+     "answer": 1,
+     "explanation": "We add apostrophe + s to show that something belongs to someone."
+    },
+    {
+     "id": "e6-01-10",
+     "q": "A 'bunch' of ___",
+     "options": [
+      "keys",
+      "fish",
+      "sheep",
+      "soldiers"
+     ],
+     "answer": 0,
+     "explanation": "We say 'a bunch of keys' (or flowers, grapes)."
+    }
+   ]
   },
   {
-   "id": "e6-01-02",
-   "q": "Which word is a common noun?",
-   "options": [
-    "Ganga",
-    "Ravi",
-    "mountain",
-    "Everest"
-   ],
-   "answer": 2,
-   "explanation": "'Mountain' is a general name, so it is a common noun."
-  },
+   "id": "e6-ch01-s2",
+   "mcqs": [
+    {
+     "id": "e6-ch01-s2-01",
+     "q": "Which is a proper noun?",
+     "options": [
+      "city",
+      "Mumbai",
+      "river",
+      "boy"
+     ],
+     "answer": 1,
+     "explanation": "Names a particular place."
+    },
+    {
+     "id": "e6-ch01-s2-02",
+     "q": "Plural of 'child' is:",
+     "options": [
+      "childs",
+      "children",
+      "childes",
+      "childrens"
+     ],
+     "answer": 1,
+     "explanation": "Irregular plural."
+    },
+    {
+     "id": "e6-ch01-s2-03",
+     "q": "'A bunch of grapes' — 'bunch' is a:",
+     "options": [
+      "Collective noun",
+      "Proper noun",
+      "Abstract noun",
+      "Verb"
+     ],
+     "answer": 0,
+     "explanation": "Group."
+    },
+    {
+     "id": "e6-ch01-s2-04",
+     "q": "'Honesty' is a/an:",
+     "options": [
+      "Abstract noun",
+      "Common noun",
+      "Proper noun",
+      "Collective noun"
+     ],
+     "answer": 0,
+     "explanation": "Quality."
+    },
+    {
+     "id": "e6-ch01-s2-05",
+     "q": "Plural of 'box' is:",
+     "options": [
+      "boxs",
+      "boxes",
+      "boxies",
+      "box"
+     ],
+     "answer": 1,
+     "explanation": "Add -es."
+    },
+    {
+     "id": "e6-ch01-s2-06",
+     "q": "Feminine of 'king' is:",
+     "options": [
+      "kingess",
+      "queen",
+      "lady",
+      "princess"
+     ],
+     "answer": 1,
+     "explanation": "Gender pair."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "e6-01-03",
-   "q": "A 'herd' of cattle is an example of a:",
-   "options": [
-    "Proper noun",
-    "Collective noun",
-    "Abstract noun",
-    "Material noun"
+   "id": "e6-ch01-p1",
+   "title": "Chapter 1: Grammar: Nouns — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "A collective noun names a group."
-  },
-  {
-   "id": "e6-01-04",
-   "q": "Which is an abstract noun?",
-   "options": [
-    "table",
-    "honesty",
-    "gold",
-    "teacher"
-   ],
-   "answer": 1,
-   "explanation": "Honesty is a quality we cannot touch or see."
-  },
-  {
-   "id": "e6-01-05",
-   "q": "The plural of 'child' is:",
-   "options": [
-    "childs",
-    "childes",
-    "children",
-    "childrens"
-   ],
-   "answer": 2,
-   "explanation": "'Child' has an irregular plural: children."
-  },
-  {
-   "id": "e6-01-06",
-   "q": "The plural of 'box' is:",
-   "options": [
-    "boxs",
-    "boxes",
-    "boxies",
-    "boxen"
-   ],
-   "answer": 1,
-   "explanation": "Nouns ending in -x add -es."
-  },
-  {
-   "id": "e6-01-07",
-   "q": "The plural of 'baby' is:",
-   "options": [
-    "babys",
-    "babyes",
-    "babies",
-    "babyies"
-   ],
-   "answer": 2,
-   "explanation": "Consonant + y changes to -ies."
-  },
-  {
-   "id": "e6-01-08",
-   "q": "The feminine of 'king' is:",
-   "options": [
-    "princess",
-    "queen",
-    "lady",
-    "kingess"
-   ],
-   "answer": 1,
-   "explanation": "King → queen."
-  },
-  {
-   "id": "e6-01-09",
-   "q": "Choose the correct possessive: 'This is ___ bag.'",
-   "options": [
-    "Ravis",
-    "Ravi's",
-    "Ravis'",
-    "Ravi"
-   ],
-   "answer": 1,
-   "explanation": "We add apostrophe + s to show that something belongs to someone."
-  },
-  {
-   "id": "e6-01-10",
-   "q": "A 'bunch' of ___",
-   "options": [
-    "keys",
-    "fish",
-    "sheep",
-    "soldiers"
-   ],
-   "answer": 0,
-   "explanation": "We say 'a bunch of keys' (or flowers, grapes)."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the plurals: (a) leaf (b) mouse (c) tooth (d) baby",
+       "answer": "(a) leaves (b) mice (c) teeth (d) babies",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Pick out the nouns: 'Riya saw a flock of birds near the Ganga.'",
+       "answer": "Riya, flock, birds, Ganga",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write one example each of common, proper, collective and abstract nouns in sentences (any three).",
+       "answer": "e.g. The dog barked. Delhi is big. A team of players won. Kindness matters.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Change the gender: (a) uncle (b) actor (c) lion",
+       "answer": "(a) aunt (b) actress (c) lioness",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

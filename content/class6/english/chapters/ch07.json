@@ -2,126 +2,264 @@
  "id": "e6-ch07",
  "number": 7,
  "name": "Vocabulary: Synonyms, Antonyms and Spelling",
- "mcqs": [
+ "sets": [
   {
-   "id": "e6-07-01",
-   "q": "A synonym of 'happy' is:",
-   "options": [
-    "sad",
-    "joyful",
-    "angry",
-    "tired"
-   ],
-   "answer": 1,
-   "explanation": "Joyful means almost the same as happy."
+   "id": "e6-ch07-s1",
+   "mcqs": [
+    {
+     "id": "e6-07-01",
+     "q": "A synonym of 'happy' is:",
+     "options": [
+      "sad",
+      "joyful",
+      "angry",
+      "tired"
+     ],
+     "answer": 1,
+     "explanation": "Joyful means almost the same as happy."
+    },
+    {
+     "id": "e6-07-02",
+     "q": "An antonym of 'ancient' is:",
+     "options": [
+      "old",
+      "modern",
+      "historic",
+      "past"
+     ],
+     "answer": 1,
+     "explanation": "Modern is the opposite of ancient."
+    },
+    {
+     "id": "e6-07-03",
+     "q": "A synonym of 'begin' is:",
+     "options": [
+      "end",
+      "start",
+      "stop",
+      "finish"
+     ],
+     "answer": 1,
+     "explanation": "Start means the same as begin."
+    },
+    {
+     "id": "e6-07-04",
+     "q": "An antonym of 'brave' is:",
+     "options": [
+      "bold",
+      "cowardly",
+      "strong",
+      "fearless"
+     ],
+     "answer": 1,
+     "explanation": "Cowardly is the opposite of brave."
+    },
+    {
+     "id": "e6-07-05",
+     "q": "Choose the correctly spelt word:",
+     "options": [
+      "recieve",
+      "receive",
+      "receeve",
+      "riceive"
+     ],
+     "answer": 1,
+     "explanation": "Remember: 'i before e except after c'."
+    },
+    {
+     "id": "e6-07-06",
+     "q": "Choose the correctly spelt word:",
+     "options": [
+      "beautiful",
+      "beautifull",
+      "beutiful",
+      "beatiful"
+     ],
+     "answer": 0,
+     "explanation": "B-E-A-U-T-I-F-U-L."
+    },
+    {
+     "id": "e6-07-07",
+     "q": "'A person who writes poems' is a:",
+     "options": [
+      "painter",
+      "poet",
+      "potter",
+      "pilot"
+     ],
+     "answer": 1,
+     "explanation": "A poet writes poems."
+    },
+    {
+     "id": "e6-07-08",
+     "q": "Which word means 'very big'?",
+     "options": [
+      "tiny",
+      "huge",
+      "narrow",
+      "light"
+     ],
+     "answer": 1,
+     "explanation": "Huge means very big."
+    },
+    {
+     "id": "e6-07-09",
+     "q": "The opposite of 'generous' is:",
+     "options": [
+      "kind",
+      "selfish",
+      "helpful",
+      "giving"
+     ],
+     "answer": 1,
+     "explanation": "A selfish person does not share."
+    },
+    {
+     "id": "e6-07-10",
+     "q": "Choose the word that rhymes with 'light':",
+     "options": [
+      "late",
+      "bright",
+      "lift",
+      "lot"
+     ],
+     "answer": 1,
+     "explanation": "Light and bright end with the same sound."
+    }
+   ]
   },
   {
-   "id": "e6-07-02",
-   "q": "An antonym of 'ancient' is:",
-   "options": [
-    "old",
-    "modern",
-    "historic",
-    "past"
-   ],
-   "answer": 1,
-   "explanation": "Modern is the opposite of ancient."
-  },
+   "id": "e6-ch07-s2",
+   "mcqs": [
+    {
+     "id": "e6-ch07-s2-01",
+     "q": "Synonym of 'big':",
+     "options": [
+      "small",
+      "large",
+      "tiny",
+      "short"
+     ],
+     "answer": 1,
+     "explanation": "Same meaning."
+    },
+    {
+     "id": "e6-ch07-s2-02",
+     "q": "Antonym of 'happy':",
+     "options": [
+      "glad",
+      "sad",
+      "joyful",
+      "cheerful"
+     ],
+     "answer": 1,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e6-ch07-s2-03",
+     "q": "Correct spelling:",
+     "options": [
+      "beautifull",
+      "beautiful",
+      "beutiful",
+      "beautyful"
+     ],
+     "answer": 1,
+     "explanation": "Spelling."
+    },
+    {
+     "id": "e6-ch07-s2-04",
+     "q": "Antonym of 'early':",
+     "options": [
+      "late",
+      "soon",
+      "quick",
+      "fast"
+     ],
+     "answer": 0,
+     "explanation": "Opposite."
+    },
+    {
+     "id": "e6-ch07-s2-05",
+     "q": "Synonym of 'quick':",
+     "options": [
+      "slow",
+      "fast",
+      "lazy",
+      "dull"
+     ],
+     "answer": 1,
+     "explanation": "Same meaning."
+    },
+    {
+     "id": "e6-ch07-s2-06",
+     "q": "Correct spelling:",
+     "options": [
+      "freind",
+      "friend",
+      "frend",
+      "friand"
+     ],
+     "answer": 1,
+     "explanation": "i before e."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "e6-07-03",
-   "q": "A synonym of 'begin' is:",
-   "options": [
-    "end",
-    "start",
-    "stop",
-    "finish"
+   "id": "e6-ch07-p1",
+   "title": "Chapter 7: Vocabulary: Synonyms, Antonyms and Spelling — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Start means the same as begin."
-  },
-  {
-   "id": "e6-07-04",
-   "q": "An antonym of 'brave' is:",
-   "options": [
-    "bold",
-    "cowardly",
-    "strong",
-    "fearless"
-   ],
-   "answer": 1,
-   "explanation": "Cowardly is the opposite of brave."
-  },
-  {
-   "id": "e6-07-05",
-   "q": "Choose the correctly spelt word:",
-   "options": [
-    "recieve",
-    "receive",
-    "receeve",
-    "riceive"
-   ],
-   "answer": 1,
-   "explanation": "Remember: 'i before e except after c'."
-  },
-  {
-   "id": "e6-07-06",
-   "q": "Choose the correctly spelt word:",
-   "options": [
-    "beautiful",
-    "beautifull",
-    "beutiful",
-    "beatiful"
-   ],
-   "answer": 0,
-   "explanation": "B-E-A-U-T-I-F-U-L."
-  },
-  {
-   "id": "e6-07-07",
-   "q": "'A person who writes poems' is a:",
-   "options": [
-    "painter",
-    "poet",
-    "potter",
-    "pilot"
-   ],
-   "answer": 1,
-   "explanation": "A poet writes poems."
-  },
-  {
-   "id": "e6-07-08",
-   "q": "Which word means 'very big'?",
-   "options": [
-    "tiny",
-    "huge",
-    "narrow",
-    "light"
-   ],
-   "answer": 1,
-   "explanation": "Huge means very big."
-  },
-  {
-   "id": "e6-07-09",
-   "q": "The opposite of 'generous' is:",
-   "options": [
-    "kind",
-    "selfish",
-    "helpful",
-    "giving"
-   ],
-   "answer": 1,
-   "explanation": "A selfish person does not share."
-  },
-  {
-   "id": "e6-07-10",
-   "q": "Choose the word that rhymes with 'light':",
-   "options": [
-    "late",
-    "bright",
-    "lift",
-    "lot"
-   ],
-   "answer": 1,
-   "explanation": "Light and bright end with the same sound."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Give antonyms: (a) day (b) hot (c) come (d) open",
+       "answer": "(a) night (b) cold (c) go (d) close/shut",
+       "scheme": [
+        "½ mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give synonyms: (a) start (b) end",
+       "answer": "(a) begin (b) finish",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Correct the spellings: (a) recieve (b) tommorow (c) acheive",
+       "answer": "(a) receive (b) tomorrow (c) achieve",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Make sentences with the pairs: (a) see/sea (b) right/write (c) son/sun",
+       "answer": "e.g. I can see the sea. Write the right answer. My son plays in the sun.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

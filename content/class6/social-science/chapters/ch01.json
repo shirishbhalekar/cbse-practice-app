@@ -2,126 +2,264 @@
  "id": "ss6-ch01",
  "number": 1,
  "name": "Locating Places on the Earth",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-01-01",
-   "q": "A model of the earth is called a:",
-   "options": [
-    "Map",
-    "Globe",
-    "Atlas",
-    "Sketch"
-   ],
-   "answer": 1,
-   "explanation": "A globe is a small round model of the earth."
+   "id": "ss6-ch01-s1",
+   "mcqs": [
+    {
+     "id": "ss6-01-01",
+     "q": "A model of the earth is called a:",
+     "options": [
+      "Map",
+      "Globe",
+      "Atlas",
+      "Sketch"
+     ],
+     "answer": 1,
+     "explanation": "A globe is a small round model of the earth."
+    },
+    {
+     "id": "ss6-01-02",
+     "q": "The imaginary line that divides the earth into Northern and Southern Hemispheres is the:",
+     "options": [
+      "Prime Meridian",
+      "Equator",
+      "Tropic of Cancer",
+      "Arctic Circle"
+     ],
+     "answer": 1,
+     "explanation": "The Equator is at 0° latitude."
+    },
+    {
+     "id": "ss6-01-03",
+     "q": "The Prime Meridian passes through:",
+     "options": [
+      "Delhi",
+      "Greenwich (London)",
+      "New York",
+      "Tokyo"
+     ],
+     "answer": 1,
+     "explanation": "The 0° longitude line passes through Greenwich in England."
+    },
+    {
+     "id": "ss6-01-04",
+     "q": "Lines running from the North Pole to the South Pole are called:",
+     "options": [
+      "Latitudes",
+      "Longitudes (meridians)",
+      "Equators",
+      "Contours"
+     ],
+     "answer": 1,
+     "explanation": "Meridians of longitude join the two poles."
+    },
+    {
+     "id": "ss6-01-05",
+     "q": "Which of these is NOT one of the three components of a map?",
+     "options": [
+      "Distance (scale)",
+      "Direction",
+      "Symbols",
+      "Temperature"
+     ],
+     "answer": 3,
+     "explanation": "The three components are distance, direction and symbols."
+    },
+    {
+     "id": "ss6-01-06",
+     "q": "A drawing of an area made without scale is called a:",
+     "options": [
+      "Map",
+      "Sketch",
+      "Plan",
+      "Globe"
+     ],
+     "answer": 1,
+     "explanation": "A sketch is drawn from memory, without exact scale."
+    },
+    {
+     "id": "ss6-01-07",
+     "q": "The four main (cardinal) directions are:",
+     "options": [
+      "North, South, East, West",
+      "Up, Down, Left, Right",
+      "NE, NW, SE, SW",
+      "Front, Back, Left, Right"
+     ],
+     "answer": 0,
+     "explanation": "North, South, East and West are the cardinal directions."
+    },
+    {
+     "id": "ss6-01-08",
+     "q": "The Tropic of Cancer passes through India at about:",
+     "options": [
+      "0°",
+      "23½° N",
+      "66½° N",
+      "90° N"
+     ],
+     "answer": 1,
+     "explanation": "The Tropic of Cancer is at 23½° N and passes through the middle of India."
+    },
+    {
+     "id": "ss6-01-09",
+     "q": "The Indian Standard Time is based on the meridian of:",
+     "options": [
+      "0°",
+      "82½° E",
+      "23½° N",
+      "180°"
+     ],
+     "answer": 1,
+     "explanation": "IST is based on 82½° E, which passes near Mirzapur (Prayagraj region)."
+    },
+    {
+     "id": "ss6-01-10",
+     "q": "A book of maps is called an:",
+     "options": [
+      "Atlas",
+      "Album",
+      "Encyclopedia",
+      "Almanac"
+     ],
+     "answer": 0,
+     "explanation": "An atlas is a collection of maps."
+    }
+   ]
   },
   {
-   "id": "ss6-01-02",
-   "q": "The imaginary line that divides the earth into Northern and Southern Hemispheres is the:",
-   "options": [
-    "Prime Meridian",
-    "Equator",
-    "Tropic of Cancer",
-    "Arctic Circle"
-   ],
-   "answer": 1,
-   "explanation": "The Equator is at 0° latitude."
-  },
+   "id": "ss6-ch01-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch01-s2-01",
+     "q": "The imaginary line dividing the Earth into Northern and Southern Hemispheres is the:",
+     "options": [
+      "Equator",
+      "Prime Meridian",
+      "Tropic of Cancer",
+      "Arctic Circle"
+     ],
+     "answer": 0,
+     "explanation": "0° latitude."
+    },
+    {
+     "id": "ss6-ch01-s2-02",
+     "q": "The Prime Meridian passes through:",
+     "options": [
+      "Greenwich",
+      "Delhi",
+      "Ujjain",
+      "Tokyo"
+     ],
+     "answer": 0,
+     "explanation": "0° longitude."
+    },
+    {
+     "id": "ss6-ch01-s2-03",
+     "q": "A globe is a:",
+     "options": [
+      "Model of the Earth",
+      "Map of a city",
+      "Star",
+      "Compass"
+     ],
+     "answer": 0,
+     "explanation": "True shape."
+    },
+    {
+     "id": "ss6-ch01-s2-04",
+     "q": "The four main directions are called:",
+     "options": [
+      "Cardinal directions",
+      "Intermediate",
+      "Hemispheres",
+      "Scales"
+     ],
+     "answer": 0,
+     "explanation": "N, S, E, W."
+    },
+    {
+     "id": "ss6-ch01-s2-05",
+     "q": "The ratio between map distance and real distance is the:",
+     "options": [
+      "Scale",
+      "Legend",
+      "Grid",
+      "Compass"
+     ],
+     "answer": 0,
+     "explanation": "Map scale."
+    },
+    {
+     "id": "ss6-ch01-s2-06",
+     "q": "Indian Standard Time is based on the longitude:",
+     "options": [
+      "82½° E",
+      "0°",
+      "90° E",
+      "60° E"
+     ],
+     "answer": 0,
+     "explanation": "Through Mirzapur."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-01-03",
-   "q": "The Prime Meridian passes through:",
-   "options": [
-    "Delhi",
-    "Greenwich (London)",
-    "New York",
-    "Tokyo"
+   "id": "ss6-ch01-p1",
+   "title": "Chapter 1: Locating Places on the Earth — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "The 0° longitude line passes through Greenwich in England."
-  },
-  {
-   "id": "ss6-01-04",
-   "q": "Lines running from the North Pole to the South Pole are called:",
-   "options": [
-    "Latitudes",
-    "Longitudes (meridians)",
-    "Equators",
-    "Contours"
-   ],
-   "answer": 1,
-   "explanation": "Meridians of longitude join the two poles."
-  },
-  {
-   "id": "ss6-01-05",
-   "q": "Which of these is NOT one of the three components of a map?",
-   "options": [
-    "Distance (scale)",
-    "Direction",
-    "Symbols",
-    "Temperature"
-   ],
-   "answer": 3,
-   "explanation": "The three components are distance, direction and symbols."
-  },
-  {
-   "id": "ss6-01-06",
-   "q": "A drawing of an area made without scale is called a:",
-   "options": [
-    "Map",
-    "Sketch",
-    "Plan",
-    "Globe"
-   ],
-   "answer": 1,
-   "explanation": "A sketch is drawn from memory, without exact scale."
-  },
-  {
-   "id": "ss6-01-07",
-   "q": "The four main (cardinal) directions are:",
-   "options": [
-    "North, South, East, West",
-    "Up, Down, Left, Right",
-    "NE, NW, SE, SW",
-    "Front, Back, Left, Right"
-   ],
-   "answer": 0,
-   "explanation": "North, South, East and West are the cardinal directions."
-  },
-  {
-   "id": "ss6-01-08",
-   "q": "The Tropic of Cancer passes through India at about:",
-   "options": [
-    "0°",
-    "23½° N",
-    "66½° N",
-    "90° N"
-   ],
-   "answer": 1,
-   "explanation": "The Tropic of Cancer is at 23½° N and passes through the middle of India."
-  },
-  {
-   "id": "ss6-01-09",
-   "q": "The Indian Standard Time is based on the meridian of:",
-   "options": [
-    "0°",
-    "82½° E",
-    "23½° N",
-    "180°"
-   ],
-   "answer": 1,
-   "explanation": "IST is based on 82½° E, which passes near Mirzapur (Prayagraj region)."
-  },
-  {
-   "id": "ss6-01-10",
-   "q": "A book of maps is called an:",
-   "options": [
-    "Atlas",
-    "Album",
-    "Encyclopedia",
-    "Almanac"
-   ],
-   "answer": 0,
-   "explanation": "An atlas is a collection of maps."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the three components of a map.",
+       "answer": "Distance (scale), direction, symbols.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What are latitudes and longitudes?",
+       "answer": "Latitudes: imaginary lines parallel to the Equator. Longitudes: imaginary lines joining the North and South Poles.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why do we need a standard time for India?",
+       "answer": "India stretches about 30° east–west, causing about 2-hour difference in local time; one standard time (IST, 82½° E) avoids confusion in trains, offices and broadcasts.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three differences between a globe and a map.",
+       "answer": "Globe: 3D, true shape, hard to carry, whole Earth. Map: flat, easy to carry, can show small areas in detail, some distortion.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -2,126 +2,264 @@
  "id": "ss6-ch14",
  "number": 14,
  "name": "Economic Activities Around Us",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-14-01",
-   "q": "Farming, fishing and mining belong to the:",
-   "options": [
-    "Primary sector",
-    "Secondary sector",
-    "Tertiary sector",
-    "No sector"
-   ],
-   "answer": 0,
-   "explanation": "They use natural resources directly."
+   "id": "ss6-ch14-s1",
+   "mcqs": [
+    {
+     "id": "ss6-14-01",
+     "q": "Farming, fishing and mining belong to the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "No sector"
+     ],
+     "answer": 0,
+     "explanation": "They use natural resources directly."
+    },
+    {
+     "id": "ss6-14-02",
+     "q": "Turning cotton into cloth in a factory is part of the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Service sector only"
+     ],
+     "answer": 1,
+     "explanation": "Making goods from raw materials is secondary (manufacturing)."
+    },
+    {
+     "id": "ss6-14-03",
+     "q": "Banking, transport and teaching are part of the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary (service) sector",
+      "Mining sector"
+     ],
+     "answer": 2,
+     "explanation": "These provide services."
+    },
+    {
+     "id": "ss6-14-04",
+     "q": "Which is a primary activity?",
+     "options": [
+      "Making bread in a factory",
+      "Growing wheat",
+      "Selling bread in a shop",
+      "Transporting bread"
+     ],
+     "answer": 1,
+     "explanation": "Growing crops uses nature directly."
+    },
+    {
+     "id": "ss6-14-05",
+     "q": "Which is a secondary activity?",
+     "options": [
+      "Catching fish",
+      "Making furniture from wood",
+      "Teaching",
+      "Banking"
+     ],
+     "answer": 1,
+     "explanation": "Making furniture turns wood into a new product."
+    },
+    {
+     "id": "ss6-14-06",
+     "q": "A truck carrying vegetables from a farm to a market is an example of:",
+     "options": [
+      "Primary activity",
+      "Secondary activity",
+      "Tertiary activity",
+      "Non-economic activity"
+     ],
+     "answer": 2,
+     "explanation": "Transport is a service."
+    },
+    {
+     "id": "ss6-14-07",
+     "q": "The three sectors are:",
+     "options": [
+      "Independent and unrelated",
+      "Linked and depend on each other",
+      "Only in cities",
+      "Only in villages"
+     ],
+     "answer": 1,
+     "explanation": "For example, farmers grow cotton, factories make cloth, shops sell it."
+    },
+    {
+     "id": "ss6-14-08",
+     "q": "Mining coal is an activity of which sector?",
+     "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Mining takes resources directly from nature."
+    },
+    {
+     "id": "ss6-14-09",
+     "q": "A tailor stitching clothes in a small workshop is in the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Mining sector"
+     ],
+     "answer": 1,
+     "explanation": "Stitching makes a new product from cloth."
+    },
+    {
+     "id": "ss6-14-10",
+     "q": "A doctor's work belongs to the:",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "No sector"
+     ],
+     "answer": 2,
+     "explanation": "Health care is a service."
+    }
+   ]
   },
   {
-   "id": "ss6-14-02",
-   "q": "Turning cotton into cloth in a factory is part of the:",
-   "options": [
-    "Primary sector",
-    "Secondary sector",
-    "Tertiary sector",
-    "Service sector only"
-   ],
-   "answer": 1,
-   "explanation": "Making goods from raw materials is secondary (manufacturing)."
-  },
+   "id": "ss6-ch14-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch14-s2-01",
+     "q": "Farming, fishing and mining are:",
+     "options": [
+      "Primary activities",
+      "Secondary activities",
+      "Tertiary activities",
+      "Hobbies"
+     ],
+     "answer": 0,
+     "explanation": "Use natural resources."
+    },
+    {
+     "id": "ss6-ch14-s2-02",
+     "q": "Making cloth from cotton is a:",
+     "options": [
+      "Secondary activity",
+      "Primary activity",
+      "Tertiary activity",
+      "Leisure"
+     ],
+     "answer": 0,
+     "explanation": "Manufacturing."
+    },
+    {
+     "id": "ss6-ch14-s2-03",
+     "q": "Teaching and banking are:",
+     "options": [
+      "Tertiary (service) activities",
+      "Primary",
+      "Secondary",
+      "None"
+     ],
+     "answer": 0,
+     "explanation": "Services."
+    },
+    {
+     "id": "ss6-ch14-s2-04",
+     "q": "A carpenter making a table is in the ____ sector.",
+     "options": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "Quaternary"
+     ],
+     "answer": 0,
+     "explanation": "Converting wood."
+    },
+    {
+     "id": "ss6-ch14-s2-05",
+     "q": "Transport helps all sectors by:",
+     "options": [
+      "Moving goods and people",
+      "Growing crops",
+      "Making cloth",
+      "Banking"
+     ],
+     "answer": 0,
+     "explanation": "Links sectors."
+    },
+    {
+     "id": "ss6-ch14-s2-06",
+     "q": "Which is a primary activity?",
+     "options": [
+      "Rearing cattle",
+      "Driving a bus",
+      "Making biscuits",
+      "Teaching"
+     ],
+     "answer": 0,
+     "explanation": "Animal husbandry."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-14-03",
-   "q": "Banking, transport and teaching are part of the:",
-   "options": [
-    "Primary sector",
-    "Secondary sector",
-    "Tertiary (service) sector",
-    "Mining sector"
+   "id": "ss6-ch14-p1",
+   "title": "Chapter 14: Economic Activities Around Us — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "These provide services."
-  },
-  {
-   "id": "ss6-14-04",
-   "q": "Which is a primary activity?",
-   "options": [
-    "Making bread in a factory",
-    "Growing wheat",
-    "Selling bread in a shop",
-    "Transporting bread"
-   ],
-   "answer": 1,
-   "explanation": "Growing crops uses nature directly."
-  },
-  {
-   "id": "ss6-14-05",
-   "q": "Which is a secondary activity?",
-   "options": [
-    "Catching fish",
-    "Making furniture from wood",
-    "Teaching",
-    "Banking"
-   ],
-   "answer": 1,
-   "explanation": "Making furniture turns wood into a new product."
-  },
-  {
-   "id": "ss6-14-06",
-   "q": "A truck carrying vegetables from a farm to a market is an example of:",
-   "options": [
-    "Primary activity",
-    "Secondary activity",
-    "Tertiary activity",
-    "Non-economic activity"
-   ],
-   "answer": 2,
-   "explanation": "Transport is a service."
-  },
-  {
-   "id": "ss6-14-07",
-   "q": "The three sectors are:",
-   "options": [
-    "Independent and unrelated",
-    "Linked and depend on each other",
-    "Only in cities",
-    "Only in villages"
-   ],
-   "answer": 1,
-   "explanation": "For example, farmers grow cotton, factories make cloth, shops sell it."
-  },
-  {
-   "id": "ss6-14-08",
-   "q": "Mining coal is an activity of which sector?",
-   "options": [
-    "Primary",
-    "Secondary",
-    "Tertiary",
-    "None"
-   ],
-   "answer": 0,
-   "explanation": "Mining takes resources directly from nature."
-  },
-  {
-   "id": "ss6-14-09",
-   "q": "A tailor stitching clothes in a small workshop is in the:",
-   "options": [
-    "Primary sector",
-    "Secondary sector",
-    "Tertiary sector",
-    "Mining sector"
-   ],
-   "answer": 1,
-   "explanation": "Stitching makes a new product from cloth."
-  },
-  {
-   "id": "ss6-14-10",
-   "q": "A doctor's work belongs to the:",
-   "options": [
-    "Primary sector",
-    "Secondary sector",
-    "Tertiary sector",
-    "No sector"
-   ],
-   "answer": 2,
-   "explanation": "Health care is a service."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the three types of economic activities with an example each.",
+       "answer": "Primary – farming; secondary – manufacturing cloth; tertiary – banking/transport.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "How are primary and secondary activities linked? Give an example.",
+       "answer": "Secondary activities use raw materials from primary ones, e.g. cotton (farming) is used to make cloth (factory).",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Trace the journey of wheat from a farm to your plate, naming the sector at each step.",
+       "answer": "Farmer grows wheat (primary); mill grinds it into flour (secondary); truck transports and shop sells it (tertiary); we make rotis.",
+       "scheme": [
+        "1 mark each sector"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "List three economic activities in your neighbourhood and classify them.",
+       "answer": "e.g. vegetable vendor (tertiary), bakery (secondary), dairy farm (primary).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

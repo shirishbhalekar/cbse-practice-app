@@ -2,126 +2,264 @@
  "id": "ss6-ch12",
  "number": 12,
  "name": "Grassroots Democracy: Part 3 – Local Government in Urban Areas",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-12-01",
-   "q": "A large city like Mumbai or Delhi is managed by a:",
-   "options": [
-    "Gram Panchayat",
-    "Municipal Corporation",
-    "Zila Parishad",
-    "Panchayat Samiti"
-   ],
-   "answer": 1,
-   "explanation": "Big cities have Municipal Corporations."
+   "id": "ss6-ch12-s1",
+   "mcqs": [
+    {
+     "id": "ss6-12-01",
+     "q": "A large city like Mumbai or Delhi is managed by a:",
+     "options": [
+      "Gram Panchayat",
+      "Municipal Corporation",
+      "Zila Parishad",
+      "Panchayat Samiti"
+     ],
+     "answer": 1,
+     "explanation": "Big cities have Municipal Corporations."
+    },
+    {
+     "id": "ss6-12-02",
+     "q": "A smaller town is managed by a:",
+     "options": [
+      "Municipal Council (Municipality)",
+      "Gram Sabha",
+      "Lok Sabha",
+      "Supreme Court"
+     ],
+     "answer": 0,
+     "explanation": "Smaller towns have Municipal Councils."
+    },
+    {
+     "id": "ss6-12-03",
+     "q": "The head of a Municipal Corporation is the:",
+     "options": [
+      "Sarpanch",
+      "Mayor",
+      "Governor",
+      "Prime Minister"
+     ],
+     "answer": 1,
+     "explanation": "The Mayor heads the Municipal Corporation."
+    },
+    {
+     "id": "ss6-12-04",
+     "q": "A city is divided into small areas called:",
+     "options": [
+      "Blocks",
+      "Wards",
+      "Districts",
+      "States"
+     ],
+     "answer": 1,
+     "explanation": "Each ward elects a councillor."
+    },
+    {
+     "id": "ss6-12-05",
+     "q": "The elected representative of a ward is a:",
+     "options": [
+      "Councillor (Corporator)",
+      "Sarpanch",
+      "MLA",
+      "MP"
+     ],
+     "answer": 0,
+     "explanation": "Councillors represent wards."
+    },
+    {
+     "id": "ss6-12-06",
+     "q": "Which is a work of the Municipal Corporation?",
+     "options": [
+      "Collecting garbage and keeping streets clean",
+      "Making foreign policy",
+      "Running the Supreme Court",
+      "Printing currency"
+     ],
+     "answer": 0,
+     "explanation": "It handles sanitation, water supply, street lights and more."
+    },
+    {
+     "id": "ss6-12-07",
+     "q": "The Municipal Commissioner is:",
+     "options": [
+      "An elected councillor",
+      "A government officer who runs daily administration",
+      "A judge",
+      "A shopkeeper"
+     ],
+     "answer": 1,
+     "explanation": "The Commissioner is an appointed officer."
+    },
+    {
+     "id": "ss6-12-08",
+     "q": "Municipal bodies earn money from:",
+     "options": [
+      "Property and other local taxes",
+      "Only donations",
+      "Selling land abroad",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explanation": "Local taxes help pay for city services."
+    },
+    {
+     "id": "ss6-12-09",
+     "q": "Citizens can help their city by:",
+     "options": [
+      "Throwing waste on roads",
+      "Following rules and keeping surroundings clean",
+      "Wasting water",
+      "Damaging parks"
+     ],
+     "answer": 1,
+     "explanation": "Responsible citizens keep the city clean."
+    },
+    {
+     "id": "ss6-12-10",
+     "q": "Urban local bodies were given constitutional status by the:",
+     "options": [
+      "73rd Amendment",
+      "74th Amendment",
+      "42nd Amendment",
+      "1st Amendment"
+     ],
+     "answer": 1,
+     "explanation": "The 74th Amendment (1992) covers urban local bodies."
+    }
+   ]
   },
   {
-   "id": "ss6-12-02",
-   "q": "A smaller town is managed by a:",
-   "options": [
-    "Municipal Council (Municipality)",
-    "Gram Sabha",
-    "Lok Sabha",
-    "Supreme Court"
-   ],
-   "answer": 0,
-   "explanation": "Smaller towns have Municipal Councils."
-  },
+   "id": "ss6-ch12-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch12-s2-01",
+     "q": "A large city is governed by a:",
+     "options": [
+      "Municipal Corporation",
+      "Gram Panchayat",
+      "Zila Parishad",
+      "Patwari"
+     ],
+     "answer": 0,
+     "explanation": "Urban body."
+    },
+    {
+     "id": "ss6-ch12-s2-02",
+     "q": "The head of a Municipal Corporation is the:",
+     "options": [
+      "Mayor",
+      "Sarpanch",
+      "Governor",
+      "Collector"
+     ],
+     "answer": 0,
+     "explanation": "Elected head."
+    },
+    {
+     "id": "ss6-ch12-s2-03",
+     "q": "Smaller towns have a:",
+     "options": [
+      "Municipal Council",
+      "Gram Sabha",
+      "Supreme Court",
+      "Parliament"
+     ],
+     "answer": 0,
+     "explanation": "Nagar Palika."
+    },
+    {
+     "id": "ss6-ch12-s2-04",
+     "q": "A city is divided into ____ for elections.",
+     "options": [
+      "Wards",
+      "Districts",
+      "Villages",
+      "Blocks"
+     ],
+     "answer": 0,
+     "explanation": "Councillors elected."
+    },
+    {
+     "id": "ss6-ch12-s2-05",
+     "q": "Which is a function of a municipality?",
+     "options": [
+      "Garbage collection",
+      "Defence",
+      "Printing money",
+      "Foreign policy"
+     ],
+     "answer": 0,
+     "explanation": "Local service."
+    },
+    {
+     "id": "ss6-ch12-s2-06",
+     "q": "Municipal bodies get money mainly from:",
+     "options": [
+      "Property and water taxes",
+      "Foreign aid",
+      "Lottery",
+      "Fines only"
+     ],
+     "answer": 0,
+     "explanation": "Local taxes."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-12-03",
-   "q": "The head of a Municipal Corporation is the:",
-   "options": [
-    "Sarpanch",
-    "Mayor",
-    "Governor",
-    "Prime Minister"
+   "id": "ss6-ch12-p1",
+   "title": "Chapter 12: Grassroots Democracy: Part 3 – Local Government in Urban Areas — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "The Mayor heads the Municipal Corporation."
-  },
-  {
-   "id": "ss6-12-04",
-   "q": "A city is divided into small areas called:",
-   "options": [
-    "Blocks",
-    "Wards",
-    "Districts",
-    "States"
-   ],
-   "answer": 1,
-   "explanation": "Each ward elects a councillor."
-  },
-  {
-   "id": "ss6-12-05",
-   "q": "The elected representative of a ward is a:",
-   "options": [
-    "Councillor (Corporator)",
-    "Sarpanch",
-    "MLA",
-    "MP"
-   ],
-   "answer": 0,
-   "explanation": "Councillors represent wards."
-  },
-  {
-   "id": "ss6-12-06",
-   "q": "Which is a work of the Municipal Corporation?",
-   "options": [
-    "Collecting garbage and keeping streets clean",
-    "Making foreign policy",
-    "Running the Supreme Court",
-    "Printing currency"
-   ],
-   "answer": 0,
-   "explanation": "It handles sanitation, water supply, street lights and more."
-  },
-  {
-   "id": "ss6-12-07",
-   "q": "The Municipal Commissioner is:",
-   "options": [
-    "An elected councillor",
-    "A government officer who runs daily administration",
-    "A judge",
-    "A shopkeeper"
-   ],
-   "answer": 1,
-   "explanation": "The Commissioner is an appointed officer."
-  },
-  {
-   "id": "ss6-12-08",
-   "q": "Municipal bodies earn money from:",
-   "options": [
-    "Property and other local taxes",
-    "Only donations",
-    "Selling land abroad",
-    "Nothing"
-   ],
-   "answer": 0,
-   "explanation": "Local taxes help pay for city services."
-  },
-  {
-   "id": "ss6-12-09",
-   "q": "Citizens can help their city by:",
-   "options": [
-    "Throwing waste on roads",
-    "Following rules and keeping surroundings clean",
-    "Wasting water",
-    "Damaging parks"
-   ],
-   "answer": 1,
-   "explanation": "Responsible citizens keep the city clean."
-  },
-  {
-   "id": "ss6-12-10",
-   "q": "Urban local bodies were given constitutional status by the:",
-   "options": [
-    "73rd Amendment",
-    "74th Amendment",
-    "42nd Amendment",
-    "1st Amendment"
-   ],
-   "answer": 1,
-   "explanation": "The 74th Amendment (1992) covers urban local bodies."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two urban local bodies.",
+       "answer": "Municipal Corporation, Municipal Council (Nagar Palika), Nagar Panchayat.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Who is a ward councillor?",
+       "answer": "An elected representative of a ward who raises local problems in the municipal council.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three services provided by a Municipal Corporation.",
+       "answer": "Water supply, garbage collection, street lights, roads, parks, hospitals, schools.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How can citizens help keep their city clean? Give three ways.",
+       "answer": "Segregate waste; don't litter; use dustbins; avoid plastic; report problems to the municipality.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

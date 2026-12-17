@@ -2,150 +2,288 @@
  "id": "s6-ch06",
  "number": 6,
  "name": "Materials Around Us",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-06-01",
-   "q": "Which material is transparent?",
-   "options": [
-    "Wood",
-    "Clear glass",
-    "Cardboard",
-    "Iron sheet"
-   ],
-   "answer": 1,
-   "explanation": "We can see clearly through clear glass."
+   "id": "s6-ch06-s1",
+   "mcqs": [
+    {
+     "id": "s6-06-01",
+     "q": "Which material is transparent?",
+     "options": [
+      "Wood",
+      "Clear glass",
+      "Cardboard",
+      "Iron sheet"
+     ],
+     "answer": 1,
+     "explanation": "We can see clearly through clear glass."
+    },
+    {
+     "id": "s6-06-02",
+     "q": "Butter paper or frosted glass is:",
+     "options": [
+      "Transparent",
+      "Translucent",
+      "Opaque",
+      "Shiny metal"
+     ],
+     "answer": 1,
+     "explanation": "Translucent materials let some light through, but not clearly."
+    },
+    {
+     "id": "s6-06-03",
+     "q": "A material we cannot see through at all is:",
+     "options": [
+      "Transparent",
+      "Translucent",
+      "Opaque",
+      "Clear"
+     ],
+     "answer": 2,
+     "explanation": "Opaque materials like wood block all light."
+    },
+    {
+     "id": "s6-06-04",
+     "q": "Which substance is soluble in water?",
+     "options": [
+      "Sand",
+      "Sugar",
+      "Chalk powder",
+      "Sawdust"
+     ],
+     "answer": 1,
+     "explanation": "Sugar dissolves completely in water."
+    },
+    {
+     "id": "s6-06-05",
+     "q": "Which of these floats on water?",
+     "options": [
+      "Stone",
+      "Iron nail",
+      "Cork",
+      "Coin"
+     ],
+     "answer": 2,
+     "explanation": "Cork is lighter than the water it pushes aside, so it floats."
+    },
+    {
+     "id": "s6-06-06",
+     "q": "Metals usually have which property?",
+     "options": [
+      "Dull look",
+      "Lustre (shine)",
+      "Break easily like chalk",
+      "Do not conduct heat"
+     ],
+     "answer": 1,
+     "explanation": "Metals are shiny, which is called lustre."
+    },
+    {
+     "id": "s6-06-07",
+     "q": "Which material is hard?",
+     "options": [
+      "Cotton",
+      "Sponge",
+      "Iron",
+      "Rubber"
+     ],
+     "answer": 2,
+     "explanation": "Iron is hard and cannot be pressed easily."
+    },
+    {
+     "id": "s6-06-08",
+     "q": "Grouping objects based on their properties is called:",
+     "options": [
+      "Mixing",
+      "Sorting or classification",
+      "Melting",
+      "Evaporation"
+     ],
+     "answer": 1,
+     "explanation": "We group things with similar properties together."
+    },
+    {
+     "id": "s6-06-09",
+     "q": "Which of these does NOT mix with water?",
+     "options": [
+      "Salt",
+      "Lemon juice",
+      "Oil",
+      "Sugar"
+     ],
+     "answer": 2,
+     "explanation": "Oil forms a separate layer on water."
+    },
+    {
+     "id": "s6-06-10",
+     "q": "Cooking pans are made of metal because metals are:",
+     "options": [
+      "Good conductors of heat",
+      "Transparent",
+      "Soft",
+      "Light as paper"
+     ],
+     "answer": 0,
+     "explanation": "Metals let heat pass through quickly."
+    },
+    {
+     "id": "s6-06-11",
+     "q": "The handles of cooking pans are made of plastic or wood because these are:",
+     "options": [
+      "Good conductors of heat",
+      "Poor conductors of heat",
+      "Shiny",
+      "Magnetic"
+     ],
+     "answer": 1,
+     "explanation": "They stop heat reaching our hands."
+    },
+    {
+     "id": "s6-06-12",
+     "q": "Which of these is a natural material?",
+     "options": [
+      "Plastic",
+      "Cotton",
+      "Nylon",
+      "Polyester"
+     ],
+     "answer": 1,
+     "explanation": "Cotton comes from the cotton plant."
+    }
+   ]
   },
   {
-   "id": "s6-06-02",
-   "q": "Butter paper or frosted glass is:",
-   "options": [
-    "Transparent",
-    "Translucent",
-    "Opaque",
-    "Shiny metal"
-   ],
-   "answer": 1,
-   "explanation": "Translucent materials let some light through, but not clearly."
-  },
+   "id": "s6-ch06-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch06-s2-01",
+     "q": "Materials that let light pass completely are:",
+     "options": [
+      "Transparent",
+      "Opaque",
+      "Translucent",
+      "Shiny"
+     ],
+     "answer": 0,
+     "explanation": "e.g. clear glass."
+    },
+    {
+     "id": "s6-ch06-s2-02",
+     "q": "Wood is:",
+     "options": [
+      "Opaque",
+      "Transparent",
+      "Translucent",
+      "Liquid"
+     ],
+     "answer": 0,
+     "explanation": "Blocks light."
+    },
+    {
+     "id": "s6-ch06-s2-03",
+     "q": "Which material is soluble in water?",
+     "options": [
+      "Salt",
+      "Sand",
+      "Chalk",
+      "Wood"
+     ],
+     "answer": 0,
+     "explanation": "Dissolves."
+    },
+    {
+     "id": "s6-ch06-s2-04",
+     "q": "Metals usually have a:",
+     "options": [
+      "Lustre (shine)",
+      "Dull surface always",
+      "Soft texture",
+      "Bad smell"
+     ],
+     "answer": 0,
+     "explanation": "Shiny."
+    },
+    {
+     "id": "s6-ch06-s2-05",
+     "q": "Oil and water are:",
+     "options": [
+      "Immiscible",
+      "Miscible",
+      "Same",
+      "Solid"
+     ],
+     "answer": 0,
+     "explanation": "Don't mix."
+    },
+    {
+     "id": "s6-ch06-s2-06",
+     "q": "Which object floats on water?",
+     "options": [
+      "Wooden block",
+      "Iron nail",
+      "Stone",
+      "Coin"
+     ],
+     "answer": 0,
+     "explanation": "Lighter."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-06-03",
-   "q": "A material we cannot see through at all is:",
-   "options": [
-    "Transparent",
-    "Translucent",
-    "Opaque",
-    "Clear"
+   "id": "s6-ch06-p1",
+   "title": "Chapter 6: Materials Around Us — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "Opaque materials like wood block all light."
-  },
-  {
-   "id": "s6-06-04",
-   "q": "Which substance is soluble in water?",
-   "options": [
-    "Sand",
-    "Sugar",
-    "Chalk powder",
-    "Sawdust"
-   ],
-   "answer": 1,
-   "explanation": "Sugar dissolves completely in water."
-  },
-  {
-   "id": "s6-06-05",
-   "q": "Which of these floats on water?",
-   "options": [
-    "Stone",
-    "Iron nail",
-    "Cork",
-    "Coin"
-   ],
-   "answer": 2,
-   "explanation": "Cork is lighter than the water it pushes aside, so it floats."
-  },
-  {
-   "id": "s6-06-06",
-   "q": "Metals usually have which property?",
-   "options": [
-    "Dull look",
-    "Lustre (shine)",
-    "Break easily like chalk",
-    "Do not conduct heat"
-   ],
-   "answer": 1,
-   "explanation": "Metals are shiny, which is called lustre."
-  },
-  {
-   "id": "s6-06-07",
-   "q": "Which material is hard?",
-   "options": [
-    "Cotton",
-    "Sponge",
-    "Iron",
-    "Rubber"
-   ],
-   "answer": 2,
-   "explanation": "Iron is hard and cannot be pressed easily."
-  },
-  {
-   "id": "s6-06-08",
-   "q": "Grouping objects based on their properties is called:",
-   "options": [
-    "Mixing",
-    "Sorting or classification",
-    "Melting",
-    "Evaporation"
-   ],
-   "answer": 1,
-   "explanation": "We group things with similar properties together."
-  },
-  {
-   "id": "s6-06-09",
-   "q": "Which of these does NOT mix with water?",
-   "options": [
-    "Salt",
-    "Lemon juice",
-    "Oil",
-    "Sugar"
-   ],
-   "answer": 2,
-   "explanation": "Oil forms a separate layer on water."
-  },
-  {
-   "id": "s6-06-10",
-   "q": "Cooking pans are made of metal because metals are:",
-   "options": [
-    "Good conductors of heat",
-    "Transparent",
-    "Soft",
-    "Light as paper"
-   ],
-   "answer": 0,
-   "explanation": "Metals let heat pass through quickly."
-  },
-  {
-   "id": "s6-06-11",
-   "q": "The handles of cooking pans are made of plastic or wood because these are:",
-   "options": [
-    "Good conductors of heat",
-    "Poor conductors of heat",
-    "Shiny",
-    "Magnetic"
-   ],
-   "answer": 1,
-   "explanation": "They stop heat reaching our hands."
-  },
-  {
-   "id": "s6-06-12",
-   "q": "Which of these is a natural material?",
-   "options": [
-    "Plastic",
-    "Cotton",
-    "Nylon",
-    "Polyester"
-   ],
-   "answer": 1,
-   "explanation": "Cotton comes from the cotton plant."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Classify as transparent, translucent or opaque: butter paper, glass, book, frosted glass.",
+       "answer": "Transparent: glass. Translucent: butter paper, frosted glass. Opaque: book.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two properties of metals.",
+       "answer": "Shiny, hard, good conductors of heat and electricity, make sound.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why are cooking pans made of metal but their handles of plastic or wood?",
+       "answer": "Metal conducts heat well to cook food; plastic/wood are poor conductors so handles stay cool and safe.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three materials and an object made from each.",
+       "answer": "Wood – chair; glass – tumbler; plastic – bucket; metal – spoon; cotton – shirt.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

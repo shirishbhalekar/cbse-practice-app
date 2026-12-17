@@ -2,150 +2,288 @@
  "id": "s6-ch01",
  "number": 1,
  "name": "The Wonderful World of Science",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-01-01",
-   "q": "The first step of the scientific method is usually to:",
-   "options": [
-    "Write the answer",
-    "Observe and ask a question",
-    "Draw a conclusion",
-    "Publish results"
-   ],
-   "answer": 1,
-   "explanation": "Science starts with careful observation and a question about what we see."
+   "id": "s6-ch01-s1",
+   "mcqs": [
+    {
+     "id": "s6-01-01",
+     "q": "The first step of the scientific method is usually to:",
+     "options": [
+      "Write the answer",
+      "Observe and ask a question",
+      "Draw a conclusion",
+      "Publish results"
+     ],
+     "answer": 1,
+     "explanation": "Science starts with careful observation and a question about what we see."
+    },
+    {
+     "id": "s6-01-02",
+     "q": "A possible answer to a question that can be tested is called a:",
+     "options": [
+      "Fact",
+      "Hypothesis",
+      "Law",
+      "Result"
+     ],
+     "answer": 1,
+     "explanation": "A hypothesis is an idea we can check with an experiment."
+    },
+    {
+     "id": "s6-01-03",
+     "q": "Which of these is a way scientists test their ideas?",
+     "options": [
+      "Guessing",
+      "Doing experiments",
+      "Copying answers",
+      "Ignoring results"
+     ],
+     "answer": 1,
+     "explanation": "Experiments let us check whether an idea is right."
+    },
+    {
+     "id": "s6-01-04",
+     "q": "Why should an experiment be repeated?",
+     "options": [
+      "To waste time",
+      "To make sure the results are reliable",
+      "To change the question",
+      "To get a different answer each time"
+     ],
+     "answer": 1,
+     "explanation": "Repeating checks that the result was not a one-time accident."
+    },
+    {
+     "id": "s6-01-05",
+     "q": "Which branch of science studies living things?",
+     "options": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Geology"
+     ],
+     "answer": 2,
+     "explanation": "Biology is the study of living organisms."
+    },
+    {
+     "id": "s6-01-06",
+     "q": "Which branch of science studies substances and how they change?",
+     "options": [
+      "Biology",
+      "Chemistry",
+      "Astronomy",
+      "Botany"
+     ],
+     "answer": 1,
+     "explanation": "Chemistry studies materials and their changes."
+    },
+    {
+     "id": "s6-01-07",
+     "q": "Science helps us to:",
+     "options": [
+      "Only memorise facts",
+      "Understand the world around us",
+      "Avoid asking questions",
+      "Stop observing"
+     ],
+     "answer": 1,
+     "explanation": "Science is a way of understanding how things around us work."
+    },
+    {
+     "id": "s6-01-08",
+     "q": "After an experiment, the result that answers our question is called the:",
+     "options": [
+      "Hypothesis",
+      "Conclusion",
+      "Observation",
+      "Apparatus"
+     ],
+     "answer": 1,
+     "explanation": "The conclusion tells us what we learned from the experiment."
+    },
+    {
+     "id": "s6-01-09",
+     "q": "Which quality is MOST important for a young scientist?",
+     "options": [
+      "Curiosity",
+      "Impatience",
+      "Carelessness",
+      "Fear of mistakes"
+     ],
+     "answer": 0,
+     "explanation": "Curiosity makes us ask questions and explore."
+    },
+    {
+     "id": "s6-01-10",
+     "q": "Which instrument helps us see very small things like cells?",
+     "options": [
+      "Telescope",
+      "Microscope",
+      "Thermometer",
+      "Barometer"
+     ],
+     "answer": 1,
+     "explanation": "A microscope magnifies tiny objects."
+    },
+    {
+     "id": "s6-01-11",
+     "q": "Which instrument helps us see distant objects like planets?",
+     "options": [
+      "Microscope",
+      "Telescope",
+      "Stethoscope",
+      "Magnifying glass"
+     ],
+     "answer": 1,
+     "explanation": "A telescope makes far-away objects look closer."
+    },
+    {
+     "id": "s6-01-12",
+     "q": "Recording what we see, hear or measure is called:",
+     "options": [
+      "Guessing",
+      "Observation",
+      "Imagination",
+      "Prediction"
+     ],
+     "answer": 1,
+     "explanation": "Observing and noting down facts is the base of science."
+    }
+   ]
   },
   {
-   "id": "s6-01-02",
-   "q": "A possible answer to a question that can be tested is called a:",
-   "options": [
-    "Fact",
-    "Hypothesis",
-    "Law",
-    "Result"
-   ],
-   "answer": 1,
-   "explanation": "A hypothesis is an idea we can check with an experiment."
-  },
+   "id": "s6-ch01-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch01-s2-01",
+     "q": "Science begins with:",
+     "options": [
+      "Curiosity and questions",
+      "Memorising",
+      "Guessing only",
+      "Copying"
+     ],
+     "answer": 0,
+     "explanation": "Asking why and how."
+    },
+    {
+     "id": "s6-ch01-s2-02",
+     "q": "Which is a way scientists find answers?",
+     "options": [
+      "Observing and experimenting",
+      "Ignoring facts",
+      "Dreaming",
+      "Arguing"
+     ],
+     "answer": 0,
+     "explanation": "Investigation."
+    },
+    {
+     "id": "s6-ch01-s2-03",
+     "q": "A magnifying glass helps us to:",
+     "options": [
+      "See small things bigger",
+      "Hear better",
+      "Smell",
+      "Weigh"
+     ],
+     "answer": 0,
+     "explanation": "Magnifies."
+    },
+    {
+     "id": "s6-ch01-s2-04",
+     "q": "Recording what we observe helps us:",
+     "options": [
+      "Remember and compare results",
+      "Waste paper",
+      "Forget",
+      "Avoid work"
+     ],
+     "answer": 0,
+     "explanation": "Notes are evidence."
+    },
+    {
+     "id": "s6-ch01-s2-05",
+     "q": "A guess that can be tested is a:",
+     "options": [
+      "Hypothesis",
+      "Story",
+      "Rule",
+      "Poem"
+     ],
+     "answer": 0,
+     "explanation": "Testable idea."
+    },
+    {
+     "id": "s6-ch01-s2-06",
+     "q": "Safety in science activities means:",
+     "options": [
+      "Following teacher's instructions",
+      "Tasting unknown things",
+      "Running",
+      "Playing with fire"
+     ],
+     "answer": 0,
+     "explanation": "Be safe."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-01-03",
-   "q": "Which of these is a way scientists test their ideas?",
-   "options": [
-    "Guessing",
-    "Doing experiments",
-    "Copying answers",
-    "Ignoring results"
+   "id": "s6-ch01-p1",
+   "title": "Chapter 1: The Wonderful World of Science — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Experiments let us check whether an idea is right."
-  },
-  {
-   "id": "s6-01-04",
-   "q": "Why should an experiment be repeated?",
-   "options": [
-    "To waste time",
-    "To make sure the results are reliable",
-    "To change the question",
-    "To get a different answer each time"
-   ],
-   "answer": 1,
-   "explanation": "Repeating checks that the result was not a one-time accident."
-  },
-  {
-   "id": "s6-01-05",
-   "q": "Which branch of science studies living things?",
-   "options": [
-    "Physics",
-    "Chemistry",
-    "Biology",
-    "Geology"
-   ],
-   "answer": 2,
-   "explanation": "Biology is the study of living organisms."
-  },
-  {
-   "id": "s6-01-06",
-   "q": "Which branch of science studies substances and how they change?",
-   "options": [
-    "Biology",
-    "Chemistry",
-    "Astronomy",
-    "Botany"
-   ],
-   "answer": 1,
-   "explanation": "Chemistry studies materials and their changes."
-  },
-  {
-   "id": "s6-01-07",
-   "q": "Science helps us to:",
-   "options": [
-    "Only memorise facts",
-    "Understand the world around us",
-    "Avoid asking questions",
-    "Stop observing"
-   ],
-   "answer": 1,
-   "explanation": "Science is a way of understanding how things around us work."
-  },
-  {
-   "id": "s6-01-08",
-   "q": "After an experiment, the result that answers our question is called the:",
-   "options": [
-    "Hypothesis",
-    "Conclusion",
-    "Observation",
-    "Apparatus"
-   ],
-   "answer": 1,
-   "explanation": "The conclusion tells us what we learned from the experiment."
-  },
-  {
-   "id": "s6-01-09",
-   "q": "Which quality is MOST important for a young scientist?",
-   "options": [
-    "Curiosity",
-    "Impatience",
-    "Carelessness",
-    "Fear of mistakes"
-   ],
-   "answer": 0,
-   "explanation": "Curiosity makes us ask questions and explore."
-  },
-  {
-   "id": "s6-01-10",
-   "q": "Which instrument helps us see very small things like cells?",
-   "options": [
-    "Telescope",
-    "Microscope",
-    "Thermometer",
-    "Barometer"
-   ],
-   "answer": 1,
-   "explanation": "A microscope magnifies tiny objects."
-  },
-  {
-   "id": "s6-01-11",
-   "q": "Which instrument helps us see distant objects like planets?",
-   "options": [
-    "Microscope",
-    "Telescope",
-    "Stethoscope",
-    "Magnifying glass"
-   ],
-   "answer": 1,
-   "explanation": "A telescope makes far-away objects look closer."
-  },
-  {
-   "id": "s6-01-12",
-   "q": "Recording what we see, hear or measure is called:",
-   "options": [
-    "Guessing",
-    "Observation",
-    "Imagination",
-    "Prediction"
-   ],
-   "answer": 1,
-   "explanation": "Observing and noting down facts is the base of science."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write two questions about nature you are curious about.",
+       "answer": "e.g. Why is the sky blue? Why do leaves change colour?",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why should we repeat an activity before deciding the result?",
+       "answer": "To make sure the result is not by chance and is reliable.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Name the steps a scientist follows to answer a question.",
+       "answer": "Ask a question, guess (hypothesis), test by experiment, observe and record, conclude.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three examples of science in your daily life.",
+       "answer": "Cooking, using a phone, boiling water, riding a bicycle, medicines.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

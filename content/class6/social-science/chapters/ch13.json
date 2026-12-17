@@ -2,126 +2,264 @@
  "id": "ss6-ch13",
  "number": 13,
  "name": "The Value of Work",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-13-01",
-   "q": "Work done for money is called:",
-   "options": [
-    "Economic activity",
-    "Non-economic activity",
-    "Hobby only",
-    "Rest"
-   ],
-   "answer": 0,
-   "explanation": "Economic activities earn income."
+   "id": "ss6-ch13-s1",
+   "mcqs": [
+    {
+     "id": "ss6-13-01",
+     "q": "Work done for money is called:",
+     "options": [
+      "Economic activity",
+      "Non-economic activity",
+      "Hobby only",
+      "Rest"
+     ],
+     "answer": 0,
+     "explanation": "Economic activities earn income."
+    },
+    {
+     "id": "ss6-13-02",
+     "q": "A mother cooking food for her family without pay is an example of:",
+     "options": [
+      "Economic activity",
+      "Non-economic activity",
+      "Business",
+      "Trade"
+     ],
+     "answer": 1,
+     "explanation": "It is valuable work but not done for money."
+    },
+    {
+     "id": "ss6-13-03",
+     "q": "A doctor treating patients in a hospital for a salary is doing:",
+     "options": [
+      "Non-economic activity",
+      "Economic activity",
+      "No work",
+      "Charity only"
+     ],
+     "answer": 1,
+     "explanation": "It is done for payment."
+    },
+    {
+     "id": "ss6-13-04",
+     "q": "Volunteering to clean a park for free is:",
+     "options": [
+      "Economic activity",
+      "Non-economic (community) activity",
+      "A crime",
+      "Trade"
+     ],
+     "answer": 1,
+     "explanation": "It is done without pay, for the community."
+    },
+    {
+     "id": "ss6-13-05",
+     "q": "Money earned from work is called:",
+     "options": [
+      "Income",
+      "Expense",
+      "Loan",
+      "Tax"
+     ],
+     "answer": 0,
+     "explanation": "Income is the money we earn."
+    },
+    {
+     "id": "ss6-13-06",
+     "q": "Which of these is a non-economic activity?",
+     "options": [
+      "A shopkeeper selling goods",
+      "A farmer selling crops",
+      "A grandparent telling stories to children",
+      "A driver driving a taxi"
+     ],
+     "answer": 2,
+     "explanation": "It is done out of love, not for money."
+    },
+    {
+     "id": "ss6-13-07",
+     "q": "All kinds of work deserve:",
+     "options": [
+      "Respect",
+      "Laughter",
+      "Ignoring",
+      "No pay ever"
+     ],
+     "answer": 0,
+     "explanation": "Every type of work is valuable to society."
+    },
+    {
+     "id": "ss6-13-08",
+     "q": "A teacher teaching in a school and getting a salary is:",
+     "options": [
+      "Economic activity",
+      "Non-economic activity",
+      "A hobby",
+      "Leisure"
+     ],
+     "answer": 0,
+     "explanation": "Paid work is an economic activity."
+    },
+    {
+     "id": "ss6-13-09",
+     "q": "Payment in kind means getting paid in:",
+     "options": [
+      "Cash",
+      "Goods like grain instead of money",
+      "Cheques",
+      "Online transfer"
+     ],
+     "answer": 1,
+     "explanation": "Some workers are paid in goods, like a share of the harvest."
+    },
+    {
+     "id": "ss6-13-10",
+     "q": "Seva means:",
+     "options": [
+      "Service done without expecting anything in return",
+      "Business for profit",
+      "Paid job",
+      "Selling goods"
+     ],
+     "answer": 0,
+     "explanation": "Seva is selfless service."
+    }
+   ]
   },
   {
-   "id": "ss6-13-02",
-   "q": "A mother cooking food for her family without pay is an example of:",
-   "options": [
-    "Economic activity",
-    "Non-economic activity",
-    "Business",
-    "Trade"
-   ],
-   "answer": 1,
-   "explanation": "It is valuable work but not done for money."
-  },
+   "id": "ss6-ch13-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch13-s2-01",
+     "q": "Work for which people are paid is called:",
+     "options": [
+      "Economic activity",
+      "Hobby",
+      "Leisure",
+      "Sleep"
+     ],
+     "answer": 0,
+     "explanation": "Earning money."
+    },
+    {
+     "id": "ss6-ch13-s2-02",
+     "q": "Cooking at home for the family without pay is:",
+     "options": [
+      "Non-economic activity",
+      "Economic activity",
+      "Business",
+      "Trade"
+     ],
+     "answer": 0,
+     "explanation": "Unpaid but valuable."
+    },
+    {
+     "id": "ss6-ch13-s2-03",
+     "q": "Volunteering means:",
+     "options": [
+      "Working for others without pay",
+      "Getting paid",
+      "Not working",
+      "Selling goods"
+     ],
+     "answer": 0,
+     "explanation": "Service."
+    },
+    {
+     "id": "ss6-ch13-s2-04",
+     "q": "Which is an example of dignity of labour?",
+     "options": [
+      "Respecting all kinds of work",
+      "Looking down on cleaners",
+      "Avoiding work",
+      "Only office work is good"
+     ],
+     "answer": 0,
+     "explanation": "Every job matters."
+    },
+    {
+     "id": "ss6-ch13-s2-05",
+     "q": "A doctor treating patients for fees is an:",
+     "options": [
+      "Economic activity",
+      "Non-economic activity",
+      "Hobby",
+      "Game"
+     ],
+     "answer": 0,
+     "explanation": "Paid work."
+    },
+    {
+     "id": "ss6-ch13-s2-06",
+     "q": "Unpaid work at home is mostly done by:",
+     "options": [
+      "Women in many families",
+      "Machines",
+      "Only children",
+      "No one"
+     ],
+     "answer": 0,
+     "explanation": "Often unrecognised."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-13-03",
-   "q": "A doctor treating patients in a hospital for a salary is doing:",
-   "options": [
-    "Non-economic activity",
-    "Economic activity",
-    "No work",
-    "Charity only"
+   "id": "ss6-ch13-p1",
+   "title": "Chapter 13: The Value of Work — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "It is done for payment."
-  },
-  {
-   "id": "ss6-13-04",
-   "q": "Volunteering to clean a park for free is:",
-   "options": [
-    "Economic activity",
-    "Non-economic (community) activity",
-    "A crime",
-    "Trade"
-   ],
-   "answer": 1,
-   "explanation": "It is done without pay, for the community."
-  },
-  {
-   "id": "ss6-13-05",
-   "q": "Money earned from work is called:",
-   "options": [
-    "Income",
-    "Expense",
-    "Loan",
-    "Tax"
-   ],
-   "answer": 0,
-   "explanation": "Income is the money we earn."
-  },
-  {
-   "id": "ss6-13-06",
-   "q": "Which of these is a non-economic activity?",
-   "options": [
-    "A shopkeeper selling goods",
-    "A farmer selling crops",
-    "A grandparent telling stories to children",
-    "A driver driving a taxi"
-   ],
-   "answer": 2,
-   "explanation": "It is done out of love, not for money."
-  },
-  {
-   "id": "ss6-13-07",
-   "q": "All kinds of work deserve:",
-   "options": [
-    "Respect",
-    "Laughter",
-    "Ignoring",
-    "No pay ever"
-   ],
-   "answer": 0,
-   "explanation": "Every type of work is valuable to society."
-  },
-  {
-   "id": "ss6-13-08",
-   "q": "A teacher teaching in a school and getting a salary is:",
-   "options": [
-    "Economic activity",
-    "Non-economic activity",
-    "A hobby",
-    "Leisure"
-   ],
-   "answer": 0,
-   "explanation": "Paid work is an economic activity."
-  },
-  {
-   "id": "ss6-13-09",
-   "q": "Payment in kind means getting paid in:",
-   "options": [
-    "Cash",
-    "Goods like grain instead of money",
-    "Cheques",
-    "Online transfer"
-   ],
-   "answer": 1,
-   "explanation": "Some workers are paid in goods, like a share of the harvest."
-  },
-  {
-   "id": "ss6-13-10",
-   "q": "Seva means:",
-   "options": [
-    "Service done without expecting anything in return",
-    "Business for profit",
-    "Paid job",
-    "Selling goods"
-   ],
-   "answer": 0,
-   "explanation": "Seva is selfless service."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between economic and non-economic activities.",
+       "answer": "Economic: done for money/income (farmer selling crops). Non-economic: done out of love, care or service without pay (mother cooking).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "What is meant by dignity of labour?",
+       "answer": "Respecting every kind of work and worker equally.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give three examples each of paid and unpaid work you see around you.",
+       "answer": "Paid: teacher, driver, shopkeeper. Unpaid: cooking at home, caring for elders, volunteering.",
+       "scheme": [
+        "1½ marks each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is unpaid household work valuable?",
+       "answer": "It keeps the family healthy and the home running; without it the family would have to pay others; it allows other members to work or study.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

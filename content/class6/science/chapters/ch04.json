@@ -2,150 +2,288 @@
  "id": "s6-ch04",
  "number": 4,
  "name": "Exploring Magnets",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-04-01",
-   "q": "Which material is attracted by a magnet?",
-   "options": [
-    "Wood",
-    "Plastic",
-    "Iron",
-    "Glass"
-   ],
-   "answer": 2,
-   "explanation": "Iron is a magnetic material."
+   "id": "s6-ch04-s1",
+   "mcqs": [
+    {
+     "id": "s6-04-01",
+     "q": "Which material is attracted by a magnet?",
+     "options": [
+      "Wood",
+      "Plastic",
+      "Iron",
+      "Glass"
+     ],
+     "answer": 2,
+     "explanation": "Iron is a magnetic material."
+    },
+    {
+     "id": "s6-04-02",
+     "q": "The two ends of a bar magnet are called:",
+     "options": [
+      "Edges",
+      "Poles",
+      "Sides",
+      "Centres"
+     ],
+     "answer": 1,
+     "explanation": "A magnet has a north pole and a south pole."
+    },
+    {
+     "id": "s6-04-03",
+     "q": "Like poles of two magnets:",
+     "options": [
+      "Attract each other",
+      "Repel each other",
+      "Do nothing",
+      "Stick together"
+     ],
+     "answer": 1,
+     "explanation": "North-north or south-south poles push each other away."
+    },
+    {
+     "id": "s6-04-04",
+     "q": "Unlike poles of two magnets:",
+     "options": [
+      "Repel",
+      "Attract",
+      "Melt",
+      "Break"
+     ],
+     "answer": 1,
+     "explanation": "A north pole and a south pole pull towards each other."
+    },
+    {
+     "id": "s6-04-05",
+     "q": "Where are iron filings attracted the most on a bar magnet?",
+     "options": [
+      "Middle",
+      "Poles (ends)",
+      "Evenly everywhere",
+      "Nowhere"
+     ],
+     "answer": 1,
+     "explanation": "The magnetic effect is strongest at the poles."
+    },
+    {
+     "id": "s6-04-06",
+     "q": "A freely suspended bar magnet always comes to rest in which direction?",
+     "options": [
+      "East–West",
+      "North–South",
+      "Up–Down",
+      "Any direction"
+     ],
+     "answer": 1,
+     "explanation": "A free magnet lines up along the north–south direction."
+    },
+    {
+     "id": "s6-04-07",
+     "q": "A compass works because it contains a:",
+     "options": [
+      "Battery",
+      "Small magnetic needle",
+      "Thermometer",
+      "Mirror"
+     ],
+     "answer": 1,
+     "explanation": "The magnetic needle points north–south."
+    },
+    {
+     "id": "s6-04-08",
+     "q": "If a magnet is broken into two pieces, each piece has:",
+     "options": [
+      "Only a north pole",
+      "Only a south pole",
+      "Both north and south poles",
+      "No poles"
+     ],
+     "answer": 2,
+     "explanation": "Every piece of a magnet has two poles."
+    },
+    {
+     "id": "s6-04-09",
+     "q": "Which of these is a non-magnetic material?",
+     "options": [
+      "Nickel",
+      "Cobalt",
+      "Iron",
+      "Copper"
+     ],
+     "answer": 3,
+     "explanation": "Copper is not attracted by a magnet."
+    },
+    {
+     "id": "s6-04-10",
+     "q": "A naturally found magnet is called:",
+     "options": [
+      "Lodestone (magnetite)",
+      "Marble",
+      "Granite",
+      "Coal"
+     ],
+     "answer": 0,
+     "explanation": "Magnetite or lodestone is a natural magnet."
+    },
+    {
+     "id": "s6-04-11",
+     "q": "Magnets should be stored:",
+     "options": [
+      "Near a TV",
+      "In pairs with unlike poles on the same side, using keepers",
+      "Heated",
+      "Dropped often"
+     ],
+     "answer": 1,
+     "explanation": "Storing in pairs with keepers helps them keep their magnetism."
+    },
+    {
+     "id": "s6-04-12",
+     "q": "A magnet can lose its magnetism if it is:",
+     "options": [
+      "Kept with keepers",
+      "Heated, hammered or dropped",
+      "Kept in a box",
+      "Painted"
+     ],
+     "answer": 1,
+     "explanation": "Heat, hammering and dropping weaken a magnet."
+    }
+   ]
   },
   {
-   "id": "s6-04-02",
-   "q": "The two ends of a bar magnet are called:",
-   "options": [
-    "Edges",
-    "Poles",
-    "Sides",
-    "Centres"
-   ],
-   "answer": 1,
-   "explanation": "A magnet has a north pole and a south pole."
-  },
+   "id": "s6-ch04-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch04-s2-01",
+     "q": "A magnet attracts:",
+     "options": [
+      "Iron",
+      "Wood",
+      "Plastic",
+      "Paper"
+     ],
+     "answer": 0,
+     "explanation": "Magnetic material."
+    },
+    {
+     "id": "s6-ch04-s2-02",
+     "q": "Like poles of magnets:",
+     "options": [
+      "Attract",
+      "Repel",
+      "Do nothing",
+      "Melt"
+     ],
+     "answer": 1,
+     "explanation": "N–N repel."
+    },
+    {
+     "id": "s6-ch04-s2-03",
+     "q": "A freely suspended magnet points:",
+     "options": [
+      "North–south",
+      "East–west",
+      "Up–down",
+      "Anywhere"
+     ],
+     "answer": 0,
+     "explanation": "Compass principle."
+    },
+    {
+     "id": "s6-ch04-s2-04",
+     "q": "The ends of a magnet are called:",
+     "options": [
+      "Poles",
+      "Edges",
+      "Centres",
+      "Corners"
+     ],
+     "answer": 0,
+     "explanation": "Strongest there."
+    },
+    {
+     "id": "s6-ch04-s2-05",
+     "q": "Which is NOT magnetic?",
+     "options": [
+      "Nickel",
+      "Cobalt",
+      "Copper",
+      "Iron"
+     ],
+     "answer": 2,
+     "explanation": "Copper isn't attracted."
+    },
+    {
+     "id": "s6-ch04-s2-06",
+     "q": "A compass needle is a:",
+     "options": [
+      "Small magnet",
+      "Piece of copper",
+      "Wire",
+      "Thermometer"
+     ],
+     "answer": 0,
+     "explanation": "Points north."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-04-03",
-   "q": "Like poles of two magnets:",
-   "options": [
-    "Attract each other",
-    "Repel each other",
-    "Do nothing",
-    "Stick together"
+   "id": "s6-ch04-p1",
+   "title": "Chapter 4: Exploring Magnets — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "North-north or south-south poles push each other away."
-  },
-  {
-   "id": "s6-04-04",
-   "q": "Unlike poles of two magnets:",
-   "options": [
-    "Repel",
-    "Attract",
-    "Melt",
-    "Break"
-   ],
-   "answer": 1,
-   "explanation": "A north pole and a south pole pull towards each other."
-  },
-  {
-   "id": "s6-04-05",
-   "q": "Where are iron filings attracted the most on a bar magnet?",
-   "options": [
-    "Middle",
-    "Poles (ends)",
-    "Evenly everywhere",
-    "Nowhere"
-   ],
-   "answer": 1,
-   "explanation": "The magnetic effect is strongest at the poles."
-  },
-  {
-   "id": "s6-04-06",
-   "q": "A freely suspended bar magnet always comes to rest in which direction?",
-   "options": [
-    "East–West",
-    "North–South",
-    "Up–Down",
-    "Any direction"
-   ],
-   "answer": 1,
-   "explanation": "A free magnet lines up along the north–south direction."
-  },
-  {
-   "id": "s6-04-07",
-   "q": "A compass works because it contains a:",
-   "options": [
-    "Battery",
-    "Small magnetic needle",
-    "Thermometer",
-    "Mirror"
-   ],
-   "answer": 1,
-   "explanation": "The magnetic needle points north–south."
-  },
-  {
-   "id": "s6-04-08",
-   "q": "If a magnet is broken into two pieces, each piece has:",
-   "options": [
-    "Only a north pole",
-    "Only a south pole",
-    "Both north and south poles",
-    "No poles"
-   ],
-   "answer": 2,
-   "explanation": "Every piece of a magnet has two poles."
-  },
-  {
-   "id": "s6-04-09",
-   "q": "Which of these is a non-magnetic material?",
-   "options": [
-    "Nickel",
-    "Cobalt",
-    "Iron",
-    "Copper"
-   ],
-   "answer": 3,
-   "explanation": "Copper is not attracted by a magnet."
-  },
-  {
-   "id": "s6-04-10",
-   "q": "A naturally found magnet is called:",
-   "options": [
-    "Lodestone (magnetite)",
-    "Marble",
-    "Granite",
-    "Coal"
-   ],
-   "answer": 0,
-   "explanation": "Magnetite or lodestone is a natural magnet."
-  },
-  {
-   "id": "s6-04-11",
-   "q": "Magnets should be stored:",
-   "options": [
-    "Near a TV",
-    "In pairs with unlike poles on the same side, using keepers",
-    "Heated",
-    "Dropped often"
-   ],
-   "answer": 1,
-   "explanation": "Storing in pairs with keepers helps them keep their magnetism."
-  },
-  {
-   "id": "s6-04-12",
-   "q": "A magnet can lose its magnetism if it is:",
-   "options": [
-    "Kept with keepers",
-    "Heated, hammered or dropped",
-    "Kept in a box",
-    "Painted"
-   ],
-   "answer": 1,
-   "explanation": "Heat, hammering and dropping weaken a magnet."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "How can you find the north pole of an unmarked magnet?",
+       "answer": "Hang it freely; the end pointing north is its north pole.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two ways in which a magnet can lose its magnetism.",
+       "answer": "Heating, hammering, dropping, storing carelessly.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "List three uses of magnets in daily life.",
+       "answer": "Compass, fridge door seals, speakers, toys, pencil boxes, cranes.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Describe an activity to show that like poles repel and unlike poles attract.",
+       "answer": "Bring N of one magnet near N of another hung freely — it moves away (repel). Bring N near S — they come together (attract).",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

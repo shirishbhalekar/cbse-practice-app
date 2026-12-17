@@ -2,126 +2,264 @@
  "id": "ss6-ch03",
  "number": 3,
  "name": "Landforms and Life",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-03-01",
-   "q": "A landform that rises steeply high above the surrounding land is a:",
-   "options": [
-    "Plain",
-    "Mountain",
-    "Valley",
-    "Plateau"
-   ],
-   "answer": 1,
-   "explanation": "Mountains are much higher than the land around them."
+   "id": "ss6-ch03-s1",
+   "mcqs": [
+    {
+     "id": "ss6-03-01",
+     "q": "A landform that rises steeply high above the surrounding land is a:",
+     "options": [
+      "Plain",
+      "Mountain",
+      "Valley",
+      "Plateau"
+     ],
+     "answer": 1,
+     "explanation": "Mountains are much higher than the land around them."
+    },
+    {
+     "id": "ss6-03-02",
+     "q": "A raised area of land with a flat top is called a:",
+     "options": [
+      "Plain",
+      "Plateau",
+      "Valley",
+      "Delta"
+     ],
+     "answer": 1,
+     "explanation": "A plateau is often called a table-land."
+    },
+    {
+     "id": "ss6-03-03",
+     "q": "Large stretches of flat land, good for farming, are called:",
+     "options": [
+      "Plains",
+      "Mountains",
+      "Plateaus",
+      "Hills"
+     ],
+     "answer": 0,
+     "explanation": "Plains have fertile soil and are good for farming."
+    },
+    {
+     "id": "ss6-03-04",
+     "q": "The Himalayas are a range of:",
+     "options": [
+      "Plains",
+      "Plateaus",
+      "Mountains",
+      "Deserts"
+     ],
+     "answer": 2,
+     "explanation": "The Himalayas are the highest mountain range in the world."
+    },
+    {
+     "id": "ss6-03-05",
+     "q": "The Deccan Plateau is in which part of India?",
+     "options": [
+      "North",
+      "Southern and central India",
+      "Far east only",
+      "Islands"
+     ],
+     "answer": 1,
+     "explanation": "The Deccan Plateau covers much of southern India."
+    },
+    {
+     "id": "ss6-03-06",
+     "q": "Most people in the world live in:",
+     "options": [
+      "Mountains",
+      "Plains",
+      "Deserts",
+      "Polar regions"
+     ],
+     "answer": 1,
+     "explanation": "Plains are easy to farm and build on."
+    },
+    {
+     "id": "ss6-03-07",
+     "q": "A low area between hills or mountains, often with a river, is a:",
+     "options": [
+      "Plateau",
+      "Valley",
+      "Peak",
+      "Desert"
+     ],
+     "answer": 1,
+     "explanation": "Valleys lie between higher land."
+    },
+    {
+     "id": "ss6-03-08",
+     "q": "Terrace farming is done on:",
+     "options": [
+      "Plains",
+      "Hill and mountain slopes",
+      "Deserts",
+      "Seas"
+     ],
+     "answer": 1,
+     "explanation": "Steps are cut into slopes to grow crops."
+    },
+    {
+     "id": "ss6-03-09",
+     "q": "The Thar Desert is mainly in which Indian state?",
+     "options": [
+      "Kerala",
+      "Rajasthan",
+      "Assam",
+      "Punjab"
+     ],
+     "answer": 1,
+     "explanation": "Most of the Thar Desert lies in Rajasthan."
+    },
+    {
+     "id": "ss6-03-10",
+     "q": "Mount Everest is located in the:",
+     "options": [
+      "Andes",
+      "Alps",
+      "Himalayas",
+      "Western Ghats"
+     ],
+     "answer": 2,
+     "explanation": "Mount Everest is the highest peak, in the Himalayas."
+    }
+   ]
   },
   {
-   "id": "ss6-03-02",
-   "q": "A raised area of land with a flat top is called a:",
-   "options": [
-    "Plain",
-    "Plateau",
-    "Valley",
-    "Delta"
-   ],
-   "answer": 1,
-   "explanation": "A plateau is often called a table-land."
-  },
+   "id": "ss6-ch03-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch03-s2-01",
+     "q": "Large areas of flat land are called:",
+     "options": [
+      "Plains",
+      "Mountains",
+      "Plateaus",
+      "Valleys"
+     ],
+     "answer": 0,
+     "explanation": "Good for farming."
+    },
+    {
+     "id": "ss6-ch03-s2-02",
+     "q": "A raised flat-topped land is a:",
+     "options": [
+      "Plateau",
+      "Plain",
+      "Valley",
+      "Hill"
+     ],
+     "answer": 0,
+     "explanation": "Table land."
+    },
+    {
+     "id": "ss6-ch03-s2-03",
+     "q": "The Deccan Plateau is in:",
+     "options": [
+      "India",
+      "Africa",
+      "Australia",
+      "Europe"
+     ],
+     "answer": 0,
+     "explanation": "Peninsular India."
+    },
+    {
+     "id": "ss6-ch03-s2-04",
+     "q": "Most people live in:",
+     "options": [
+      "Plains",
+      "High mountains",
+      "Deserts",
+      "Polar areas"
+     ],
+     "answer": 0,
+     "explanation": "Fertile and easy."
+    },
+    {
+     "id": "ss6-ch03-s2-05",
+     "q": "Mountains are useful for:",
+     "options": [
+      "Rivers, forests and tourism",
+      "Nothing",
+      "Only deserts",
+      "Factories only"
+     ],
+     "answer": 0,
+     "explanation": "Many resources."
+    },
+    {
+     "id": "ss6-ch03-s2-06",
+     "q": "A low area between hills or mountains is a:",
+     "options": [
+      "Valley",
+      "Plateau",
+      "Peak",
+      "Plain only"
+     ],
+     "answer": 0,
+     "explanation": "Often with rivers."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-03-03",
-   "q": "Large stretches of flat land, good for farming, are called:",
-   "options": [
-    "Plains",
-    "Mountains",
-    "Plateaus",
-    "Hills"
+   "id": "ss6-ch03-p1",
+   "title": "Chapter 3: Landforms and Life — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "Plains have fertile soil and are good for farming."
-  },
-  {
-   "id": "ss6-03-04",
-   "q": "The Himalayas are a range of:",
-   "options": [
-    "Plains",
-    "Plateaus",
-    "Mountains",
-    "Deserts"
-   ],
-   "answer": 2,
-   "explanation": "The Himalayas are the highest mountain range in the world."
-  },
-  {
-   "id": "ss6-03-05",
-   "q": "The Deccan Plateau is in which part of India?",
-   "options": [
-    "North",
-    "Southern and central India",
-    "Far east only",
-    "Islands"
-   ],
-   "answer": 1,
-   "explanation": "The Deccan Plateau covers much of southern India."
-  },
-  {
-   "id": "ss6-03-06",
-   "q": "Most people in the world live in:",
-   "options": [
-    "Mountains",
-    "Plains",
-    "Deserts",
-    "Polar regions"
-   ],
-   "answer": 1,
-   "explanation": "Plains are easy to farm and build on."
-  },
-  {
-   "id": "ss6-03-07",
-   "q": "A low area between hills or mountains, often with a river, is a:",
-   "options": [
-    "Plateau",
-    "Valley",
-    "Peak",
-    "Desert"
-   ],
-   "answer": 1,
-   "explanation": "Valleys lie between higher land."
-  },
-  {
-   "id": "ss6-03-08",
-   "q": "Terrace farming is done on:",
-   "options": [
-    "Plains",
-    "Hill and mountain slopes",
-    "Deserts",
-    "Seas"
-   ],
-   "answer": 1,
-   "explanation": "Steps are cut into slopes to grow crops."
-  },
-  {
-   "id": "ss6-03-09",
-   "q": "The Thar Desert is mainly in which Indian state?",
-   "options": [
-    "Kerala",
-    "Rajasthan",
-    "Assam",
-    "Punjab"
-   ],
-   "answer": 1,
-   "explanation": "Most of the Thar Desert lies in Rajasthan."
-  },
-  {
-   "id": "ss6-03-10",
-   "q": "Mount Everest is located in the:",
-   "options": [
-    "Andes",
-    "Alps",
-    "Himalayas",
-    "Western Ghats"
-   ],
-   "answer": 2,
-   "explanation": "Mount Everest is the highest peak, in the Himalayas."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between a mountain and a plateau.",
+       "answer": "Mountain: high land with steep slopes and a peak. Plateau: raised land with a flat top.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are plains thickly populated?",
+       "answer": "Fertile soil, flat land for farming, roads and railways easy to build, water from rivers.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Give three ways in which mountain people adapt to their environment.",
+       "answer": "Terrace farming; warm woollen clothes; houses with sloping roofs; rearing yak/sheep; seasonal migration.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name one plain, one plateau and one mountain range of India.",
+       "answer": "Indo-Gangetic plain; Deccan plateau / Chota Nagpur; Himalayas / Western Ghats / Aravalli.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

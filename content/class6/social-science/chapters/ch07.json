@@ -2,126 +2,264 @@
  "id": "ss6-ch07",
  "number": 7,
  "name": "India's Cultural Roots",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-07-01",
-   "q": "The oldest of the Vedas is the:",
-   "options": [
-    "Sama Veda",
-    "Rig Veda",
-    "Atharva Veda",
-    "Yajur Veda"
-   ],
-   "answer": 1,
-   "explanation": "The Rig Veda is the oldest."
+   "id": "ss6-ch07-s1",
+   "mcqs": [
+    {
+     "id": "ss6-07-01",
+     "q": "The oldest of the Vedas is the:",
+     "options": [
+      "Sama Veda",
+      "Rig Veda",
+      "Atharva Veda",
+      "Yajur Veda"
+     ],
+     "answer": 1,
+     "explanation": "The Rig Veda is the oldest."
+    },
+    {
+     "id": "ss6-07-02",
+     "q": "How many Vedas are there?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "Rig, Sama, Yajur and Atharva."
+    },
+    {
+     "id": "ss6-07-03",
+     "q": "Buddhism was founded by:",
+     "options": [
+      "Mahavira",
+      "Gautama Buddha",
+      "Ashoka",
+      "Chanakya"
+     ],
+     "answer": 1,
+     "explanation": "Siddhartha Gautama became the Buddha."
+    },
+    {
+     "id": "ss6-07-04",
+     "q": "Jainism's 24th tirthankara was:",
+     "options": [
+      "Buddha",
+      "Mahavira",
+      "Rishabhanatha",
+      "Kabir"
+     ],
+     "answer": 1,
+     "explanation": "Vardhamana Mahavira was the 24th tirthankara."
+    },
+    {
+     "id": "ss6-07-05",
+     "q": "The Buddha gave his first sermon at:",
+     "options": [
+      "Bodh Gaya",
+      "Sarnath",
+      "Lumbini",
+      "Kushinagar"
+     ],
+     "answer": 1,
+     "explanation": "His first sermon was at Sarnath near Varanasi."
+    },
+    {
+     "id": "ss6-07-06",
+     "q": "The Buddha attained enlightenment at:",
+     "options": [
+      "Bodh Gaya",
+      "Sarnath",
+      "Delhi",
+      "Ujjain"
+     ],
+     "answer": 0,
+     "explanation": "He gained enlightenment under the Bodhi tree at Bodh Gaya."
+    },
+    {
+     "id": "ss6-07-07",
+     "q": "Ahimsa, an important idea in Jainism and Buddhism, means:",
+     "options": [
+      "Truth",
+      "Non-violence",
+      "Wealth",
+      "Prayer"
+     ],
+     "answer": 1,
+     "explanation": "Ahimsa means not harming any living being."
+    },
+    {
+     "id": "ss6-07-08",
+     "q": "The Upanishads mainly discuss:",
+     "options": [
+      "Farming methods",
+      "Deep questions about the self and the universe",
+      "Wars",
+      "Trade routes"
+     ],
+     "answer": 1,
+     "explanation": "They explore ideas like brahman and atman."
+    },
+    {
+     "id": "ss6-07-09",
+     "q": "Folk and tribal traditions are part of India's:",
+     "options": [
+      "Foreign culture",
+      "Cultural roots",
+      "Modern technology",
+      "Space science"
+     ],
+     "answer": 1,
+     "explanation": "They are important roots of Indian culture."
+    },
+    {
+     "id": "ss6-07-10",
+     "q": "The Vedas were passed down for centuries mainly by:",
+     "options": [
+      "Printing",
+      "Oral tradition (memorising and reciting)",
+      "Television",
+      "Email"
+     ],
+     "answer": 1,
+     "explanation": "They were memorised and recited across generations."
+    }
+   ]
   },
   {
-   "id": "ss6-07-02",
-   "q": "How many Vedas are there?",
-   "options": [
-    "2",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "Rig, Sama, Yajur and Atharva."
-  },
+   "id": "ss6-ch07-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch07-s2-01",
+     "q": "The Vedas are written in:",
+     "options": [
+      "Sanskrit",
+      "Hindi",
+      "Tamil",
+      "English"
+     ],
+     "answer": 0,
+     "explanation": "Ancient Sanskrit."
+    },
+    {
+     "id": "ss6-ch07-s2-02",
+     "q": "The oldest Veda is the:",
+     "options": [
+      "Rigveda",
+      "Samaveda",
+      "Yajurveda",
+      "Atharvaveda"
+     ],
+     "answer": 0,
+     "explanation": "Hymns."
+    },
+    {
+     "id": "ss6-ch07-s2-03",
+     "q": "Buddhism was founded by:",
+     "options": [
+      "Gautama Buddha",
+      "Mahavira",
+      "Ashoka",
+      "Kabir"
+     ],
+     "answer": 0,
+     "explanation": "Born at Lumbini."
+    },
+    {
+     "id": "ss6-ch07-s2-04",
+     "q": "Mahavira was a teacher of:",
+     "options": [
+      "Jainism",
+      "Buddhism",
+      "Sikhism",
+      "Islam"
+     ],
+     "answer": 0,
+     "explanation": "24th tirthankara."
+    },
+    {
+     "id": "ss6-ch07-s2-05",
+     "q": "Ahimsa means:",
+     "options": [
+      "Non-violence",
+      "Truth",
+      "Charity",
+      "Prayer"
+     ],
+     "answer": 0,
+     "explanation": "Key value."
+    },
+    {
+     "id": "ss6-ch07-s2-06",
+     "q": "Upanishads deal mainly with:",
+     "options": [
+      "Philosophical questions about self and the universe",
+      "War",
+      "Trade",
+      "Farming"
+     ],
+     "answer": 0,
+     "explanation": "Atman, Brahman."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-07-03",
-   "q": "Buddhism was founded by:",
-   "options": [
-    "Mahavira",
-    "Gautama Buddha",
-    "Ashoka",
-    "Chanakya"
+   "id": "ss6-ch07-p1",
+   "title": "Chapter 7: India's Cultural Roots — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Siddhartha Gautama became the Buddha."
-  },
-  {
-   "id": "ss6-07-04",
-   "q": "Jainism's 24th tirthankara was:",
-   "options": [
-    "Buddha",
-    "Mahavira",
-    "Rishabhanatha",
-    "Kabir"
-   ],
-   "answer": 1,
-   "explanation": "Vardhamana Mahavira was the 24th tirthankara."
-  },
-  {
-   "id": "ss6-07-05",
-   "q": "The Buddha gave his first sermon at:",
-   "options": [
-    "Bodh Gaya",
-    "Sarnath",
-    "Lumbini",
-    "Kushinagar"
-   ],
-   "answer": 1,
-   "explanation": "His first sermon was at Sarnath near Varanasi."
-  },
-  {
-   "id": "ss6-07-06",
-   "q": "The Buddha attained enlightenment at:",
-   "options": [
-    "Bodh Gaya",
-    "Sarnath",
-    "Delhi",
-    "Ujjain"
-   ],
-   "answer": 0,
-   "explanation": "He gained enlightenment under the Bodhi tree at Bodh Gaya."
-  },
-  {
-   "id": "ss6-07-07",
-   "q": "Ahimsa, an important idea in Jainism and Buddhism, means:",
-   "options": [
-    "Truth",
-    "Non-violence",
-    "Wealth",
-    "Prayer"
-   ],
-   "answer": 1,
-   "explanation": "Ahimsa means not harming any living being."
-  },
-  {
-   "id": "ss6-07-08",
-   "q": "The Upanishads mainly discuss:",
-   "options": [
-    "Farming methods",
-    "Deep questions about the self and the universe",
-    "Wars",
-    "Trade routes"
-   ],
-   "answer": 1,
-   "explanation": "They explore ideas like brahman and atman."
-  },
-  {
-   "id": "ss6-07-09",
-   "q": "Folk and tribal traditions are part of India's:",
-   "options": [
-    "Foreign culture",
-    "Cultural roots",
-    "Modern technology",
-    "Space science"
-   ],
-   "answer": 1,
-   "explanation": "They are important roots of Indian culture."
-  },
-  {
-   "id": "ss6-07-10",
-   "q": "The Vedas were passed down for centuries mainly by:",
-   "options": [
-    "Printing",
-    "Oral tradition (memorising and reciting)",
-    "Television",
-    "Email"
-   ],
-   "answer": 1,
-   "explanation": "They were memorised and recited across generations."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the four Vedas.",
+       "answer": "Rigveda, Samaveda, Yajurveda, Atharvaveda.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two teachings of the Buddha.",
+       "answer": "Middle path; kindness; non-violence; desires cause suffering; Eightfold Path.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write three teachings of Mahavira.",
+       "answer": "Ahimsa (non-violence), truth, non-stealing, non-attachment, self-control.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "How do the Vedas, Buddhism and Jainism show the variety of India's cultural roots?",
+       "answer": "Different paths to truth and good living — rituals and hymns in the Vedas, middle path in Buddhism, strict non-violence in Jainism — all coexisted and influenced each other.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

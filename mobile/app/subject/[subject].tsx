@@ -21,7 +21,7 @@ export default function SubjectScreen() {
       ) : (
         <>
           <SubjectSummary pct={subjectProgress(data, grade, subject, c).completeness} color={info.color} />
-          {c.papers.length > 0 && <Text style={styles.h2}>Full syllabus papers</Text>}
+          {c.papers.length > 0 && <Text style={styles.h2}>Practice papers (2 chapters)</Text>}
           {c.papers.map((p) => {
             const last = data.submissions.filter((s) => s.paperId === p.id).at(-1);
             return (

@@ -2,150 +2,288 @@
  "id": "s6-ch03",
  "number": 3,
  "name": "Mindful Eating: A Path to a Healthy Body",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-03-01",
-   "q": "Which nutrient mainly gives us energy?",
-   "options": [
-    "Carbohydrates",
-    "Vitamins",
-    "Water",
-    "Minerals"
-   ],
-   "answer": 0,
-   "explanation": "Carbohydrates in rice, wheat and potatoes are our main energy source."
+   "id": "s6-ch03-s1",
+   "mcqs": [
+    {
+     "id": "s6-03-01",
+     "q": "Which nutrient mainly gives us energy?",
+     "options": [
+      "Carbohydrates",
+      "Vitamins",
+      "Water",
+      "Minerals"
+     ],
+     "answer": 0,
+     "explanation": "Carbohydrates in rice, wheat and potatoes are our main energy source."
+    },
+    {
+     "id": "s6-03-02",
+     "q": "Proteins are needed mainly for:",
+     "options": [
+      "Growth and repair of the body",
+      "Only energy",
+      "Making bones hard",
+      "Seeing in the dark"
+     ],
+     "answer": 0,
+     "explanation": "Proteins are body-building foods."
+    },
+    {
+     "id": "s6-03-03",
+     "q": "Which food is rich in protein?",
+     "options": [
+      "Rice",
+      "Dal (pulses)",
+      "Sugar",
+      "Oil"
+     ],
+     "answer": 1,
+     "explanation": "Pulses, milk, eggs and paneer are rich in protein."
+    },
+    {
+     "id": "s6-03-04",
+     "q": "The iodine solution test turns blue-black in the presence of:",
+     "options": [
+      "Protein",
+      "Fat",
+      "Starch",
+      "Vitamin C"
+     ],
+     "answer": 2,
+     "explanation": "Iodine turns blue-black when starch is present."
+    },
+    {
+     "id": "s6-03-05",
+     "q": "Fat in food leaves which mark on paper?",
+     "options": [
+      "A blue mark",
+      "An oily patch that lets light through",
+      "A burnt hole",
+      "No mark"
+     ],
+     "answer": 1,
+     "explanation": "Fat leaves a translucent oily patch."
+    },
+    {
+     "id": "s6-03-06",
+     "q": "Lack of vitamin C can cause:",
+     "options": [
+      "Rickets",
+      "Scurvy",
+      "Night blindness",
+      "Goitre"
+     ],
+     "answer": 1,
+     "explanation": "Scurvy, with bleeding gums, is caused by lack of vitamin C."
+    },
+    {
+     "id": "s6-03-07",
+     "q": "Lack of iodine in the diet can cause:",
+     "options": [
+      "Goitre",
+      "Scurvy",
+      "Anaemia",
+      "Rickets"
+     ],
+     "answer": 0,
+     "explanation": "Iodine deficiency causes goitre, a swelling of the neck."
+    },
+    {
+     "id": "s6-03-08",
+     "q": "Roughage (dietary fibre) helps us to:",
+     "options": [
+      "Grow taller",
+      "Get rid of undigested food",
+      "See better",
+      "Fight all diseases"
+     ],
+     "answer": 1,
+     "explanation": "Fibre helps the bowels move food along and removes waste."
+    },
+    {
+     "id": "s6-03-09",
+     "q": "A diet with all nutrients in the right amounts is called a:",
+     "options": [
+      "Junk diet",
+      "Balanced diet",
+      "Fat diet",
+      "Liquid diet"
+     ],
+     "answer": 1,
+     "explanation": "A balanced diet keeps the body healthy."
+    },
+    {
+     "id": "s6-03-10",
+     "q": "Which of these is junk food?",
+     "options": [
+      "Fruit",
+      "Chips and cold drinks",
+      "Sprouts",
+      "Roti and dal"
+     ],
+     "answer": 1,
+     "explanation": "Chips and cold drinks have little nutrition and too much salt, sugar or fat."
+    },
+    {
+     "id": "s6-03-11",
+     "q": "Lack of iron in the diet can cause:",
+     "options": [
+      "Anaemia",
+      "Goitre",
+      "Scurvy",
+      "Night blindness"
+     ],
+     "answer": 0,
+     "explanation": "Iron is needed for blood. Too little causes anaemia."
+    },
+    {
+     "id": "s6-03-12",
+     "q": "Millets like ragi and jowar are good for health because they are rich in:",
+     "options": [
+      "Only sugar",
+      "Fibre and minerals",
+      "Only fat",
+      "Salt"
+     ],
+     "answer": 1,
+     "explanation": "Millets are nutritious, rich in fibre, iron and calcium."
+    }
+   ]
   },
   {
-   "id": "s6-03-02",
-   "q": "Proteins are needed mainly for:",
-   "options": [
-    "Growth and repair of the body",
-    "Only energy",
-    "Making bones hard",
-    "Seeing in the dark"
-   ],
-   "answer": 0,
-   "explanation": "Proteins are body-building foods."
-  },
+   "id": "s6-ch03-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch03-s2-01",
+     "q": "Which nutrient gives us energy?",
+     "options": [
+      "Carbohydrates",
+      "Vitamins only",
+      "Water",
+      "Fibre"
+     ],
+     "answer": 0,
+     "explanation": "Rice, wheat, potato."
+    },
+    {
+     "id": "s6-ch03-s2-02",
+     "q": "Proteins help in:",
+     "options": [
+      "Body building and repair",
+      "Only energy",
+      "Digestion only",
+      "Seeing at night"
+     ],
+     "answer": 0,
+     "explanation": "Growth."
+    },
+    {
+     "id": "s6-ch03-s2-03",
+     "q": "Lack of vitamin A can cause:",
+     "options": [
+      "Night blindness",
+      "Scurvy",
+      "Rickets",
+      "Anaemia"
+     ],
+     "answer": 0,
+     "explanation": "Deficiency disease."
+    },
+    {
+     "id": "s6-ch03-s2-04",
+     "q": "Iodine test for starch gives a ____ colour.",
+     "options": [
+      "Blue-black",
+      "Red",
+      "Yellow",
+      "Green"
+     ],
+     "answer": 0,
+     "explanation": "Starch test."
+    },
+    {
+     "id": "s6-ch03-s2-05",
+     "q": "Roughage helps in:",
+     "options": [
+      "Bowel movement (digestion)",
+      "Muscle growth",
+      "Bones",
+      "Eyesight"
+     ],
+     "answer": 0,
+     "explanation": "Fibre."
+    },
+    {
+     "id": "s6-ch03-s2-06",
+     "q": "Mindful eating means:",
+     "options": [
+      "Eating slowly and paying attention to food",
+      "Eating very fast",
+      "Skipping meals",
+      "Eating only junk food"
+     ],
+     "answer": 0,
+     "explanation": "Healthy habit."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-03-03",
-   "q": "Which food is rich in protein?",
-   "options": [
-    "Rice",
-    "Dal (pulses)",
-    "Sugar",
-    "Oil"
+   "id": "s6-ch03-p1",
+   "title": "Chapter 3: Mindful Eating: A Path to a Healthy Body — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "Pulses, milk, eggs and paneer are rich in protein."
-  },
-  {
-   "id": "s6-03-04",
-   "q": "The iodine solution test turns blue-black in the presence of:",
-   "options": [
-    "Protein",
-    "Fat",
-    "Starch",
-    "Vitamin C"
-   ],
-   "answer": 2,
-   "explanation": "Iodine turns blue-black when starch is present."
-  },
-  {
-   "id": "s6-03-05",
-   "q": "Fat in food leaves which mark on paper?",
-   "options": [
-    "A blue mark",
-    "An oily patch that lets light through",
-    "A burnt hole",
-    "No mark"
-   ],
-   "answer": 1,
-   "explanation": "Fat leaves a translucent oily patch."
-  },
-  {
-   "id": "s6-03-06",
-   "q": "Lack of vitamin C can cause:",
-   "options": [
-    "Rickets",
-    "Scurvy",
-    "Night blindness",
-    "Goitre"
-   ],
-   "answer": 1,
-   "explanation": "Scurvy, with bleeding gums, is caused by lack of vitamin C."
-  },
-  {
-   "id": "s6-03-07",
-   "q": "Lack of iodine in the diet can cause:",
-   "options": [
-    "Goitre",
-    "Scurvy",
-    "Anaemia",
-    "Rickets"
-   ],
-   "answer": 0,
-   "explanation": "Iodine deficiency causes goitre, a swelling of the neck."
-  },
-  {
-   "id": "s6-03-08",
-   "q": "Roughage (dietary fibre) helps us to:",
-   "options": [
-    "Grow taller",
-    "Get rid of undigested food",
-    "See better",
-    "Fight all diseases"
-   ],
-   "answer": 1,
-   "explanation": "Fibre helps the bowels move food along and removes waste."
-  },
-  {
-   "id": "s6-03-09",
-   "q": "A diet with all nutrients in the right amounts is called a:",
-   "options": [
-    "Junk diet",
-    "Balanced diet",
-    "Fat diet",
-    "Liquid diet"
-   ],
-   "answer": 1,
-   "explanation": "A balanced diet keeps the body healthy."
-  },
-  {
-   "id": "s6-03-10",
-   "q": "Which of these is junk food?",
-   "options": [
-    "Fruit",
-    "Chips and cold drinks",
-    "Sprouts",
-    "Roti and dal"
-   ],
-   "answer": 1,
-   "explanation": "Chips and cold drinks have little nutrition and too much salt, sugar or fat."
-  },
-  {
-   "id": "s6-03-11",
-   "q": "Lack of iron in the diet can cause:",
-   "options": [
-    "Anaemia",
-    "Goitre",
-    "Scurvy",
-    "Night blindness"
-   ],
-   "answer": 0,
-   "explanation": "Iron is needed for blood. Too little causes anaemia."
-  },
-  {
-   "id": "s6-03-12",
-   "q": "Millets like ragi and jowar are good for health because they are rich in:",
-   "options": [
-    "Only sugar",
-    "Fibre and minerals",
-    "Only fat",
-    "Salt"
-   ],
-   "answer": 1,
-   "explanation": "Millets are nutritious, rich in fibre, iron and calcium."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name two sources each of proteins and carbohydrates.",
+       "answer": "Proteins: pulses, milk, eggs, paneer. Carbohydrates: rice, wheat, potato, sugar.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why should we avoid too much junk food?",
+       "answer": "It has too much fat, salt and sugar and little nutrition; it can cause obesity and other health problems.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Match deficiency diseases: scurvy, rickets, goitre with the nutrient lacking.",
+       "answer": "Scurvy – vitamin C; rickets – vitamin D/calcium; goitre – iodine.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Plan a balanced lunch and name the nutrient each item provides.",
+       "answer": "e.g. Roti (carbohydrate), dal (protein), salad (vitamins, roughage), curd (protein, calcium), water.",
+       "scheme": [
+        "3 marks"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

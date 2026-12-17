@@ -2,150 +2,288 @@
  "id": "s6-ch07",
  "number": 7,
  "name": "Temperature and its Measurement",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-07-01",
-   "q": "Temperature tells us:",
-   "options": [
-    "How heavy something is",
-    "How hot or cold something is",
-    "How long something is",
-    "How fast something moves"
-   ],
-   "answer": 1,
-   "explanation": "Temperature measures hotness or coldness."
+   "id": "s6-ch07-s1",
+   "mcqs": [
+    {
+     "id": "s6-07-01",
+     "q": "Temperature tells us:",
+     "options": [
+      "How heavy something is",
+      "How hot or cold something is",
+      "How long something is",
+      "How fast something moves"
+     ],
+     "answer": 1,
+     "explanation": "Temperature measures hotness or coldness."
+    },
+    {
+     "id": "s6-07-02",
+     "q": "The instrument used to measure body temperature is:",
+     "options": [
+      "Laboratory thermometer",
+      "Clinical thermometer",
+      "Barometer",
+      "Speedometer"
+     ],
+     "answer": 1,
+     "explanation": "A clinical thermometer is made for body temperature."
+    },
+    {
+     "id": "s6-07-03",
+     "q": "Normal human body temperature is about:",
+     "options": [
+      "37 °C",
+      "47 °C",
+      "27 °C",
+      "100 °C"
+     ],
+     "answer": 0,
+     "explanation": "Normal body temperature is about 37 °C (98.6 °F)."
+    },
+    {
+     "id": "s6-07-04",
+     "q": "The range of a clinical thermometer is usually:",
+     "options": [
+      "0 °C to 100 °C",
+      "35 °C to 42 °C",
+      "−10 °C to 110 °C",
+      "50 °C to 150 °C"
+     ],
+     "answer": 1,
+     "explanation": "Body temperature rarely goes outside 35 °C to 42 °C."
+    },
+    {
+     "id": "s6-07-05",
+     "q": "A clinical thermometer has a kink so that:",
+     "options": [
+      "It looks nice",
+      "The reading does not drop on its own",
+      "It works faster",
+      "It breaks easily"
+     ],
+     "answer": 1,
+     "explanation": "The kink stops the liquid from falling back quickly."
+    },
+    {
+     "id": "s6-07-06",
+     "q": "Which thermometer is used to measure the temperature of boiling water?",
+     "options": [
+      "Clinical thermometer",
+      "Laboratory thermometer",
+      "Fever strip",
+      "None"
+     ],
+     "answer": 1,
+     "explanation": "A laboratory thermometer goes up to about 110 °C."
+    },
+    {
+     "id": "s6-07-07",
+     "q": "Before using a clinical thermometer, it should be:",
+     "options": [
+      "Heated",
+      "Washed with antiseptic and the reading brought below 35 °C",
+      "Kept in the sun",
+      "Broken"
+     ],
+     "answer": 1,
+     "explanation": "Clean it and shake down the reading first."
+    },
+    {
+     "id": "s6-07-08",
+     "q": "Pure water boils at:",
+     "options": [
+      "0 °C",
+      "37 °C",
+      "100 °C",
+      "212 °C"
+     ],
+     "answer": 2,
+     "explanation": "At normal pressure, water boils at 100 °C."
+    },
+    {
+     "id": "s6-07-09",
+     "q": "Pure ice melts at:",
+     "options": [
+      "0 °C",
+      "4 °C",
+      "10 °C",
+      "100 °C"
+     ],
+     "answer": 0,
+     "explanation": "Ice melts at 0 °C."
+    },
+    {
+     "id": "s6-07-10",
+     "q": "Many new thermometers use digital displays instead of mercury because mercury is:",
+     "options": [
+      "Too cheap",
+      "Toxic (poisonous)",
+      "Too light",
+      "Colourful"
+     ],
+     "answer": 1,
+     "explanation": "Mercury is harmful if a thermometer breaks."
+    },
+    {
+     "id": "s6-07-11",
+     "q": "The unit of temperature we commonly use in India is:",
+     "options": [
+      "Metre",
+      "Degree Celsius (°C)",
+      "Kilogram",
+      "Litre"
+     ],
+     "answer": 1,
+     "explanation": "Temperature is measured in degrees Celsius."
+    },
+    {
+     "id": "s6-07-12",
+     "q": "Touch alone is not a reliable way to judge temperature because:",
+     "options": [
+      "Our hands are always cold",
+      "Our feeling depends on what we touched before",
+      "Touch is always correct",
+      "Hot things feel cold"
+     ],
+     "answer": 1,
+     "explanation": "The same water can feel warm or cool depending on your hand's earlier temperature."
+    }
+   ]
   },
   {
-   "id": "s6-07-02",
-   "q": "The instrument used to measure body temperature is:",
-   "options": [
-    "Laboratory thermometer",
-    "Clinical thermometer",
-    "Barometer",
-    "Speedometer"
-   ],
-   "answer": 1,
-   "explanation": "A clinical thermometer is made for body temperature."
-  },
+   "id": "s6-ch07-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch07-s2-01",
+     "q": "Normal human body temperature is about:",
+     "options": [
+      "37 °C",
+      "100 °C",
+      "0 °C",
+      "50 °C"
+     ],
+     "answer": 0,
+     "explanation": "98.6 °F."
+    },
+    {
+     "id": "s6-ch07-s2-02",
+     "q": "A clinical thermometer measures:",
+     "options": [
+      "Body temperature",
+      "Room temperature only",
+      "Boiling water",
+      "Oven heat"
+     ],
+     "answer": 0,
+     "explanation": "Range 35–42 °C."
+    },
+    {
+     "id": "s6-ch07-s2-03",
+     "q": "Water boils at:",
+     "options": [
+      "100 °C",
+      "0 °C",
+      "37 °C",
+      "50 °C"
+     ],
+     "answer": 0,
+     "explanation": "At sea level."
+    },
+    {
+     "id": "s6-ch07-s2-04",
+     "q": "Water freezes at:",
+     "options": [
+      "0 °C",
+      "100 °C",
+      "10 °C",
+      "−10 °C"
+     ],
+     "answer": 0,
+     "explanation": "Ice forms."
+    },
+    {
+     "id": "s6-ch07-s2-05",
+     "q": "Temperature tells us how ____ an object is.",
+     "options": [
+      "Hot or cold",
+      "Heavy",
+      "Long",
+      "Fast"
+     ],
+     "answer": 0,
+     "explanation": "Degree of hotness."
+    },
+    {
+     "id": "s6-ch07-s2-06",
+     "q": "A laboratory thermometer should NOT be used to measure:",
+     "options": [
+      "Body temperature",
+      "Water temperature",
+      "Air temperature",
+      "Liquids"
+     ],
+     "answer": 0,
+     "explanation": "It has no kink."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-07-03",
-   "q": "Normal human body temperature is about:",
-   "options": [
-    "37 °C",
-    "47 °C",
-    "27 °C",
-    "100 °C"
+   "id": "s6-ch07-p1",
+   "title": "Chapter 7: Temperature and its Measurement — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "Normal body temperature is about 37 °C (98.6 °F)."
-  },
-  {
-   "id": "s6-07-04",
-   "q": "The range of a clinical thermometer is usually:",
-   "options": [
-    "0 °C to 100 °C",
-    "35 °C to 42 °C",
-    "−10 °C to 110 °C",
-    "50 °C to 150 °C"
-   ],
-   "answer": 1,
-   "explanation": "Body temperature rarely goes outside 35 °C to 42 °C."
-  },
-  {
-   "id": "s6-07-05",
-   "q": "A clinical thermometer has a kink so that:",
-   "options": [
-    "It looks nice",
-    "The reading does not drop on its own",
-    "It works faster",
-    "It breaks easily"
-   ],
-   "answer": 1,
-   "explanation": "The kink stops the liquid from falling back quickly."
-  },
-  {
-   "id": "s6-07-06",
-   "q": "Which thermometer is used to measure the temperature of boiling water?",
-   "options": [
-    "Clinical thermometer",
-    "Laboratory thermometer",
-    "Fever strip",
-    "None"
-   ],
-   "answer": 1,
-   "explanation": "A laboratory thermometer goes up to about 110 °C."
-  },
-  {
-   "id": "s6-07-07",
-   "q": "Before using a clinical thermometer, it should be:",
-   "options": [
-    "Heated",
-    "Washed with antiseptic and the reading brought below 35 °C",
-    "Kept in the sun",
-    "Broken"
-   ],
-   "answer": 1,
-   "explanation": "Clean it and shake down the reading first."
-  },
-  {
-   "id": "s6-07-08",
-   "q": "Pure water boils at:",
-   "options": [
-    "0 °C",
-    "37 °C",
-    "100 °C",
-    "212 °C"
-   ],
-   "answer": 2,
-   "explanation": "At normal pressure, water boils at 100 °C."
-  },
-  {
-   "id": "s6-07-09",
-   "q": "Pure ice melts at:",
-   "options": [
-    "0 °C",
-    "4 °C",
-    "10 °C",
-    "100 °C"
-   ],
-   "answer": 0,
-   "explanation": "Ice melts at 0 °C."
-  },
-  {
-   "id": "s6-07-10",
-   "q": "Many new thermometers use digital displays instead of mercury because mercury is:",
-   "options": [
-    "Too cheap",
-    "Toxic (poisonous)",
-    "Too light",
-    "Colourful"
-   ],
-   "answer": 1,
-   "explanation": "Mercury is harmful if a thermometer breaks."
-  },
-  {
-   "id": "s6-07-11",
-   "q": "The unit of temperature we commonly use in India is:",
-   "options": [
-    "Metre",
-    "Degree Celsius (°C)",
-    "Kilogram",
-    "Litre"
-   ],
-   "answer": 1,
-   "explanation": "Temperature is measured in degrees Celsius."
-  },
-  {
-   "id": "s6-07-12",
-   "q": "Touch alone is not a reliable way to judge temperature because:",
-   "options": [
-    "Our hands are always cold",
-    "Our feeling depends on what we touched before",
-    "Touch is always correct",
-    "Hot things feel cold"
-   ],
-   "answer": 1,
-   "explanation": "The same water can feel warm or cool depending on your hand's earlier temperature."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write two precautions while using a clinical thermometer.",
+       "answer": "Wash before and after use; shake mercury/reset below 35 °C; hold at the end, not the bulb; read at eye level.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why can't we rely on touch to judge temperature?",
+       "answer": "Our sense of touch is not reliable; it depends on what we touched before and can't give exact values.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Differentiate between a clinical and a laboratory thermometer (three points).",
+       "answer": "Clinical: 35–42 °C, has kink, used for body. Laboratory: −10 to 110 °C, no kink, used for objects/liquids.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Convert: (a) 0 °C (b) 100 °C (c) 37 °C into Fahrenheit using F = (9/5)C + 32.",
+       "answer": "(a) 32 °F (b) 212 °F (c) 98.6 °F",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -2,150 +2,288 @@
  "id": "s6-ch12",
  "number": 12,
  "name": "Beyond Earth",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-12-01",
-   "q": "The Sun is a:",
-   "options": [
-    "Planet",
-    "Star",
-    "Moon",
-    "Comet"
-   ],
-   "answer": 1,
-   "explanation": "The Sun is a star that gives out its own light."
+   "id": "s6-ch12-s1",
+   "mcqs": [
+    {
+     "id": "s6-12-01",
+     "q": "The Sun is a:",
+     "options": [
+      "Planet",
+      "Star",
+      "Moon",
+      "Comet"
+     ],
+     "answer": 1,
+     "explanation": "The Sun is a star that gives out its own light."
+    },
+    {
+     "id": "s6-12-02",
+     "q": "Which planet is closest to the Sun?",
+     "options": [
+      "Venus",
+      "Earth",
+      "Mercury",
+      "Mars"
+     ],
+     "answer": 2,
+     "explanation": "Mercury is the nearest planet to the Sun."
+    },
+    {
+     "id": "s6-12-03",
+     "q": "Which is the largest planet in our solar system?",
+     "options": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Neptune"
+     ],
+     "answer": 2,
+     "explanation": "Jupiter is the biggest planet."
+    },
+    {
+     "id": "s6-12-04",
+     "q": "The natural satellite of the earth is the:",
+     "options": [
+      "Sun",
+      "Moon",
+      "Mars",
+      "Pole Star"
+     ],
+     "answer": 1,
+     "explanation": "The Moon goes around the earth."
+    },
+    {
+     "id": "s6-12-05",
+     "q": "Which planet is known as the Red Planet?",
+     "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+     ],
+     "answer": 1,
+     "explanation": "Mars looks red because of iron oxide on its surface."
+    },
+    {
+     "id": "s6-12-06",
+     "q": "A group of stars forming a recognisable pattern is called a:",
+     "options": [
+      "Galaxy",
+      "Constellation",
+      "Planet",
+      "Satellite"
+     ],
+     "answer": 1,
+     "explanation": "For example, the Great Bear (Saptarishi) is a constellation."
+    },
+    {
+     "id": "s6-12-07",
+     "q": "The Moon shines because it:",
+     "options": [
+      "Makes its own light",
+      "Reflects sunlight",
+      "Is on fire",
+      "Has lamps"
+     ],
+     "answer": 1,
+     "explanation": "The Moon reflects the light of the Sun."
+    },
+    {
+     "id": "s6-12-08",
+     "q": "Our galaxy is called the:",
+     "options": [
+      "Andromeda",
+      "Milky Way",
+      "Solar System",
+      "Big Dipper"
+     ],
+     "answer": 1,
+     "explanation": "Our solar system is in the Milky Way galaxy."
+    },
+    {
+     "id": "s6-12-09",
+     "q": "How many planets are there in our solar system?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+    },
+    {
+     "id": "s6-12-10",
+     "q": "Which planet has prominent rings that are easy to see through a telescope?",
+     "options": [
+      "Mars",
+      "Saturn",
+      "Mercury",
+      "Earth"
+     ],
+     "answer": 1,
+     "explanation": "Saturn's rings are made of ice and rock."
+    },
+    {
+     "id": "s6-12-11",
+     "q": "The Pole Star appears to stay:",
+     "options": [
+      "Fixed in the northern sky",
+      "Moving east to west fast",
+      "Only in the south",
+      "Near the Sun"
+     ],
+     "answer": 0,
+     "explanation": "It lies almost above the earth's axis, so it seems fixed."
+    },
+    {
+     "id": "s6-12-12",
+     "q": "India's spacecraft that landed near the Moon's south pole in 2023 was:",
+     "options": [
+      "Mangalyaan",
+      "Chandrayaan-3",
+      "Aryabhata",
+      "Gaganyaan"
+     ],
+     "answer": 1,
+     "explanation": "Chandrayaan-3's Vikram lander touched down in August 2023."
+    }
+   ]
   },
   {
-   "id": "s6-12-02",
-   "q": "Which planet is closest to the Sun?",
-   "options": [
-    "Venus",
-    "Earth",
-    "Mercury",
-    "Mars"
-   ],
-   "answer": 2,
-   "explanation": "Mercury is the nearest planet to the Sun."
-  },
+   "id": "s6-ch12-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch12-s2-01",
+     "q": "The Sun is a:",
+     "options": [
+      "Star",
+      "Planet",
+      "Moon",
+      "Comet"
+     ],
+     "answer": 0,
+     "explanation": "Gives its own light."
+    },
+    {
+     "id": "s6-ch12-s2-02",
+     "q": "The planet closest to the Sun is:",
+     "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+     ],
+     "answer": 0,
+     "explanation": "First planet."
+    },
+    {
+     "id": "s6-ch12-s2-03",
+     "q": "The Moon shines because it:",
+     "options": [
+      "Reflects sunlight",
+      "Makes light",
+      "Is on fire",
+      "Has lamps"
+     ],
+     "answer": 0,
+     "explanation": "Not its own light."
+    },
+    {
+     "id": "s6-ch12-s2-04",
+     "q": "A group of stars forming a pattern is a:",
+     "options": [
+      "Constellation",
+      "Galaxy",
+      "Planet",
+      "Satellite"
+     ],
+     "answer": 0,
+     "explanation": "e.g. Orion."
+    },
+    {
+     "id": "s6-ch12-s2-05",
+     "q": "Our galaxy is the:",
+     "options": [
+      "Milky Way",
+      "Andromeda",
+      "Big Dipper",
+      "Solar wind"
+     ],
+     "answer": 0,
+     "explanation": "Home galaxy."
+    },
+    {
+     "id": "s6-ch12-s2-06",
+     "q": "India's mission that landed near the Moon's south pole:",
+     "options": [
+      "Chandrayaan-3",
+      "Mangalyaan",
+      "Aditya-L1",
+      "Gaganyaan"
+     ],
+     "answer": 0,
+     "explanation": "August 2023."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-12-03",
-   "q": "Which is the largest planet in our solar system?",
-   "options": [
-    "Earth",
-    "Saturn",
-    "Jupiter",
-    "Neptune"
+   "id": "s6-ch12-p1",
+   "title": "Chapter 12: Beyond Earth — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "Jupiter is the biggest planet."
-  },
-  {
-   "id": "s6-12-04",
-   "q": "The natural satellite of the earth is the:",
-   "options": [
-    "Sun",
-    "Moon",
-    "Mars",
-    "Pole Star"
-   ],
-   "answer": 1,
-   "explanation": "The Moon goes around the earth."
-  },
-  {
-   "id": "s6-12-05",
-   "q": "Which planet is known as the Red Planet?",
-   "options": [
-    "Venus",
-    "Mars",
-    "Jupiter",
-    "Mercury"
-   ],
-   "answer": 1,
-   "explanation": "Mars looks red because of iron oxide on its surface."
-  },
-  {
-   "id": "s6-12-06",
-   "q": "A group of stars forming a recognisable pattern is called a:",
-   "options": [
-    "Galaxy",
-    "Constellation",
-    "Planet",
-    "Satellite"
-   ],
-   "answer": 1,
-   "explanation": "For example, the Great Bear (Saptarishi) is a constellation."
-  },
-  {
-   "id": "s6-12-07",
-   "q": "The Moon shines because it:",
-   "options": [
-    "Makes its own light",
-    "Reflects sunlight",
-    "Is on fire",
-    "Has lamps"
-   ],
-   "answer": 1,
-   "explanation": "The Moon reflects the light of the Sun."
-  },
-  {
-   "id": "s6-12-08",
-   "q": "Our galaxy is called the:",
-   "options": [
-    "Andromeda",
-    "Milky Way",
-    "Solar System",
-    "Big Dipper"
-   ],
-   "answer": 1,
-   "explanation": "Our solar system is in the Milky Way galaxy."
-  },
-  {
-   "id": "s6-12-09",
-   "q": "How many planets are there in our solar system?",
-   "options": [
-    "7",
-    "8",
-    "9",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
-  },
-  {
-   "id": "s6-12-10",
-   "q": "Which planet has prominent rings that are easy to see through a telescope?",
-   "options": [
-    "Mars",
-    "Saturn",
-    "Mercury",
-    "Earth"
-   ],
-   "answer": 1,
-   "explanation": "Saturn's rings are made of ice and rock."
-  },
-  {
-   "id": "s6-12-11",
-   "q": "The Pole Star appears to stay:",
-   "options": [
-    "Fixed in the northern sky",
-    "Moving east to west fast",
-    "Only in the south",
-    "Near the Sun"
-   ],
-   "answer": 0,
-   "explanation": "It lies almost above the earth's axis, so it seems fixed."
-  },
-  {
-   "id": "s6-12-12",
-   "q": "India's spacecraft that landed near the Moon's south pole in 2023 was:",
-   "options": [
-    "Mangalyaan",
-    "Chandrayaan-3",
-    "Aryabhata",
-    "Gaganyaan"
-   ],
-   "answer": 1,
-   "explanation": "Chandrayaan-3's Vikram lander touched down in August 2023."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the eight planets in order from the Sun.",
+       "answer": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Differentiate between a star and a planet.",
+       "answer": "A star gives its own light and heat (Sun). A planet does not make light; it reflects starlight and moves around a star.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Why does the Moon appear to change shape during a month?",
+       "answer": "The Moon reflects sunlight; as it moves around the Earth we see different amounts of its lit half, so its shape (phase) seems to change.",
+       "scheme": [
+        "3 marks"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three Indian space missions and their purpose.",
+       "answer": "Chandrayaan – Moon; Mangalyaan – Mars; Aditya-L1 – study the Sun; Gaganyaan – human spaceflight.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

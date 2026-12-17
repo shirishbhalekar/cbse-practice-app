@@ -1,22 +1,325 @@
 {
-  "id": "m6-ch08",
-  "number": 8,
-  "name": "Playing with Constructions",
-  "mcqs": [
-    {"id": "m6-08-01", "q": "Which instrument is used to draw a circle?", "options": ["Ruler", "Protractor", "Compass", "Set square"], "answer": 2, "explanation": "A compass draws circles and arcs."},
-    {"id": "m6-08-02", "q": "The fixed point at the middle of a circle is called its:", "options": ["Radius", "Centre", "Diameter", "Arc"], "answer": 1, "explanation": "Every point on a circle is the same distance from its centre."},
-    {"id": "m6-08-03", "q": "If the radius of a circle is 4 cm, its diameter is:", "options": ["2 cm", "4 cm", "8 cm", "16 cm"], "answer": 2, "explanation": "Diameter = 2 × radius = 8 cm."},
-    {"id": "m6-08-04", "q": "A square has:", "options": ["All sides equal and all angles 90°", "Only opposite sides equal", "All angles 60°", "No right angles"], "answer": 0, "explanation": "A square has four equal sides and four right angles."},
-    {"id": "m6-08-05", "q": "A rectangle has:", "options": ["All sides equal", "Opposite sides equal and all angles 90°", "Only one right angle", "Three sides"], "answer": 1, "explanation": "In a rectangle, opposite sides are equal and every angle is 90°."},
-    {"id": "m6-08-06", "q": "A line segment joining two opposite corners of a rectangle is called a:", "options": ["Side", "Radius", "Diagonal", "Arc"], "answer": 2, "explanation": "A diagonal joins two opposite vertices."},
-    {"id": "m6-08-07", "q": "In a rectangle, the two diagonals are:", "options": ["Always of different lengths", "Equal in length", "Parallel", "Never crossing"], "answer": 1, "explanation": "The diagonals of a rectangle are equal and cut each other in half."},
-    {"id": "m6-08-08", "q": "A part of a circle is called a/an:", "options": ["Arc", "Ray", "Line", "Angle"], "answer": 0, "explanation": "A piece of the circle's boundary is called an arc."},
-    {"id": "m6-08-09", "q": "How many diagonals does a square have?", "options": ["1", "2", "4", "0"], "answer": 1, "explanation": "A square has 4 corners and 2 diagonals."},
-    {"id": "m6-08-10", "q": "To draw a circle of radius 3 cm, the compass should be opened to:", "options": ["1.5 cm", "3 cm", "6 cm", "9 cm"], "answer": 1, "explanation": "The opening between the compass point and pencil equals the radius."},
-    {"id": "m6-08-11", "q": "The diagonals of a square meet each other at:", "options": ["30°", "45°", "60°", "90°"], "answer": 3, "explanation": "The diagonals of a square cross each other at right angles."},
-    {"id": "m6-08-12", "q": "All points on a circle are:", "options": ["At different distances from the centre", "At the same distance from the centre", "On a straight line", "Inside the circle"], "answer": 1, "explanation": "That fixed distance is the radius."},
-    {"id": "m6-08-13", "q": "A rectangle has length 6 cm and breadth 4 cm. The sum of the lengths of all its sides is:", "options": ["10 cm", "20 cm", "24 cm", "48 cm"], "answer": 1, "explanation": "6 + 4 + 6 + 4 = 20 cm."},
-    {"id": "m6-08-14", "q": "Which shape can be made by joining the points where two equal circles (each passing through the other's centre) cross and their centres?", "options": ["Square", "Rhombus", "Rectangle", "Trapezium"], "answer": 1, "explanation": "All four segments equal the radius, so the four points form a rhombus."},
-    {"id": "m6-08-15", "q": "To make sure an angle drawn is exactly 90°, we can use a:", "options": ["Compass", "Set square or protractor", "Divider", "Eraser"], "answer": 1, "explanation": "A set square has a right-angle corner, and a protractor measures 90°."}
-  ]
+ "id": "m6-ch08",
+ "number": 8,
+ "name": "Playing with Constructions",
+ "sets": [
+  {
+   "id": "m6-ch08-s1",
+   "mcqs": [
+    {
+     "id": "m6-08-01",
+     "q": "Which instrument is used to draw a circle?",
+     "options": [
+      "Ruler",
+      "Protractor",
+      "Compass",
+      "Set square"
+     ],
+     "answer": 2,
+     "explanation": "A compass draws circles and arcs."
+    },
+    {
+     "id": "m6-08-02",
+     "q": "The fixed point at the middle of a circle is called its:",
+     "options": [
+      "Radius",
+      "Centre",
+      "Diameter",
+      "Arc"
+     ],
+     "answer": 1,
+     "explanation": "Every point on a circle is the same distance from its centre."
+    },
+    {
+     "id": "m6-08-03",
+     "q": "If the radius of a circle is 4 cm, its diameter is:",
+     "options": [
+      "2 cm",
+      "4 cm",
+      "8 cm",
+      "16 cm"
+     ],
+     "answer": 2,
+     "explanation": "Diameter = 2 × radius = 8 cm."
+    },
+    {
+     "id": "m6-08-04",
+     "q": "A square has:",
+     "options": [
+      "All sides equal and all angles 90°",
+      "Only opposite sides equal",
+      "All angles 60°",
+      "No right angles"
+     ],
+     "answer": 0,
+     "explanation": "A square has four equal sides and four right angles."
+    },
+    {
+     "id": "m6-08-05",
+     "q": "A rectangle has:",
+     "options": [
+      "All sides equal",
+      "Opposite sides equal and all angles 90°",
+      "Only one right angle",
+      "Three sides"
+     ],
+     "answer": 1,
+     "explanation": "In a rectangle, opposite sides are equal and every angle is 90°."
+    },
+    {
+     "id": "m6-08-06",
+     "q": "A line segment joining two opposite corners of a rectangle is called a:",
+     "options": [
+      "Side",
+      "Radius",
+      "Diagonal",
+      "Arc"
+     ],
+     "answer": 2,
+     "explanation": "A diagonal joins two opposite vertices."
+    },
+    {
+     "id": "m6-08-07",
+     "q": "In a rectangle, the two diagonals are:",
+     "options": [
+      "Always of different lengths",
+      "Equal in length",
+      "Parallel",
+      "Never crossing"
+     ],
+     "answer": 1,
+     "explanation": "The diagonals of a rectangle are equal and cut each other in half."
+    },
+    {
+     "id": "m6-08-08",
+     "q": "A part of a circle is called a/an:",
+     "options": [
+      "Arc",
+      "Ray",
+      "Line",
+      "Angle"
+     ],
+     "answer": 0,
+     "explanation": "A piece of the circle's boundary is called an arc."
+    },
+    {
+     "id": "m6-08-09",
+     "q": "How many diagonals does a square have?",
+     "options": [
+      "1",
+      "2",
+      "4",
+      "0"
+     ],
+     "answer": 1,
+     "explanation": "A square has 4 corners and 2 diagonals."
+    },
+    {
+     "id": "m6-08-10",
+     "q": "To draw a circle of radius 3 cm, the compass should be opened to:",
+     "options": [
+      "1.5 cm",
+      "3 cm",
+      "6 cm",
+      "9 cm"
+     ],
+     "answer": 1,
+     "explanation": "The opening between the compass point and pencil equals the radius."
+    },
+    {
+     "id": "m6-08-11",
+     "q": "The diagonals of a square meet each other at:",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "answer": 3,
+     "explanation": "The diagonals of a square cross each other at right angles."
+    },
+    {
+     "id": "m6-08-12",
+     "q": "All points on a circle are:",
+     "options": [
+      "At different distances from the centre",
+      "At the same distance from the centre",
+      "On a straight line",
+      "Inside the circle"
+     ],
+     "answer": 1,
+     "explanation": "That fixed distance is the radius."
+    },
+    {
+     "id": "m6-08-13",
+     "q": "A rectangle has length 6 cm and breadth 4 cm. The sum of the lengths of all its sides is:",
+     "options": [
+      "10 cm",
+      "20 cm",
+      "24 cm",
+      "48 cm"
+     ],
+     "answer": 1,
+     "explanation": "6 + 4 + 6 + 4 = 20 cm."
+    },
+    {
+     "id": "m6-08-14",
+     "q": "Which shape can be made by joining the points where two equal circles (each passing through the other's centre) cross and their centres?",
+     "options": [
+      "Square",
+      "Rhombus",
+      "Rectangle",
+      "Trapezium"
+     ],
+     "answer": 1,
+     "explanation": "All four segments equal the radius, so the four points form a rhombus."
+    },
+    {
+     "id": "m6-08-15",
+     "q": "To make sure an angle drawn is exactly 90°, we can use a:",
+     "options": [
+      "Compass",
+      "Set square or protractor",
+      "Divider",
+      "Eraser"
+     ],
+     "answer": 1,
+     "explanation": "A set square has a right-angle corner, and a protractor measures 90°."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch08-s2",
+   "mcqs": [
+    {
+     "id": "m6-ch08-s2-01",
+     "q": "A circle is drawn with a:",
+     "options": [
+      "Protractor",
+      "Compass",
+      "Set square",
+      "Ruler only"
+     ],
+     "answer": 1,
+     "explanation": "Compass."
+    },
+    {
+     "id": "m6-ch08-s2-02",
+     "q": "All points on a circle are at the same distance from the:",
+     "options": [
+      "Edge",
+      "Centre",
+      "Chord",
+      "Diameter"
+     ],
+     "answer": 1,
+     "explanation": "Radius."
+    },
+    {
+     "id": "m6-ch08-s2-03",
+     "q": "A square has all sides equal and all angles:",
+     "options": [
+      "60°",
+      "90°",
+      "120°",
+      "45°"
+     ],
+     "answer": 1,
+     "explanation": "Right angles."
+    },
+    {
+     "id": "m6-ch08-s2-04",
+     "q": "Diagonals of a rectangle are:",
+     "options": [
+      "Equal",
+      "Unequal",
+      "Perpendicular always",
+      "Parallel"
+     ],
+     "answer": 0,
+     "explanation": "Equal length."
+    },
+    {
+     "id": "m6-ch08-s2-05",
+     "q": "The distance across a circle through the centre is the:",
+     "options": [
+      "Radius",
+      "Diameter",
+      "Chord only",
+      "Arc"
+     ],
+     "answer": 1,
+     "explanation": "Twice radius."
+    },
+    {
+     "id": "m6-ch08-s2-06",
+     "q": "To draw a perpendicular we can use a:",
+     "options": [
+      "Set square or compass",
+      "Thermometer",
+      "Eraser",
+      "Calculator"
+     ],
+     "answer": 0,
+     "explanation": "Construction tools."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m6-ch08-p1",
+   "title": "Chapter 8: Playing with Constructions — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "A circle has radius 4 cm. What is its diameter?",
+       "answer": "8 cm.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write two properties of a rectangle.",
+       "answer": "Opposite sides equal; all angles 90°; diagonals equal and bisect each other.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Write the steps to draw a square of side 5 cm using a ruler and set square/compass.",
+       "answer": "Draw AB = 5 cm; draw perpendiculars at A and B; mark AD = BC = 5 cm; join DC.",
+       "scheme": [
+        "3 marks for clear steps"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three differences between a square and a rectangle.",
+       "answer": "Square: all sides equal, diagonals perpendicular, every square is a rectangle. Rectangle: only opposite sides equal, diagonals not perpendicular (unless square).",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

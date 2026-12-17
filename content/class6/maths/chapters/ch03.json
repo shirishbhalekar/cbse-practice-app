@@ -1,22 +1,327 @@
 {
-  "id": "m6-ch03",
-  "number": 3,
-  "name": "Number Play",
-  "mcqs": [
-    {"id": "m6-03-01", "q": "What is the smallest 5-digit number?", "options": ["9999", "10000", "10001", "99999"], "answer": 1, "explanation": "The smallest 5-digit number is 10,000."},
-    {"id": "m6-03-02", "q": "What is the largest 4-digit number that can be made using the digits 3, 7, 1 and 9 once each?", "options": ["9731", "9713", "1379", "7931"], "answer": 0, "explanation": "Arrange the digits in decreasing order: 9, 7, 3, 1 gives 9731."},
-    {"id": "m6-03-03", "q": "Which of these numbers is a palindrome?", "options": ["1234", "4554", "4545", "5445"], "answer": 3, "explanation": "A palindrome reads the same forwards and backwards. 5445 reversed is 5445."},
-    {"id": "m6-03-04", "q": "The sum of two odd numbers is always:", "options": ["Odd", "Even", "Prime", "A multiple of 3"], "answer": 1, "explanation": "For example 3 + 5 = 8 and 7 + 9 = 16. The sum of two odd numbers is always even."},
-    {"id": "m6-03-05", "q": "The sum of an odd number and an even number is always:", "options": ["Odd", "Even", "Zero", "A multiple of 4"], "answer": 0, "explanation": "For example 3 + 4 = 7. Odd + even is always odd."},
-    {"id": "m6-03-06", "q": "What is the Kaprekar constant for 4-digit numbers?", "options": ["1089", "6174", "4321", "9999"], "answer": 1, "explanation": "Repeatedly subtracting the smallest arrangement of the digits from the largest always reaches 6174."},
-    {"id": "m6-03-07", "q": "What is the digit sum of 4,527?", "options": ["16", "17", "18", "19"], "answer":  2, "explanation": "4 + 5 + 2 + 7 = 18."},
-    {"id": "m6-03-08", "q": "How many times does the digit 7 appear when you write the numbers from 1 to 100?", "options": ["10", "11", "19", "20"], "answer": 3, "explanation": "7 appears in the ones place 10 times (7, 17, ..., 97) and in the tens place 10 times (70 to 79). Total 20."},
-    {"id": "m6-03-09", "q": "Which is the smallest 3-digit palindrome?", "options": ["100", "101", "111", "121"], "answer": 1, "explanation": "101 reads the same both ways and is the smallest 3-digit number that does."},
-    {"id": "m6-03-10", "q": "What is 1,00,000 written in the international system?", "options": ["1 lakh", "100 thousand", "10 thousand", "1 million"], "answer": 1, "explanation": "1 lakh = 1,00,000 = 100,000 = one hundred thousand."},
-    {"id": "m6-03-11", "q": "Round 4,768 to the nearest hundred.", "options": ["4,700", "4,760", "4,800", "5,000"], "answer": 2, "explanation": "The tens digit is 6, which is 5 or more, so 4,768 rounds up to 4,800."},
-    {"id": "m6-03-12", "q": "The sum of three odd numbers is always:", "options": ["Even", "Odd", "Zero", "A multiple of 3"], "answer": 1, "explanation": "Two odd numbers add up to an even number. Even + odd = odd."},
-    {"id": "m6-03-13", "q": "A 'supercell' is a cell whose number is greater than all its neighbours. In the row 26, 39, 17, which number is a supercell (neighbours are only left and right)?", "options": ["26", "39", "17", "None"], "answer": 1, "explanation": "39 is greater than both its neighbours 26 and 17."},
-    {"id": "m6-03-14", "q": "Estimate 498 + 302 by rounding each number to the nearest hundred.", "options": ["700", "800", "900", "1000"], "answer": 1, "explanation": "498 is about 500 and 302 is about 300. 500 + 300 = 800."},
-    {"id": "m6-03-15", "q": "How many 2-digit numbers are there?", "options": ["89", "90", "99", "100"], "answer": 1, "explanation": "2-digit numbers go from 10 to 99. That is 99 − 10 + 1 = 90 numbers."}
-  ]
+ "id": "m6-ch03",
+ "number": 3,
+ "name": "Number Play",
+ "sets": [
+  {
+   "id": "m6-ch03-s1",
+   "mcqs": [
+    {
+     "id": "m6-03-01",
+     "q": "What is the smallest 5-digit number?",
+     "options": [
+      "9999",
+      "10000",
+      "10001",
+      "99999"
+     ],
+     "answer": 1,
+     "explanation": "The smallest 5-digit number is 10,000."
+    },
+    {
+     "id": "m6-03-02",
+     "q": "What is the largest 4-digit number that can be made using the digits 3, 7, 1 and 9 once each?",
+     "options": [
+      "9731",
+      "9713",
+      "1379",
+      "7931"
+     ],
+     "answer": 0,
+     "explanation": "Arrange the digits in decreasing order: 9, 7, 3, 1 gives 9731."
+    },
+    {
+     "id": "m6-03-03",
+     "q": "Which of these numbers is a palindrome?",
+     "options": [
+      "1234",
+      "4554",
+      "4545",
+      "5445"
+     ],
+     "answer": 3,
+     "explanation": "A palindrome reads the same forwards and backwards. 5445 reversed is 5445."
+    },
+    {
+     "id": "m6-03-04",
+     "q": "The sum of two odd numbers is always:",
+     "options": [
+      "Odd",
+      "Even",
+      "Prime",
+      "A multiple of 3"
+     ],
+     "answer": 1,
+     "explanation": "For example 3 + 5 = 8 and 7 + 9 = 16. The sum of two odd numbers is always even."
+    },
+    {
+     "id": "m6-03-05",
+     "q": "The sum of an odd number and an even number is always:",
+     "options": [
+      "Odd",
+      "Even",
+      "Zero",
+      "A multiple of 4"
+     ],
+     "answer": 0,
+     "explanation": "For example 3 + 4 = 7. Odd + even is always odd."
+    },
+    {
+     "id": "m6-03-06",
+     "q": "What is the Kaprekar constant for 4-digit numbers?",
+     "options": [
+      "1089",
+      "6174",
+      "4321",
+      "9999"
+     ],
+     "answer": 1,
+     "explanation": "Repeatedly subtracting the smallest arrangement of the digits from the largest always reaches 6174."
+    },
+    {
+     "id": "m6-03-07",
+     "q": "What is the digit sum of 4,527?",
+     "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+     ],
+     "answer": 2,
+     "explanation": "4 + 5 + 2 + 7 = 18."
+    },
+    {
+     "id": "m6-03-08",
+     "q": "How many times does the digit 7 appear when you write the numbers from 1 to 100?",
+     "options": [
+      "10",
+      "11",
+      "19",
+      "20"
+     ],
+     "answer": 3,
+     "explanation": "7 appears in the ones place 10 times (7, 17, ..., 97) and in the tens place 10 times (70 to 79). Total 20."
+    },
+    {
+     "id": "m6-03-09",
+     "q": "Which is the smallest 3-digit palindrome?",
+     "options": [
+      "100",
+      "101",
+      "111",
+      "121"
+     ],
+     "answer": 1,
+     "explanation": "101 reads the same both ways and is the smallest 3-digit number that does."
+    },
+    {
+     "id": "m6-03-10",
+     "q": "What is 1,00,000 written in the international system?",
+     "options": [
+      "1 lakh",
+      "100 thousand",
+      "10 thousand",
+      "1 million"
+     ],
+     "answer": 1,
+     "explanation": "1 lakh = 1,00,000 = 100,000 = one hundred thousand."
+    },
+    {
+     "id": "m6-03-11",
+     "q": "Round 4,768 to the nearest hundred.",
+     "options": [
+      "4,700",
+      "4,760",
+      "4,800",
+      "5,000"
+     ],
+     "answer": 2,
+     "explanation": "The tens digit is 6, which is 5 or more, so 4,768 rounds up to 4,800."
+    },
+    {
+     "id": "m6-03-12",
+     "q": "The sum of three odd numbers is always:",
+     "options": [
+      "Even",
+      "Odd",
+      "Zero",
+      "A multiple of 3"
+     ],
+     "answer": 1,
+     "explanation": "Two odd numbers add up to an even number. Even + odd = odd."
+    },
+    {
+     "id": "m6-03-13",
+     "q": "A 'supercell' is a cell whose number is greater than all its neighbours. In the row 26, 39, 17, which number is a supercell (neighbours are only left and right)?",
+     "options": [
+      "26",
+      "39",
+      "17",
+      "None"
+     ],
+     "answer": 1,
+     "explanation": "39 is greater than both its neighbours 26 and 17."
+    },
+    {
+     "id": "m6-03-14",
+     "q": "Estimate 498 + 302 by rounding each number to the nearest hundred.",
+     "options": [
+      "700",
+      "800",
+      "900",
+      "1000"
+     ],
+     "answer": 1,
+     "explanation": "498 is about 500 and 302 is about 300. 500 + 300 = 800."
+    },
+    {
+     "id": "m6-03-15",
+     "q": "How many 2-digit numbers are there?",
+     "options": [
+      "89",
+      "90",
+      "99",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "2-digit numbers go from 10 to 99. That is 99 − 10 + 1 = 90 numbers."
+    }
+   ]
+  },
+  {
+   "id": "m6-ch03-s2",
+   "mcqs": [
+    {
+     "id": "m6-ch03-s2-01",
+     "q": "The largest 4-digit number is:",
+     "options": [
+      "9999",
+      "1000",
+      "9000",
+      "10000"
+     ],
+     "answer": 0,
+     "explanation": "Largest with 4 digits."
+    },
+    {
+     "id": "m6-ch03-s2-02",
+     "q": "A palindrome number reads the same:",
+     "options": [
+      "Forwards and backwards",
+      "Upside down",
+      "Only forwards",
+      "In Roman"
+     ],
+     "answer": 0,
+     "explanation": "e.g. 121."
+    },
+    {
+     "id": "m6-ch03-s2-03",
+     "q": "Which is a palindrome?",
+     "options": [
+      "123",
+      "454",
+      "567",
+      "890"
+     ],
+     "answer": 1,
+     "explanation": "454."
+    },
+    {
+     "id": "m6-ch03-s2-04",
+     "q": "Sum of digits of 4,725 is:",
+     "options": [
+      "16",
+      "18",
+      "17",
+      "20"
+     ],
+     "answer": 1,
+     "explanation": "4 + 7 + 2 + 5."
+    },
+    {
+     "id": "m6-ch03-s2-05",
+     "q": "Kaprekar's constant for 4-digit numbers is:",
+     "options": [
+      "6174",
+      "1089",
+      "4321",
+      "9999"
+     ],
+     "answer": 0,
+     "explanation": "Known result."
+    },
+    {
+     "id": "m6-ch03-s2-06",
+     "q": "The smallest 5-digit number is:",
+     "options": [
+      "9999",
+      "10000",
+      "10001",
+      "11111"
+     ],
+     "answer": 1,
+     "explanation": "10,000."
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "m6-ch03-p1",
+   "title": "Chapter 3: Number Play — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
+   ],
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Write the smallest and largest 3-digit numbers using 4, 0, 7 (each once).",
+       "answer": "Smallest 407; largest 740.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Write two 3-digit palindromes whose sum is also a palindrome.",
+       "answer": "e.g. 121 + 232 = 353.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Start with 3524: arrange digits largest to smallest and smallest to largest, subtract. Do this once and write the result.",
+       "answer": "5432 − 2345 = 3087.",
+       "scheme": [
+        "1 mark arrangement",
+        "1 mark subtraction",
+        "1 mark answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Find a number between 100 and 200 whose digits add up to 10. Give three examples.",
+       "answer": "e.g. 109, 118, 127, 136, 145, 154, 163, 172, 181, 190.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -2,150 +2,288 @@
  "id": "s6-ch11",
  "number": 11,
  "name": "Nature's Treasures",
- "mcqs": [
+ "sets": [
   {
-   "id": "s6-11-01",
-   "q": "Which of these is a renewable resource?",
-   "options": [
-    "Coal",
-    "Petroleum",
-    "Sunlight",
-    "Natural gas"
-   ],
-   "answer": 2,
-   "explanation": "Sunlight will not run out."
+   "id": "s6-ch11-s1",
+   "mcqs": [
+    {
+     "id": "s6-11-01",
+     "q": "Which of these is a renewable resource?",
+     "options": [
+      "Coal",
+      "Petroleum",
+      "Sunlight",
+      "Natural gas"
+     ],
+     "answer": 2,
+     "explanation": "Sunlight will not run out."
+    },
+    {
+     "id": "s6-11-02",
+     "q": "Coal and petroleum are called fossil fuels because they:",
+     "options": [
+      "Are made in factories",
+      "Formed from remains of ancient living things",
+      "Come from the Sun",
+      "Are made of rocks only"
+     ],
+     "answer": 1,
+     "explanation": "They formed over millions of years from buried plants and animals."
+    },
+    {
+     "id": "s6-11-03",
+     "q": "Which resource can run out if we overuse it?",
+     "options": [
+      "Wind",
+      "Sunlight",
+      "Coal",
+      "Air"
+     ],
+     "answer": 2,
+     "explanation": "Coal is non-renewable and takes millions of years to form."
+    },
+    {
+     "id": "s6-11-04",
+     "q": "The layer of air around the earth is called the:",
+     "options": [
+      "Hydrosphere",
+      "Atmosphere",
+      "Lithosphere",
+      "Biosphere"
+     ],
+     "answer": 1,
+     "explanation": "The atmosphere is the blanket of air."
+    },
+    {
+     "id": "s6-11-05",
+     "q": "Most of the air is made up of:",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Water vapour"
+     ],
+     "answer": 1,
+     "explanation": "Nitrogen is about 78% of air."
+    },
+    {
+     "id": "s6-11-06",
+     "q": "Which gas do we need to breathe?",
+     "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Helium"
+     ],
+     "answer": 1,
+     "explanation": "Our body needs oxygen for respiration."
+    },
+    {
+     "id": "s6-11-07",
+     "q": "Windmills use the energy of:",
+     "options": [
+      "Water",
+      "Wind",
+      "Coal",
+      "Petrol"
+     ],
+     "answer": 1,
+     "explanation": "Moving air turns the windmill blades."
+    },
+    {
+     "id": "s6-11-08",
+     "q": "Which practice helps save water?",
+     "options": [
+      "Leaving taps open",
+      "Rainwater harvesting",
+      "Washing cars daily with a hose",
+      "Throwing waste in rivers"
+     ],
+     "answer": 1,
+     "explanation": "Collecting rainwater saves and recharges water."
+    },
+    {
+     "id": "s6-11-09",
+     "q": "Soil is formed by:",
+     "options": [
+      "Breaking down of rocks over a long time",
+      "Melting of ice",
+      "Burning of wood",
+      "Factories"
+     ],
+     "answer": 0,
+     "explanation": "Weathering slowly breaks rocks into soil."
+    },
+    {
+     "id": "s6-11-10",
+     "q": "Forests are important because they:",
+     "options": [
+      "Cause floods",
+      "Give oxygen, wood and homes to animals",
+      "Make air dirty",
+      "Remove all water"
+     ],
+     "answer": 1,
+     "explanation": "Forests support life in many ways."
+    },
+    {
+     "id": "s6-11-11",
+     "q": "Which is the cleanest source of energy among these?",
+     "options": [
+      "Coal",
+      "Diesel",
+      "Solar energy",
+      "Wood"
+     ],
+     "answer": 2,
+     "explanation": "Solar energy does not pollute the air."
+    },
+    {
+     "id": "s6-11-12",
+     "q": "Using resources carefully so they last for future generations is called:",
+     "options": [
+      "Pollution",
+      "Conservation (sustainable use)",
+      "Wastage",
+      "Deforestation"
+     ],
+     "answer": 1,
+     "explanation": "Conservation protects resources for the future."
+    }
+   ]
   },
   {
-   "id": "s6-11-02",
-   "q": "Coal and petroleum are called fossil fuels because they:",
-   "options": [
-    "Are made in factories",
-    "Formed from remains of ancient living things",
-    "Come from the Sun",
-    "Are made of rocks only"
-   ],
-   "answer": 1,
-   "explanation": "They formed over millions of years from buried plants and animals."
-  },
+   "id": "s6-ch11-s2",
+   "mcqs": [
+    {
+     "id": "s6-ch11-s2-01",
+     "q": "Air, water, soil and forests are:",
+     "options": [
+      "Natural resources",
+      "Man-made items",
+      "Machines",
+      "Factories"
+     ],
+     "answer": 0,
+     "explanation": "From nature."
+    },
+    {
+     "id": "s6-ch11-s2-02",
+     "q": "Which is a renewable resource?",
+     "options": [
+      "Sunlight",
+      "Coal",
+      "Petroleum",
+      "Natural gas"
+     ],
+     "answer": 0,
+     "explanation": "Not used up."
+    },
+    {
+     "id": "s6-ch11-s2-03",
+     "q": "Fossil fuels were formed from:",
+     "options": [
+      "Remains of ancient plants and animals",
+      "Plastic",
+      "Rocks only",
+      "Water"
+     ],
+     "answer": 0,
+     "explanation": "Over millions of years."
+    },
+    {
+     "id": "s6-ch11-s2-04",
+     "q": "Which gas do we need to breathe?",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Helium"
+     ],
+     "answer": 0,
+     "explanation": "For respiration."
+    },
+    {
+     "id": "s6-ch11-s2-05",
+     "q": "Soil is formed by:",
+     "options": [
+      "Breaking of rocks over long time",
+      "Rain only",
+      "Plastic",
+      "Factories"
+     ],
+     "answer": 0,
+     "explanation": "Weathering."
+    },
+    {
+     "id": "s6-ch11-s2-06",
+     "q": "Reduce, reuse and recycle help to:",
+     "options": [
+      "Conserve resources",
+      "Waste resources",
+      "Pollute air",
+      "Cut trees"
+     ],
+     "answer": 0,
+     "explanation": "3 Rs."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "s6-11-03",
-   "q": "Which resource can run out if we overuse it?",
-   "options": [
-    "Wind",
-    "Sunlight",
-    "Coal",
-    "Air"
+   "id": "s6-ch11-p1",
+   "title": "Chapter 11: Nature's Treasures — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "Coal is non-renewable and takes millions of years to form."
-  },
-  {
-   "id": "s6-11-04",
-   "q": "The layer of air around the earth is called the:",
-   "options": [
-    "Hydrosphere",
-    "Atmosphere",
-    "Lithosphere",
-    "Biosphere"
-   ],
-   "answer": 1,
-   "explanation": "The atmosphere is the blanket of air."
-  },
-  {
-   "id": "s6-11-05",
-   "q": "Most of the air is made up of:",
-   "options": [
-    "Oxygen",
-    "Nitrogen",
-    "Carbon dioxide",
-    "Water vapour"
-   ],
-   "answer": 1,
-   "explanation": "Nitrogen is about 78% of air."
-  },
-  {
-   "id": "s6-11-06",
-   "q": "Which gas do we need to breathe?",
-   "options": [
-    "Nitrogen",
-    "Oxygen",
-    "Carbon dioxide",
-    "Helium"
-   ],
-   "answer": 1,
-   "explanation": "Our body needs oxygen for respiration."
-  },
-  {
-   "id": "s6-11-07",
-   "q": "Windmills use the energy of:",
-   "options": [
-    "Water",
-    "Wind",
-    "Coal",
-    "Petrol"
-   ],
-   "answer": 1,
-   "explanation": "Moving air turns the windmill blades."
-  },
-  {
-   "id": "s6-11-08",
-   "q": "Which practice helps save water?",
-   "options": [
-    "Leaving taps open",
-    "Rainwater harvesting",
-    "Washing cars daily with a hose",
-    "Throwing waste in rivers"
-   ],
-   "answer": 1,
-   "explanation": "Collecting rainwater saves and recharges water."
-  },
-  {
-   "id": "s6-11-09",
-   "q": "Soil is formed by:",
-   "options": [
-    "Breaking down of rocks over a long time",
-    "Melting of ice",
-    "Burning of wood",
-    "Factories"
-   ],
-   "answer": 0,
-   "explanation": "Weathering slowly breaks rocks into soil."
-  },
-  {
-   "id": "s6-11-10",
-   "q": "Forests are important because they:",
-   "options": [
-    "Cause floods",
-    "Give oxygen, wood and homes to animals",
-    "Make air dirty",
-    "Remove all water"
-   ],
-   "answer": 1,
-   "explanation": "Forests support life in many ways."
-  },
-  {
-   "id": "s6-11-11",
-   "q": "Which is the cleanest source of energy among these?",
-   "options": [
-    "Coal",
-    "Diesel",
-    "Solar energy",
-    "Wood"
-   ],
-   "answer": 2,
-   "explanation": "Solar energy does not pollute the air."
-  },
-  {
-   "id": "s6-11-12",
-   "q": "Using resources carefully so they last for future generations is called:",
-   "options": [
-    "Pollution",
-    "Conservation (sustainable use)",
-    "Wastage",
-    "Deforestation"
-   ],
-   "answer": 1,
-   "explanation": "Conservation protects resources for the future."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between renewable and non-renewable resources.",
+       "answer": "Renewable can be replaced naturally (sunlight, wind); non-renewable are limited (coal, petroleum).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why are forests called nature's treasure?",
+       "answer": "They give oxygen, wood, fruits, medicines, homes for animals and help bring rain.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Suggest three ways to conserve fuels.",
+       "answer": "Use public transport/cycle; switch off engines at signals; use solar cookers; switch off lights; use LED bulbs.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Name three uses of water in our daily life.",
+       "answer": "Drinking, cooking, bathing, farming, cleaning, industries.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

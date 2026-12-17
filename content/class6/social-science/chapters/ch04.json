@@ -2,126 +2,265 @@
  "id": "ss6-ch04",
  "number": 4,
  "name": "Timeline and Sources of History",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-04-01",
-   "q": "A line showing events in the order they happened is a:",
-   "options": [
-    "Timeline",
-    "Map",
-    "Graph",
-    "Scale"
-   ],
-   "answer": 0,
-   "explanation": "A timeline shows events in time order."
+   "id": "ss6-ch04-s1",
+   "mcqs": [
+    {
+     "id": "ss6-04-01",
+     "q": "A line showing events in the order they happened is a:",
+     "options": [
+      "Timeline",
+      "Map",
+      "Graph",
+      "Scale"
+     ],
+     "answer": 0,
+     "explanation": "A timeline shows events in time order."
+    },
+    {
+     "id": "ss6-04-02",
+     "q": "BCE means:",
+     "options": [
+      "Before Common Era",
+      "Before Christ Ended",
+      "British Calendar Era",
+      "Before Current Event"
+     ],
+     "answer": 0,
+     "explanation": "BCE stands for Before Common Era."
+    },
+    {
+     "id": "ss6-04-03",
+     "q": "Which year is earlier: 500 BCE or 200 BCE?",
+     "options": [
+      "200 BCE",
+      "500 BCE",
+      "Both are the same",
+      "Cannot say"
+     ],
+     "answer": 1,
+     "explanation": "In BCE, a bigger number is further back in time."
+    },
+    {
+     "id": "ss6-04-04",
+     "q": "A period of 100 years is called a:",
+     "options": [
+      "Decade",
+      "Century",
+      "Millennium",
+      "Era"
+     ],
+     "answer": 1,
+     "explanation": "100 years make a century."
+    },
+    {
+     "id": "ss6-04-05",
+     "q": "A period of 1000 years is called a:",
+     "options": [
+      "Century",
+      "Decade",
+      "Millennium",
+      "Year"
+     ],
+     "answer": 2,
+     "explanation": "1000 years make a millennium."
+    },
+    {
+     "id": "ss6-04-06",
+     "q": "Scientists who study bones and remains of early humans and animals are:",
+     "options": [
+      "Astronomers",
+      "Archaeologists and palaeontologists",
+      "Chemists",
+      "Geographers"
+     ],
+     "answer": 1,
+     "explanation": "They dig and study ancient remains."
+    },
+    {
+     "id": "ss6-04-07",
+     "q": "Inscriptions are writings found on:",
+     "options": [
+      "Paper only",
+      "Hard surfaces like stone or metal",
+      "Clouds",
+      "Computers"
+     ],
+     "answer": 1,
+     "explanation": "Inscriptions are carved on stone, metal or pottery."
+    },
+    {
+     "id": "ss6-04-08",
+     "q": "Which of these is an archaeological source?",
+     "options": [
+      "A modern novel",
+      "Old coins and pottery",
+      "A TV show",
+      "A newspaper"
+     ],
+     "answer": 1,
+     "explanation": "Coins, pottery, tools and buildings are archaeological sources."
+    },
+    {
+     "id": "ss6-04-09",
+     "q": "A decade has how many years?",
+     "options": [
+      "5",
+      "10",
+      "100",
+      "1000"
+     ],
+     "answer": 1,
+     "explanation": "A decade is 10 years."
+    },
+    {
+     "id": "ss6-04-10",
+     "q": "The 21st century includes the years:",
+     "options": [
+      "2001–2100",
+      "1900–1999",
+      "2100–2199",
+      "1800–1899"
+     ],
+     "answer": 0,
+     "explanation": "We live in the 21st century, which began in 2001."
+    }
+   ]
   },
   {
-   "id": "ss6-04-02",
-   "q": "BCE means:",
-   "options": [
-    "Before Common Era",
-    "Before Christ Ended",
-    "British Calendar Era",
-    "Before Current Event"
-   ],
-   "answer": 0,
-   "explanation": "BCE stands for Before Common Era."
-  },
+   "id": "ss6-ch04-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch04-s2-01",
+     "q": "BCE means:",
+     "options": [
+      "Before Common Era",
+      "Before Christ Era only",
+      "Big Century Era",
+      "Before Current Event"
+     ],
+     "answer": 0,
+     "explanation": "Years counted backward."
+    },
+    {
+     "id": "ss6-ch04-s2-02",
+     "q": "Inscriptions are writings on:",
+     "options": [
+      "Hard surfaces like stone or metal",
+      "Paper only",
+      "Cloth",
+      "Sand"
+     ],
+     "answer": 0,
+     "explanation": "Historical sources."
+    },
+    {
+     "id": "ss6-ch04-s2-03",
+     "q": "A timeline shows events:",
+     "options": [
+      "In order of time",
+      "Randomly",
+      "Only maps",
+      "Only kings"
+     ],
+     "answer": 0,
+     "explanation": "Chronology."
+    },
+    {
+     "id": "ss6-ch04-s2-04",
+     "q": "A century is:",
+     "options": [
+      "100 years",
+      "10 years",
+      "1000 years",
+      "50 years"
+     ],
+     "answer": 0,
+     "explanation": "Definition."
+    },
+    {
+     "id": "ss6-ch04-s2-05",
+     "q": "Which is a source of history?",
+     "options": [
+      "Coins",
+      "Video games",
+      "Cartoons",
+      "New novels"
+     ],
+     "answer": 0,
+     "explanation": "Old coins tell about rulers and trade."
+    },
+    {
+     "id": "ss6-ch04-s2-06",
+     "q": "People who study objects dug up from the past are:",
+     "options": [
+      "Archaeologists",
+      "Astronomers",
+      "Doctors",
+      "Engineers"
+     ],
+     "answer": 0,
+     "explanation": "Excavations."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-04-03",
-   "q": "Which year is earlier: 500 BCE or 200 BCE?",
-   "options": [
-    "200 BCE",
-    "500 BCE",
-    "Both are the same",
-    "Cannot say"
+   "id": "ss6-ch04-p1",
+   "title": "Chapter 4: Timeline and Sources of History — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 1,
-   "explanation": "In BCE, a bigger number is further back in time."
-  },
-  {
-   "id": "ss6-04-04",
-   "q": "A period of 100 years is called a:",
-   "options": [
-    "Decade",
-    "Century",
-    "Millennium",
-    "Era"
-   ],
-   "answer": 1,
-   "explanation": "100 years make a century."
-  },
-  {
-   "id": "ss6-04-05",
-   "q": "A period of 1000 years is called a:",
-   "options": [
-    "Century",
-    "Decade",
-    "Millennium",
-    "Year"
-   ],
-   "answer": 2,
-   "explanation": "1000 years make a millennium."
-  },
-  {
-   "id": "ss6-04-06",
-   "q": "Scientists who study bones and remains of early humans and animals are:",
-   "options": [
-    "Astronomers",
-    "Archaeologists and palaeontologists",
-    "Chemists",
-    "Geographers"
-   ],
-   "answer": 1,
-   "explanation": "They dig and study ancient remains."
-  },
-  {
-   "id": "ss6-04-07",
-   "q": "Inscriptions are writings found on:",
-   "options": [
-    "Paper only",
-    "Hard surfaces like stone or metal",
-    "Clouds",
-    "Computers"
-   ],
-   "answer": 1,
-   "explanation": "Inscriptions are carved on stone, metal or pottery."
-  },
-  {
-   "id": "ss6-04-08",
-   "q": "Which of these is an archaeological source?",
-   "options": [
-    "A modern novel",
-    "Old coins and pottery",
-    "A TV show",
-    "A newspaper"
-   ],
-   "answer": 1,
-   "explanation": "Coins, pottery, tools and buildings are archaeological sources."
-  },
-  {
-   "id": "ss6-04-09",
-   "q": "A decade has how many years?",
-   "options": [
-    "5",
-    "10",
-    "100",
-    "1000"
-   ],
-   "answer": 1,
-   "explanation": "A decade is 10 years."
-  },
-  {
-   "id": "ss6-04-10",
-   "q": "The 21st century includes the years:",
-   "options": [
-    "2001–2100",
-    "1900–1999",
-    "2100–2199",
-    "1800–1899"
-   ],
-   "answer": 0,
-   "explanation": "We live in the 21st century, which began in 2001."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "What is the difference between BCE and CE?",
+       "answer": "BCE years are counted backward before year 1; CE years are counted forward from year 1.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Name two types of historical sources with examples.",
+       "answer": "Written: manuscripts, inscriptions. Material: coins, pottery, buildings, tools.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How many years passed between 200 BCE and 300 CE? Explain.",
+       "answer": "200 years to reach year 1 (counting 200 BCE to 1 BCE) plus 300 = about 500 years (499 since there is no year 0).",
+       "scheme": [
+        "1 mark method",
+        "2 marks answer"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Why is it important to study history? Give three reasons.",
+       "answer": "Understand how people lived; learn about our culture and heritage; learn from past mistakes; know how present developed.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -3,20 +3,17 @@
 A free Android app for CBSE students: chapter-wise MCQs, full question papers, AI grading of handwritten answer sheets, and a progress dashboard by class and subject.
 
 ## Status
-- Class 6 content, all original and following the current NCERT books:
-  - Maths (*Ganita Prakash*): 10 chapters, 150 MCQs, 40-mark paper
-  - Science (*Curiosity*): 12 chapters, 144 MCQs, 30-mark paper
-  - Social Science (*Exploring Society: India and Beyond*): 14 chapters, 140 MCQs, 30-mark paper
-  - English: 7 grammar and vocabulary units, 70 MCQs, 30-mark paper
-  - Hindi: 7 व्याकरण units, 70 MCQs, 30-mark paper
-- App (Expo, Android + web): `mobile/`. MCQ quizzes, question papers with answer-sheet upload, and a progress dashboard work today. Progress is saved on the device.
-- AI grading (`server/`): a small Node server sends the uploaded pages and the paper's marking scheme to Claude and returns marks and feedback per question
-- Progress stays on the device (no sign-in for now)
-- Next: host the grader online before public release; chapter questions for the English (*Poorvi*) and Hindi (*Malhar*) textbook lessons
+- Classes 6–10, all five subjects (Maths, Science, Social Science, English, Hindi): 279 chapters, about 3,700 original MCQs.
+  - Every chapter has **2 MCQ sets** and **1 practice paper** (10 marks, covers only that chapter) with answers and a marking scheme for the AI grader.
+  - Classes 6–8 follow the new NCERT books (*Ganita Prakash*, *Curiosity*, *Exploring Society*). Class 9 follows the new 2026–27 books (*Ganita Manjari*, *Exploration*, *Understanding Society* Part 1). Class 10 follows the current NCERT books.
+  - English and Hindi are grammar, vocabulary and writing units (not textbook lessons).
+- App (Expo, Android + web): `mobile/`. Student name and class picker, MCQ quizzes by set, practice papers with answer-sheet upload, YouTube lesson links per chapter, and a progress dashboard with subject completeness. Progress is saved on the device.
+- AI grading (`server/`): a small Node server sends the uploaded pages and the paper's marking scheme to Claude and returns marks and feedback per question.
+- Next: MCQ sets 3–5 for every chapter, practice papers that each cover two chapters, then host the grader online before public release.
 
 ## Content format
-- `content/class6/<subject>/chapters/chNN.json`: chapter MCQs (`options` has 4 items, `answer` is the 0-based index of the correct option)
-- `content/class6/<subject>/papers/paperN.json`: question paper with answers and a marking scheme per question (used by the AI grader)
+- `content/classN/<subject>/chapters/chNN.json`: one chapter. `sets` holds the MCQ sets (`options` has 4 items, `answer` is the 0-based index of the correct option). `papers` holds the chapter's practice paper with answers and a marking scheme per question (used by the AI grader).
+- `content/classN/<subject>/papers/paperN.json`: practice papers that cover two chapters (coming next).
 
 All questions are original and written to follow the NCERT syllabus.
 

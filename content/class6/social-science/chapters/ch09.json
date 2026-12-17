@@ -2,126 +2,264 @@
  "id": "ss6-ch09",
  "number": 9,
  "name": "Family and Community",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-09-01",
-   "q": "A family with parents and their children only is called a:",
-   "options": [
-    "Joint family",
-    "Nuclear family",
-    "Community",
-    "Village"
-   ],
-   "answer": 1,
-   "explanation": "A nuclear family is small: parents and children."
+   "id": "ss6-ch09-s1",
+   "mcqs": [
+    {
+     "id": "ss6-09-01",
+     "q": "A family with parents and their children only is called a:",
+     "options": [
+      "Joint family",
+      "Nuclear family",
+      "Community",
+      "Village"
+     ],
+     "answer": 1,
+     "explanation": "A nuclear family is small: parents and children."
+    },
+    {
+     "id": "ss6-09-02",
+     "q": "A family where grandparents, uncles, aunts and cousins live together is a:",
+     "options": [
+      "Nuclear family",
+      "Joint (extended) family",
+      "Single family",
+      "Small family"
+     ],
+     "answer": 1,
+     "explanation": "Many generations live together in a joint family."
+    },
+    {
+     "id": "ss6-09-03",
+     "q": "A group of families living in the same area and sharing facilities is a:",
+     "options": [
+      "Community",
+      "Company",
+      "Country",
+      "Club only"
+     ],
+     "answer": 0,
+     "explanation": "Families together form a community."
+    },
+    {
+     "id": "ss6-09-04",
+     "q": "Which value is important in a family?",
+     "options": [
+      "Selfishness",
+      "Sharing and caring",
+      "Fighting",
+      "Ignoring elders"
+     ],
+     "answer": 1,
+     "explanation": "Families work best when members share and care."
+    },
+    {
+     "id": "ss6-09-05",
+     "q": "Helping neighbours during a flood is an example of:",
+     "options": [
+      "Community support",
+      "Competition",
+      "Pollution",
+      "Taxation"
+     ],
+     "answer": 0,
+     "explanation": "Community members help each other in difficult times."
+    },
+    {
+     "id": "ss6-09-06",
+     "q": "Grandparents often pass on to children:",
+     "options": [
+      "Stories, values and traditions",
+      "Only money",
+      "Nothing",
+      "Pollution"
+     ],
+     "answer": 0,
+     "explanation": "They share knowledge and family traditions."
+    },
+    {
+     "id": "ss6-09-07",
+     "q": "Children can help at home by:",
+     "options": [
+      "Sharing household chores",
+      "Wasting water",
+      "Leaving things messy",
+      "Ignoring elders"
+     ],
+     "answer": 0,
+     "explanation": "Sharing chores is a way of caring for the family."
+    },
+    {
+     "id": "ss6-09-08",
+     "q": "Community festivals like a village fair help to:",
+     "options": [
+      "Divide people",
+      "Bring people together",
+      "Stop trade",
+      "Close schools forever"
+     ],
+     "answer": 1,
+     "explanation": "Festivals and fairs strengthen community bonds."
+    },
+    {
+     "id": "ss6-09-09",
+     "q": "Respecting the elderly and caring for them is a form of:",
+     "options": [
+      "Duty and gratitude",
+      "Punishment",
+      "Competition",
+      "Business"
+     ],
+     "answer": 0,
+     "explanation": "Caring for elders is a family duty."
+    },
+    {
+     "id": "ss6-09-10",
+     "q": "'Vasudhaiva Kutumbakam' means:",
+     "options": [
+      "The world is one family",
+      "Every man for himself",
+      "Work is worship",
+      "Truth alone wins"
+     ],
+     "answer": 0,
+     "explanation": "It is an ancient Indian idea that the whole world is one family."
+    }
+   ]
   },
   {
-   "id": "ss6-09-02",
-   "q": "A family where grandparents, uncles, aunts and cousins live together is a:",
-   "options": [
-    "Nuclear family",
-    "Joint (extended) family",
-    "Single family",
-    "Small family"
-   ],
-   "answer": 1,
-   "explanation": "Many generations live together in a joint family."
-  },
+   "id": "ss6-ch09-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch09-s2-01",
+     "q": "A family where grandparents, parents and children live together is a:",
+     "options": [
+      "Joint family",
+      "Nuclear family",
+      "Community",
+      "Club"
+     ],
+     "answer": 0,
+     "explanation": "Extended family."
+    },
+    {
+     "id": "ss6-ch09-s2-02",
+     "q": "A nuclear family consists of:",
+     "options": [
+      "Parents and their children",
+      "Many relatives",
+      "Neighbours",
+      "Friends"
+     ],
+     "answer": 0,
+     "explanation": "Small family."
+    },
+    {
+     "id": "ss6-ch09-s2-03",
+     "q": "Sharing household work helps to:",
+     "options": [
+      "Build cooperation",
+      "Create fights",
+      "Waste time",
+      "Stop learning"
+     ],
+     "answer": 0,
+     "explanation": "Responsibility."
+    },
+    {
+     "id": "ss6-ch09-s2-04",
+     "q": "A community is:",
+     "options": [
+      "A group of people living together and sharing things",
+      "Only a family",
+      "A school only",
+      "A shop"
+     ],
+     "answer": 0,
+     "explanation": "Larger group."
+    },
+    {
+     "id": "ss6-ch09-s2-05",
+     "q": "Community festivals help in:",
+     "options": [
+      "Bonding and cooperation",
+      "Isolation",
+      "Arguments",
+      "Wasting"
+     ],
+     "answer": 0,
+     "explanation": "Togetherness."
+    },
+    {
+     "id": "ss6-ch09-s2-06",
+     "q": "Elders in the family often pass on:",
+     "options": [
+      "Values and traditions",
+      "Only money",
+      "Nothing",
+      "Bad habits"
+     ],
+     "answer": 0,
+     "explanation": "Culture."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-09-03",
-   "q": "A group of families living in the same area and sharing facilities is a:",
-   "options": [
-    "Community",
-    "Company",
-    "Country",
-    "Club only"
+   "id": "ss6-ch09-p1",
+   "title": "Chapter 9: Family and Community — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 0,
-   "explanation": "Families together form a community."
-  },
-  {
-   "id": "ss6-09-04",
-   "q": "Which value is important in a family?",
-   "options": [
-    "Selfishness",
-    "Sharing and caring",
-    "Fighting",
-    "Ignoring elders"
-   ],
-   "answer": 1,
-   "explanation": "Families work best when members share and care."
-  },
-  {
-   "id": "ss6-09-05",
-   "q": "Helping neighbours during a flood is an example of:",
-   "options": [
-    "Community support",
-    "Competition",
-    "Pollution",
-    "Taxation"
-   ],
-   "answer": 0,
-   "explanation": "Community members help each other in difficult times."
-  },
-  {
-   "id": "ss6-09-06",
-   "q": "Grandparents often pass on to children:",
-   "options": [
-    "Stories, values and traditions",
-    "Only money",
-    "Nothing",
-    "Pollution"
-   ],
-   "answer": 0,
-   "explanation": "They share knowledge and family traditions."
-  },
-  {
-   "id": "ss6-09-07",
-   "q": "Children can help at home by:",
-   "options": [
-    "Sharing household chores",
-    "Wasting water",
-    "Leaving things messy",
-    "Ignoring elders"
-   ],
-   "answer": 0,
-   "explanation": "Sharing chores is a way of caring for the family."
-  },
-  {
-   "id": "ss6-09-08",
-   "q": "Community festivals like a village fair help to:",
-   "options": [
-    "Divide people",
-    "Bring people together",
-    "Stop trade",
-    "Close schools forever"
-   ],
-   "answer": 1,
-   "explanation": "Festivals and fairs strengthen community bonds."
-  },
-  {
-   "id": "ss6-09-09",
-   "q": "Respecting the elderly and caring for them is a form of:",
-   "options": [
-    "Duty and gratitude",
-    "Punishment",
-    "Competition",
-    "Business"
-   ],
-   "answer": 0,
-   "explanation": "Caring for elders is a family duty."
-  },
-  {
-   "id": "ss6-09-10",
-   "q": "'Vasudhaiva Kutumbakam' means:",
-   "options": [
-    "The world is one family",
-    "Every man for himself",
-    "Work is worship",
-    "Truth alone wins"
-   ],
-   "answer": 0,
-   "explanation": "It is an ancient Indian idea that the whole world is one family."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Differentiate between joint and nuclear families.",
+       "answer": "Joint: many generations live together. Nuclear: parents and children only.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Give two ways in which your family helps you.",
+       "answer": "Care, food, love, guidance, education, values.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "How does a community help its members? Give three examples.",
+       "answer": "Helping during emergencies; celebrating festivals together; maintaining common spaces like parks and wells; sharing knowledge.",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "List three household tasks children can share and why.",
+       "answer": "Laying the table, watering plants, tidying rooms; teaches responsibility and helps elders.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -2,126 +2,264 @@
  "id": "ss6-ch02",
  "number": 2,
  "name": "Oceans and Continents",
- "mcqs": [
+ "sets": [
   {
-   "id": "ss6-02-01",
-   "q": "How many continents are there?",
-   "options": [
-    "5",
-    "6",
-    "7",
-    "8"
-   ],
-   "answer": 2,
-   "explanation": "Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+   "id": "ss6-ch02-s1",
+   "mcqs": [
+    {
+     "id": "ss6-02-01",
+     "q": "How many continents are there?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+    },
+    {
+     "id": "ss6-02-02",
+     "q": "The largest continent is:",
+     "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Australia"
+     ],
+     "answer": 1,
+     "explanation": "Asia is the largest continent by area and population."
+    },
+    {
+     "id": "ss6-02-03",
+     "q": "The largest ocean is the:",
+     "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+     ],
+     "answer": 2,
+     "explanation": "The Pacific Ocean is the biggest and deepest."
+    },
+    {
+     "id": "ss6-02-04",
+     "q": "Which is the only ocean named after a country?",
+     "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+     ],
+     "answer": 2,
+     "explanation": "The Indian Ocean is named after India."
+    },
+    {
+     "id": "ss6-02-05",
+     "q": "Which continent is almost entirely covered with ice?",
+     "options": [
+      "Australia",
+      "Antarctica",
+      "Europe",
+      "Asia"
+     ],
+     "answer": 1,
+     "explanation": "Antarctica is the icy southern continent."
+    },
+    {
+     "id": "ss6-02-06",
+     "q": "About how much of the earth's surface is covered by water?",
+     "options": [
+      "About 30%",
+      "About 50%",
+      "About 71%",
+      "About 90%"
+     ],
+     "answer": 2,
+     "explanation": "About 71% of the earth is covered by water."
+    },
+    {
+     "id": "ss6-02-07",
+     "q": "The smallest continent is:",
+     "options": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+     ],
+     "answer": 1,
+     "explanation": "Australia is the smallest continent."
+    },
+    {
+     "id": "ss6-02-08",
+     "q": "The Sahara desert is located in:",
+     "options": [
+      "Asia",
+      "Africa",
+      "Australia",
+      "South America"
+     ],
+     "answer": 1,
+     "explanation": "The Sahara is in northern Africa."
+    },
+    {
+     "id": "ss6-02-09",
+     "q": "Which ocean lies between the Americas and Europe–Africa?",
+     "options": [
+      "Pacific",
+      "Indian",
+      "Atlantic",
+      "Southern"
+     ],
+     "answer": 2,
+     "explanation": "The Atlantic Ocean separates them."
+    },
+    {
+     "id": "ss6-02-10",
+     "q": "Tides in the ocean are mainly caused by the pull of the:",
+     "options": [
+      "Wind",
+      "Moon (and Sun)",
+      "Volcanoes",
+      "Fish"
+     ],
+     "answer": 1,
+     "explanation": "The gravitational pull of the Moon causes tides."
+    }
+   ]
   },
   {
-   "id": "ss6-02-02",
-   "q": "The largest continent is:",
-   "options": [
-    "Africa",
-    "Asia",
-    "Europe",
-    "Australia"
-   ],
-   "answer": 1,
-   "explanation": "Asia is the largest continent by area and population."
-  },
+   "id": "ss6-ch02-s2",
+   "mcqs": [
+    {
+     "id": "ss6-ch02-s2-01",
+     "q": "The largest continent is:",
+     "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "Australia"
+     ],
+     "answer": 0,
+     "explanation": "By area."
+    },
+    {
+     "id": "ss6-ch02-s2-02",
+     "q": "The largest ocean is the:",
+     "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+     ],
+     "answer": 0,
+     "explanation": "Biggest and deepest."
+    },
+    {
+     "id": "ss6-ch02-s2-03",
+     "q": "The ocean named after a country is the:",
+     "options": [
+      "Indian Ocean",
+      "Pacific",
+      "Atlantic",
+      "Arctic"
+     ],
+     "answer": 0,
+     "explanation": "India."
+    },
+    {
+     "id": "ss6-ch02-s2-04",
+     "q": "Antarctica is covered with:",
+     "options": [
+      "Thick ice",
+      "Deserts",
+      "Forests",
+      "Grasslands"
+     ],
+     "answer": 0,
+     "explanation": "Ice sheet."
+    },
+    {
+     "id": "ss6-ch02-s2-05",
+     "q": "How many continents are there?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "Seven."
+    },
+    {
+     "id": "ss6-ch02-s2-06",
+     "q": "About ____ of the Earth is covered by water.",
+     "options": [
+      "71%",
+      "29%",
+      "50%",
+      "90%"
+     ],
+     "answer": 0,
+     "explanation": "Blue planet."
+    }
+   ]
+  }
+ ],
+ "papers": [
   {
-   "id": "ss6-02-03",
-   "q": "The largest ocean is the:",
-   "options": [
-    "Atlantic Ocean",
-    "Indian Ocean",
-    "Pacific Ocean",
-    "Arctic Ocean"
+   "id": "ss6-ch02-p1",
+   "title": "Chapter 2: Oceans and Continents — Practice Paper",
+   "durationMinutes": 20,
+   "totalMarks": 10,
+   "instructions": [
+    "All questions are compulsory.",
+    "Show your working. Write question numbers next to your answers."
    ],
-   "answer": 2,
-   "explanation": "The Pacific Ocean is the biggest and deepest."
-  },
-  {
-   "id": "ss6-02-04",
-   "q": "Which is the only ocean named after a country?",
-   "options": [
-    "Pacific",
-    "Atlantic",
-    "Indian",
-    "Arctic"
-   ],
-   "answer": 2,
-   "explanation": "The Indian Ocean is named after India."
-  },
-  {
-   "id": "ss6-02-05",
-   "q": "Which continent is almost entirely covered with ice?",
-   "options": [
-    "Australia",
-    "Antarctica",
-    "Europe",
-    "Asia"
-   ],
-   "answer": 1,
-   "explanation": "Antarctica is the icy southern continent."
-  },
-  {
-   "id": "ss6-02-06",
-   "q": "About how much of the earth's surface is covered by water?",
-   "options": [
-    "About 30%",
-    "About 50%",
-    "About 71%",
-    "About 90%"
-   ],
-   "answer": 2,
-   "explanation": "About 71% of the earth is covered by water."
-  },
-  {
-   "id": "ss6-02-07",
-   "q": "The smallest continent is:",
-   "options": [
-    "Europe",
-    "Australia",
-    "Antarctica",
-    "South America"
-   ],
-   "answer": 1,
-   "explanation": "Australia is the smallest continent."
-  },
-  {
-   "id": "ss6-02-08",
-   "q": "The Sahara desert is located in:",
-   "options": [
-    "Asia",
-    "Africa",
-    "Australia",
-    "South America"
-   ],
-   "answer": 1,
-   "explanation": "The Sahara is in northern Africa."
-  },
-  {
-   "id": "ss6-02-09",
-   "q": "Which ocean lies between the Americas and Europe–Africa?",
-   "options": [
-    "Pacific",
-    "Indian",
-    "Atlantic",
-    "Southern"
-   ],
-   "answer": 2,
-   "explanation": "The Atlantic Ocean separates them."
-  },
-  {
-   "id": "ss6-02-10",
-   "q": "Tides in the ocean are mainly caused by the pull of the:",
-   "options": [
-    "Wind",
-    "Moon (and Sun)",
-    "Volcanoes",
-    "Fish"
-   ],
-   "answer": 1,
-   "explanation": "The gravitational pull of the Moon causes tides."
+   "sections": [
+    {
+     "name": "A",
+     "title": "Questions",
+     "questions": [
+      {
+       "no": 1,
+       "marks": 2,
+       "q": "Name the five oceans.",
+       "answer": "Pacific, Atlantic, Indian, Southern, Arctic.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 2,
+       "marks": 2,
+       "q": "Why is the Earth called the blue planet?",
+       "answer": "Because about 71% of its surface is covered with water, which looks blue from space.",
+       "scheme": [
+        "2 marks"
+       ]
+      },
+      {
+       "no": 3,
+       "marks": 3,
+       "q": "Name three continents through which the Equator passes.",
+       "answer": "South America, Africa, Asia (islands of Indonesia).",
+       "scheme": [
+        "1 mark each"
+       ]
+      },
+      {
+       "no": 4,
+       "marks": 3,
+       "q": "Give three uses of oceans.",
+       "answer": "Source of fish and food; transport and trade routes; salt; minerals and oil; influence climate and rainfall.",
+       "scheme": [
+        "1 mark each"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
