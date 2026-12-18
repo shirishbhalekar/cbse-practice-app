@@ -416,8 +416,8 @@
       {
        "no": 2,
        "marks": 2,
-       "q": "Evaluate: 2 tan²45° + cos²30° − sin²60°.",
-       "answer": "2(1) + 3/4 − 3/4 = 2.",
+       "q": "Evaluate: sin²30° + 2 cos²45° + tan²60°.",
+       "answer": "1/4 + 2(1/2) + 3 = 17/4.",
        "scheme": [
         "1 mark values",
         "1 mark answer"
@@ -437,8 +437,8 @@
       {
        "no": 4,
        "marks": 3,
-       "q": "In △ABC right-angled at B, AB = 24 cm, BC = 7 cm. Find sin A, cos A and sin C.",
-       "answer": "AC = √(576 + 49) = 25. sin A = 7/25, cos A = 24/25, sin C = 24/25.",
+       "q": "In △ABC right-angled at B, AB = 15 cm, BC = 8 cm. Find sin A, cos A and sin C.",
+       "answer": "AC = √(225 + 64) = 17. sin A = 8/17, cos A = 15/17, sin C = 15/17.",
        "scheme": [
         "1 mark each"
        ]

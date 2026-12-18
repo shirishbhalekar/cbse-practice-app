@@ -19,8 +19,8 @@
     {
      "no": 1,
      "marks": 2,
-     "q": "Find the area of a sector of radius 21 cm and angle 120° (π = 22/7).",
-     "answer": "462 cm².",
+     "q": "Find the area of a sector of radius 14 cm and angle 45° (π = 22/7).",
+     "answer": "(45/360) × 22/7 × 196 = 77 cm².",
      "scheme": [
       "2 marks"
      ]
@@ -46,8 +46,8 @@
     {
      "no": 4,
      "marks": 3,
-     "q": "A solid is a cone of radius 3.5 cm on a hemisphere of same radius. Total height 15.5 cm. Find volume (π = 22/7).",
-     "answer": "Cone h = 12: 154; hemisphere 89.83; total ≈ 243.83 cm³.",
+     "q": "A solid is a hemisphere of radius 6 cm with a cone of the same radius on top. Its total height is 14 cm. Find its volume (π = 3.14).",
+     "answer": "Cone h = 8: ⅓π × 36 × 8 = 96π; hemisphere ⅔π × 216 = 144π; total 240π = 753.6 cm³.",
      "scheme": [
       "3 marks"
      ]

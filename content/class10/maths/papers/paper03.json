@@ -37,8 +37,8 @@
     {
      "no": 3,
      "marks": 3,
-     "q": "How many terms of 9, 17, 25, … must be taken to give sum 636?",
-     "answer": "n/2[18 + 8(n − 1)] = 636 → 4n² + 5n − 636 = 0 → n = 12.",
+     "q": "How many terms of the AP 5, 9, 13, … must be taken to give a sum of 275?",
+     "answer": "n/2[10 + 4(n − 1)] = 275 → 2n² + 3n − 275 = 0 → n = 11.",
      "scheme": [
       "3 marks"
      ]
@@ -46,8 +46,8 @@
     {
      "no": 4,
      "marks": 3,
-     "q": "A girl 90 cm tall walks away from a lamp 3.6 m high at 1.2 m/s. Find her shadow length after 4 s.",
-     "answer": "Distance 4.8 m; similar triangles: s/(s + 4.8) = 0.9/3.6 → s = 1.6 m.",
+     "q": "A child 1 m tall walks away from the foot of a 4 m high lamp at 0.5 m/s. Find the length of the child's shadow after 6 s.",
+     "answer": "Distance 3 m; similar triangles: s/(s + 3) = 1/4 → s = 1 m.",
      "scheme": [
       "3 marks"
      ]

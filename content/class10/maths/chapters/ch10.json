@@ -417,8 +417,8 @@
       {
        "no": 2,
        "marks": 2,
-       "q": "A tangent PQ at point P of a circle of radius 5 cm meets a line through centre O at Q, with OQ = 12 cm. Find PQ.",
-       "answer": "PQ = √(144 − 25) = √119 cm.",
+       "q": "A point A is 13 cm from the centre O of a circle of radius 5 cm. Find the length of the tangent from A to the circle.",
+       "answer": "Radius ⊥ tangent, so tangent = √(169 − 25) = √144 = 12 cm.",
        "scheme": [
         "1 mark right angle",
         "1 mark answer"
@@ -427,8 +427,8 @@
       {
        "no": 3,
        "marks": 3,
-       "q": "Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.",
-       "answer": "Half-chord = √(25 − 9) = 4 cm; chord = 8 cm.",
+       "q": "Two circles with the same centre have radii 10 cm and 6 cm. Find the length of the chord of the larger circle that touches the smaller circle.",
+       "answer": "Half-chord = √(100 − 36) = 8 cm; chord = 16 cm.",
        "scheme": [
         "1 mark perpendicular",
         "1 mark half chord",

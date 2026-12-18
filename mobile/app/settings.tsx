@@ -74,6 +74,9 @@ export default function Settings() {
         <Button title="Save and test" onPress={save} />
         {status && <Text style={[styles.muted, { color: status.ok ? colors.good : colors.bad }]}>{status.text}</Text>}
       </Card>
+      <Text style={[styles.muted, { textAlign: 'center', fontSize: 12 }]}>
+        Independent practice app, not affiliated with CBSE or NCERT. All questions are written for this app.
+      </Text>
     </ScrollView>
   );
 }

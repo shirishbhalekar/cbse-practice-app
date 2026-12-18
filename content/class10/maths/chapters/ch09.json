@@ -427,8 +427,8 @@
       {
        "no": 3,
        "marks": 3,
-       "q": "From the top of a 75 m lighthouse, the angles of depression of two ships on the same side are 30° and 45°. Find the distance between the ships.",
-       "answer": "Near ship: 75/tan 45° = 75 m. Far ship: 75/tan 30° = 75√3 m. Distance = 75(√3 − 1) ≈ 54.9 m.",
+       "q": "From the top of a 60 m cliff, the angles of depression of two boats on the same side are 45° and 60°. Find the distance between the boats.",
+       "answer": "Near boat: 60/tan 60° = 20√3 m. Far boat: 60/tan 45° = 60 m. Distance = 60 − 20√3 = 20(3 − √3) ≈ 25.4 m.",
        "scheme": [
         "1 mark each distance",
         "1 mark answer"

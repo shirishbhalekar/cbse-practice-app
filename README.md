@@ -1,4 +1,6 @@
-# CBSE Practice App
+# Practice for CBSE Class 6–10
+
+Independent practice app, not affiliated with CBSE or NCERT.
 
 A free Android app for CBSE students: chapter-wise MCQs, full question papers, AI grading of handwritten answer sheets, and a progress dashboard by class and subject.
 

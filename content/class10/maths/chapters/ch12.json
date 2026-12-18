@@ -407,8 +407,8 @@
       {
        "no": 1,
        "marks": 2,
-       "q": "Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the cuboid.",
-       "answer": "Side 4; cuboid 8 × 4 × 4. SA = 2(32 + 16 + 32) = 160 cm².",
+       "q": "Three cubes each of edge 3 cm are joined end to end in a row. Find the surface area of the cuboid formed.",
+       "answer": "Cuboid 9 × 3 × 3. SA = 2(27 + 9 + 27) = 126 cm².",
        "scheme": [
         "1 mark dimensions",
         "1 mark answer"
@@ -427,8 +427,8 @@
       {
        "no": 3,
        "marks": 3,
-       "q": "A toy is a cone of radius 3.5 cm on a hemisphere of the same radius. Total height is 15.5 cm. Find its total surface area (π = 22/7).",
-       "answer": "Cone height = 12, slant = √(144 + 12.25) = 12.5. CSA cone = 22/7 × 3.5 × 12.5 = 137.5; CSA hemisphere = 2 × 22/7 × 12.25 = 77. Total = 214.5 cm².",
+       "q": "A spinning top is a hemisphere of radius 5 cm with a cone of the same radius on top. Its total height is 17 cm. Find its total surface area (π = 3.14).",
+       "answer": "Cone height = 12, slant = √(144 + 25) = 13. CSA cone = 3.14 × 5 × 13 = 204.1; CSA hemisphere = 2 × 3.14 × 25 = 157. Total = 361.1 cm².",
        "scheme": [
         "1 mark slant",
         "1 mark each area"
@@ -437,11 +437,11 @@
       {
        "no": 4,
        "marks": 3,
-       "q": "A cylindrical bucket of radius 14 cm and height 20 cm is filled with sand and emptied to form a conical heap of height 24 cm. Find the radius of the heap.",
-       "answer": "π × 196 × 20 = ⅓πr² × 24 → 3920 = 8r² → r² = 490 → r = 7√10 ≈ 22.14 cm.",
+       "q": "A cylindrical tin of radius 6 cm and height 16 cm is full of rice. The rice is poured out to form a conical heap of radius 12 cm. Find the height of the heap.",
+       "answer": "π × 36 × 16 = ⅓ × π × 144 × h → 576 = 48h → h = 12 cm.",
        "scheme": [
         "1 mark equation",
-        "1 mark r²",
+        "1 mark simplifying",
         "1 mark answer"
        ]
       }

@@ -18,7 +18,7 @@ export default function Welcome() {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={[styles.content, { paddingTop: 32 }]}>
       <Text style={{ fontSize: 48, textAlign: 'center' }}>📚</Text>
-      <Text style={[styles.h1, { textAlign: 'center' }]}>Welcome to CBSE Practice</Text>
+      <Text style={[styles.h1, { textAlign: 'center' }]}>Welcome to Practice for CBSE Class 6–10</Text>
       <Text style={[styles.muted, { textAlign: 'center' }]}>Free MCQs, question papers and AI checking for your answer sheets.</Text>
       <Card style={{ gap: 12 }}>
         <Text style={styles.h2}>What is your name?</Text>
@@ -33,6 +33,9 @@ export default function Welcome() {
         <ClassPicker value={grade} onChange={setGrade} />
         <Button title="Start" onPress={start} disabled={!name.trim() || !grade} />
       </Card>
+      <Text style={[styles.muted, { textAlign: 'center', fontSize: 12 }]}>
+        Independent practice app, not affiliated with CBSE or NCERT. All questions are written for this app.
+      </Text>
     </ScrollView>
   );
 }

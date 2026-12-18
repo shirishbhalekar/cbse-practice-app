@@ -407,8 +407,8 @@
       {
        "no": 1,
        "marks": 2,
-       "q": "Balance: (a) H₂ + O₂ → H₂O (b) Fe + H₂O → Fe₃O₄ + H₂",
-       "answer": "(a) 2H₂ + O₂ → 2H₂O (b) 3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+       "q": "Balance: (a) N₂ + H₂ → NH₃ (b) Al + O₂ → Al₂O₃",
+       "answer": "(a) N₂ + 3H₂ → 2NH₃ (b) 4Al + 3O₂ → 2Al₂O₃",
        "scheme": [
         "1 mark each"
        ]
@@ -416,8 +416,8 @@
       {
        "no": 2,
        "marks": 2,
-       "q": "Why should a magnesium ribbon be cleaned before burning?",
-       "answer": "To remove the layer of magnesium oxide on its surface, which prevents it from burning properly.",
+       "q": "A magnesium ribbon left in air for weeks turns dull and then burns poorly. Explain why, and say what should be done before burning it.",
+       "answer": "A layer of magnesium oxide forms on the surface and stops the metal underneath from reacting with oxygen easily. Rub the ribbon with sandpaper to remove the layer before burning.",
        "scheme": [
         "2 marks"
        ]

@@ -407,8 +407,8 @@
       {
        "no": 1,
        "marks": 2,
-       "q": "Solve by substitution: x + y = 14, x − y = 4.",
-       "answer": "x = 4 + y → 4 + 2y = 14 → y = 5, x = 9.",
+       "q": "Solve by substitution: x + y = 11, x − y = 3.",
+       "answer": "x = 3 + y → 3 + 2y = 11 → y = 4, x = 7.",
        "scheme": [
         "1 mark method",
         "1 mark answer"
@@ -427,8 +427,8 @@
       {
        "no": 3,
        "marks": 3,
-       "q": "5 pencils and 7 pens cost ₹50; 7 pencils and 5 pens cost ₹46. Find the cost of one pencil and one pen.",
-       "answer": "5x + 7y = 50, 7x + 5y = 46. Add: 12(x + y) = 96 → x + y = 8. Subtract: 2(y − x) = 4 → y − x = 2. y = 5, x = 3. Pencil ₹3, pen ₹5.",
+       "q": "4 notebooks and 3 pens cost ₹110; 3 notebooks and 4 pens cost ₹100. Find the cost of one notebook and one pen.",
+       "answer": "4x + 3y = 110, 3x + 4y = 100. Add: 7(x + y) = 210 → x + y = 30. Subtract: x − y = 10. x = 20, y = 10. Notebook ₹20, pen ₹10.",
        "scheme": [
         "1 mark equations",
         "1 mark solving",
@@ -438,8 +438,8 @@
       {
        "no": 4,
        "marks": 3,
-       "q": "A fraction becomes 9/11 if 2 is added to both numerator and denominator, and 5/6 if 3 is added to both. Find the fraction.",
-       "answer": "(x + 2)/(y + 2) = 9/11 → 11x − 9y = −4; (x + 3)/(y + 3) = 5/6 → 6x − 5y = −3. Solving: x = 7, y = 9. Fraction 7/9.",
+       "q": "A fraction becomes 2/3 if 1 is added to both numerator and denominator, and 1/2 if 1 is subtracted from both. Find the fraction.",
+       "answer": "(x + 1)/(y + 1) = 2/3 → 3x − 2y = −1; (x − 1)/(y − 1) = 1/2 → 2x − y = 1. Solving: x = 3, y = 5. Fraction 3/5.",
        "scheme": [
         "1 mark each equation",
         "1 mark answer"

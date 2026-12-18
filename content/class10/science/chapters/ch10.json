@@ -417,8 +417,8 @@
       {
        "no": 2,
        "marks": 2,
-       "q": "Why does the sky appear dark to an astronaut in space?",
-       "answer": "There is no atmosphere in space to scatter sunlight, so no light reaches the eye from the sky.",
+       "q": "Why would the sky look black, not blue, to someone standing on the Moon in daytime?",
+       "answer": "The Moon has almost no atmosphere, so there are no particles to scatter sunlight. No scattered light reaches the eye from the sky, so it looks black.",
        "scheme": [
         "2 marks"
        ]

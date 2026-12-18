@@ -19,8 +19,8 @@
     {
      "no": 1,
      "marks": 2,
-     "q": "Solve: x + y = 14, x − y = 4.",
-     "answer": "x = 9, y = 5.",
+     "q": "Solve: x + y = 17, x − y = 5.",
+     "answer": "x = 11, y = 6.",
      "scheme": [
       "2 marks"
      ]
@@ -55,8 +55,8 @@
     {
      "no": 5,
      "marks": 5,
-     "q": "A train travels 360 km at uniform speed. If the speed were 5 km/h more, it would take 1 hour less. Find the speed. Then, two such trains start towards each other from 360 km apart at speeds found and 5 km/h more; when do they meet?",
-     "answer": "360/x − 360/(x + 5) = 1 → x² + 5x − 1800 = 0 → x = 40 km/h. Meeting: 360/(40 + 45) ≈ 4.24 h.",
+     "q": "A bus covers 240 km at a uniform speed. If its speed were 20 km/h more, it would take 1 hour less. Find its speed. Then two buses start towards each other from 240 km apart, one at this speed and one 20 km/h faster; after how long do they meet?",
+     "answer": "240/x − 240/(x + 20) = 1 → x² + 20x − 4800 = 0 → x = 60 km/h. Meeting: 240/(60 + 80) = 12/7 h ≈ 1.71 h (about 1 h 43 min).",
      "scheme": [
       "3 marks quadratic",
       "2 marks meeting"
