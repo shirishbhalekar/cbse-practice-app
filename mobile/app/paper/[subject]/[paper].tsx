@@ -7,7 +7,7 @@ import { gradeSubmission } from '../../../src/grader';
 import { update, useAppData, type PaperSubmission, type UploadedFile } from '../../../src/storage';
 import { allPapers } from '../../../src/progress';
 import { getSubject, getSubjectContent } from '../../../src/subjects';
-import { Button, Card, colors, styles } from '../../../src/ui';
+import { Button, Card, colors, headerColors, Hero, styles } from '../../../src/ui';
 
 export default function PaperScreen() {
   const { subject, paper } = useLocalSearchParams<{ subject: string; paper: string }>();
@@ -62,19 +62,20 @@ export default function PaperScreen() {
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Stack.Screen options={{ title: p.title }} />
-      <Card style={{ gap: 4 }}>
-        <Text style={styles.h2}>{p.title}</Text>
-        <Text style={styles.muted}>
-          Time: {p.durationMinutes} minutes · Maximum marks: {p.totalMarks}
+      <Stack.Screen options={{ title: p.title, ...headerColors(info.color) }} />
+      <Hero color={info.color}>
+        <Text style={styles.heroTitle}>{p.title}</Text>
+        <Text style={[styles.heroText, { fontWeight: '700' }]}>
+          ⏱ {p.durationMinutes} minutes · 🏆 {p.totalMarks} marks
         </Text>
-        <View style={{ marginTop: 8, gap: 2 }}>
-          {p.instructions.map((ins, i) => (
-            <Text key={i} style={styles.muted}>
-              • {ins}
-            </Text>
-          ))}
-        </View>
+      </Hero>
+      <Card style={{ gap: 4, backgroundColor: info.tint, borderColor: info.tint }}>
+        <Text style={[styles.body, { fontWeight: '700' }]}>Instructions</Text>
+        {p.instructions.map((ins, i) => (
+          <Text key={i} style={[styles.muted, { color: colors.text }]}>
+            • {ins}
+          </Text>
+        ))}
       </Card>
 
       {p.sections.map((s) => (
@@ -82,6 +83,7 @@ export default function PaperScreen() {
           <Text style={[styles.h2, { color: info.color }]}>
             Section {s.name}: {s.title}
           </Text>
+          <View style={{ height: 2, backgroundColor: info.tint, borderRadius: 1 }} />
           {s.questions.map((q) => (
             <View key={q.no} style={{ gap: 4 }}>
               <Text style={styles.body}>
@@ -97,7 +99,7 @@ export default function PaperScreen() {
       ))}
 
       <Card style={{ gap: 10 }}>
-        <Text style={styles.h2}>Upload your answer sheet</Text>
+        <Text style={styles.h2}>📤 Upload your answer sheet</Text>
         <Text style={styles.muted}>Solve the paper on paper, then take clear photos of every page or upload one PDF.</Text>
         <View style={{ gap: 8 }}>
           <Button title="📷 Take photo" onPress={() => addPhotos(true)} color={info.color} />
@@ -116,7 +118,7 @@ export default function PaperScreen() {
                 <Text style={[styles.body, { flex: 1 }]} numberOfLines={1}>
                   {f.name}
                 </Text>
-                <Button title="Remove" color={colors.muted} onPress={() => setFiles((x) => x.filter((_, j) => j !== i))} />
+                <Button title="Remove" color={colors.neutral} onPress={() => setFiles((x) => x.filter((_, j) => j !== i))} />
               </View>
             ))}
             <Button title={`Submit ${files.length} file${files.length === 1 ? '' : 's'}`} onPress={submit} color={colors.good} />
@@ -159,7 +161,7 @@ export default function PaperScreen() {
           <Button
             title={showKey ? 'Hide answer key' : 'Show answer key'}
             onPress={() => setShowKey((v) => !v)}
-            color={colors.muted}
+            color={colors.neutral}
           />
         </Card>
       )}
