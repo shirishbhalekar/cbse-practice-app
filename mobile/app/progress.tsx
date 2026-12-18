@@ -2,7 +2,7 @@ import { ScrollView, Text, View } from 'react-native';
 import { subjectProgress } from '../src/progress';
 import { useAppData } from '../src/storage';
 import { getSubjectContent, SUBJECTS } from '../src/subjects';
-import { Card, colors, ProgressBar, styles } from '../src/ui';
+import { Card, colors, Hero, IconBubble, Pill, ProgressBar, SectionTitle, styles, tileTints } from '../src/ui';
 
 export default function ProgressScreen() {
   const data = useAppData();
@@ -17,37 +17,40 @@ export default function ProgressScreen() {
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Text style={styles.h1}>{data.studentName ? `${data.studentName}'s progress` : 'My progress'}</Text>
-      <Text style={styles.muted}>Class {grade}</Text>
-      <Card style={{ gap: 6 }}>
-        <Text style={styles.muted}>Overall syllabus complete</Text>
-        <Text style={styles.h1}>{Math.round(overall * 100)}%</Text>
-        <ProgressBar value={overall} />
-      </Card>
+      <Hero>
+        <Text style={styles.heroText}>{data.studentName ? `${data.studentName}'s progress` : 'My progress'} · Class {grade}</Text>
+        <Text style={styles.heroBig}>{Math.round(overall * 100)}%</Text>
+        <Text style={[styles.heroText, { fontWeight: '700' }]}>of the syllabus complete</Text>
+        <ProgressBar value={overall} color={colors.sun} track="rgba(255,255,255,0.25)" height={12} />
+      </Hero>
       <View style={[styles.row, { flexWrap: 'wrap' }]}>
-        <Stat label="MCQ sets done" value={String(attempts.length)} />
-        <Stat label="MCQs answered" value={String(totalQs)} />
-        <Stat label="Accuracy" value={totalQs ? `${Math.round((totalCorrect / totalQs) * 100)}%` : '–'} />
-        <Stat label="Papers submitted" value={String(data.submissions.filter((s) => s.grade === grade).length)} />
+        <Stat icon="✅" label="MCQ sets done" value={String(attempts.length)} tint={tileTints[0]} color="#1D6FE0" />
+        <Stat icon="❓" label="MCQs answered" value={String(totalQs)} tint={tileTints[1]} color="#0F8A5F" />
+        <Stat icon="🎯" label="Accuracy" value={totalQs ? `${Math.round((totalCorrect / totalQs) * 100)}%` : '–'} tint={tileTints[2]} color="#C2560C" />
+        <Stat icon="📝" label="Papers submitted" value={String(data.submissions.filter((s) => s.grade === grade).length)} tint={tileTints[3]} color="#8B2FC9" />
       </View>
 
+      {progress.length > 0 && <SectionTitle>By subject</SectionTitle>}
       {progress.length === 0 && <Text style={styles.body}>Content for Class {grade} is coming soon.</Text>}
       {progress.map(({ s, p }) => (
-        <Card key={s.id} style={{ gap: 8 }}>
-          <View style={[styles.row, { justifyContent: 'space-between' }]}>
-            <Text style={[styles.h2, { color: s.color }]}>
-              {s.icon} {s.name}
-            </Text>
-            <Text style={[styles.h2, { color: s.color }]}>{Math.round(p.completeness * 100)}%</Text>
+        <Card key={s.id} style={{ gap: 10, borderLeftWidth: 6, borderLeftColor: s.color }}>
+          <View style={styles.row}>
+            <IconBubble icon={s.icon} tint={s.tint} color={s.color} size={44} />
+            <Text style={[styles.h2, { flex: 1 }]}>{s.name}</Text>
+            <Text style={{ fontSize: 22, fontWeight: '800', color: s.color }}>{Math.round(p.completeness * 100)}%</Text>
           </View>
-          <ProgressBar value={p.completeness} color={s.color} />
-          <Text style={styles.muted}>
-            Chapters: {p.chaptersComplete} complete, {p.chaptersStarted - p.chaptersComplete} in progress, {p.chaptersTotal - p.chaptersStarted} not started
-          </Text>
+          <ProgressBar value={p.completeness} color={s.color} track={s.tint} />
+          <View style={[styles.row, { flexWrap: 'wrap', gap: 6 }]}>
+            <Pill label={`✓ ${p.chaptersComplete} complete`} color={colors.good} tint={colors.goodTint} />
+            <Pill label={`${p.chaptersStarted - p.chaptersComplete} in progress`} color={s.color} tint={s.tint} />
+            <Pill label={`${p.chaptersTotal - p.chaptersStarted} not started`} color={colors.muted} tint="#EEECF6" />
+          </View>
           {p.accuracy !== undefined && <Text style={styles.muted}>MCQ average: {Math.round(p.accuracy * 100)}%</Text>}
           {p.paperAverage !== undefined && <Text style={styles.muted}>Average paper score: {Math.round(p.paperAverage * 100)}%</Text>}
           {p.weakChapters.length > 0 && (
-            <Text style={[styles.muted, { color: colors.bad }]}>Needs practice: {p.weakChapters.map((w) => w.name).join(', ')}</Text>
+            <View style={{ backgroundColor: colors.badTint, borderRadius: 12, padding: 10 }}>
+              <Text style={[styles.muted, { color: colors.bad, fontWeight: '600' }]}>💡 Needs practice: {p.weakChapters.map((w) => w.name).join(', ')}</Text>
+            </View>
           )}
         </Card>
       ))}
@@ -55,11 +58,12 @@ export default function ProgressScreen() {
   );
 }
 
-function Stat({ label, value }: { label: string; value: string }) {
+function Stat({ icon, label, value, tint, color }: { icon: string; label: string; value: string; tint: string; color: string }) {
   return (
-    <Card style={{ flexGrow: 1, flexBasis: 140, alignItems: 'center', gap: 4 }}>
-      <Text style={styles.h1}>{value}</Text>
-      <Text style={styles.muted}>{label}</Text>
-    </Card>
+    <View style={{ flexGrow: 1, flexBasis: 140, alignItems: 'center', gap: 2, backgroundColor: tint, borderRadius: 18, paddingVertical: 16, paddingHorizontal: 8 }}>
+      <Text style={{ fontSize: 22 }}>{icon}</Text>
+      <Text style={{ fontSize: 26, fontWeight: '800', color }}>{value}</Text>
+      <Text style={[styles.muted, { color: colors.text, fontWeight: '600', textAlign: 'center' }]}>{label}</Text>
+    </View>
   );
 }

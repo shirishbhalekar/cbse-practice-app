@@ -4,7 +4,7 @@ import { Pressable, ScrollView, Text, View } from 'react-native';
 import { chapterSets } from '../../../src/progress';
 import { useAppData, useSaveAttempt } from '../../../src/storage';
 import { getSubject, getSubjectContent } from '../../../src/subjects';
-import { Button, Card, colors, ProgressBar, styles } from '../../../src/ui';
+import { Button, Card, colors, headerColors, Pill, ProgressBar, styles } from '../../../src/ui';
 
 export default function QuizScreen() {
   const { subject, chapter, set } = useLocalSearchParams<{ subject: string; chapter: string; set?: string }>();
@@ -62,49 +62,65 @@ export default function QuizScreen() {
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <Stack.Screen options={{ title: `${ch.name} · Set ${setNo + 1}` }} />
+      <Stack.Screen options={{ title: `${ch.name} · Set ${setNo + 1}`, ...headerColors(info.color) }} />
       {done ? (
         <Card style={{ gap: 12, alignItems: 'center' }}>
-          <Text style={{ fontSize: 48 }}>{correct / total >= 0.8 ? '🎉' : correct / total >= 0.5 ? '👍' : '💪'}</Text>
-          <Text style={styles.h1}>
+          <Text style={{ fontSize: 64 }}>{correct / total >= 0.8 ? '🎉' : correct / total >= 0.5 ? '👍' : '💪'}</Text>
+          <Text style={[styles.h2, { color: info.color }]}>
+            {correct / total >= 0.8 ? 'Brilliant work!' : correct / total >= 0.5 ? 'Good going!' : 'Keep practising!'}
+          </Text>
+          <Text style={{ fontSize: 44, fontWeight: '800', color: colors.text }}>
             {correct} / {total}
           </Text>
-          <Text style={styles.muted}>{Math.round((correct / total) * 100)}% correct</Text>
+          <Pill label={`${Math.round((correct / total) * 100)}% correct`} color={info.color} tint={info.tint} style={{ alignSelf: 'center' }} />
           <View style={{ alignSelf: 'stretch', gap: 8 }}>
             <Button title="Try again" onPress={restart} color={info.color} />
-            <Button title="Back to chapter" onPress={() => router.back()} color={colors.muted} />
+            <Button title="Back to chapter" onPress={() => router.back()} color={colors.neutral} />
           </View>
         </Card>
       ) : (
         <>
-          <Text style={styles.muted}>
-            Question {index + 1} of {total} · Score {correct}
-          </Text>
-          <ProgressBar value={index / total} color={info.color} />
+          <View style={[styles.row, { justifyContent: 'space-between' }]}>
+            <Pill label={`Question ${index + 1} of ${total}`} color={info.color} tint={info.tint} />
+            <Pill label={`⭐ Score ${correct}`} color="#8A5A00" tint="#FFF1C7" />
+          </View>
+          <ProgressBar value={index / total} color={info.color} track={info.tint} />
           <Card style={{ gap: 12 }}>
             <Text style={[styles.body, { fontSize: 18, fontWeight: '500' }]}>{m.q}</Text>
             {orders[index].map((i, pos) => {
               const o = m.options[i];
               const isAnswer = i === m.answer;
               const isPicked = i === picked;
-              const bg = picked === null ? colors.card : isAnswer ? '#DCFCE7' : isPicked ? '#FEE2E2' : colors.card;
+              const bg = picked === null ? '#FBFAFF' : isAnswer ? colors.goodTint : isPicked ? colors.badTint : '#FBFAFF';
+              const badge = picked === null ? info.color : isAnswer ? colors.good : isPicked ? colors.bad : colors.neutral;
               const border = picked === null ? colors.border : isAnswer ? colors.good : isPicked ? colors.bad : colors.border;
               return (
                 <Pressable
                   key={i}
                   onPress={() => choose(i)}
-                  style={{ padding: 14, borderRadius: 10, borderWidth: 2, borderColor: border, backgroundColor: bg }}
+                  style={({ pressed }) => ({
+                    padding: 12,
+                    borderRadius: 14,
+                    borderWidth: 2,
+                    borderColor: border,
+                    backgroundColor: bg,
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    gap: 12,
+                    transform: [{ scale: pressed && picked === null ? 0.98 : 1 }],
+                  })}
                 >
-                  <Text style={styles.body}>
-                    {'ABCD'[pos]}. {o}
-                  </Text>
+                  <View style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: badge, alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ color: '#fff', fontWeight: '800' }}>{'ABCD'[pos]}</Text>
+                  </View>
+                  <Text style={[styles.body, { flex: 1 }]}>{o}</Text>
                 </Pressable>
               );
             })}
             {picked !== null && (
               <View style={{ gap: 8 }}>
-                <Text style={[styles.body, { fontWeight: '600', color: picked === m.answer ? colors.good : colors.bad }]}>
-                  {picked === m.answer ? 'Correct!' : `Not quite. The answer is ${'ABCD'[orders[index].indexOf(m.answer)]}: ${m.options[m.answer]}.`}
+                <Text style={[styles.body, { fontWeight: '700', color: picked === m.answer ? colors.good : colors.bad }]}>
+                  {picked === m.answer ? '🎉 Correct!' : `Not quite. The answer is ${'ABCD'[orders[index].indexOf(m.answer)]}: ${m.options[m.answer]}.`}
                 </Text>
                 <Text style={styles.muted}>{m.explanation}</Text>
                 <Button title={index + 1 < total ? 'Next question' : 'See result'} onPress={next} color={info.color} />
