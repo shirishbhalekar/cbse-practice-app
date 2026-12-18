@@ -46,8 +46,8 @@
     {
      "no": 4,
      "marks": 3,
-     "q": "A box has 90 discs numbered 1 to 90. Find P(two-digit number), P(perfect square), P(divisible by 5).",
-     "answer": "81/90 = 9/10; 9/90 = 1/10; 18/90 = 1/5.",
+     "q": "Cards numbered 1 to 50 are in a box and one is drawn at random. Find P(two-digit number), P(perfect square), P(multiple of 6).",
+     "answer": "41/50; 7/50 (1, 4, 9, 16, 25, 36, 49); 8/50 = 4/25.",
      "scheme": [
       "1 mark each"
      ]

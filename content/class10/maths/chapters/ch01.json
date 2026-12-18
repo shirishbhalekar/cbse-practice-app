@@ -407,8 +407,8 @@
       {
        "no": 1,
        "marks": 2,
-       "q": "Find the HCF and LCM of 26 and 91 by prime factorisation and verify HCF × LCM = product.",
-       "answer": "26 = 2 × 13, 91 = 7 × 13. HCF = 13, LCM = 182. 13 × 182 = 2366 = 26 × 91.",
+       "q": "Find the HCF and LCM of 30 and 42 by prime factorisation and verify HCF × LCM = product.",
+       "answer": "30 = 2 × 3 × 5, 42 = 2 × 3 × 7. HCF = 6, LCM = 210. 6 × 210 = 1260 = 30 × 42.",
        "scheme": [
         "1 mark HCF/LCM",
         "1 mark verification"
@@ -417,8 +417,8 @@
       {
        "no": 2,
        "marks": 2,
-       "q": "Explain why 7 × 11 × 13 + 13 is a composite number.",
-       "answer": "= 13(7 × 11 + 1) = 13 × 78; it has factors other than 1 and itself, so composite.",
+       "q": "Explain why 3 × 5 × 17 + 17 is a composite number.",
+       "answer": "= 17(3 × 5 + 1) = 17 × 16 = 272; it has factors other than 1 and itself, so it is composite.",
        "scheme": [
         "2 marks"
        ]

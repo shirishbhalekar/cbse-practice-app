@@ -407,8 +407,8 @@
       {
        "no": 1,
        "marks": 2,
-       "q": "Why does dry HCl gas not change the colour of dry litmus paper?",
-       "answer": "Acidic behaviour needs H⁺ ions, which form only in water. Dry HCl does not release H⁺, so no colour change.",
+       "q": "A student holds dry blue litmus paper in dry hydrogen chloride gas and sees no change. When the paper is moistened, it turns red. Explain why.",
+       "answer": "Acids act as acids only when they form H⁺ (H₃O⁺) ions, which needs water. Dry HCl gas releases no H⁺ ions; on moist paper it dissolves and ionises, and the H⁺ ions turn blue litmus red.",
        "scheme": [
         "2 marks"
        ]
@@ -436,8 +436,8 @@
       {
        "no": 4,
        "marks": 3,
-       "q": "Five solutions A–E have pH 4, 1, 11, 7 and 9. Identify neutral, strongly acidic, strongly basic, weakly acidic and weakly basic.",
-       "answer": "Neutral D (7); strongly acidic B (1); strongly basic C (11); weakly acidic A (4); weakly basic E (9).",
+       "q": "Four liquids have these pH values: P = 2, Q = 7, R = 13, S = 8. Which is (a) neutral (b) the strongest base (c) the strongest acid (d) most likely a weak base like baking soda solution?",
+       "answer": "(a) Q (b) R (c) P (d) S.",
        "scheme": [
         "3 marks"
        ]

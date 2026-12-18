@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "CBSE Practice",
+    "name": "Practice for CBSE Class 6–10",
     "slug": "cbse-practice",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -37,8 +37,8 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Allow CBSE Practice to choose photos of your answer sheets.",
-          "cameraPermission": "Allow CBSE Practice to take photos of your answer sheets."
+          "photosPermission": "Allow Practice for CBSE Class 6–10 to choose photos of your answer sheets.",
+          "cameraPermission": "Allow Practice for CBSE Class 6–10 to take photos of your answer sheets."
         }
       ]
     ],
